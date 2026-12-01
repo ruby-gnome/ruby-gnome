@@ -1054,21 +1054,21 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a proxy for accessing <!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> on the remote object<br />
-at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> owned by <!-- raw HTML omitted -->name<!-- raw HTML omitted --> at <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and synchronously<br />
-loads D-Bus properties unless the<br />
+    <p>Creates a proxy for accessing <!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> on the remote object
+at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> owned by <!-- raw HTML omitted -->name<!-- raw HTML omitted --> at <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and synchronously
+loads D-Bus properties unless the
 %G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES flag is used.</p>
-<p>If the %G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS flag is not set, also sets up<br />
-match rules for signals. Connect to the GDBus::Proxy::g-signal signal<br />
+<p>If the %G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS flag is not set, also sets up
+match rules for signals. Connect to the GDBus::Proxy::g-signal signal
 to handle signals from the remote object.</p>
-<p>If both %G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES and<br />
-%G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS are set, this constructor is<br />
+<p>If both %G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES and
+%G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS are set, this constructor is
 guaranteed to return immediately without blocking.</p>
-<p>If <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is a well-known name and the<br />
-%G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START and %G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START_AT_CONSTRUCTION<br />
-flags aren't set and no name owner currently exists, the message bus<br />
+<p>If <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is a well-known name and the
+%G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START and %G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START_AT_CONSTRUCTION
+flags aren't set and no name owner currently exists, the message bus
 will be requested to launch a name owner for the name.</p>
-<p>This is a synchronous failable constructor. See g_dbus_proxy_new()<br />
+<p>This is a synchronous failable constructor. See g_dbus_proxy_new()
 and g_dbus_proxy_new_finish() for the asynchronous version.</p>
 <p>GDBus::Proxy is used in this [example][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusProxy#a-watch-proxy-example].</p>
 
@@ -1208,24 +1208,24 @@ and g_dbus_proxy_new_finish() for the asynchronous version.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a proxy for accessing <!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> on the remote object<br />
-at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> owned by <!-- raw HTML omitted -->name<!-- raw HTML omitted --> at <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and asynchronously<br />
-loads D-Bus properties unless the<br />
-%G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES flag is used. Connect to<br />
-the GDBus::Proxy::g-properties-changed signal to get notified about<br />
+    <p>Creates a proxy for accessing <!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> on the remote object
+at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> owned by <!-- raw HTML omitted -->name<!-- raw HTML omitted --> at <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and asynchronously
+loads D-Bus properties unless the
+%G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES flag is used. Connect to
+the GDBus::Proxy::g-properties-changed signal to get notified about
 property changes.</p>
-<p>If the %G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS flag is not set, also sets up<br />
-match rules for signals. Connect to the GDBus::Proxy::g-signal signal<br />
+<p>If the %G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS flag is not set, also sets up
+match rules for signals. Connect to the GDBus::Proxy::g-signal signal
 to handle signals from the remote object.</p>
-<p>If both %G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES and<br />
-%G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS are set, this constructor is<br />
+<p>If both %G_DBUS_PROXY_FLAGS_DO_NOT_LOAD_PROPERTIES and
+%G_DBUS_PROXY_FLAGS_DO_NOT_CONNECT_SIGNALS are set, this constructor is
 guaranteed to complete immediately without blocking.</p>
-<p>If <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is a well-known name and the<br />
-%G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START and %G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START_AT_CONSTRUCTION<br />
-flags aren't set and no name owner currently exists, the message bus<br />
+<p>If <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is a well-known name and the
+%G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START and %G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START_AT_CONSTRUCTION
+flags aren't set and no name owner currently exists, the message bus
 will be requested to launch a name owner for the name.</p>
-<p>This is a failable asynchronous constructor - when the proxy is<br />
-ready, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked and you can use<br />
+<p>This is a failable asynchronous constructor - when the proxy is
+ready, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked and you can use
 g_dbus_proxy_new_finish() to get the result.</p>
 <p>See g_dbus_proxy_new_sync() and for a synchronous version of this constructor.</p>
 <p>GDBus::Proxy is used in this [example][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusProxy#a-watch-proxy-example].</p>
@@ -1601,9 +1601,9 @@ g_dbus_proxy_new_finish() to get the result.</p>
       
       
         &mdash;
-        <div class='inline'><p>A<br />
-nil-terminated array of strings or nil if<br />
-<!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has no cached properties. Free the returned array with<br />
+        <div class='inline'><p>A
+nil-terminated array of strings or nil if
+<!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has no cached properties. Free the returned array with
 g_strfreev().</p>
 </div>
       
@@ -1626,16 +1626,16 @@ g_strfreev().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asynchronously invokes the <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> method on <!-- raw HTML omitted -->proxy<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> contains any dots, then <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is split into interface and<br />
-method name parts. This allows using <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> for invoking methods on<br />
+<p>If <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> contains any dots, then <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is split into interface and
+method name parts. This allows using <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> for invoking methods on
 other interfaces.</p>
-<p>If the GDBus::Connection associated with <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> is closed then<br />
-the operation will fail with %G_IO_ERROR_CLOSED. If<br />
-<!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will fail with<br />
-%G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> contains a value not<br />
-compatible with the D-Bus protocol, the operation fails with<br />
+<p>If the GDBus::Connection associated with <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> is closed then
+the operation will fail with %G_IO_ERROR_CLOSED. If
+<!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will fail with
+%G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> contains a value not
+compatible with the D-Bus protocol, the operation fails with
 %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows<br />
+<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows
 convenient 'inline' use of g_variant_new(), e.g.:</p>
 <pre class="code ruby"><code class="ruby"> g_dbus_proxy_call (proxy,
                     &quot;TwoStrings&quot;,
@@ -1648,18 +1648,18 @@ convenient 'inline' use of g_variant_new(), e.g.:</p>
                     (GAsyncReadyCallback) two_strings_done,
                     &amp;data);
 </code></pre>
-<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see<br />
-GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> is referenced by it,<br />
+<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see
+GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> is referenced by it,
 then the return value is checked against the return type.</p>
-<p>This is an asynchronous method. When the operation is finished,<br />
-<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
-of the thread you are calling this method from.<br />
-You can then call g_dbus_proxy_call_finish() to get the result of<br />
-the operation. See g_dbus_proxy_call_sync() for the synchronous<br />
+<p>This is an asynchronous method. When the operation is finished,
+<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
+of the thread you are calling this method from.
+You can then call g_dbus_proxy_call_finish() to get the result of
+the operation. See g_dbus_proxy_call_sync() for the synchronous
 version of this method.</p>
-<p>If <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is nil then the D-Bus method call message will be sent with<br />
-the %G_DBUS_MESSAGE_FLAGS_NO_REPLY_EXPECTED flag set.<br />
+<p>If <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is nil then the D-Bus method call message will be sent with
+the %G_DBUS_MESSAGE_FLAGS_NO_REPLY_EXPECTED flag set.
 care about the result of the method invocation.</p>
 
 
@@ -1724,7 +1724,7 @@ care about the result of the method invocation.</p>
       
       
         &mdash;
-        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning<br />
+        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning
 &quot;infinite&quot;) or -1 to use the proxy default timeout.</p>
 </div>
       
@@ -1805,7 +1805,7 @@ care about the result of the method invocation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an operation started with g_dbus_proxy_call().<br />
+    <p>Finishes an operation started with g_dbus_proxy_call().
 return values. Free with g_variant_unref().</p>
 
 
@@ -1865,16 +1865,16 @@ return values. Free with g_variant_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Synchronously invokes the <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> method on <!-- raw HTML omitted -->proxy<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> contains any dots, then <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is split into interface and<br />
-method name parts. This allows using <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> for invoking methods on<br />
+<p>If <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> contains any dots, then <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is split into interface and
+method name parts. This allows using <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> for invoking methods on
 other interfaces.</p>
-<p>If the GDBus::Connection associated with <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> is disconnected then<br />
-the operation will fail with %G_IO_ERROR_CLOSED. If<br />
-<!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will fail with<br />
-%G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> contains a value not<br />
-compatible with the D-Bus protocol, the operation fails with<br />
+<p>If the GDBus::Connection associated with <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> is disconnected then
+the operation will fail with %G_IO_ERROR_CLOSED. If
+<!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will fail with
+%G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> contains a value not
+compatible with the D-Bus protocol, the operation fails with
 %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows<br />
+<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows
 convenient 'inline' use of g_variant_new(), e.g.:</p>
 <pre class="code ruby"><code class="ruby"> g_dbus_proxy_call_sync (proxy,
                          &quot;TwoStrings&quot;,
@@ -1886,12 +1886,12 @@ convenient 'inline' use of g_variant_new(), e.g.:</p>
                          NULL,
                          &amp;error);
 </code></pre>
-<p>The calling thread is blocked until a reply is received. See<br />
-g_dbus_proxy_call() for the asynchronous version of this<br />
+<p>The calling thread is blocked until a reply is received. See
+g_dbus_proxy_call() for the asynchronous version of this
 method.</p>
-<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see<br />
-GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> is referenced by it,<br />
-then the return value is checked against the return type.<br />
+<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see
+GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> is referenced by it,
+then the return value is checked against the return type.
 return values. Free with g_variant_unref().</p>
 
 
@@ -1926,7 +1926,7 @@ return values. Free with g_variant_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>A #GVariant tuple with parameters for the signal<br />
+        <div class='inline'><p>A #GVariant tuple with parameters for the signal
 or nil if not passing parameters.</p>
 </div>
       
@@ -1957,7 +1957,7 @@ or nil if not passing parameters.</p>
       
       
         &mdash;
-        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning<br />
+        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning
 &quot;infinite&quot;) or -1 to use the proxy default timeout.</p>
 </div>
       
@@ -2013,7 +2013,7 @@ or nil if not passing parameters.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Like g_dbus_proxy_call() but also takes a GUnix::FDList object.</p>
-<p>This method is only available on UNIX.<br />
+<p>This method is only available on UNIX.
 care about the result of the method invocation.</p>
 
 
@@ -2078,7 +2078,7 @@ care about the result of the method invocation.</p>
       
       
         &mdash;
-        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning<br />
+        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning
 &quot;infinite&quot;) or -1 to use the proxy default timeout.</p>
 </div>
       
@@ -2174,7 +2174,7 @@ care about the result of the method invocation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an operation started with g_dbus_proxy_call_with_unix_fd_list().<br />
+    <p>Finishes an operation started with g_dbus_proxy_call_with_unix_fd_list().
 return values. Free with g_variant_unref().</p>
 
 
@@ -2249,7 +2249,7 @@ return values. Free with g_variant_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Like g_dbus_proxy_call_sync() but also takes and returns GUnix::FDList objects.</p>
-<p>This method is only available on UNIX.<br />
+<p>This method is only available on UNIX.
 return values. Free with g_variant_unref().</p>
 
 
@@ -2284,7 +2284,7 @@ return values. Free with g_variant_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>A #GVariant tuple with parameters for the signal<br />
+        <div class='inline'><p>A #GVariant tuple with parameters for the signal
 or nil if not passing parameters.</p>
 </div>
       
@@ -2315,7 +2315,7 @@ or nil if not passing parameters.</p>
       
       
         &mdash;
-        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning<br />
+        <div class='inline'><p>The timeout in milliseconds (with %G_MAXINT meaning
 &quot;infinite&quot;) or -1 to use the proxy default timeout.</p>
 </div>
       
@@ -2439,8 +2439,8 @@ or nil if not passing parameters.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the timeout to use if -1 (specifying default timeout) is<br />
-passed as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and<br />
+    <p>Gets the timeout to use if -1 (specifying default timeout) is
+passed as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and
 g_dbus_proxy_call_sync() functions.</p>
 <p>See the GDBus::Proxy:g-default-timeout property for more details.</p>
 
@@ -2481,8 +2481,8 @@ g_dbus_proxy_call_sync() functions.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the timeout to use if -1 (specifying default timeout) is<br />
-passed as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and<br />
+    <p>Sets the timeout to use if -1 (specifying default timeout) is
+passed as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and
 g_dbus_proxy_call_sync() functions.</p>
 <p>See the GDBus::Proxy:g-default-timeout property for more details.</p>
 
@@ -2577,9 +2577,9 @@ g_dbus_proxy_call_sync() functions.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If this property is not %G_BUS_TYPE_NONE, then<br />
-GDBus::Proxy:g-connection must be nil and will be set to the<br />
-GDBus::Connection obtained by calling g_bus_get() with the value<br />
+    <p>If this property is not %G_BUS_TYPE_NONE, then
+GDBus::Proxy:g-connection must be nil and will be set to the
+GDBus::Connection obtained by calling g_bus_get() with the value
 of this property.</p>
 
 
@@ -2740,12 +2740,12 @@ of this property.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The timeout to use if -1 (specifying default timeout) is passed<br />
-as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and<br />
+    <p>The timeout to use if -1 (specifying default timeout) is passed
+as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and
 g_dbus_proxy_call_sync() functions.</p>
-<p>This allows applications to set a proxy-wide timeout for all<br />
-remote method invocations on the proxy. If this property is -1,<br />
-the default timeout (typically 25 seconds) is used. If set to<br />
+<p>This allows applications to set a proxy-wide timeout for all
+remote method invocations on the proxy. If this property is -1,
+the default timeout (typically 25 seconds) is used. If set to
 %G_MAXINT, then no timeout is used.</p>
 
 
@@ -2785,12 +2785,12 @@ the default timeout (typically 25 seconds) is used. If set to<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The timeout to use if -1 (specifying default timeout) is passed<br />
-as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and<br />
+    <p>The timeout to use if -1 (specifying default timeout) is passed
+as <!-- raw HTML omitted -->timeout_msec<!-- raw HTML omitted --> in the g_dbus_proxy_call() and
 g_dbus_proxy_call_sync() functions.</p>
-<p>This allows applications to set a proxy-wide timeout for all<br />
-remote method invocations on the proxy. If this property is -1,<br />
-the default timeout (typically 25 seconds) is used. If set to<br />
+<p>This allows applications to set a proxy-wide timeout for all
+remote method invocations on the proxy. If this property is -1,
+the default timeout (typically 25 seconds) is used. If set to
 %G_MAXINT, then no timeout is used.</p>
 
 
@@ -2964,33 +2964,33 @@ the default timeout (typically 25 seconds) is used. If set to<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Ensure that interactions with this proxy conform to the given<br />
-interface. This is mainly to ensure that malformed data received<br />
-from the other peer is ignored. The given GDBus::InterfaceInfo is<br />
+    <p>Ensure that interactions with this proxy conform to the given
+interface. This is mainly to ensure that malformed data received
+from the other peer is ignored. The given GDBus::InterfaceInfo is
 said to be the &quot;expected interface&quot;.</p>
 <p>The checks performed are:</p>
 <ul>
 <li>
-<p>When completing a method call, if the type signature of<br />
-the reply message isn't what's expected, the reply is<br />
+<p>When completing a method call, if the type signature of
+the reply message isn't what's expected, the reply is
 discarded and the #GError is set to %G_IO_ERROR_INVALID_ARGUMENT.</p>
 </li>
 <li>
-<p>Received signals that have a type signature mismatch are dropped and<br />
+<p>Received signals that have a type signature mismatch are dropped and
 a warning is logged via g_warning().</p>
 </li>
 <li>
-<p>Properties received via the initial <code>GetAll()</code> call or via the<br />
-<code>::PropertiesChanged</code> signal (on the<br />
-<a href="http://dbus.freedesktop.org/doc/dbus-specification.html#standard-interfaces-properties">org.freedesktop.DBus.Properties</a><br />
-interface) or set using g_dbus_proxy_set_cached_property()<br />
-with a type signature mismatch are ignored and a warning is<br />
+<p>Properties received via the initial <code>GetAll()</code> call or via the
+<code>::PropertiesChanged</code> signal (on the
+<a href="http://dbus.freedesktop.org/doc/dbus-specification.html#standard-interfaces-properties">org.freedesktop.DBus.Properties</a>
+interface) or set using g_dbus_proxy_set_cached_property()
+with a type signature mismatch are ignored and a warning is
 logged via g_warning().</p>
 </li>
 </ul>
-<p>Note that these checks are never done on methods, signals and<br />
-properties that are not referenced in the given<br />
-GDBus::InterfaceInfo, since extending a D-Bus interface on the<br />
+<p>Note that these checks are never done on methods, signals and
+properties that are not referenced in the given
+GDBus::InterfaceInfo, since extending a D-Bus interface on the
 service-side is not considered an ABI break.</p>
 
 
@@ -3030,33 +3030,33 @@ service-side is not considered an ABI break.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Ensure that interactions with this proxy conform to the given<br />
-interface. This is mainly to ensure that malformed data received<br />
-from the other peer is ignored. The given GDBus::InterfaceInfo is<br />
+    <p>Ensure that interactions with this proxy conform to the given
+interface. This is mainly to ensure that malformed data received
+from the other peer is ignored. The given GDBus::InterfaceInfo is
 said to be the &quot;expected interface&quot;.</p>
 <p>The checks performed are:</p>
 <ul>
 <li>
-<p>When completing a method call, if the type signature of<br />
-the reply message isn't what's expected, the reply is<br />
+<p>When completing a method call, if the type signature of
+the reply message isn't what's expected, the reply is
 discarded and the #GError is set to %G_IO_ERROR_INVALID_ARGUMENT.</p>
 </li>
 <li>
-<p>Received signals that have a type signature mismatch are dropped and<br />
+<p>Received signals that have a type signature mismatch are dropped and
 a warning is logged via g_warning().</p>
 </li>
 <li>
-<p>Properties received via the initial <code>GetAll()</code> call or via the<br />
-<code>::PropertiesChanged</code> signal (on the<br />
-<a href="http://dbus.freedesktop.org/doc/dbus-specification.html#standard-interfaces-properties">org.freedesktop.DBus.Properties</a><br />
-interface) or set using g_dbus_proxy_set_cached_property()<br />
-with a type signature mismatch are ignored and a warning is<br />
+<p>Properties received via the initial <code>GetAll()</code> call or via the
+<code>::PropertiesChanged</code> signal (on the
+<a href="http://dbus.freedesktop.org/doc/dbus-specification.html#standard-interfaces-properties">org.freedesktop.DBus.Properties</a>
+interface) or set using g_dbus_proxy_set_cached_property()
+with a type signature mismatch are ignored and a warning is
 logged via g_warning().</p>
 </li>
 </ul>
-<p>Note that these checks are never done on methods, signals and<br />
-properties that are not referenced in the given<br />
-GDBus::InterfaceInfo, since extending a D-Bus interface on the<br />
+<p>Note that these checks are never done on methods, signals and
+properties that are not referenced in the given
+GDBus::InterfaceInfo, since extending a D-Bus interface on the
 service-side is not considered an ABI break.</p>
 
 
@@ -3336,8 +3336,8 @@ service-side is not considered an ABI break.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The unique name that owns GDBus::Proxy:g-name or nil if no-one<br />
-currently owns that name. You may connect to #GObject::notify signal to<br />
+    <p>The unique name that owns GDBus::Proxy:g-name or nil if no-one
+currently owns that name. You may connect to #GObject::notify signal to
 track changes to this property.</p>
 
 
@@ -3377,8 +3377,8 @@ track changes to this property.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The unique name that owns GDBus::Proxy:g-name or nil if no-one<br />
-currently owns that name. You may connect to #GObject::notify signal to<br />
+    <p>The unique name that owns GDBus::Proxy:g-name or nil if no-one
+currently owns that name. You may connect to #GObject::notify signal to
 track changes to this property.</p>
 
 
@@ -3552,10 +3552,10 @@ track changes to this property.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Looks up the value for a property from the cache. This call does no<br />
+    <p>Looks up the value for a property from the cache. This call does no
 blocking IO.</p>
-<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see<br />
-GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> is referenced by<br />
+<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see
+GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> is referenced by
 it, then <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is checked against the type of the property.</p>
 
 
@@ -3593,8 +3593,8 @@ it, then <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is checked agai
       
       
         &mdash;
-        <div class='inline'><p>A reference to the #GVariant instance<br />
-that holds the value for <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> or nil if the value is not in<br />
+        <div class='inline'><p>A reference to the #GVariant instance
+that holds the value for <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> or nil if the value is not in
 the cache. The returned reference must be freed with g_variant_unref().</p>
 </div>
       
@@ -3616,8 +3616,8 @@ the cache. The returned reference must be freed with g_variant_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the GDBus::InterfaceInfo, if any, specifying the interface<br />
-that <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> conforms to. See the GDBus::Proxy:g-interface-info<br />
+    <p>Returns the GDBus::InterfaceInfo, if any, specifying the interface
+that <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> conforms to. See the GDBus::Proxy:g-interface-info
 property for more details.</p>
 
 
@@ -3636,7 +3636,7 @@ property for more details.</p>
       
       
         &mdash;
-        <div class='inline'><p>A GDBus::InterfaceInfo or nil.<br />
+        <div class='inline'><p>A GDBus::InterfaceInfo or nil.
 Do not unref the returned object, it is owned by <!-- raw HTML omitted -->proxy<!-- raw HTML omitted -->.</p>
 </div>
       
@@ -3658,8 +3658,8 @@ Do not unref the returned object, it is owned by <!-- raw HTML omitted -->proxy<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Ensure that interactions with <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> conform to the given<br />
-interface. See the GDBus::Proxy:g-interface-info property for more<br />
+    <p>Ensure that interactions with <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> conform to the given
+interface. See the GDBus::Proxy:g-interface-info property for more
 details.</p>
 
 
@@ -3679,7 +3679,7 @@ details.</p>
       
       
         &mdash;
-        <div class='inline'><p>Minimum interface this proxy conforms to<br />
+        <div class='inline'><p>Minimum interface this proxy conforms to
 or nil to unset.</p>
 </div>
       
@@ -3755,8 +3755,8 @@ or nil to unset.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the name that <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> was constructed for.</p>
-<p>When connected to a message bus, this will usually be non-nil.<br />
-However, it may be nil for a proxy that communicates using a peer-to-peer<br />
+<p>When connected to a message bus, this will usually be non-nil.
+However, it may be nil for a proxy that communicates using a peer-to-peer
 pattern.</p>
 
 
@@ -3796,9 +3796,9 @@ pattern.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The unique name that owns the name that <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> is for or nil if<br />
-no-one currently owns that name. You may connect to the<br />
-#GObject::notify signal to track changes to the<br />
+    <p>The unique name that owns the name that <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> is for or nil if
+no-one currently owns that name. You may connect to the
+#GObject::notify signal to track changes to the
 GDBus::Proxy:g-name-owner property.</p>
 
 
@@ -3817,7 +3817,7 @@ GDBus::Proxy:g-name-owner property.</p>
       
       
         &mdash;
-        <div class='inline'><p>The name owner or nil if no name<br />
+        <div class='inline'><p>The name owner or nil if no name
 owner exists. Free with g_free().</p>
 </div>
       
@@ -3878,14 +3878,14 @@ owner exists. Free with g_free().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is not nil, sets the cached value for the property with<br />
+    <p>If <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is not nil, sets the cached value for the property with
 name <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> to the value in <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is nil, then the cached value is removed from the<br />
+<p>If <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is nil, then the cached value is removed from the
 property cache.</p>
-<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see<br />
-GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> is referenced by<br />
+<p>If <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --> has an expected interface (see
+GDBus::Proxy:g-interface-info) and <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> is referenced by
 it, then <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is checked against the type of the property.</p>
-<p>If the <!-- raw HTML omitted -->value<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows<br />
+<p>If the <!-- raw HTML omitted -->value<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows
 convenient 'inline' use of g_variant_new(), e.g.</p>
 <pre class="code ruby"><code class="ruby"> g_dbus_proxy_set_cached_property (proxy,
                                    &quot;SomeProperty&quot;,
@@ -3893,17 +3893,17 @@ convenient 'inline' use of g_variant_new(), e.g.</p>
                                                  &quot;A String&quot;,
                                                  42));
 </code></pre>
-<p>Normally you will not need to use this method since <!-- raw HTML omitted -->proxy<!-- raw HTML omitted --><br />
-is tracking changes using the<br />
-<code>org.freedesktop.DBus.Properties.PropertiesChanged</code><br />
-D-Bus signal. However, for performance reasons an object may<br />
-decide to not use this signal for some properties and instead<br />
+<p>Normally you will not need to use this method since <!-- raw HTML omitted -->proxy<!-- raw HTML omitted -->
+is tracking changes using the
+<code>org.freedesktop.DBus.Properties.PropertiesChanged</code>
+D-Bus signal. However, for performance reasons an object may
+decide to not use this signal for some properties and instead
 use a proprietary out-of-band mechanism to transmit changes.</p>
-<p>As a concrete example, consider an object with a property<br />
-<code>ChatroomParticipants</code> which is an array of strings. Instead of<br />
-transmitting the same (long) array every time the property changes,<br />
-it is more efficient to only transmit the delta using e.g. signals<br />
-<code>ChatroomParticipantJoined(String name)</code> and<br />
+<p>As a concrete example, consider an object with a property
+<code>ChatroomParticipants</code> which is an array of strings. Instead of
+transmitting the same (long) array every time the property changes,
+it is more efficient to only transmit the delta using e.g. signals
+<code>ChatroomParticipantJoined(String name)</code> and
 <code>ChatroomParticipantParted(String name)</code>.</p>
 
 
@@ -3969,7 +3969,7 @@ it is more efficient to only transmit the delta using e.g. signals<br />
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

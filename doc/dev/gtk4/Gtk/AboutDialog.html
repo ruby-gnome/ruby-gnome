@@ -118,28 +118,28 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Displays information about a program.</p>
-<p>The shown information includes the programs' logo, name, copyright,<br />
-website and license. It is also possible to give credits to the authors,<br />
+<p>The shown information includes the programs' logo, name, copyright,
+website and license. It is also possible to give credits to the authors,
 documenters, translators and artists who have worked on the program.</p>
-<p>An about dialog is typically opened when the user selects the <code>About</code><br />
+<p>An about dialog is typically opened when the user selects the <code>About</code>
 option from the <code>Help</code> menu. All parts of the dialog are optional.</p>
 <!-- raw HTML omitted -->
-<p>About dialogs often contain links and email addresses. <code>GtkAboutDialog</code><br />
-displays these as clickable links. By default, it calls [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileLauncher.launch]<br />
-when a user clicks one. The behaviour can be overridden with the<br />
+<p>About dialogs often contain links and email addresses. <code>GtkAboutDialog</code>
+displays these as clickable links. By default, it calls [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileLauncher.launch]
+when a user clicks one. The behaviour can be overridden with the
 [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog::activate-link] signal.</p>
-<p>To specify a person with an email address, use a string like<br />
-<code>Edgar Allan Poe &lt;edgar&lt;b&gt;poe&lt;/b&gt;.com&gt;</code>. To specify a website with a title,<br />
+<p>To specify a person with an email address, use a string like
+<code>Edgar Allan Poe &lt;edgar&lt;b&gt;poe&lt;/b&gt;.com&gt;</code>. To specify a website with a title,
 use a string like <code>GTK team https://www.gtk.org</code>.</p>
-<p>To make constructing an about dialog as convenient as possible, you can<br />
-use the function [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.show_about_dialog] which constructs and shows<br />
+<p>To make constructing an about dialog as convenient as possible, you can
+use the function [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.show_about_dialog] which constructs and shows
 a dialog and keeps it around so that it can be shown again.</p>
-<p>Note that GTK sets a default title of <code>_(&quot;About %s&quot;)</code> on the dialog<br />
-window (where <code>%s</code> is replaced by the name of the application, but in<br />
-order to ensure proper translation of the title, applications should<br />
-set the title property explicitly when constructing an about dialog,<br />
+<p>Note that GTK sets a default title of <code>_(&quot;About %s&quot;)</code> on the dialog
+window (where <code>%s</code> is replaced by the name of the application, but in
+order to ensure proper translation of the title, applications should
+set the title property explicitly when constructing an about dialog,
 as shown in the following example:</p>
-<pre class="code c"><code class="c">GFile *logo_file = g_file_new_for_path (&quot;./logo.png&quot;);
+<pre class="code language-c"><code class="language-c">GFile *logo_file = g_file_new_for_path (&quot;./logo.png&quot;);
 GdkTexture *example_logo = gdk_texture_new_from_file (logo_file, NULL);
 g_object_unref (logo_file);
 
@@ -149,13 +149,13 @@ gtk_show_about_dialog (NULL,
                        &quot;title&quot;, _(&quot;About ExampleCode&quot;),
                        NULL);
 </code></pre>
-<h2 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h2>
+<h2>Shortcuts and Gestures</h2>
 <p><code>GtkAboutDialog</code> supports the following keyboard shortcuts:</p>
 <ul>
 <li><!-- raw HTML omitted -->Escape<!-- raw HTML omitted --> closes the window.</li>
 </ul>
-<h2 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h2>
-<p><code>GtkAboutDialog</code> has a single CSS node with the name <code>window</code> and style<br />
+<h2>CSS nodes</h2>
+<p><code>GtkAboutDialog</code> has a single CSS node with the name <code>window</code> and style
 class <code>.aboutdialog</code>.</p>
 
 
@@ -1217,7 +1217,7 @@ class <code>.aboutdialog</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The people who contributed artwork to the program.</p>
-<p>Each string may contain email addresses and URLs, which will be displayed<br />
+<p>Each string may contain email addresses and URLs, which will be displayed
 as links.</p>
 
 
@@ -1258,7 +1258,7 @@ as links.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The people who contributed artwork to the program.</p>
-<p>Each string may contain email addresses and URLs, which will be displayed<br />
+<p>Each string may contain email addresses and URLs, which will be displayed
 as links.</p>
 
 
@@ -1327,7 +1327,7 @@ as links.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The authors of the program.</p>
-<p>Each string may contain email addresses and URLs, which will be displayed<br />
+<p>Each string may contain email addresses and URLs, which will be displayed
 as links, see the introduction for more details.</p>
 
 
@@ -1368,7 +1368,7 @@ as links, see the introduction for more details.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The authors of the program.</p>
-<p>Each string may contain email addresses and URLs, which will be displayed<br />
+<p>Each string may contain email addresses and URLs, which will be displayed
 as links, see the introduction for more details.</p>
 
 
@@ -1437,8 +1437,8 @@ as links, see the introduction for more details.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Comments about the program.</p>
-<p>This string is displayed in a label in the main dialog, thus it<br />
-should be a short explanation of the main purpose of the program,<br />
+<p>This string is displayed in a label in the main dialog, thus it
+should be a short explanation of the main purpose of the program,
 not a detailed list of features.</p>
 
 
@@ -1479,8 +1479,8 @@ not a detailed list of features.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Comments about the program.</p>
-<p>This string is displayed in a label in the main dialog, thus it<br />
-should be a short explanation of the main purpose of the program,<br />
+<p>This string is displayed in a label in the main dialog, thus it
+should be a short explanation of the main purpose of the program,
 not a detailed list of features.</p>
 
 
@@ -1655,7 +1655,7 @@ not a detailed list of features.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The people documenting the program.</p>
-<p>Each string may contain email addresses and URLs, which will be displayed<br />
+<p>Each string may contain email addresses and URLs, which will be displayed
 as links, see the introduction for more details.</p>
 
 
@@ -1696,7 +1696,7 @@ as links, see the introduction for more details.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The people documenting the program.</p>
-<p>Each string may contain email addresses and URLs, which will be displayed<br />
+<p>Each string may contain email addresses and URLs, which will be displayed
 as links, see the introduction for more details.</p>
 
 
@@ -1765,15 +1765,15 @@ as links, see the introduction for more details.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The license of the program, as free-form text.</p>
-<p>This string is displayed in a text view in a secondary dialog, therefore<br />
-it is fine to use a long multi-paragraph text. Note that the text is only<br />
-wrapped in the text view if the &quot;wrap-license&quot; property is set to <code>TRUE</code>;<br />
+<p>This string is displayed in a text view in a secondary dialog, therefore
+it is fine to use a long multi-paragraph text. Note that the text is only
+wrapped in the text view if the &quot;wrap-license&quot; property is set to <code>TRUE</code>;
 otherwise the text itself must contain the intended linebreaks.</p>
-<p>When setting this property to a non-<code>NULL</code> value, the<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license-type] property is set to<br />
+<p>When setting this property to a non-<code>NULL</code> value, the
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license-type] property is set to
 [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.custom] as a side effect.</p>
-<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code><br />
-and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will<br />
+<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code>
+and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will
 be converted into clickable links.</p>
 
 
@@ -1814,15 +1814,15 @@ be converted into clickable links.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The license of the program, as free-form text.</p>
-<p>This string is displayed in a text view in a secondary dialog, therefore<br />
-it is fine to use a long multi-paragraph text. Note that the text is only<br />
-wrapped in the text view if the &quot;wrap-license&quot; property is set to <code>TRUE</code>;<br />
+<p>This string is displayed in a text view in a secondary dialog, therefore
+it is fine to use a long multi-paragraph text. Note that the text is only
+wrapped in the text view if the &quot;wrap-license&quot; property is set to <code>TRUE</code>;
 otherwise the text itself must contain the intended linebreaks.</p>
-<p>When setting this property to a non-<code>NULL</code> value, the<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license-type] property is set to<br />
+<p>When setting this property to a non-<code>NULL</code> value, the
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license-type] property is set to
 [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.custom] as a side effect.</p>
-<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code><br />
-and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will<br />
+<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code>
+and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will
 be converted into clickable links.</p>
 
 
@@ -1891,15 +1891,15 @@ be converted into clickable links.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The license of the program.</p>
-<p>The <code>GtkAboutDialog</code> will automatically fill out a standard disclaimer<br />
-and link the user to the appropriate online resource for the license<br />
+<p>The <code>GtkAboutDialog</code> will automatically fill out a standard disclaimer
+and link the user to the appropriate online resource for the license
 text.</p>
-<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.unknown] is used, the link used will be the same<br />
+<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.unknown] is used, the link used will be the same
 specified in the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:website] property.</p>
-<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.custom] is used, the current contents of the<br />
+<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.custom] is used, the current contents of the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license] property are used.</p>
-<p>For any other [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License] value, the contents of the<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license] property are also set by<br />
+<p>For any other [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License] value, the contents of the
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license] property are also set by
 this property as a side effect.</p>
 
 
@@ -1940,15 +1940,15 @@ this property as a side effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The license of the program.</p>
-<p>The <code>GtkAboutDialog</code> will automatically fill out a standard disclaimer<br />
-and link the user to the appropriate online resource for the license<br />
+<p>The <code>GtkAboutDialog</code> will automatically fill out a standard disclaimer
+and link the user to the appropriate online resource for the license
 text.</p>
-<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.unknown] is used, the link used will be the same<br />
+<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.unknown] is used, the link used will be the same
 specified in the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:website] property.</p>
-<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.custom] is used, the current contents of the<br />
+<p>If [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License.custom] is used, the current contents of the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license] property are used.</p>
-<p>For any other [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License] value, the contents of the<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license] property are also set by<br />
+<p>For any other [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.License] value, the contents of the
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AboutDialog:license] property are also set by
 this property as a side effect.</p>
 
 
@@ -2017,7 +2017,7 @@ this property as a side effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A logo for the about box.</p>
-<p>If it is <code>NULL</code>, the default window icon set with<br />
+<p>If it is <code>NULL</code>, the default window icon set with
 [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_default_icon_name] will be used.</p>
 
 
@@ -2058,7 +2058,7 @@ this property as a side effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A logo for the about box.</p>
-<p>If it is <code>NULL</code>, the default window icon set with<br />
+<p>If it is <code>NULL</code>, the default window icon set with
 [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_default_icon_name] will be used.</p>
 
 
@@ -2235,7 +2235,7 @@ this property as a side effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The name of the program.</p>
-<p>If this is not set, it defaults to the value returned by<br />
+<p>If this is not set, it defaults to the value returned by
 [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.get_application_name].</p>
 
 
@@ -2276,7 +2276,7 @@ this property as a side effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The name of the program.</p>
-<p>If this is not set, it defaults to the value returned by<br />
+<p>If this is not set, it defaults to the value returned by
 [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.get_application_name].</p>
 
 
@@ -2345,11 +2345,11 @@ this property as a side effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Information about the system on which the program is running.</p>
-<p>This information is displayed in a separate page, therefore it is fine<br />
-to use a long multi-paragraph text. Note that the text should contain<br />
+<p>This information is displayed in a separate page, therefore it is fine
+to use a long multi-paragraph text. Note that the text should contain
 the intended linebreaks.</p>
-<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code><br />
-and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will<br />
+<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code>
+and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will
 be converted into clickable links.</p>
 
 
@@ -2390,11 +2390,11 @@ be converted into clickable links.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Information about the system on which the program is running.</p>
-<p>This information is displayed in a separate page, therefore it is fine<br />
-to use a long multi-paragraph text. Note that the text should contain<br />
+<p>This information is displayed in a separate page, therefore it is fine
+to use a long multi-paragraph text. Note that the text should contain
 the intended linebreaks.</p>
-<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code><br />
-and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will<br />
+<p>The text may contain links in this format <code>&lt;http://www.some.place/&gt;</code>
+and email references in the form <code>&lt;mail-to&lt;b&gt;some&lt;/b&gt;.body&gt;</code>, and these will
 be converted into clickable links.</p>
 
 
@@ -2464,7 +2464,7 @@ be converted into clickable links.</p>
   <div class="discussion">
     <p>Credits to the translators.</p>
 <p>This string should be marked as translatable.</p>
-<p>The string may contain email addresses and URLs, which will be displayed<br />
+<p>The string may contain email addresses and URLs, which will be displayed
 as links, see the introduction for more details.</p>
 
 
@@ -2506,7 +2506,7 @@ as links, see the introduction for more details.</p>
   <div class="discussion">
     <p>Credits to the translators.</p>
 <p>This string should be marked as translatable.</p>
-<p>The string may contain email addresses and URLs, which will be displayed<br />
+<p>The string may contain email addresses and URLs, which will be displayed
 as links, see the introduction for more details.</p>
 
 
@@ -2894,7 +2894,7 @@ as links, see the introduction for more details.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the license text in the about dialog is<br />
+    <p>Returns whether the license text in the about dialog is
 automatically wrapped.</p>
 
 
@@ -3036,7 +3036,7 @@ automatically wrapped.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

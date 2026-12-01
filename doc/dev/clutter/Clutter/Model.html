@@ -796,15 +796,15 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates and appends a new row to the Clutter::Model, setting the<br />
-row values upon creation. For example, to append a new row where<br />
+    <p>Creates and appends a new row to the Clutter::Model, setting the
+row values upon creation. For example, to append a new row where
 column 0 is type %G_TYPE_INT and column 1 is of type %G_TYPE_STRING:</p>
-<p><!-- raw HTML omitted --><!-- raw HTML omitted --><br />
-ClutterModel *model;<br />
-model = clutter_model_default_new (2,<br />
-G_TYPE_INT,    &quot;Score&quot;,<br />
-G_TYPE_STRING, &quot;Team&quot;);<br />
-clutter_model_append (model, 0, 42, 1, &quot;Team #1&quot;, -1);<br />
+<p><!-- raw HTML omitted --><!-- raw HTML omitted -->
+ClutterModel *model;
+model = clutter_model_default_new (2,
+G_TYPE_INT,    &quot;Score&quot;,
+G_TYPE_STRING, &quot;Team&quot;);
+clutter_model_append (model, 0, 42, 1, &quot;Team #1&quot;, -1);
 <!-- raw HTML omitted --><!-- raw HTML omitted --></p>
 
 
@@ -859,7 +859,7 @@ clutter_model_append (model, 0, 42, 1, &quot;Team #1&quot;, -1);<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates and appends a new row to the Clutter::Model, setting the row<br />
+    <p>Creates and appends a new row to the Clutter::Model, setting the row
 values for the given <!-- raw HTML omitted -->columns<!-- raw HTML omitted --> upon creation.</p>
 
 
@@ -944,7 +944,7 @@ values for the given <!-- raw HTML omitted -->columns<!-- raw HTML omitted --> u
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks whether the row pointer by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> should be filtered or not using<br />
+    <p>Checks whether the row pointer by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> should be filtered or not using
 the filtering function set on <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
 <p>This function should be used only by subclasses of Clutter::Model.</p>
 
@@ -983,7 +983,7 @@ the filtering function set on <!-- raw HTML omitted -->model<!-- raw HTML omitte
       
       
         &mdash;
-        <div class='inline'><p>true if the row should be displayed,<br />
+        <div class='inline'><p>true if the row should be displayed,
 false otherwise</p>
 </div>
       
@@ -1005,7 +1005,7 @@ false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks whether <!-- raw HTML omitted -->row<!-- raw HTML omitted --> should be filtered or not using the<br />
+    <p>Checks whether <!-- raw HTML omitted -->row<!-- raw HTML omitted --> should be filtered or not using the
 filtering function set on <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
 <p>This function should be used only by subclasses of Clutter::Model.</p>
 
@@ -1044,7 +1044,7 @@ filtering function set on <!-- raw HTML omitted -->model<!-- raw HTML omitted --
       
       
         &mdash;
-        <div class='inline'><p>true if the row should be displayed,<br />
+        <div class='inline'><p>true if the row should be displayed,
 false otherwise</p>
 </div>
       
@@ -1066,7 +1066,7 @@ false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the <!-- raw HTML omitted -->model<!-- raw HTML omitted --> has a filter in place, set<br />
+    <p>Returns whether the <!-- raw HTML omitted -->model<!-- raw HTML omitted --> has a filter in place, set
 using clutter_model_set_filter()</p>
 
 
@@ -1107,7 +1107,7 @@ using clutter_model_set_filter()</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the Clutter::Model has a filter set</p>
-<p>This property is set to true if a filter function has been<br />
+<p>This property is set to true if a filter function has been
 set using clutter_model_set_filter()</p>
 
 
@@ -1176,7 +1176,7 @@ set using clutter_model_set_filter()</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the Clutter::Model has a filter set</p>
-<p>This property is set to true if a filter function has been<br />
+<p>This property is set to true if a filter function has been
 set using clutter_model_set_filter()</p>
 
 
@@ -1216,7 +1216,7 @@ set using clutter_model_set_filter()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves a Clutter::ModelIter representing the first non-filtered<br />
+    <p>Retrieves a Clutter::ModelIter representing the first non-filtered
 row in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
 
 
@@ -1235,7 +1235,7 @@ row in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>A new Clutter::ModelIter.<br />
+        <div class='inline'><p>A new Clutter::ModelIter.
 Call g_object_unref() when done using it</p>
 </div>
       
@@ -1363,7 +1363,7 @@ Call g_object_unref() when done using it</p>
       
       
         &mdash;
-        <div class='inline'><p>the name of the column. The model holds the returned<br />
+        <div class='inline'><p>the name of the column. The model holds the returned
 string, and it should not be modified or freed</p>
 </div>
       
@@ -1444,8 +1444,8 @@ string, and it should not be modified or freed</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves a Clutter::ModelIter representing the row at the given index.</p>
-<p>If a filter function has been set using clutter_model_set_filter()<br />
-then the <!-- raw HTML omitted -->model<!-- raw HTML omitted --> implementation will return the first non filtered<br />
+<p>If a filter function has been set using clutter_model_set_filter()
+then the <!-- raw HTML omitted -->model<!-- raw HTML omitted --> implementation will return the first non filtered
 row.</p>
 
 
@@ -1483,8 +1483,8 @@ row.</p>
       
       
         &mdash;
-        <div class='inline'><p>A new Clutter::ModelIter, or nil if <!-- raw HTML omitted -->row<!-- raw HTML omitted --> was<br />
-out of bounds. When done using the iterator object, call g_object_unref()<br />
+        <div class='inline'><p>A new Clutter::ModelIter, or nil if <!-- raw HTML omitted -->row<!-- raw HTML omitted --> was
+out of bounds. When done using the iterator object, call g_object_unref()
 to deallocate its resources</p>
 </div>
       
@@ -1506,16 +1506,16 @@ to deallocate its resources</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts a new row to the Clutter::Model at <!-- raw HTML omitted -->row<!-- raw HTML omitted -->, setting the row<br />
-values upon creation. For example, to insert a new row at index 100,<br />
-where column 0 is type %G_TYPE_INT and column 1 is of type<br />
+    <p>Inserts a new row to the Clutter::Model at <!-- raw HTML omitted -->row<!-- raw HTML omitted -->, setting the row
+values upon creation. For example, to insert a new row at index 100,
+where column 0 is type %G_TYPE_INT and column 1 is of type
 %G_TYPE_STRING:</p>
-<p><!-- raw HTML omitted --><!-- raw HTML omitted --><br />
-ClutterModel *model;<br />
-model = clutter_model_default_new (2,<br />
-G_TYPE_INT,    &quot;Score&quot;,<br />
-G_TYPE_STRING, &quot;Team&quot;);<br />
-clutter_model_insert (model, 3, 0, 42, 1, &quot;Team #1&quot;, -1);<br />
+<p><!-- raw HTML omitted --><!-- raw HTML omitted -->
+ClutterModel *model;
+model = clutter_model_default_new (2,
+G_TYPE_INT,    &quot;Score&quot;,
+G_TYPE_STRING, &quot;Team&quot;);
+clutter_model_insert (model, 3, 0, 42, 1, &quot;Team #1&quot;, -1);
 <!-- raw HTML omitted --><!-- raw HTML omitted --></p>
 
 
@@ -1585,8 +1585,8 @@ clutter_model_insert (model, 3, 0, 42, 1, &quot;Team #1&quot;, -1);<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the data in the cell specified by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> and <!-- raw HTML omitted -->column<!-- raw HTML omitted -->. The type of<br />
-<!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be convertable to the type of the column. If the row does<br />
+    <p>Sets the data in the cell specified by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> and <!-- raw HTML omitted -->column<!-- raw HTML omitted -->. The type of
+<!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be convertable to the type of the column. If the row does
 not exist then it is created.</p>
 
 
@@ -1671,7 +1671,7 @@ not exist then it is created.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts data at <!-- raw HTML omitted -->row<!-- raw HTML omitted --> into the Clutter::Model, setting the row<br />
+    <p>Inserts data at <!-- raw HTML omitted -->row<!-- raw HTML omitted --> into the Clutter::Model, setting the row
 values for the given <!-- raw HTML omitted -->columns<!-- raw HTML omitted --> upon creation.</p>
 
 
@@ -1771,7 +1771,7 @@ values for the given <!-- raw HTML omitted -->columns<!-- raw HTML omitted --> u
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves a Clutter::ModelIter representing the last non-filtered<br />
+    <p>Retrieves a Clutter::ModelIter representing the last non-filtered
 row in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
 
 
@@ -1790,7 +1790,7 @@ row in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>A new Clutter::ModelIter.<br />
+        <div class='inline'><p>A new Clutter::ModelIter.
 Call g_object_unref() when done using it</p>
 </div>
       
@@ -1851,7 +1851,7 @@ Call g_object_unref() when done using it</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the number of rows inside <!-- raw HTML omitted -->model<!-- raw HTML omitted -->, eventually taking<br />
+    <p>Retrieves the number of rows inside <!-- raw HTML omitted -->model<!-- raw HTML omitted -->, eventually taking
 into account any filtering function set using clutter_model_set_filter().</p>
 
 
@@ -1870,7 +1870,7 @@ into account any filtering function set using clutter_model_set_filter().</p>
       
       
         &mdash;
-        <div class='inline'><p>The length of the <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. If there is a filter set, then<br />
+        <div class='inline'><p>The length of the <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. If there is a filter set, then
 the length of the filtered <!-- raw HTML omitted -->model<!-- raw HTML omitted --> is returned.</p>
 </div>
       
@@ -1892,15 +1892,15 @@ the length of the filtered <!-- raw HTML omitted -->model<!-- raw HTML omitted -
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates and prepends a new row to the Clutter::Model, setting the row<br />
-values upon creation. For example, to prepend a new row where column 0<br />
+    <p>Creates and prepends a new row to the Clutter::Model, setting the row
+values upon creation. For example, to prepend a new row where column 0
 is type %G_TYPE_INT and column 1 is of type %G_TYPE_STRING:</p>
-<p><!-- raw HTML omitted --><!-- raw HTML omitted --><br />
-ClutterModel *model;<br />
-model = clutter_model_default_new (2,<br />
-G_TYPE_INT,    &quot;Score&quot;,<br />
-G_TYPE_STRING, &quot;Team&quot;);<br />
-clutter_model_prepend (model, 0, 42, 1, &quot;Team #1&quot;, -1);<br />
+<p><!-- raw HTML omitted --><!-- raw HTML omitted -->
+ClutterModel *model;
+model = clutter_model_default_new (2,
+G_TYPE_INT,    &quot;Score&quot;,
+G_TYPE_STRING, &quot;Team&quot;);
+clutter_model_prepend (model, 0, 42, 1, &quot;Team #1&quot;, -1);
 <!-- raw HTML omitted --><!-- raw HTML omitted --></p>
 
 
@@ -1955,7 +1955,7 @@ clutter_model_prepend (model, 0, 42, 1, &quot;Team #1&quot;, -1);<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates and prepends a new row to the Clutter::Model, setting the row<br />
+    <p>Creates and prepends a new row to the Clutter::Model, setting the row
 values for the given <!-- raw HTML omitted -->columns<!-- raw HTML omitted --> upon creation.</p>
 
 
@@ -2094,7 +2094,7 @@ values for the given <!-- raw HTML omitted -->columns<!-- raw HTML omitted --> u
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Force a resort on the <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. This function should only be<br />
+    <p>Force a resort on the <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. This function should only be
 used by subclasses of Clutter::Model.</p>
 
 
@@ -2215,8 +2215,8 @@ used by subclasses of Clutter::Model.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Assigns a name to the columns of a Clutter::Model.</p>
-<p>This function is meant primarily for #GObjects that inherit from<br />
-Clutter::Model, and should only be used when contructing a #ClutterModel.<br />
+<p>This function is meant primarily for #GObjects that inherit from
+Clutter::Model, and should only be used when contructing a #ClutterModel.
 It will not work after the initial creation of the Clutter::Model.</p>
 
 
@@ -2386,8 +2386,8 @@ It will not work after the initial creation of the Clutter::Model.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the types of the columns inside a Clutter::Model.</p>
-<p>This function is meant primarily for #GObjects that inherit from<br />
-Clutter::Model, and should only be used when contructing a #ClutterModel.<br />
+<p>This function is meant primarily for #GObjects that inherit from
+Clutter::Model, and should only be used when contructing a #ClutterModel.
 It will not work after the initial creation of the Clutter::Model.</p>
 
 
@@ -2496,7 +2496,7 @@ It will not work after the initial creation of the Clutter::Model.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the model to sort by <!-- raw HTML omitted -->column<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->column<!-- raw HTML omitted --> is a negative value<br />
+    <p>Sets the model to sort by <!-- raw HTML omitted -->column<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->column<!-- raw HTML omitted --> is a negative value
 the sorting column will be unset.</p>
 
 
@@ -2547,7 +2547,7 @@ the sorting column will be unset.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -106,9 +106,9 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>Subclasses can override any of the available virtual methods or not, as<br />
-needed. At minimum either <!-- raw HTML omitted -->transform<!-- raw HTML omitted --> or <!-- raw HTML omitted -->transform_ip<!-- raw HTML omitted --> need to be overridden.<br />
-If the element can overwrite the input data with the results (data is of the<br />
+    <p>Subclasses can override any of the available virtual methods or not, as
+needed. At minimum either <!-- raw HTML omitted -->transform<!-- raw HTML omitted --> or <!-- raw HTML omitted -->transform_ip<!-- raw HTML omitted --> need to be overridden.
+If the element can overwrite the input data with the results (data is of the
 same type and quantity) it should provide <!-- raw HTML omitted -->transform_ip<!-- raw HTML omitted -->.</p>
 
 
@@ -594,10 +594,10 @@ same type and quantity) it should provide <!-- raw HTML omitted -->transform_ip<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->gap_aware<!-- raw HTML omitted --> is false (the default), output buffers will have the<br />
+    <p>If <!-- raw HTML omitted -->gap_aware<!-- raw HTML omitted --> is false (the default), output buffers will have the
 %GST_BUFFER_FLAG_GAP flag unset.</p>
-<p>If set to true, the element must handle output buffers with this flag set<br />
-correctly, i.e. it can assume that the buffer contains neutral data but must<br />
+<p>If set to true, the element must handle output buffers with this flag set
+correctly, i.e. it can assume that the buffer contains neutral data but must
 unset the flag if the output is no neutral data.</p>
 <p>MT safe.</p>
 
@@ -653,9 +653,9 @@ unset the flag if the output is no neutral data.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Lets Gst::BaseTransform sub-classes know the memory <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --><br />
+    <p>Lets Gst::BaseTransform sub-classes know the memory <!-- raw HTML omitted -->allocator<!-- raw HTML omitted -->
 used by the base class and its <!-- raw HTML omitted -->params<!-- raw HTML omitted -->.</p>
-<p>Unref the <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --> after use.<br />
+<p>Unref the <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --> after use.
 used</p>
 
 
@@ -725,13 +725,13 @@ used</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether a non-writable buffer will be copied before passing<br />
+    <p>Determines whether a non-writable buffer will be copied before passing
 to the transform_ip function.</p>
 <ul>
 <li>Always true if no transform function is implemented.</li>
 <li>Always false if ONLY transform function is implemented.</li>
 </ul>
-<p>MT safe.<br />
+<p>MT safe.
 on in_place buffers.</p>
 
 
@@ -786,7 +786,7 @@ on in_place buffers.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>See if <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> is configured as a in_place transform.<br />
+    <p>See if <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> is configured as a in_place transform.
 MT safe.</p>
 
 
@@ -826,7 +826,7 @@ MT safe.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>See if <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> is configured as a passthrough transform.<br />
+    <p>See if <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> is configured as a passthrough transform.
 MT safe.</p>
 
 
@@ -866,7 +866,7 @@ MT safe.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queries if the transform will handle QoS.<br />
+    <p>Queries if the transform will handle QoS.
 MT safe.</p>
 
 
@@ -906,9 +906,9 @@ MT safe.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set passthrough mode for this filter by default. This is mostly<br />
+    <p>Set passthrough mode for this filter by default. This is mostly
 useful for filters that do not care about negotiation.</p>
-<p>Always true for filters which don't implement either a transform<br />
+<p>Always true for filters which don't implement either a transform
 or transform_ip or generate_output method.</p>
 <p>MT safe.</p>
 
@@ -964,13 +964,13 @@ or transform_ip or generate_output method.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->prefer_passthrough<!-- raw HTML omitted --> is true (the default), <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> will check and<br />
-prefer passthrough caps from the list of caps returned by the<br />
+    <p>If <!-- raw HTML omitted -->prefer_passthrough<!-- raw HTML omitted --> is true (the default), <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> will check and
+prefer passthrough caps from the list of caps returned by the
 transform_caps vmethod.</p>
-<p>If set to false, the element must order the caps returned from the<br />
-transform_caps function in such a way that the preferred format is<br />
-first in the list. This can be interesting for transforms that can do<br />
-passthrough transforms but prefer to do something else, like a<br />
+<p>If set to false, the element must order the caps returned from the
+transform_caps function in such a way that the preferred format is
+first in the list. This can be interesting for transforms that can do
+passthrough transforms but prefer to do something else, like a
 capsfilter.</p>
 <p>MT safe.</p>
 
@@ -1186,17 +1186,17 @@ capsfilter.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Negotiates src pad caps with downstream elements if the source pad is<br />
-marked as needing reconfiguring. Unmarks GST_PAD_FLAG_NEED_RECONFIGURE in<br />
+    <p>Negotiates src pad caps with downstream elements if the source pad is
+marked as needing reconfiguring. Unmarks GST_PAD_FLAG_NEED_RECONFIGURE in
 any case. But marks it again if negotiation fails.</p>
-<p>Do not call this in the Gst::BaseTransformClass::transform or<br />
-Gst::BaseTransformClass::transform_ip vmethod. Call this in<br />
-Gst::BaseTransformClass::submit_input_buffer,<br />
-Gst::BaseTransformClass::prepare_output_buffer or in<br />
-Gst::BaseTransformClass::generate_output <em>before</em> any output buffer is<br />
+<p>Do not call this in the Gst::BaseTransformClass::transform or
+Gst::BaseTransformClass::transform_ip vmethod. Call this in
+Gst::BaseTransformClass::submit_input_buffer,
+Gst::BaseTransformClass::prepare_output_buffer or in
+Gst::BaseTransformClass::generate_output <em>before</em> any output buffer is
 allocated.</p>
-<p>It will be default be called when handling an ALLOCATION query or at the<br />
-very beginning of the default Gst::BaseTransformClass::submit_input_buffer<br />
+<p>It will be default be called when handling an ALLOCATION query or at the
+very beginning of the default Gst::BaseTransformClass::submit_input_buffer
 implementation.</p>
 
 
@@ -1236,8 +1236,8 @@ implementation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Instructs <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> to request renegotiation upstream. This function is<br />
-typically called after properties on the transform were set that<br />
+    <p>Instructs <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> to request renegotiation upstream. This function is
+typically called after properties on the transform were set that
 influence the input format.</p>
 
 
@@ -1273,8 +1273,8 @@ influence the input format.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Instructs <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> to renegotiate a new downstream transform on the next<br />
-buffer. This function is typically called after properties on the transform<br />
+    <p>Instructs <!-- raw HTML omitted -->trans<!-- raw HTML omitted --> to renegotiate a new downstream transform on the next
+buffer. This function is typically called after properties on the transform
 were set that influence the output format.</p>
 
 
@@ -1310,10 +1310,10 @@ were set that influence the output format.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set the QoS parameters in the transform. This function is called internally<br />
-when a QOS event is received but subclasses can provide custom information<br />
+    <p>Set the QoS parameters in the transform. This function is called internally
+when a QOS event is received but subclasses can provide custom information
 when needed.</p>
-<p>MT safe.<br />
+<p>MT safe.
 running_time.</p>
 
 
@@ -1398,11 +1398,11 @@ running_time.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Updates the srcpad caps and sends the caps downstream. This function<br />
-can be used by subclasses when they have already negotiated their caps<br />
-but found a change in them (or computed new information). This way,<br />
-they can notify downstream about that change without losing any<br />
-buffer.<br />
+    <p>Updates the srcpad caps and sends the caps downstream. This function
+can be used by subclasses when they have already negotiated their caps
+but found a change in them (or computed new information). This way,
+they can notify downstream about that change without losing any
+buffer.
 downstream</p>
 
 
@@ -1457,7 +1457,7 @@ downstream</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

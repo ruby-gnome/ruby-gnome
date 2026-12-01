@@ -112,31 +112,31 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Filters files by name or mime type.</p>
-<p><code>GtkFileFilter</code> can be used to restrict the files being shown in a<br />
-file chooser. Files can be filtered based on their name (with<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_pattern] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_suffix])<br />
+<p><code>GtkFileFilter</code> can be used to restrict the files being shown in a
+file chooser. Files can be filtered based on their name (with
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_pattern] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_suffix])
 or on their mime type (with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type]).</p>
-<p>Filtering by mime types handles aliasing and subclassing of mime<br />
-types; e.g. a filter for text/plain also matches a file with mime<br />
-type application/rtf, since application/rtf is a subclass of<br />
-text/plain. Note that <code>GtkFileFilter</code> allows wildcards for the<br />
-subtype of a mime type, so you can e.g. filter for image/<span data-escaped-char>*</span>.</p>
-<p>Normally, file filters are used by adding them to a file chooser<br />
-(see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileDialog.set_filters]), but it is also possible to<br />
-manually use a file filter on any [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FilterListModel] containing<br />
+<p>Filtering by mime types handles aliasing and subclassing of mime
+types; e.g. a filter for text/plain also matches a file with mime
+type application/rtf, since application/rtf is a subclass of
+text/plain. Note that <code>GtkFileFilter</code> allows wildcards for the
+subtype of a mime type, so you can e.g. filter for image/*.</p>
+<p>Normally, file filters are used by adding them to a file chooser
+(see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileDialog.set_filters]), but it is also possible to
+manually use a file filter on any [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FilterListModel] containing
 <code>GFileInfo</code> objects.</p>
-<h1 id="gtkfilefilter-as-gtkbuildable">GtkFileFilter as GtkBuildable<a href="#gtkfilefilter-as-gtkbuildable" aria-label="Link to heading 'GtkFileFilter as GtkBuildable'" data-heading-content="GtkFileFilter as GtkBuildable" class="anchor"></a></h1>
-<p>The <code>GtkFileFilter</code> implementation of the <code>GtkBuildable</code> interface<br />
-supports adding rules using the <code>&lt;mime-types&gt;</code> and <code>&lt;patterns&gt;</code> and<br />
-<code>&lt;suffixes&gt;</code> elements and listing the rules within. Specifying a<br />
-<code>&lt;mime-type&gt;</code> or <code>&lt;pattern&gt;</code> or <code>&lt;suffix&gt;</code> has the same effect as<br />
-as calling<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type] or<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_pattern] or<br />
+<h1>GtkFileFilter as GtkBuildable</h1>
+<p>The <code>GtkFileFilter</code> implementation of the <code>GtkBuildable</code> interface
+supports adding rules using the <code>&lt;mime-types&gt;</code> and <code>&lt;patterns&gt;</code> and
+<code>&lt;suffixes&gt;</code> elements and listing the rules within. Specifying a
+<code>&lt;mime-type&gt;</code> or <code>&lt;pattern&gt;</code> or <code>&lt;suffix&gt;</code> has the same effect as
+as calling
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type] or
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_pattern] or
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_suffix].</p>
-<p>An example of a UI definition fragment specifying <code>GtkFileFilter</code><br />
+<p>An example of a UI definition fragment specifying <code>GtkFileFilter</code>
 rules:</p>
-<pre class="code xml"><code class="xml">&lt;object class=&quot;GtkFileFilter&quot;&gt;
+<pre class="code language-xml"><code class="language-xml">&lt;object class=&quot;GtkFileFilter&quot;&gt;
   &lt;property name=&quot;name&quot; translatable=&quot;yes&quot;&gt;Text and Images&lt;/property&gt;
   &lt;mime-types&gt;
     &lt;mime-type&gt;text/plain&lt;/mime-type&gt;
@@ -505,7 +505,7 @@ rules:</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Deserialize a file filter from a <code>GVariant</code>.</p>
-<p>The variant must be in the format produced by<br />
+<p>The variant must be in the format produced by
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.to_gvariant].</p>
 
 
@@ -608,10 +608,10 @@ rules:</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds a rule allowing a given array of mime types.<br />
-It can for example be used with<br />
+    <p>Adds a rule allowing a given array of mime types.
+It can for example be used with
 <a href="https://gnome.pages.gitlab.gnome.org/glycin/libglycin/type_func.Loader.get_mime_types.html">Gly.Loader.get_mime_types</a>.</p>
-<p>This is equivalent to calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type]<br />
+<p>This is equivalent to calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type]
 for all the supported mime types.</p>
 
 
@@ -667,8 +667,8 @@ for all the supported mime types.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a rule allowing a shell style glob pattern.</p>
-<p>Note that it depends on the platform whether pattern<br />
-matching ignores case or not. On Windows, it does, on<br />
+<p>Note that it depends on the platform whether pattern
+matching ignores case or not. On Windows, it does, on
 other platforms, it doesn't.</p>
 
 
@@ -724,7 +724,7 @@ other platforms, it doesn't.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a rule allowing image files in the formats supported by <code>GdkPixbuf</code>.</p>
-<p>This is equivalent to calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type]<br />
+<p>This is equivalent to calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FileFilter.add_mime_type]
 for all the supported mime types.</p>
 
 
@@ -763,10 +763,10 @@ for all the supported mime types.</p>
     <p>Adds a suffix match rule to a filter.</p>
 <p>This is similar to adding a match for the pattern &quot;*.<!-- raw HTML omitted -->suffix<!-- raw HTML omitted -->&quot;</p>
 <p>An exaple to filter files with the suffix &quot;.sub&quot;:</p>
-<pre class="code c"><code class="c">gtk_file_filter_add_suffix (filter, &quot;sub&quot;);
+<pre class="code language-c"><code class="language-c">gtk_file_filter_add_suffix (filter, &quot;sub&quot;);
 </code></pre>
 <p>Filters with multiple dots are allowed.</p>
-<p>In contrast to pattern matches, suffix matches<br />
+<p>In contrast to pattern matches, suffix matches
 are <em>always</em> case-insensitive.</p>
 
 
@@ -821,9 +821,9 @@ are <em>always</em> case-insensitive.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the attributes that need to be filled in for the <code>GFileInfo</code><br />
+    <p>Gets the attributes that need to be filled in for the <code>GFileInfo</code>
 passed to this filter.</p>
-<p>This function will not typically be used by applications;<br />
+<p>This function will not typically be used by applications;
 it is intended for use in file chooser implementation.</p>
 
 
@@ -918,7 +918,7 @@ it is intended for use in file chooser implementation.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The human-readable name of the filter.</p>
-<p>This is the string that will be displayed in the user interface<br />
+<p>This is the string that will be displayed in the user interface
 if there is a selectable list of filters.</p>
 
 
@@ -959,7 +959,7 @@ if there is a selectable list of filters.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The human-readable name of the filter.</p>
-<p>This is the string that will be displayed in the user interface<br />
+<p>This is the string that will be displayed in the user interface
 if there is a selectable list of filters.</p>
 
 
@@ -1170,7 +1170,7 @@ if there is a selectable list of filters.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

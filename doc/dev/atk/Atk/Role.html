@@ -998,12 +998,12 @@
         <dt id="TEXT-constant" class="">TEXT =
           <div class="docstring">
   <div class="discussion">
-    <p>An interactive widget that supports multiple lines of text and<br />
-optionally accepts user input, but whose purpose is not to solicit user input.<br />
-Thus ATK_ROLE_TEXT is appropriate for the text view in a plain text editor<br />
-but inappropriate for an input field in a dialog box or web form. For widgets<br />
-whose purpose is to solicit input from the user, see ATK_ROLE_ENTRY and<br />
-ATK_ROLE_PASSWORD_TEXT. For generic objects which display a brief amount of<br />
+    <p>An interactive widget that supports multiple lines of text and
+optionally accepts user input, but whose purpose is not to solicit user input.
+Thus ATK_ROLE_TEXT is appropriate for the text view in a plain text editor
+but inappropriate for an input field in a dialog box or web form. For widgets
+whose purpose is to solicit input from the user, see ATK_ROLE_ENTRY and
+ATK_ROLE_PASSWORD_TEXT. For generic objects which display a brief amount of
 textual information, see ATK_ROLE_STATIC.</p>
 
 
@@ -1079,7 +1079,7 @@ textual information, see ATK_ROLE_STATIC.</p>
         <dt id="TREE_TABLE-constant" class="">TREE_TABLE =
           <div class="docstring">
   <div class="discussion">
-    <p>An object capable of expanding and collapsing rows as well as showing<br />
+    <p>An object capable of expanding and collapsing rows as well as showing
 multiple columns of data.</p>
 
 
@@ -1185,7 +1185,7 @@ multiple columns of data.</p>
         <dt id="RULER-constant" class="">RULER =
           <div class="docstring">
   <div class="discussion">
-    <p>An object which describes margins and tab stops, etc. for text objects<br />
+    <p>An object which describes margins and tab stops, etc. for text objects
 which it controls (should have CONTROLLER_FOR relation to such).</p>
 
 
@@ -1201,8 +1201,8 @@ which it controls (should have CONTROLLER_FOR relation to such).</p>
         <dt id="APPLICATION-constant" class="">APPLICATION =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is an application object, which may contain <!-- raw HTML omitted -->ATK_ROLE_FRAME<!-- raw HTML omitted --><br />
-objects or other types of accessibles.  The root accessible of any<br />
+    <p>The object is an application object, which may contain <!-- raw HTML omitted -->ATK_ROLE_FRAME<!-- raw HTML omitted -->
+objects or other types of accessibles.  The root accessible of any
 application's ATK hierarchy should have ATK_ROLE_APPLICATION.</p>
 
 
@@ -1218,7 +1218,7 @@ application's ATK hierarchy should have ATK_ROLE_APPLICATION.</p>
         <dt id="AUTOCOMPLETE-constant" class="">AUTOCOMPLETE =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a dialog or list containing items for insertion into an entry<br />
+    <p>The object is a dialog or list containing items for insertion into an entry
 widget, for instance a list of words for completion of a text entry.</p>
 
 
@@ -1249,7 +1249,7 @@ widget, for instance a list of words for completion of a text entry.</p>
         <dt id="EMBEDDED-constant" class="">EMBEDDED =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is an embedded container within a document or panel.  This role<br />
+    <p>The object is an embedded container within a document or panel.  This role
 is a grouping &quot;hint&quot; indicating that the contained objects share a context.</p>
 
 
@@ -1265,7 +1265,7 @@ is a grouping &quot;hint&quot; indicating that the contained objects share a con
         <dt id="ENTRY-constant" class="">ENTRY =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a component whose textual content may be entered or modified<br />
+    <p>The object is a component whose textual content may be entered or modified
 by the user, provided <!-- raw HTML omitted -->ATK_STATE_EDITABLE<!-- raw HTML omitted --> is present.</p>
 
 
@@ -1281,11 +1281,11 @@ by the user, provided <!-- raw HTML omitted -->ATK_STATE_EDITABLE<!-- raw HTML o
         <dt id="CHART-constant" class="">CHART =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a graphical depiction of quantitative data. It may contain<br />
-multiple subelements whose attributes and/or description may be queried to<br />
-obtain both the quantitative data and information about how the data is<br />
-being presented. The LABELLED_BY relation is particularly important in<br />
-interpreting objects of this type, as is the accessible-description<br />
+    <p>The object is a graphical depiction of quantitative data. It may contain
+multiple subelements whose attributes and/or description may be queried to
+obtain both the quantitative data and information about how the data is
+being presented. The LABELLED_BY relation is particularly important in
+interpreting objects of this type, as is the accessible-description
 property.</p>
 
 
@@ -1301,7 +1301,7 @@ property.</p>
         <dt id="CAPTION-constant" class="">CAPTION =
           <div class="docstring">
   <div class="discussion">
-    <p>The object contains descriptive information, usually textual, about another<br />
+    <p>The object contains descriptive information, usually textual, about another
 user interface element such as a table, chart, or image.</p>
 
 
@@ -1317,10 +1317,10 @@ user interface element such as a table, chart, or image.</p>
         <dt id="DOCUMENT_FRAME-constant" class="">DOCUMENT_FRAME =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a visual frame or container which contains a view of document<br />
-content. Document frames may occur within another Document instance, in<br />
-which case the second document may be said to be embedded in the containing<br />
-instance. HTML frames are often ROLE_DOCUMENT_FRAME. Either this object, or<br />
+    <p>The object is a visual frame or container which contains a view of document
+content. Document frames may occur within another Document instance, in
+which case the second document may be said to be embedded in the containing
+instance. HTML frames are often ROLE_DOCUMENT_FRAME. Either this object, or
 a singleton descendant, should implement the Document interface.</p>
 
 
@@ -1351,8 +1351,8 @@ a singleton descendant, should implement the Document interface.</p>
         <dt id="PAGE-constant" class="">PAGE =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a containing instance which encapsulates a page of<br />
-information. <!-- raw HTML omitted -->ATK_ROLE_PAGE<!-- raw HTML omitted --> is used in documents and content which support a<br />
+    <p>The object is a containing instance which encapsulates a page of
+information. <!-- raw HTML omitted -->ATK_ROLE_PAGE<!-- raw HTML omitted --> is used in documents and content which support a
 paginated navigation model.</p>
 
 
@@ -1368,9 +1368,9 @@ paginated navigation model.</p>
         <dt id="SECTION-constant" class="">SECTION =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a containing instance of document content which constitutes a<br />
-particular 'logical' section of the document. The type of content within a<br />
-section, and the nature of the section division itself, may be obtained by<br />
+    <p>The object is a containing instance of document content which constitutes a
+particular 'logical' section of the document. The type of content within a
+section, and the nature of the section division itself, may be obtained by
 querying the object's attributes. Sections may be nested.</p>
 
 
@@ -1386,8 +1386,8 @@ querying the object's attributes. Sections may be nested.</p>
         <dt id="REDUNDANT_OBJECT-constant" class="">REDUNDANT_OBJECT =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is redundant with another object in the hierarchy, and is<br />
-exposed for purely technical reasons.  Objects of this role should normally<br />
+    <p>The object is redundant with another object in the hierarchy, and is
+exposed for purely technical reasons.  Objects of this role should normally
 be ignored by clients.</p>
 
 
@@ -1403,9 +1403,9 @@ be ignored by clients.</p>
         <dt id="FORM-constant" class="">FORM =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a container for form controls, for instance as part of a web<br />
-form or user-input form within a document.  This role is primarily a<br />
-tag/convenience for clients when navigating complex documents, it is not<br />
+    <p>The object is a container for form controls, for instance as part of a web
+form or user-input form within a document.  This role is primarily a
+tag/convenience for clients when navigating complex documents, it is not
 expected that ordinary GUI containers will always have ATK_ROLE_FORM.</p>
 
 
@@ -1421,9 +1421,9 @@ expected that ordinary GUI containers will always have ATK_ROLE_FORM.</p>
         <dt id="LINK-constant" class="">LINK =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a hypertext anchor, i.e. a &quot;link&quot; in a hypertext document.<br />
-Such objects are distinct from 'inline' content which may also use the<br />
-Hypertext/Hyperlink interfaces to indicate the range/location within a text<br />
+    <p>The object is a hypertext anchor, i.e. a &quot;link&quot; in a hypertext document.
+Such objects are distinct from 'inline' content which may also use the
+Hypertext/Hyperlink interfaces to indicate the range/location within a text
 object where an inline or embedded object lies.</p>
 
 
@@ -1439,8 +1439,8 @@ object where an inline or embedded object lies.</p>
         <dt id="INPUT_METHOD_WINDOW-constant" class="">INPUT_METHOD_WINDOW =
           <div class="docstring">
   <div class="discussion">
-    <p>The object is a window or similar viewport which is used to allow<br />
-composition or input of a 'complex character', in other words it is an<br />
+    <p>The object is a window or similar viewport which is used to allow
+composition or input of a 'complex character', in other words it is an
 &quot;input method window.&quot;</p>
 
 
@@ -1516,7 +1516,7 @@ composition or input of a 'complex character', in other words it is an<br />
         <dt id="DOCUMENT_TEXT-constant" class="">DOCUMENT_TEXT =
           <div class="docstring">
   <div class="discussion">
-    <p>A document frame which contains textual content, such as found in a word<br />
+    <p>A document frame which contains textual content, such as found in a word
 processing application.</p>
 
 
@@ -1532,7 +1532,7 @@ processing application.</p>
         <dt id="DOCUMENT_WEB-constant" class="">DOCUMENT_WEB =
           <div class="docstring">
   <div class="discussion">
-    <p>A document frame which contains HTML or other markup suitable for display<br />
+    <p>A document frame which contains HTML or other markup suitable for display
 in a web browser.</p>
 
 
@@ -1548,7 +1548,7 @@ in a web browser.</p>
         <dt id="DOCUMENT_EMAIL-constant" class="">DOCUMENT_EMAIL =
           <div class="docstring">
   <div class="discussion">
-    <p>A document frame which contains email content to be displayed or composed<br />
+    <p>A document frame which contains email content to be displayed or composed
 either in plain text or HTML.</p>
 
 
@@ -1564,8 +1564,8 @@ either in plain text or HTML.</p>
         <dt id="COMMENT-constant" class="">COMMENT =
           <div class="docstring">
   <div class="discussion">
-    <p>An object found within a document and designed to present a comment, note,<br />
-or other annotation. In some cases, this object might not be visible until<br />
+    <p>An object found within a document and designed to present a comment, note,
+or other annotation. In some cases, this object might not be visible until
 activated.</p>
 
 
@@ -1611,8 +1611,8 @@ activated.</p>
         <dt id="IMAGE_MAP-constant" class="">IMAGE_MAP =
           <div class="docstring">
   <div class="discussion">
-    <p>An image map object. Usually a graphic with multiple hotspots, where<br />
-each hotspot can be activated resulting in the loading of another<br />
+    <p>An image map object. Usually a graphic with multiple hotspots, where
+each hotspot can be activated resulting in the loading of another
 document or section of a document.</p>
 
 
@@ -1628,7 +1628,7 @@ document or section of a document.</p>
         <dt id="NOTIFICATION-constant" class="">NOTIFICATION =
           <div class="docstring">
   <div class="discussion">
-    <p>A transitory object designed to present a message to the user, typically<br />
+    <p>A transitory object designed to present a message to the user, typically
 at the desktop level rather than inside a particular application.</p>
 
 
@@ -1644,7 +1644,7 @@ at the desktop level rather than inside a particular application.</p>
         <dt id="INFO_BAR-constant" class="">INFO_BAR =
           <div class="docstring">
   <div class="discussion">
-    <p>An object designed to present a message to the user within an existing<br />
+    <p>An object designed to present a message to the user within an existing
 window.</p>
 
 
@@ -1660,7 +1660,7 @@ window.</p>
         <dt id="LEVEL_BAR-constant" class="">LEVEL_BAR =
           <div class="docstring">
   <div class="discussion">
-    <p>A bar that serves as a level indicator to, for instance, show the strength of a<br />
+    <p>A bar that serves as a level indicator to, for instance, show the strength of a
 password or the state of a battery.</p>
 
 
@@ -1751,8 +1751,8 @@ password or the state of a battery.</p>
         <dt id="ARTICLE-constant" class="">ARTICLE =
           <div class="docstring">
   <div class="discussion">
-    <p>A section of a page that consists of a composition that forms an independent<br />
-part of a document, page, or site. Examples: A blog entry, a news story,<br />
+    <p>A section of a page that consists of a composition that forms an independent
+part of a document, page, or site. Examples: A blog entry, a news story,
 a forum post.</p>
 
 
@@ -1768,8 +1768,8 @@ a forum post.</p>
         <dt id="LANDMARK-constant" class="">LANDMARK =
           <div class="docstring">
   <div class="discussion">
-    <p>A region of a web page intended as a * navigational landmark. This is<br />
-designed to allow Assistive Technologies to provide quick navigation<br />
+    <p>A region of a web page intended as a * navigational landmark. This is
+designed to allow Assistive Technologies to provide quick navigation
 among key regions within a * document.</p>
 
 
@@ -1785,10 +1785,10 @@ among key regions within a * document.</p>
         <dt id="LOG-constant" class="">LOG =
           <div class="docstring">
   <div class="discussion">
-    <p>A text widget or container holding log content, such as chat history<br />
-and error logs. In this role there is a relationship between the arrival<br />
-of new items in the log and the reading order. The log contains a<br />
-meaningful sequence and new information is added only to the end of<br />
+    <p>A text widget or container holding log content, such as chat history
+and error logs. In this role there is a relationship between the arrival
+of new items in the log and the reading order. The log contains a
+meaningful sequence and new information is added only to the end of
 the log, not at arbitrary points.</p>
 
 
@@ -1804,9 +1804,9 @@ the log, not at arbitrary points.</p>
         <dt id="MARQUEE-constant" class="">MARQUEE =
           <div class="docstring">
   <div class="discussion">
-    <p>A container where non-essential information changes frequently. Common<br />
-usages of marquee include stock tickers * and ad banners. The primary<br />
-difference between a marquee and a log is that logs usually have a<br />
+    <p>A container where non-essential information changes frequently. Common
+usages of marquee include stock tickers * and ad banners. The primary
+difference between a marquee and a log is that logs usually have a
 meaningful order or sequence of important content changes.</p>
 
 
@@ -1837,8 +1837,8 @@ meaningful order or sequence of important content changes.</p>
         <dt id="RATING-constant" class="">RATING =
           <div class="docstring">
   <div class="discussion">
-    <p>A widget whose purpose is to display a rating, such as the number of<br />
-stars associated with a song in a media player. Objects of this role should<br />
+    <p>A widget whose purpose is to display a rating, such as the number of
+stars associated with a song in a media player. Objects of this role should
 also implement AtkValue.</p>
 
 
@@ -1854,7 +1854,7 @@ also implement AtkValue.</p>
         <dt id="TIMER-constant" class="">TIMER =
           <div class="docstring">
   <div class="discussion">
-    <p>An object containing a numerical counter which indicates an amount of<br />
+    <p>An object containing a numerical counter which indicates an amount of
 elapsed time from a start point, or the time remaining until an end point.</p>
 
 
@@ -1870,10 +1870,10 @@ elapsed time from a start point, or the time remaining until an end point.</p>
         <dt id="DESCRIPTION_LIST-constant" class="">DESCRIPTION_LIST =
           <div class="docstring">
   <div class="discussion">
-    <p>An object that represents a list of term-value groups. A term-value group<br />
-represents an individual description and consist of one or more names<br />
-(ATK_ROLE_DESCRIPTION_TERM) followed by one or more values<br />
-(ATK_ROLE_DESCRIPTION_VALUE). For each list, there should not be<br />
+    <p>An object that represents a list of term-value groups. A term-value group
+represents an individual description and consist of one or more names
+(ATK_ROLE_DESCRIPTION_TERM) followed by one or more values
+(ATK_ROLE_DESCRIPTION_VALUE). For each list, there should not be
 more than one group with the same term name.</p>
 
 
@@ -1919,18 +1919,18 @@ more than one group with the same term name.</p>
         <dt id="STATIC-constant" class="">STATIC =
           <div class="docstring">
   <div class="discussion">
-    <p>A generic non-container object whose purpose is to display a brief<br />
-amount of information to the user and whose role is known by the<br />
-implementor but lacks semantic value for the user. Examples in which<br />
-%ATK_ROLE_STATIC is appropriate include the message displayed in a message box<br />
-and an image used as an alternative means to display text. %ATK_ROLE_STATIC<br />
-should not be applied to widgets which are traditionally interactive, objects<br />
-which display a significant amount of content, or any object which has an<br />
-accessible relation pointing to another object. Implementors should expose the<br />
-displayed information through the accessible name of the object. If doing so seems<br />
-inappropriate, it may indicate that a different role should be used. For<br />
-labels which describe another widget, see %ATK_ROLE_LABEL. For text views, see<br />
-%ATK_ROLE_TEXT. For generic containers, see %ATK_ROLE_PANEL. For objects whose<br />
+    <p>A generic non-container object whose purpose is to display a brief
+amount of information to the user and whose role is known by the
+implementor but lacks semantic value for the user. Examples in which
+%ATK_ROLE_STATIC is appropriate include the message displayed in a message box
+and an image used as an alternative means to display text. %ATK_ROLE_STATIC
+should not be applied to widgets which are traditionally interactive, objects
+which display a significant amount of content, or any object which has an
+accessible relation pointing to another object. Implementors should expose the
+displayed information through the accessible name of the object. If doing so seems
+inappropriate, it may indicate that a different role should be used. For
+labels which describe another widget, see %ATK_ROLE_LABEL. For text views, see
+%ATK_ROLE_TEXT. For generic containers, see %ATK_ROLE_PANEL. For objects whose
 role is not known by the implementor, see %ATK_ROLE_UNKNOWN.</p>
 
 
@@ -1961,7 +1961,7 @@ role is not known by the implementor, see %ATK_ROLE_UNKNOWN.</p>
         <dt id="MATH_ROOT-constant" class="">MATH_ROOT =
           <div class="docstring">
   <div class="discussion">
-    <p>An object that represents a mathematical expression displayed with a<br />
+    <p>An object that represents a mathematical expression displayed with a
 radical.</p>
 
 
@@ -2022,7 +2022,7 @@ radical.</p>
         <dt id="CONTENT_DELETION-constant" class="">CONTENT_DELETION =
           <div class="docstring">
   <div class="discussion">
-    <p>Content previously deleted or proposed to be deleted, e.g. in revision<br />
+    <p>Content previously deleted or proposed to be deleted, e.g. in revision
 history or a content view providing suggestions from reviewers.</p>
 
 
@@ -2038,7 +2038,7 @@ history or a content view providing suggestions from reviewers.</p>
         <dt id="CONTENT_INSERTION-constant" class="">CONTENT_INSERTION =
           <div class="docstring">
   <div class="discussion">
-    <p>Content previously inserted or proposed to be inserted, e.g. in revision<br />
+    <p>Content previously inserted or proposed to be inserted, e.g. in revision
 history or a content view providing suggestions from reviewers.</p>
 
 
@@ -2054,12 +2054,12 @@ history or a content view providing suggestions from reviewers.</p>
         <dt id="MARK-constant" class="">MARK =
           <div class="docstring">
   <div class="discussion">
-    <p>A run of content that is marked or highlighted, such as for reference<br />
-purposes, or to call it out as having a special purpose. If the marked<br />
-content has an associated section in the document elaborating on the<br />
-reason for the mark, then %ATK_RELATION_DETAILS should be used on the mark<br />
-to point to that associated section. In addition, the reciprocal relation<br />
-%ATK_RELATION_DETAILS_FOR should be used on the associated content section<br />
+    <p>A run of content that is marked or highlighted, such as for reference
+purposes, or to call it out as having a special purpose. If the marked
+content has an associated section in the document elaborating on the
+reason for the mark, then %ATK_RELATION_DETAILS should be used on the mark
+to point to that associated section. In addition, the reciprocal relation
+%ATK_RELATION_DETAILS_FOR should be used on the associated content section
 to point back to the mark.</p>
 
 
@@ -2075,10 +2075,10 @@ to point back to the mark.</p>
         <dt id="SUGGESTION-constant" class="">SUGGESTION =
           <div class="docstring">
   <div class="discussion">
-    <p>A container for content that is called out as a proposed change from<br />
-the current version of the document, such as by a reviewer of the<br />
-content. This role should include either %ATK_ROLE_CONTENT_DELETION and/or<br />
-%ATK_ROLE_CONTENT_INSERTION children, in any order, to indicate what the<br />
+    <p>A container for content that is called out as a proposed change from
+the current version of the document, such as by a reviewer of the
+content. This role should include either %ATK_ROLE_CONTENT_DELETION and/or
+%ATK_ROLE_CONTENT_INSERTION children, in any order, to indicate what the
 actual change is.</p>
 
 
@@ -2157,7 +2157,7 @@ actual change is.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -96,16 +96,16 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Copyright (C) 2014-2015  Ruby-GNOME2 Project Team</p>
-<p>This library is free software; you can redistribute it and/or<br />
-modify it under the terms of the GNU Lesser General Public<br />
-License as published by the Free Software Foundation; either<br />
+<p>This library is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
 version 2.1 of the License, or (at your option) any later version.</p>
-<p>This library is distributed in the hope that it will be useful,<br />
-but WITHOUT ANY WARRANTY; without even the implied warranty of<br />
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU<br />
+<p>This library is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 Lesser General Public License for more details.</p>
-<p>You should have received a copy of the GNU Lesser General Public<br />
-License along with this library; if not, write to the Free Software<br />
+<p>You should have received a copy of the GNU Lesser General Public
+License along with this library; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</p>
 
 
@@ -138,7 +138,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</
         <dt id="MAJOR_VERSION-constant" class="">MAJOR_VERSION =
           <div class="docstring">
   <div class="discussion">
-    <p>The major version number of the VTE library<br />
+    <p>The major version number of the VTE library
 (e.g. in version 3.1.4 this is 3).</p>
 
 
@@ -154,7 +154,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</
         <dt id="MICRO_VERSION-constant" class="">MICRO_VERSION =
           <div class="docstring">
   <div class="discussion">
-    <p>The micro version number of the VTE library<br />
+    <p>The micro version number of the VTE library
 (e.g. in version 3.1.4 this is 4).</p>
 
 
@@ -170,7 +170,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</
         <dt id="MINOR_VERSION-constant" class="">MINOR_VERSION =
           <div class="docstring">
   <div class="discussion">
-    <p>The minor version number of the VTE library<br />
+    <p>The minor version number of the VTE library
 (e.g. in version 3.1.4 this is 1).</p>
 
 
@@ -191,10 +191,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</
         <dt id="SPAWN_NO_PARENT_ENVV-constant" class="">SPAWN_NO_PARENT_ENVV =
           <div class="docstring">
   <div class="discussion">
-    <p>Use this as a spawn flag (together with flags from GSpawn::Flags) in<br />
+    <p>Use this as a spawn flag (together with flags from GSpawn::Flags) in
 vte_pty_spawn_async().</p>
-<p>Normally, the spawned process inherits the environment from the parent<br />
-process; when this flag is used, only the environment variables passed<br />
+<p>Normally, the spawned process inherits the environment from the parent
+process; when this flag is used, only the environment variables passed
 to vte_pty_spawn_async() etc. are passed to the child process.</p>
 
 
@@ -210,9 +210,9 @@ to vte_pty_spawn_async() etc. are passed to the child process.</p>
         <dt id="SPAWN_NO_SYSTEMD_SCOPE-constant" class="">SPAWN_NO_SYSTEMD_SCOPE =
           <div class="docstring">
   <div class="discussion">
-    <p>Use this as a spawn flag (together with flags from GSpawn::Flags) in<br />
+    <p>Use this as a spawn flag (together with flags from GSpawn::Flags) in
 vte_pty_spawn_async().</p>
-<p>Prevents vte_pty_spawn_async() etc. from moving the newly created child<br />
+<p>Prevents vte_pty_spawn_async() etc. from moving the newly created child
 process to a systemd user scope.</p>
 
 
@@ -228,9 +228,9 @@ process to a systemd user scope.</p>
         <dt id="SPAWN_REQUIRE_SYSTEMD_SCOPE-constant" class="">SPAWN_REQUIRE_SYSTEMD_SCOPE =
           <div class="docstring">
   <div class="discussion">
-    <p>Use this as a spawn flag (together with flags from GSpawn::Flags) in<br />
+    <p>Use this as a spawn flag (together with flags from GSpawn::Flags) in
 vte_pty_spawn_async().</p>
-<p>Requires vte_pty_spawn_async() etc. to move the newly created child<br />
+<p>Requires vte_pty_spawn_async() etc. to move the newly created child
 process to a systemd user scope; if that fails, the whole spawn fails.</p>
 <p>This is supported on Linux only.</p>
 
@@ -247,7 +247,7 @@ process to a systemd user scope; if that fails, the whole spawn fails.</p>
         <dt id="TERMPROP_CONTAINER_NAME-constant" class="">TERMPROP_CONTAINER_NAME =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_STRING termprop that stores the name of the<br />
+    <p>A %VTE_PROPERTY_STRING termprop that stores the name of the
 container.</p>
 
 
@@ -263,7 +263,7 @@ container.</p>
         <dt id="TERMPROP_CONTAINER_RUNTIME-constant" class="">TERMPROP_CONTAINER_RUNTIME =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_STRING termprop that stores the runtime of the<br />
+    <p>A %VTE_PROPERTY_STRING termprop that stores the runtime of the
 container.</p>
 
 
@@ -279,7 +279,7 @@ container.</p>
         <dt id="TERMPROP_CONTAINER_UID-constant" class="">TERMPROP_CONTAINER_UID =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_UINT termprop that stores the user ID of the<br />
+    <p>A %VTE_PROPERTY_UINT termprop that stores the user ID of the
 container.</p>
 
 
@@ -295,9 +295,9 @@ container.</p>
         <dt id="TERMPROP_CURRENT_DIRECTORY_URI-constant" class="">TERMPROP_CURRENT_DIRECTORY_URI =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_URI termprop that stores the current directory<br />
-URI as set by OSC 7.<br />
-Use this with vte_terminal_ref_termprop_uri() instead of using<br />
+    <p>A %VTE_PROPERTY_URI termprop that stores the current directory
+URI as set by OSC 7.
+Use this with vte_terminal_ref_termprop_uri() instead of using
 vte_terminal_get_current_directory_uri().</p>
 <p>Note that this termprop is not settable via the termprop OSC.</p>
 
@@ -314,9 +314,9 @@ vte_terminal_get_current_directory_uri().</p>
         <dt id="TERMPROP_CURRENT_FILE_URI-constant" class="">TERMPROP_CURRENT_FILE_URI =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_URI termprop that stores the current file URI<br />
-as set by OSC 6.<br />
-Use this with vte_terminal_ref_termprop_uri() instead of using<br />
+    <p>A %VTE_PROPERTY_URI termprop that stores the current file URI
+as set by OSC 6.
+Use this with vte_terminal_ref_termprop_uri() instead of using
 vte_terminal_get_current_file_uri().</p>
 <p>Note that this termprop is not settable via the termprop OSC.</p>
 
@@ -338,9 +338,9 @@ vte_terminal_get_current_file_uri().</p>
         <dt id="TERMPROP_ICON_IMAGE-constant" class="">TERMPROP_ICON_IMAGE =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_IMAGE termprop to specify an image for use<br />
+    <p>A %VTE_PROPERTY_IMAGE termprop to specify an image for use
 as a favicon.</p>
-<p>Applications should prefer to use this termprop, if set, over<br />
+<p>Applications should prefer to use this termprop, if set, over
 the %VTE_TERMPROP_ICON_COLOR color.</p>
 <p>Note that in this vte version, this termprop is always unset.</p>
 
@@ -357,7 +357,7 @@ the %VTE_TERMPROP_ICON_COLOR color.</p>
         <dt id="TERMPROP_NAME_PREFIX-constant" class="">TERMPROP_NAME_PREFIX =
           <div class="docstring">
   <div class="discussion">
-    <p>The string prefix that any termprop's name must start with to be installed<br />
+    <p>The string prefix that any termprop's name must start with to be installed
 by vte_install_termprop().</p>
 
 
@@ -373,17 +373,17 @@ by vte_install_termprop().</p>
         <dt id="TERMPROP_PROGRESS_HINT-constant" class="">TERMPROP_PROGRESS_HINT =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_INT termprop that stores a hint how to interpret<br />
-the %VTE_TERMPROP_PROGRESS_VALUE termprop value. If set, this<br />
-termprop's value will be from the Vte::ProgressHint enumeration.<br />
-An unset termprop should be treated as if it had value<br />
-%VTE_PROGRESS_HINT_ACTIVE if the %VTE_TERMPROP_PROGRESS_VALUE<br />
+    <p>A %VTE_PROPERTY_INT termprop that stores a hint how to interpret
+the %VTE_TERMPROP_PROGRESS_VALUE termprop value. If set, this
+termprop's value will be from the Vte::ProgressHint enumeration.
+An unset termprop should be treated as if it had value
+%VTE_PROGRESS_HINT_ACTIVE if the %VTE_TERMPROP_PROGRESS_VALUE
 termprop has a value</p>
-<p>Note that this termprop never will have the value<br />
+<p>Note that this termprop never will have the value
 %VTE_PROGRESS_HINT_INACTIVE.</p>
-<p>The value of this termprop should be ignored unless the<br />
+<p>The value of this termprop should be ignored unless the
 %VTE_TERMPROP_PROGRESS_VALUE termprop has a value.</p>
-<p>Note that before version 0.82, this termprop could not be set by<br />
+<p>Note that before version 0.82, this termprop could not be set by
 the termprop OSC, but instead only by OSC 9 ; 4 (ConEmu progress).</p>
 
 
@@ -399,9 +399,9 @@ the termprop OSC, but instead only by OSC 9 ; 4 (ConEmu progress).</p>
         <dt id="TERMPROP_PROGRESS_VALUE-constant" class="">TERMPROP_PROGRESS_VALUE =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_UINT termprop that stores the progress of the running<br />
+    <p>A %VTE_PROPERTY_UINT termprop that stores the progress of the running
 command as a value between 0 and 100.</p>
-<p>Note that before version 0.82, this termprop could not be set by<br />
+<p>Note that before version 0.82, this termprop could not be set by
 the termprop OSC, but instead only by OSC 9 ; 4 (ConEmu progress).</p>
 
 
@@ -417,8 +417,8 @@ the termprop OSC, but instead only by OSC 9 ; 4 (ConEmu progress).</p>
         <dt id="TERMPROP_SHELL_POSTEXEC-constant" class="">TERMPROP_SHELL_POSTEXEC =
           <div class="docstring">
   <div class="discussion">
-    <p>An ephemeral %VTE_PROPERTY_UINT termprop that signals that the shell<br />
-has executed the commands entered at the prompt and these commands<br />
+    <p>An ephemeral %VTE_PROPERTY_UINT termprop that signals that the shell
+has executed the commands entered at the prompt and these commands
 have returned. The termprop value is the exit code.</p>
 
 
@@ -434,7 +434,7 @@ have returned. The termprop value is the exit code.</p>
         <dt id="TERMPROP_SHELL_PRECMD-constant" class="">TERMPROP_SHELL_PRECMD =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_VALUELESS termprop that signals that the shell<br />
+    <p>A %VTE_PROPERTY_VALUELESS termprop that signals that the shell
 is going to prompt.</p>
 
 
@@ -450,7 +450,7 @@ is going to prompt.</p>
         <dt id="TERMPROP_SHELL_PREEXEC-constant" class="">TERMPROP_SHELL_PREEXEC =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_VALUELESS termprop that signals that the shell<br />
+    <p>A %VTE_PROPERTY_VALUELESS termprop that signals that the shell
 is preparing to execute the command entered at the prompt.</p>
 
 
@@ -466,9 +466,9 @@ is preparing to execute the command entered at the prompt.</p>
         <dt id="TERMPROP_XTERM_TITLE-constant" class="">TERMPROP_XTERM_TITLE =
           <div class="docstring">
   <div class="discussion">
-    <p>A %VTE_PROPERTY_STRING termprop that stores the xterm window title<br />
-as set by OSC 0 and OSC 2.<br />
-Use this with vte_terminal_get_termprop_string() instead of using<br />
+    <p>A %VTE_PROPERTY_STRING termprop that stores the xterm window title
+as set by OSC 0 and OSC 2.
+Use this with vte_terminal_get_termprop_string() instead of using
 vte_terminal_get_window_title().</p>
 <p>Note that this termprop is not settable via the termprop OSC.</p>
 
@@ -1029,7 +1029,7 @@ vte_terminal_get_window_title().</p>
   <div class="discussion">
     <p>Queries whether the legacy encoding <!-- raw HTML omitted -->encoding<!-- raw HTML omitted --> is supported.</p>
 <p>If ICU support is not available, this function always returns false.</p>
-<p>Note that UTF-8 is always supported; you can select it by<br />
+<p>Note that UTF-8 is always supported; you can select it by
 passing nil to vte_terminal_set_encoding().</p>
 
 
@@ -1089,8 +1089,8 @@ passing nil to vte_terminal_set_encoding().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the list of supported legacy encodings.</p>
-<p>If ICU support is not available, this returns an empty vector.<br />
-Note that UTF-8 is always supported; you can select it by<br />
+<p>If ICU support is not available, this returns an empty vector.
+Note that UTF-8 is always supported; you can select it by
 passing nil to vte_terminal_set_encoding().</p>
 
 
@@ -1128,7 +1128,7 @@ passing nil to vte_terminal_set_encoding().</p>
       
       
         &mdash;
-        <div class='inline'><p>the list of supported encodings; free with<br />
+        <div class='inline'><p>the list of supported encodings; free with
 g_strfreev()</p>
 </div>
       
@@ -1187,7 +1187,7 @@ g_strfreev()</p>
       
       
         &mdash;
-        <div class='inline'><p>the names of the installed<br />
+        <div class='inline'><p>the names of the installed
 termprops, or nil if there are no termprops</p>
 </div>
       
@@ -1210,17 +1210,17 @@ termprops, or nil if there are no termprops</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Installs a new terminal property that can be set by the application.</p>
-<p><!-- raw HTML omitted -->name<!-- raw HTML omitted --> must follow the rules for termprop names as laid out above; it<br />
-must have at least 4 components, the first two of which must be &quot;vte&quot;,<br />
-and &quot;ext&quot;. Use the %VTE_TERMPROP_NAME_PREFIX macro which defines this<br />
+<p><!-- raw HTML omitted -->name<!-- raw HTML omitted --> must follow the rules for termprop names as laid out above; it
+must have at least 4 components, the first two of which must be &quot;vte&quot;,
+and &quot;ext&quot;. Use the %VTE_TERMPROP_NAME_PREFIX macro which defines this
 name prefix.</p>
-<p>You should use an identifier for your terminal as the first component<br />
+<p>You should use an identifier for your terminal as the first component
 after the prefix, as a namespace marker.</p>
-<p>It is a programming error to call this function with a <!-- raw HTML omitted -->name<!-- raw HTML omitted --> that does<br />
+<p>It is a programming error to call this function with a <!-- raw HTML omitted -->name<!-- raw HTML omitted --> that does
 not meet these requirements.</p>
-<p>It is a programming error to call this function after any Vte::Terminal<br />
+<p>It is a programming error to call this function after any Vte::Terminal
 instances have been created.</p>
-<p>It is a programming error to call this function if the named termprop<br />
+<p>It is a programming error to call this function if the named termprop
 is already installed with a different type or flags.</p>
 
 
@@ -1309,7 +1309,7 @@ is already installed with a different type or flags.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Installs a new terminal property <!-- raw HTML omitted -->name<!-- raw HTML omitted --> as an alias for the terminal<br />
+    <p>Installs a new terminal property <!-- raw HTML omitted -->name<!-- raw HTML omitted --> as an alias for the terminal
 property <!-- raw HTML omitted -->target_name<!-- raw HTML omitted -->.</p>
 
 
@@ -1383,9 +1383,9 @@ property <!-- raw HTML omitted -->target_name<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the major version of the VTE library at runtime.<br />
-Contrast this with %VTE_MAJOR_VERSION which represents<br />
-the version of the VTE library that the code was compiled<br />
+    <p>Returns the major version of the VTE library at runtime.
+Contrast this with %VTE_MAJOR_VERSION which represents
+the version of the VTE library that the code was compiled
 with.</p>
 
 
@@ -1425,9 +1425,9 @@ with.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the micro version of the VTE library at runtime.<br />
-Contrast this with %VTE_MICRO_VERSION which represents<br />
-the version of the VTE library that the code was compiled<br />
+    <p>Returns the micro version of the VTE library at runtime.
+Contrast this with %VTE_MICRO_VERSION which represents
+the version of the VTE library that the code was compiled
 with.</p>
 
 
@@ -1467,9 +1467,9 @@ with.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the minor version of the VTE library at runtime.<br />
-Contrast this with %VTE_MINOR_VERSION which represents<br />
-the version of the VTE library that the code was compiled<br />
+    <p>Returns the minor version of the VTE library at runtime.
+Contrast this with %VTE_MINOR_VERSION which represents
+the version of the VTE library that the code was compiled
 with.</p>
 
 
@@ -1509,7 +1509,7 @@ with.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Error domain for VTE PTY errors. Errors in this domain will be from the Vte::PtyError<br />
+    <p>Error domain for VTE PTY errors. Errors in this domain will be from the Vte::PtyError
 enumeration. See #GError for more information on error domains.</p>
 
 
@@ -1549,9 +1549,9 @@ enumeration. See #GError for more information on error domains.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the property type of the termprop. For properties installed by<br />
+    <p>Gets the property type of the termprop. For properties installed by
 vte_install_termprop(), the name starts with &quot;vte.ext.&quot;.</p>
-<p>For an alias termprop (see vte_install_termprop_alias()), <!-- raw HTML omitted -->resolved_name<!-- raw HTML omitted --><br />
+<p>For an alias termprop (see vte_install_termprop_alias()), <!-- raw HTML omitted -->resolved_name<!-- raw HTML omitted -->
 will be name of the alias' target termprop; otherwise it will be <!-- raw HTML omitted -->name<!-- raw HTML omitted -->.</p>
 
 
@@ -1649,7 +1649,7 @@ will be name of the alias' target termprop; otherwise it will be <!-- raw HTML o
       
       
         &mdash;
-        <div class='inline'><p>true iff the termprop exists, and then <!-- raw HTML omitted -->prop<!-- raw HTML omitted -->, <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and<br />
+        <div class='inline'><p>true iff the termprop exists, and then <!-- raw HTML omitted -->prop<!-- raw HTML omitted -->, <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and
 <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> will be filled in</p>
 </div>
       
@@ -1671,9 +1671,9 @@ will be name of the alias' target termprop; otherwise it will be <!-- raw HTML o
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Like vte_query_termprop() except that it takes the termprop by ID.<br />
+    <p>Like vte_query_termprop() except that it takes the termprop by ID.
 See that function for more information.</p>
-<p>For an alias termprop (see vte_install_termprop_alias()), <!-- raw HTML omitted -->resolved_name<!-- raw HTML omitted --><br />
+<p>For an alias termprop (see vte_install_termprop_alias()), <!-- raw HTML omitted -->resolved_name<!-- raw HTML omitted -->
 will be name of the alias' target termprop; otherwise it will be <!-- raw HTML omitted -->name<!-- raw HTML omitted -->.</p>
 
 
@@ -1756,7 +1756,7 @@ will be name of the alias' target termprop; otherwise it will be <!-- raw HTML o
       
       
         &mdash;
-        <div class='inline'><p>true iff the termprop exists, and then <!-- raw HTML omitted -->name<!-- raw HTML omitted -->, <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and<br />
+        <div class='inline'><p>true iff the termprop exists, and then <!-- raw HTML omitted -->name<!-- raw HTML omitted -->, <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and
 <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> will be filled in</p>
 </div>
       
@@ -1812,7 +1812,7 @@ will be name of the alias' target termprop; otherwise it will be <!-- raw HTML o
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the test flags; see vte_set_test_flags() for more information.<br />
+    <p>Gets the test flags; see vte_set_test_flags() for more information.
 Note that on non-debug builds, this always returns 0.</p>
 
 
@@ -1852,7 +1852,7 @@ Note that on non-debug builds, this always returns 0.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets test flags. This function is only useful for implementing<br />
+    <p>Sets test flags. This function is only useful for implementing
 unit tests for vte itself; it is a no-op in non-debug builds.</p>
 
 
@@ -1907,7 +1907,7 @@ unit tests for vte itself; it is a no-op in non-debug builds.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the user's shell, or nil. In the latter case, the<br />
+    <p>Gets the user's shell, or nil. In the latter case, the
 system default (usually &quot;/bin/sh&quot;) should be used.</p>
 
 
@@ -1926,7 +1926,7 @@ system default (usually &quot;/bin/sh&quot;) should be used.</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly allocated string with the<br />
+        <div class='inline'><p>a newly allocated string with the
 user's shell, or nil</p>
 </div>
       
@@ -2032,7 +2032,7 @@ user's shell, or nil</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -134,8 +134,8 @@
         <dt id="BINARY_AGE-constant" class="">BINARY_AGE =
           <div class="docstring">
   <div class="discussion">
-    <p>Like atk_get_binary_age(), but from the headers used at<br />
-application compile time, rather than from the library linked<br />
+    <p>Like atk_get_binary_age(), but from the headers used at
+application compile time, rather than from the library linked
 against at application run time.</p>
 
 
@@ -151,8 +151,8 @@ against at application run time.</p>
         <dt id="INTERFACE_AGE-constant" class="">INTERFACE_AGE =
           <div class="docstring">
   <div class="discussion">
-    <p>Like atk_get_interface_age(), but from the headers used at<br />
-application compile time, rather than from the library linked<br />
+    <p>Like atk_get_interface_age(), but from the headers used at
+application compile time, rather than from the library linked
 against at application run time.</p>
 
 
@@ -168,8 +168,8 @@ against at application run time.</p>
         <dt id="MAJOR_VERSION-constant" class="">MAJOR_VERSION =
           <div class="docstring">
   <div class="discussion">
-    <p>Like atk_get_major_version(), but from the headers used at<br />
-application compile time, rather than from the library linked<br />
+    <p>Like atk_get_major_version(), but from the headers used at
+application compile time, rather than from the library linked
 against at application run time.</p>
 
 
@@ -185,8 +185,8 @@ against at application run time.</p>
         <dt id="MICRO_VERSION-constant" class="">MICRO_VERSION =
           <div class="docstring">
   <div class="discussion">
-    <p>Like atk_get_micro_version(), but from the headers used at<br />
-application compile time, rather than from the library linked<br />
+    <p>Like atk_get_micro_version(), but from the headers used at
+application compile time, rather than from the library linked
 against at application run time.</p>
 
 
@@ -202,8 +202,8 @@ against at application run time.</p>
         <dt id="MINOR_VERSION-constant" class="">MINOR_VERSION =
           <div class="docstring">
   <div class="discussion">
-    <p>Like atk_get_minor_version(), but from the headers used at<br />
-application compile time, rather than from the library linked<br />
+    <p>Like atk_get_minor_version(), but from the headers used at
+application compile time, rather than from the library linked
 against at application run time.</p>
 
 
@@ -219,15 +219,15 @@ against at application run time.</p>
         <dt id="VERSION_MIN_REQUIRED-constant" class="">VERSION_MIN_REQUIRED =
           <div class="docstring">
   <div class="discussion">
-    <p>A macro that should be defined by the user prior to including<br />
-the atk/atk.h header.<br />
-The definition should be one of the predefined ATK version<br />
+    <p>A macro that should be defined by the user prior to including
+the atk/atk.h header.
+The definition should be one of the predefined ATK version
 macros: %ATK_VERSION_2_12, %ATK_VERSION_2_14,...</p>
-<p>This macro defines the earliest version of ATK that the package is<br />
+<p>This macro defines the earliest version of ATK that the package is
 required to be able to compile against.</p>
-<p>If the compiler is configured to warn about the use of deprecated<br />
-functions, then using functions that were deprecated in version<br />
-%ATK_VERSION_MIN_REQUIRED or earlier will cause warnings (but<br />
+<p>If the compiler is configured to warn about the use of deprecated
+functions, then using functions that were deprecated in version
+%ATK_VERSION_MIN_REQUIRED or earlier will cause warnings (but
 using functions deprecated in later releases will not).</p>
 
 
@@ -1134,8 +1134,8 @@ using functions deprecated in later releases will not).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds the specified function to the list of functions to be called<br />
-when an object receives focus.<br />
+    <p>Adds the specified function to the list of functions to be called
+when an object receives focus.
 when an object receives focus.</p>
 
 
@@ -1194,31 +1194,31 @@ when an object receives focus.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds the specified function to the list of functions to be called<br />
+    <p>Adds the specified function to the list of functions to be called
 when an ATK event of type event_type occurs.</p>
-<p>The format of event_type is the following:<br />
+<p>The format of event_type is the following:
 &quot;ATK:&lt;atk_type&gt;:&lt;atk_event&gt;:&lt;atk_event_detail&gt;</p>
-<p>Where &quot;ATK&quot; works as the namespace, &lt;atk_interface&gt; is the name of<br />
-the ATK type (interface or object), &lt;atk_event&gt; is the name of the<br />
-signal defined on that interface and &lt;atk_event_detail&gt; is the<br />
-gsignal detail of that signal. You can find more info about gsignal<br />
-details here:<br />
-<a href="http://developer.gnome.org/gobject/stable/gobject-Signals.html">http://developer.gnome.org/gobject/stable/gobject-Signals.html</a></p>
+<p>Where &quot;ATK&quot; works as the namespace, &lt;atk_interface&gt; is the name of
+the ATK type (interface or object), &lt;atk_event&gt; is the name of the
+signal defined on that interface and &lt;atk_event_detail&gt; is the
+gsignal detail of that signal. You can find more info about gsignal
+details here:
+http://developer.gnome.org/gobject/stable/gobject-Signals.html</p>
 <p>The first three parameters are mandatory. The last one is optional.</p>
-<p>For example:<br />
-ATK:AtkObject:state-change<br />
-ATK:AtkText:text-selection-changed<br />
+<p>For example:
+ATK:AtkObject:state-change
+ATK:AtkText:text-selection-changed
 ATK:AtkText:text-insert:system</p>
-<p>Toolkit implementor note: ATK provides a default implementation for<br />
-this virtual method. ATK implementors are discouraged from<br />
+<p>Toolkit implementor note: ATK provides a default implementation for
+this virtual method. ATK implementors are discouraged from
 reimplementing this method.</p>
-<p>Toolkit implementor note: this method is not intended to be used by<br />
+<p>Toolkit implementor note: this method is not intended to be used by
 ATK implementors but by ATK consumers.</p>
-<p>ATK consumers note: as this method adds a listener for a given ATK<br />
-type, that type should be already registered on the GType system<br />
-before calling this method. A simple way to do that is creating an<br />
-instance of Atk::NoOpObject. This class implements all ATK<br />
-interfaces, so creating the instance will register all ATK types as<br />
+<p>ATK consumers note: as this method adds a listener for a given ATK
+type, that type should be already registered on the GType system
+before calling this method. A simple way to do that is creating an
+instance of Atk::NoOpObject. This class implements all ATK
+interfaces, so creating the instance will register all ATK types as
 a collateral effect.</p>
 
 
@@ -1292,8 +1292,8 @@ a collateral effect.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds the specified function to the list of functions to be called<br />
-when a key event occurs.  The <!-- raw HTML omitted -->data<!-- raw HTML omitted --> element will be passed to the<br />
+    <p>Adds the specified function to the list of functions to be called
+when a key event occurs.  The <!-- raw HTML omitted -->data<!-- raw HTML omitted --> element will be passed to the
 Atk::KeySnoopFunc (<!-- raw HTML omitted -->listener<!-- raw HTML omitted -->) as the <!-- raw HTML omitted -->func_data<!-- raw HTML omitted --> param, on notification.</p>
 
 
@@ -1328,7 +1328,7 @@ Atk::KeySnoopFunc (<!-- raw HTML omitted -->listener<!-- raw HTML omitted -->) a
       
       
         &mdash;
-        <div class='inline'><p>a #gpointer that points to a block of data that should be sent to the registered listeners,<br />
+        <div class='inline'><p>a #gpointer that points to a block of data that should be sent to the registered listeners,
 along with the event notification, when it occurs.</p>
 </div>
       
@@ -1368,7 +1368,7 @@ along with the event notification, when it occurs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Frees the memory used by an Atk::AttributeSet, including all its<br />
+    <p>Frees the memory used by an Atk::AttributeSet, including all its
 Atk::Attributes.</p>
 
 
@@ -1423,7 +1423,7 @@ Atk::Attributes.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the binary age as passed to libtool when building the ATK<br />
+    <p>Returns the binary age as passed to libtool when building the ATK
 library the process is running against.</p>
 
 
@@ -1463,13 +1463,13 @@ library the process is running against.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a default implementation of the Atk::ObjectFactory/type<br />
-registry.<br />
-Note: For most toolkit maintainers, this will be the correct<br />
-registry for registering new Atk::Object factories. Following<br />
-a call to this function, maintainers may call atk_registry_set_factory_type()<br />
-to associate an Atk::ObjectFactory subclass with the GType of objects<br />
-for whom accessibility information will be provided.<br />
+    <p>Gets a default implementation of the Atk::ObjectFactory/type
+registry.
+Note: For most toolkit maintainers, this will be the correct
+registry for registering new Atk::Object factories. Following
+a call to this function, maintainers may call atk_registry_set_factory_type()
+to associate an Atk::ObjectFactory subclass with the GType of objects
+for whom accessibility information will be provided.
 Atk::ObjectFactory/type registry</p>
 
 
@@ -1509,7 +1509,7 @@ Atk::ObjectFactory/type registry</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the currently focused object.<br />
+    <p>Gets the currently focused object.
 application</p>
 
 
@@ -1549,9 +1549,9 @@ application</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Specifies the function to be called for focus tracker initialization.<br />
-This function should be called by an implementation of the<br />
-ATK interface if any specific work needs to be done to enable<br />
+    <p>Specifies the function to be called for focus tracker initialization.
+This function should be called by an implementation of the
+ATK interface if any specific work needs to be done to enable
 focus tracking.</p>
 
 
@@ -1606,7 +1606,7 @@ focus tracking.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Cause the focus tracker functions which have been specified to be<br />
+    <p>Cause the focus tracker functions which have been specified to be
 executed for the object.</p>
 
 
@@ -1661,7 +1661,7 @@ executed for the object.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the interface age as passed to libtool when building the<br />
+    <p>Returns the interface age as passed to libtool when building the
 ATK library the process is running against.</p>
 
 
@@ -1701,11 +1701,11 @@ ATK library the process is running against.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the major version number of the ATK library.  (e.g. in ATK<br />
+    <p>Returns the major version number of the ATK library.  (e.g. in ATK
 version 2.7.4 this is 2.)</p>
-<p>This function is in the library, so it represents the ATK library<br />
-your code is running against. In contrast, the #ATK_MAJOR_VERSION<br />
-macro represents the major version of the ATK headers you have<br />
+<p>This function is in the library, so it represents the ATK library
+your code is running against. In contrast, the #ATK_MAJOR_VERSION
+macro represents the major version of the ATK headers you have
 included when compiling your code.</p>
 
 
@@ -1745,11 +1745,11 @@ included when compiling your code.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the micro version number of the ATK library.  (e.g. in ATK<br />
+    <p>Returns the micro version number of the ATK library.  (e.g. in ATK
 version 2.7.4 this is 4.)</p>
-<p>This function is in the library, so it represents the ATK library<br />
-your code is are running against. In contrast, the<br />
-#ATK_MICRO_VERSION macro represents the micro version of the ATK<br />
+<p>This function is in the library, so it represents the ATK library
+your code is are running against. In contrast, the
+#ATK_MICRO_VERSION macro represents the micro version of the ATK
 headers you have included when compiling your code.</p>
 
 
@@ -1789,11 +1789,11 @@ headers you have included when compiling your code.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the minor version number of the ATK library.  (e.g. in ATK<br />
+    <p>Returns the minor version number of the ATK library.  (e.g. in ATK
 version 2.7.4 this is 7.)</p>
-<p>This function is in the library, so it represents the ATK library<br />
-your code is are running against. In contrast, the<br />
-#ATK_MINOR_VERSION macro represents the minor version of the ATK<br />
+<p>This function is in the library, so it represents the ATK library
+your code is are running against. In contrast, the
+#ATK_MINOR_VERSION macro represents the minor version of the ATK
 headers you have included when compiling your code.</p>
 
 
@@ -1870,7 +1870,7 @@ headers you have included when compiling your code.</p>
       
       
         &mdash;
-        <div class='inline'><p>the Atk::RelationType enumerated type corresponding to the specified name,<br />
+        <div class='inline'><p>the Atk::RelationType enumerated type corresponding to the specified name,
 or #ATK_RELATION_NULL if no matching relation type is found.</p>
 </div>
       
@@ -2008,7 +2008,7 @@ or #ATK_RELATION_NULL if no matching relation type is found.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes the specified focus tracker from the list of functions<br />
+    <p>Removes the specified focus tracker from the list of functions
 to be called when any object receives focus.</p>
 
 
@@ -2063,12 +2063,12 @@ to be called when any object receives focus.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p><!-- raw HTML omitted -->listener_id<!-- raw HTML omitted --> is the value returned by #atk_add_global_event_listener<br />
+    <p><!-- raw HTML omitted -->listener_id<!-- raw HTML omitted --> is the value returned by #atk_add_global_event_listener
 when you registered that event listener.</p>
-<p>Toolkit implementor note: ATK provides a default implementation for<br />
-this virtual method. ATK implementors are discouraged from<br />
+<p>Toolkit implementor note: ATK provides a default implementation for
+this virtual method. ATK implementors are discouraged from
 reimplementing this method.</p>
-<p>Toolkit implementor note: this method is not intended to be used by<br />
+<p>Toolkit implementor note: this method is not intended to be used by
 ATK implementors but by ATK consumers.</p>
 <p>Removes the specified event listener</p>
 
@@ -2124,7 +2124,7 @@ ATK implementors but by ATK consumers.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p><!-- raw HTML omitted -->listener_id<!-- raw HTML omitted --> is the value returned by #atk_add_key_event_listener<br />
+    <p><!-- raw HTML omitted -->listener_id<!-- raw HTML omitted --> is the value returned by #atk_add_key_event_listener
 when you registered that event listener.</p>
 <p>Removes the specified event listener.</p>
 
@@ -2217,7 +2217,7 @@ when you registered that event listener.</p>
       
       
         &mdash;
-        <div class='inline'><p>the Atk::Role enumerated type corresponding to the specified name,<br />
+        <div class='inline'><p>the Atk::Role enumerated type corresponding to the specified name,
 or #ATK_ROLE_INVALID if no matching role is found.</p>
 </div>
       
@@ -2355,8 +2355,8 @@ or #ATK_ROLE_INVALID if no matching role is found.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Registers the role specified by <!-- raw HTML omitted -->name<!-- raw HTML omitted -->. <!-- raw HTML omitted -->name<!-- raw HTML omitted --> must be a meaningful<br />
-name. So it should not be empty, or consisting on whitespaces.<br />
+    <p>Registers the role specified by <!-- raw HTML omitted -->name<!-- raw HTML omitted -->. <!-- raw HTML omitted -->name<!-- raw HTML omitted --> must be a meaningful
+name. So it should not be empty, or consisting on whitespaces.
 properly. ATK_ROLE_INVALID in case of error.</p>
 
 
@@ -2415,7 +2415,7 @@ properly. ATK_ROLE_INVALID in case of error.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the root accessible container for the current application.<br />
+    <p>Gets the root accessible container for the current application.
 application</p>
 
 
@@ -2666,8 +2666,8 @@ application</p>
       
       
         &mdash;
-        <div class='inline'><p>the Atk::TextAttribute enumerated type corresponding to the specified<br />
-name, or #ATK_TEXT_ATTRIBUTE_INVALID if no matching text attribute<br />
+        <div class='inline'><p>the Atk::TextAttribute enumerated type corresponding to the specified
+name, or #ATK_TEXT_ATTRIBUTE_INVALID if no matching text attribute
 is found.</p>
 </div>
       
@@ -2747,8 +2747,8 @@ is found.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value for the index of the Atk::TextAttribute<br />
-should not be freed; nil is returned if there are no values<br />
+    <p>Gets the value for the index of the Atk::TextAttribute
+should not be freed; nil is returned if there are no values
 maintained for the attr value.</p>
 
 
@@ -2880,8 +2880,8 @@ maintained for the attr value.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Frees the memory associated with an array of AtkTextRange. It is assumed<br />
-that the array was returned by the function atk_text_get_bounded_ranges<br />
+    <p>Frees the memory associated with an array of AtkTextRange. It is assumed
+that the array was returned by the function atk_text_get_bounded_ranges
 and is NULL terminated.</p>
 
 
@@ -2901,7 +2901,7 @@ and is NULL terminated.</p>
       
       
         &mdash;
-        <div class='inline'><p>A pointer to an array of Atk::TextRange which is<br />
+        <div class='inline'><p>A pointer to an array of Atk::TextRange which is
 to be freed.</p>
 </div>
       
@@ -3166,7 +3166,7 @@ to be freed.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

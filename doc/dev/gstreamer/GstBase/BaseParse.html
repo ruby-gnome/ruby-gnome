@@ -106,7 +106,7 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>Subclasses can override any of the available virtual methods or not, as<br />
+    <p>Subclasses can override any of the available virtual methods or not, as
 needed. At minimum <!-- raw HTML omitted -->handle_frame<!-- raw HTML omitted --> needs to be overridden.</p>
 
 
@@ -646,9 +646,9 @@ needed. At minimum <!-- raw HTML omitted -->handle_frame<!-- raw HTML omitted --
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds an entry to the index associating <!-- raw HTML omitted -->offset<!-- raw HTML omitted --> to <!-- raw HTML omitted -->ts<!-- raw HTML omitted -->.  It is recommended<br />
-to only add keyframe entries.  <!-- raw HTML omitted -->force<!-- raw HTML omitted --> allows to bypass checks, such as<br />
-whether the stream is (upstream) seekable, another entry is already &quot;close&quot;<br />
+    <p>Adds an entry to the index associating <!-- raw HTML omitted -->offset<!-- raw HTML omitted --> to <!-- raw HTML omitted -->ts<!-- raw HTML omitted -->.  It is recommended
+to only add keyframe entries.  <!-- raw HTML omitted -->force<!-- raw HTML omitted --> allows to bypass checks, such as
+whether the stream is (upstream) seekable, another entry is already &quot;close&quot;
 to the new entry, etc.</p>
 
 
@@ -752,11 +752,11 @@ to the new entry, etc.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Optionally sets the average bitrate detected in media (if non-zero),<br />
+    <p>Optionally sets the average bitrate detected in media (if non-zero),
 e.g. based on metadata, as it will be posted to the application.</p>
-<p>By default, announced average bitrate is estimated. The average bitrate<br />
-is used to estimate the total duration of the stream and to estimate<br />
-a seek position, if there's no index and the format is syncable<br />
+<p>By default, announced average bitrate is estimated. The average bitrate
+is used to estimate the total duration of the stream and to estimate
+a seek position, if there's no index and the format is syncable
 (see gst_base_parse_set_syncable()).</p>
 
 
@@ -1020,11 +1020,11 @@ a seek position, if there's no index and the format is syncable<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If set to true, baseparse will unconditionally force parsing of the<br />
-incoming data. This can be required in the rare cases where the incoming<br />
-side-data (caps, pts, dts, ...) is not trusted by the user and wants to<br />
-force validation and parsing of the incoming data.<br />
-If set to false, decision of whether to parse the data or not is up to<br />
+    <p>If set to true, baseparse will unconditionally force parsing of the
+incoming data. This can be required in the rare cases where the incoming
+side-data (caps, pts, dts, ...) is not trusted by the user and wants to
+force validation and parsing of the incoming data.
+If set to false, decision of whether to parse the data or not is up to
 the implementation (standard behaviour).</p>
 
 
@@ -1092,11 +1092,11 @@ the implementation (standard behaviour).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If set to true, baseparse will unconditionally force parsing of the<br />
-incoming data. This can be required in the rare cases where the incoming<br />
-side-data (caps, pts, dts, ...) is not trusted by the user and wants to<br />
-force validation and parsing of the incoming data.<br />
-If set to false, decision of whether to parse the data or not is up to<br />
+    <p>If set to true, baseparse will unconditionally force parsing of the
+incoming data. This can be required in the rare cases where the incoming
+side-data (caps, pts, dts, ...) is not trusted by the user and wants to
+force validation and parsing of the incoming data.
+If set to false, decision of whether to parse the data or not is up to
 the implementation (standard behaviour).</p>
 
 
@@ -1136,8 +1136,8 @@ the implementation (standard behaviour).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Drains the adapter until it is empty. It decreases the min_frame_size to<br />
-match the current adapter size and calls chain method until the adapter<br />
+    <p>Drains the adapter until it is empty. It decreases the min_frame_size to
+match the current adapter size and calls chain method until the adapter
 is emptied or chain returns with error.</p>
 
 
@@ -1173,16 +1173,16 @@ is emptied or chain returns with error.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Collects parsed data and pushes it downstream.<br />
+    <p>Collects parsed data and pushes it downstream.
 Source pad caps must be set when this is called.</p>
-<p>If <!-- raw HTML omitted -->frame<!-- raw HTML omitted -->'s out_buffer is set, that will be used as subsequent frame data,<br />
-and <!-- raw HTML omitted -->size<!-- raw HTML omitted --> amount will be flushed from the input data. The output_buffer size<br />
+<p>If <!-- raw HTML omitted -->frame<!-- raw HTML omitted -->'s out_buffer is set, that will be used as subsequent frame data,
+and <!-- raw HTML omitted -->size<!-- raw HTML omitted --> amount will be flushed from the input data. The output_buffer size
 can differ from the consumed size indicated by <!-- raw HTML omitted -->size<!-- raw HTML omitted -->.</p>
-<p>Otherwise, <!-- raw HTML omitted -->size<!-- raw HTML omitted --> samples will be taken from the input and used for output,<br />
-and the output's metadata (timestamps etc) will be taken as (optionally)<br />
-set by the subclass on <!-- raw HTML omitted -->frame<!-- raw HTML omitted -->'s (input) buffer (which is otherwise<br />
+<p>Otherwise, <!-- raw HTML omitted -->size<!-- raw HTML omitted --> samples will be taken from the input and used for output,
+and the output's metadata (timestamps etc) will be taken as (optionally)
+set by the subclass on <!-- raw HTML omitted -->frame<!-- raw HTML omitted -->'s (input) buffer (which is otherwise
 ignored for any but the above purpose/information).</p>
-<p>Note that the latter buffer is invalidated by this call, whereas the<br />
+<p>Note that the latter buffer is invalidated by this call, whereas the
 caller retains ownership of <!-- raw HTML omitted -->frame<!-- raw HTML omitted -->.</p>
 
 
@@ -1256,8 +1256,8 @@ caller retains ownership of <!-- raw HTML omitted -->frame<!-- raw HTML omitted 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set if frames carry timing information which the subclass can (generally)<br />
-parse and provide.  In particular, intrinsic (rather than estimated) time<br />
+    <p>Set if frames carry timing information which the subclass can (generally)
+parse and provide.  In particular, intrinsic (rather than estimated) time
 can be obtained following a seek.</p>
 
 
@@ -1312,9 +1312,9 @@ can be obtained following a seek.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>By default, the base class might try to infer PTS from DTS and vice<br />
-versa.  While this is generally correct for audio data, it may not<br />
-be otherwise. Sub-classes implementing such formats should disable<br />
+    <p>By default, the base class might try to infer PTS from DTS and vice
+versa.  While this is generally correct for audio data, it may not
+be otherwise. Sub-classes implementing such formats should disable
 timestamp inferring.</p>
 
 
@@ -1369,10 +1369,10 @@ timestamp inferring.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the parser subclass's tags and how they should be merged with any<br />
-upstream stream tags. This will override any tags previously-set<br />
+    <p>Sets the parser subclass's tags and how they should be merged with any
+upstream stream tags. This will override any tags previously-set
 with gst_base_parse_merge_tags().</p>
-<p>Note that this is provided for convenience, and the subclass is<br />
+<p>Note that this is provided for convenience, and the subclass is
 not required to use this and can still do tag handling on its own.</p>
 
 
@@ -1392,7 +1392,7 @@ not required to use this and can still do tag handling on its own.</p>
       
       
         &mdash;
-        <div class='inline'><p>a Gst::TagList to merge, or NULL to unset<br />
+        <div class='inline'><p>a Gst::TagList to merge, or NULL to unset
 previously-set tags</p>
 </div>
       
@@ -1443,7 +1443,7 @@ previously-set tags</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclass can use this function to tell the base class that it needs to<br />
+    <p>Subclass can use this function to tell the base class that it needs to
 be given buffers of at least <!-- raw HTML omitted -->min_size<!-- raw HTML omitted --> bytes.</p>
 
 
@@ -1463,7 +1463,7 @@ be given buffers of at least <!-- raw HTML omitted -->min_size<!-- raw HTML omit
       
       
         &mdash;
-        <div class='inline'><p>Minimum size in bytes of the data that this base class should<br />
+        <div class='inline'><p>Minimum size in bytes of the data that this base class should
 give to subclass.</p>
 </div>
       
@@ -1499,12 +1499,12 @@ give to subclass.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set if the nature of the format or configuration does not allow (much)<br />
-parsing, and the parser should operate in passthrough mode (which only<br />
-applies when operating in push mode). That is, incoming buffers are<br />
-pushed through unmodified, i.e. no Gst::BaseParseClass::handle_frame<br />
-will be invoked, but Gst::BaseParseClass::pre_push_frame will still be<br />
-invoked, so subclass can perform as much or as little is appropriate for<br />
+    <p>Set if the nature of the format or configuration does not allow (much)
+parsing, and the parser should operate in passthrough mode (which only
+applies when operating in push mode). That is, incoming buffers are
+pushed through unmodified, i.e. no Gst::BaseParseClass::handle_frame
+will be invoked, but Gst::BaseParseClass::pre_push_frame will still be
+invoked, so subclass can perform as much or as little is appropriate for
 passthrough semantics in Gst::BaseParseClass::pre_push_frame.</p>
 
 
@@ -1559,9 +1559,9 @@ passthrough semantics in Gst::BaseParseClass::pre_push_frame.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>By default, the base class will guess PTS timestamps using a simple<br />
-interpolation (previous timestamp + duration), which is incorrect for<br />
-data streams with reordering, where PTS can go backward. Sub-classes<br />
+    <p>By default, the base class will guess PTS timestamps using a simple
+interpolation (previous timestamp + duration), which is incorrect for
+data streams with reordering, where PTS can go backward. Sub-classes
 implementing such formats should disable PTS interpolation.</p>
 
 
@@ -1616,8 +1616,8 @@ implementing such formats should disable PTS interpolation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Pushes the frame's buffer downstream, sends any pending events and<br />
-does some timestamp and segment handling. Takes ownership of<br />
+    <p>Pushes the frame's buffer downstream, sends any pending events and
+does some timestamp and segment handling. Takes ownership of
 frame's buffer, though caller retains ownership of <!-- raw HTML omitted -->frame<!-- raw HTML omitted -->.</p>
 <p>This must be called with sinkpad STREAM_LOCK held.</p>
 
@@ -1677,10 +1677,10 @@ frame's buffer, though caller retains ownership of <!-- raw HTML omitted -->fram
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the duration of the currently playing media. Subclass can use this<br />
-when it is able to determine duration and/or notices a change in the media<br />
-duration.  Alternatively, if <!-- raw HTML omitted -->interval<!-- raw HTML omitted --> is non-zero (default), then stream<br />
-duration is determined based on estimated bitrate, and updated every <!-- raw HTML omitted -->interval<!-- raw HTML omitted --><br />
+    <p>Sets the duration of the currently playing media. Subclass can use this
+when it is able to determine duration and/or notices a change in the media
+duration.  Alternatively, if <!-- raw HTML omitted -->interval<!-- raw HTML omitted --> is non-zero (default), then stream
+duration is determined based on estimated bitrate, and updated every <!-- raw HTML omitted -->interval<!-- raw HTML omitted -->
 frames.</p>
 
 
@@ -1765,10 +1765,10 @@ frames.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If frames per second is configured, parser can take care of buffer duration<br />
-and timestamping.  When performing segment clipping, or seeking to a specific<br />
-location, a corresponding decoder might need an initial <!-- raw HTML omitted -->lead_in<!-- raw HTML omitted --> and a<br />
-following <!-- raw HTML omitted -->lead_out<!-- raw HTML omitted --> number of frames to ensure the desired segment is<br />
+    <p>If frames per second is configured, parser can take care of buffer duration
+and timestamping.  When performing segment clipping, or seeking to a specific
+location, a corresponding decoder might need an initial <!-- raw HTML omitted -->lead_in<!-- raw HTML omitted --> and a
+following <!-- raw HTML omitted -->lead_out<!-- raw HTML omitted --> number of frames to ensure the desired segment is
 entirely filled upon decoding.</p>
 
 
@@ -1868,11 +1868,11 @@ entirely filled upon decoding.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the minimum and maximum (which may likely be equal) latency introduced<br />
-by the parsing process. If there is such a latency, which depends on the<br />
+    <p>Sets the minimum and maximum (which may likely be equal) latency introduced
+by the parsing process. If there is such a latency, which depends on the
 particular parsing of the format, it typically corresponds to 1 frame duration.</p>
-<p>If the provided values changed from previously provided ones, this will<br />
-also post a LATENCY message on the bus so the pipeline can reconfigure its<br />
+<p>If the provided values changed from previously provided ones, this will
+also post a LATENCY message on the bus so the pipeline can reconfigure its
 global latency.</p>
 
 
@@ -1942,8 +1942,8 @@ global latency.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set if frame starts can be identified. This is set by default and<br />
-determines whether seeking based on bitrate averages<br />
+    <p>Set if frame starts can be identified. This is set by default and
+determines whether seeking based on bitrate averages
 is possible for a format/stream.</p>
 
 
@@ -1999,11 +1999,11 @@ is possible for a format/stream.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>This function should only be called from a <!-- raw HTML omitted -->handle_frame<!-- raw HTML omitted --> implementation.</p>
-<p>Gst::BaseParse creates initial timestamps for frames by using the last<br />
-timestamp seen in the stream before the frame starts.  In certain<br />
-cases, the correct timestamps will occur in the stream after the<br />
-start of the frame, but before the start of the actual picture data.<br />
-This function can be used to set the timestamps based on the offset<br />
+<p>Gst::BaseParse creates initial timestamps for frames by using the last
+timestamp seen in the stream before the frame starts.  In certain
+cases, the correct timestamps will occur in the stream after the
+start of the frame, but before the start of the actual picture data.
+This function can be used to set the timestamps based on the offset
 into the frame data that the picture starts.</p>
 
 
@@ -2054,7 +2054,7 @@ into the frame data that the picture starts.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

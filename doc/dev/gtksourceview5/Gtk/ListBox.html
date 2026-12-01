@@ -110,29 +110,29 @@
   <div class="discussion">
     <p>Shows a vertical list.</p>
 <!-- raw HTML omitted -->
-<p>A <code>GtkListBox</code> only contains <code>GtkListBoxRow</code> children. These rows can<br />
-by dynamically sorted and filtered, and headers can be added dynamically<br />
-depending on the row content. It also allows keyboard and mouse navigation<br />
+<p>A <code>GtkListBox</code> only contains <code>GtkListBoxRow</code> children. These rows can
+by dynamically sorted and filtered, and headers can be added dynamically
+depending on the row content. It also allows keyboard and mouse navigation
 and selection like a typical list.</p>
-<p>Using <code>GtkListBox</code> is often an alternative to <code>GtkTreeView</code>, especially<br />
-when the list contents has a more complicated layout than what is allowed<br />
-by a <code>GtkCellRenderer</code>, or when the contents is interactive (i.e. has a<br />
+<p>Using <code>GtkListBox</code> is often an alternative to <code>GtkTreeView</code>, especially
+when the list contents has a more complicated layout than what is allowed
+by a <code>GtkCellRenderer</code>, or when the contents is interactive (i.e. has a
 button in it).</p>
-<p>Although a <code>GtkListBox</code> must have only <code>GtkListBoxRow</code> children, you can<br />
-add any kind of widget to it via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.prepend],<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.append] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.insert] and a<br />
-<code>GtkListBoxRow</code> widget will automatically be inserted between the list<br />
+<p>Although a <code>GtkListBox</code> must have only <code>GtkListBoxRow</code> children, you can
+add any kind of widget to it via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.prepend],
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.append] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.insert] and a
+<code>GtkListBoxRow</code> widget will automatically be inserted between the list
 and the widget.</p>
-<p><code>GtkListBoxRows</code> can be marked as activatable or selectable. If a row is<br />
-activatable, [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox::row-activated] will be emitted for it when<br />
-the user tries to activate it. If it is selectable, the row will be marked<br />
+<p><code>GtkListBoxRows</code> can be marked as activatable or selectable. If a row is
+activatable, [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox::row-activated] will be emitted for it when
+the user tries to activate it. If it is selectable, the row will be marked
 as selected when the user tries to select it.</p>
-<h1 id="gtklistbox-as-gtkbuildable">GtkListBox as GtkBuildable<a href="#gtklistbox-as-gtkbuildable" aria-label="Link to heading 'GtkListBox as GtkBuildable'" data-heading-content="GtkListBox as GtkBuildable" class="anchor"></a></h1>
-<p>The <code>GtkListBox</code> implementation of the <code>GtkBuildable</code> interface supports<br />
-setting a child as the placeholder by specifying “placeholder” as the “type”<br />
-attribute of a <code>&lt;child&gt;</code> element. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.set_placeholder]<br />
+<h1>GtkListBox as GtkBuildable</h1>
+<p>The <code>GtkListBox</code> implementation of the <code>GtkBuildable</code> interface supports
+setting a child as the placeholder by specifying “placeholder” as the “type”
+attribute of a <code>&lt;child&gt;</code> element. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.set_placeholder]
 for info.</p>
-<h1 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h1>
+<h1>Shortcuts and Gestures</h1>
 <p>The following signals have default keybindings:</p>
 <ul>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox::move-cursor]</li>
@@ -140,21 +140,21 @@ for info.</p>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox::toggle-cursor-row]</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox::unselect-all]</li>
 </ul>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby">list[.separators][.rich-list][.navigation-sidebar][.boxed-list]
 ╰── row[.activatable]
 </code></pre>
-<p><code>GtkListBox</code> uses a single CSS node named list. It may carry the .separators<br />
-style class, when the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox:show-separators] property is set.<br />
-Each <code>GtkListBoxRow</code> uses a single CSS node named row. The row nodes get the<br />
+<p><code>GtkListBox</code> uses a single CSS node named list. It may carry the .separators
+style class, when the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox:show-separators] property is set.
+Each <code>GtkListBoxRow</code> uses a single CSS node named row. The row nodes get the
 .activatable style class added when appropriate.</p>
-<p>It may also carry the .boxed-list style class. In this case, the list will be<br />
+<p>It may also carry the .boxed-list style class. In this case, the list will be
 automatically surrounded by a frame and have separators.</p>
-<p>The main list node may also carry style classes to select<br />
-the style of <a href="section-list-widget.html#list-styles">list presentation</a>:<br />
+<p>The main list node may also carry style classes to select
+the style of <a href="section-list-widget.html#list-styles">list presentation</a>:
 .rich-list, .navigation-sidebar or .data-table.</p>
-<h1 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h1>
-<p><code>GtkListBox</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.list] role and <code>GtkListBoxRow</code> uses<br />
+<h1>Accessibility</h1>
+<p><code>GtkListBox</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.list] role and <code>GtkListBoxRow</code> uses
 the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.list_item] role.</p>
 
 
@@ -1282,7 +1282,7 @@ the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.li
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether children can be activated with a single<br />
+    <p>Determines whether children can be activated with a single
 click, or require a double-click.</p>
 
 
@@ -1350,7 +1350,7 @@ click, or require a double-click.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether children can be activated with a single<br />
+    <p>Determines whether children can be activated with a single
 click, or require a double-click.</p>
 
 
@@ -1390,7 +1390,7 @@ click, or require a double-click.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the adjustment (if any) that the widget uses to<br />
+    <p>Gets the adjustment (if any) that the widget uses to
 for vertical scrolling.</p>
 
 
@@ -1430,13 +1430,13 @@ for vertical scrolling.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the adjustment (if any) that the widget uses to<br />
+    <p>Sets the adjustment (if any) that the widget uses to
 for vertical scrolling.</p>
-<p>For instance, this is used to get the page size for<br />
+<p>For instance, this is used to get the page size for
 PageUp/Down key handling.</p>
-<p>In the normal case when the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is packed inside<br />
-a <code>GtkScrolledWindow</code> the adjustment from that will<br />
-be picked up automatically, so there is no need<br />
+<p>In the normal case when the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is packed inside
+a <code>GtkScrolledWindow</code> the adjustment from that will
+be picked up automatically, so there is no need
 to manually do that.</p>
 
 
@@ -1492,7 +1492,7 @@ to manually do that.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Append a widget to the list.</p>
-<p>If a sort function is set, the widget will<br />
+<p>If a sort function is set, the widget will
 actually be inserted at the calculated position.</p>
 
 
@@ -1548,15 +1548,15 @@ actually be inserted at the calculated position.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Binds <!-- raw HTML omitted -->model<!-- raw HTML omitted --> to <!-- raw HTML omitted -->box<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->box<!-- raw HTML omitted --> was already bound to a model, that previous binding is<br />
+<p>If <!-- raw HTML omitted -->box<!-- raw HTML omitted --> was already bound to a model, that previous binding is
 destroyed.</p>
-<p>The contents of <!-- raw HTML omitted -->box<!-- raw HTML omitted --> are cleared and then filled with widgets that<br />
-represent items from <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is updated whenever <!-- raw HTML omitted -->model<!-- raw HTML omitted --> changes.<br />
+<p>The contents of <!-- raw HTML omitted -->box<!-- raw HTML omitted --> are cleared and then filled with widgets that
+represent items from <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is updated whenever <!-- raw HTML omitted -->model<!-- raw HTML omitted --> changes.
 If <!-- raw HTML omitted -->model<!-- raw HTML omitted --> is nil, <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is left empty.</p>
-<p>It is undefined to add or remove widgets directly (for example, with<br />
+<p>It is undefined to add or remove widgets directly (for example, with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.insert]) while <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is bound to a model.</p>
-<p>Note that using a model is incompatible with the filtering and sorting<br />
-functionality in <code>GtkListBox</code>. When using a model, filtering and sorting<br />
+<p>Note that using a model is incompatible with the filtering and sorting
+functionality in <code>GtkListBox</code>. When using a model, filtering and sorting
 should be implemented by the model.</p>
 
 
@@ -1591,7 +1591,7 @@ should be implemented by the model.</p>
       
       
         &mdash;
-        <div class='inline'><p>a function<br />
+        <div class='inline'><p>a function
 that creates widgets for items or nil in case you also passed nil as <!-- raw HTML omitted -->model<!-- raw HTML omitted --></p>
 </div>
       
@@ -1658,11 +1658,11 @@ that creates widgets for items or nil in case you also passed nil as <!-- raw HT
 </h3><div class="docstring">
   <div class="discussion">
     <p>Add a drag highlight to a row.</p>
-<p>This is a helper function for implementing DnD onto a <code>GtkListBox</code>.<br />
-The passed in <!-- raw HTML omitted -->row<!-- raw HTML omitted --> will be highlighted by setting the<br />
-%GTK_STATE_FLAG_DROP_ACTIVE state and any previously highlighted<br />
+<p>This is a helper function for implementing DnD onto a <code>GtkListBox</code>.
+The passed in <!-- raw HTML omitted -->row<!-- raw HTML omitted --> will be highlighted by setting the
+%GTK_STATE_FLAG_DROP_ACTIVE state and any previously highlighted
 row will be unhighlighted.</p>
-<p>The row will also be unhighlighted when the widget gets<br />
+<p>The row will also be unhighlighted when the widget gets
 a drag leave event.</p>
 
 
@@ -1717,7 +1717,7 @@ a drag leave event.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If a row has previously been highlighted via gtk_list_box_drag_highlight_row(),<br />
+    <p>If a row has previously been highlighted via gtk_list_box_drag_highlight_row(),
 it will have the highlight removed.</p>
 
 
@@ -1754,7 +1754,7 @@ it will have the highlight removed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the n-th child in the list (not counting headers).</p>
-<p>If <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> is negative or larger than the number of items in the<br />
+<p>If <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> is negative or larger than the number of items in the
 list, nil is returned.</p>
 
 
@@ -1872,9 +1872,9 @@ list, nil is returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Insert the <!-- raw HTML omitted -->child<!-- raw HTML omitted --> into the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>If a sort function is<br />
+<p>If a sort function is
 set, the widget will actually be inserted at the calculated position.</p>
-<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the total number of items in the<br />
+<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the total number of items in the
 <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, then the <!-- raw HTML omitted -->child<!-- raw HTML omitted --> will be appended to the end.</p>
 
 
@@ -1945,10 +1945,10 @@ set, the widget will actually be inserted at the calculated position.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Update the filtering for all rows.</p>
-<p>Call this when result<br />
-of the filter function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due<br />
-to an external factor. For instance, this would be used<br />
-if the filter function just looked for a specific search<br />
+<p>Call this when result
+of the filter function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due
+to an external factor. For instance, this would be used
+if the filter function just looked for a specific search
 string and the entry with the search string has changed.</p>
 
 
@@ -1985,8 +1985,8 @@ string and the entry with the search string has changed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Update the separators for all rows.</p>
-<p>Call this when result<br />
-of the header function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due<br />
+<p>Call this when result
+of the header function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due
 to an external factor.</p>
 
 
@@ -2023,8 +2023,8 @@ to an external factor.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Update the sorting for all rows.</p>
-<p>Call this when result<br />
-of the sort function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due<br />
+<p>Call this when result
+of the sort function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due
 to an external factor.</p>
 
 
@@ -2060,7 +2060,7 @@ to an external factor.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the placeholder widget that is shown in the list when<br />
+    <p>Sets the placeholder widget that is shown in the list when
 it doesn't display any visible children.</p>
 
 
@@ -2116,7 +2116,7 @@ it doesn't display any visible children.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Prepend a widget to the list.</p>
-<p>If a sort function is set, the widget will<br />
+<p>If a sort function is set, the widget will
 actually be inserted at the calculated position.</p>
 
 
@@ -2421,8 +2421,8 @@ actually be inserted at the calculated position.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the selected row, or nil if no rows are selected.</p>
-<p>Note that the box may allow multiple selection, in which<br />
-case you should use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.selected_foreach] to<br />
+<p>Note that the box may allow multiple selection, in which
+case you should use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.selected_foreach] to
 find all selected rows.</p>
 
 
@@ -2480,7 +2480,7 @@ find all selected rows.</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>GList</code> containing the <code>GtkWidget</code> for each selected child.<br />
+        <div class='inline'><p>A <code>GList</code> containing the <code>GtkWidget</code> for each selected child.
 Free with g_list_free() when done.</p>
 </div>
       
@@ -2608,15 +2608,15 @@ Free with g_list_free() when done.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>By setting a filter function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can decide dynamically which<br />
+    <p>By setting a filter function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can decide dynamically which
 of the rows to show.</p>
-<p>For instance, to implement a search function on a list that<br />
+<p>For instance, to implement a search function on a list that
 filters the original list to only show the matching rows.</p>
-<p>The <!-- raw HTML omitted -->filter_func<!-- raw HTML omitted --> will be called for each row after the call, and<br />
-it will continue to be called each time a row changes (via<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed]) or when [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.invalidate_filter]<br />
+<p>The <!-- raw HTML omitted -->filter_func<!-- raw HTML omitted --> will be called for each row after the call, and
+it will continue to be called each time a row changes (via
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed]) or when [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.invalidate_filter]
 is called.</p>
-<p>Note that using a filter function is incompatible with using a model<br />
+<p>Note that using a filter function is incompatible with using a model
 (see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.bind_model]).</p>
 
 
@@ -2636,7 +2636,7 @@ is called.</p>
       
       
         &mdash;
-        <div class='inline'><p>callback<br />
+        <div class='inline'><p>callback
 that lets you filter which rows to show</p>
 </div>
       
@@ -2703,24 +2703,24 @@ that lets you filter which rows to show</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a header function.</p>
-<p>By setting a header function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can dynamically add headers<br />
-in front of rows, depending on the contents of the row and its position<br />
+<p>By setting a header function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can dynamically add headers
+in front of rows, depending on the contents of the row and its position
 in the list.</p>
-<p>For instance, one could use it to add headers in front of the first item<br />
+<p>For instance, one could use it to add headers in front of the first item
 of a new kind, in a list sorted by the kind.</p>
-<p>The <!-- raw HTML omitted -->update_header<!-- raw HTML omitted --> can look at the current header widget using<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.get_header] and either update the state of the widget<br />
-as needed, or set a new one using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.set_header]. If no<br />
+<p>The <!-- raw HTML omitted -->update_header<!-- raw HTML omitted --> can look at the current header widget using
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.get_header] and either update the state of the widget
+as needed, or set a new one using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.set_header]. If no
 header is needed, set the header to nil.</p>
-<p>Note that you may get many calls <!-- raw HTML omitted -->update_header<!-- raw HTML omitted --> to this for a particular<br />
-row when e.g. changing things that don’t affect the header. In this case<br />
-it is important for performance to not blindly replace an existing header<br />
+<p>Note that you may get many calls <!-- raw HTML omitted -->update_header<!-- raw HTML omitted --> to this for a particular
+row when e.g. changing things that don’t affect the header. In this case
+it is important for performance to not blindly replace an existing header
 with an identical one.</p>
-<p>The <!-- raw HTML omitted -->update_header<!-- raw HTML omitted --> function will be called for each row after the call,<br />
-and it will continue to be called each time a row changes (via<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed]) and when the row before changes (either<br />
-by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed] on the previous row, or when the previous<br />
-row becomes a different row). It is also called for all rows when<br />
+<p>The <!-- raw HTML omitted -->update_header<!-- raw HTML omitted --> function will be called for each row after the call,
+and it will continue to be called each time a row changes (via
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed]) and when the row before changes (either
+by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed] on the previous row, or when the previous
+row becomes a different row). It is also called for all rows when
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.invalidate_headers] is called.</p>
 
 
@@ -2740,7 +2740,7 @@ row becomes a different row). It is also called for all rows when<br />
       
       
         &mdash;
-        <div class='inline'><p>callback<br />
+        <div class='inline'><p>callback
 that lets you add row headers</p>
 </div>
       
@@ -2807,13 +2807,13 @@ that lets you add row headers</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a sort function.</p>
-<p>By setting a sort function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can dynamically reorder<br />
+<p>By setting a sort function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can dynamically reorder
 the rows of the list, based on the contents of the rows.</p>
-<p>The <!-- raw HTML omitted -->sort_func<!-- raw HTML omitted --> will be called for each row after the call, and will<br />
-continue to be called each time a row changes (via<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed]) and when [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.invalidate_sort]<br />
+<p>The <!-- raw HTML omitted -->sort_func<!-- raw HTML omitted --> will be called for each row after the call, and will
+continue to be called each time a row changes (via
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBoxRow.changed]) and when [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.invalidate_sort]
 is called.</p>
-<p>Note that using a sort function is incompatible with using a model<br />
+<p>Note that using a sort function is incompatible with using a model
 (see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox.bind_model]).</p>
 
 
@@ -2898,7 +2898,7 @@ is called.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the list box should show separators<br />
+    <p>Returns whether the list box should show separators
 between rows.</p>
 
 
@@ -3235,7 +3235,7 @@ between rows.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

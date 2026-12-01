@@ -369,10 +369,10 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Starts updates for an animation.</p>
-<p>Until a matching call to [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.end_updating] is made,<br />
-the frame clock will continually request a new frame with the<br />
-%GDK_FRAME_CLOCK_PHASE_UPDATE phase. This function may be called multiple<br />
-times and frames will be requested until gdk_frame_clock_end_updating()<br />
+<p>Until a matching call to [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.end_updating] is made,
+the frame clock will continually request a new frame with the
+%GDK_FRAME_CLOCK_PHASE_UPDATE phase. This function may be called multiple
+times and frames will be requested until gdk_frame_clock_end_updating()
 is called the same number of times.</p>
 
 
@@ -426,9 +426,9 @@ is called the same number of times.</p>
       
       
         &mdash;
-        <div class='inline'><p>the <code>GdkFrameTimings</code> for the<br />
-frame currently being processed, or even no frame is being<br />
-processed, for the previous frame. Before any frames have been<br />
+        <div class='inline'><p>the <code>GdkFrameTimings</code> for the
+frame currently being processed, or even no frame is being
+processed, for the previous frame. Before any frames have been
 processed, returns nil.</p>
 </div>
       
@@ -486,7 +486,7 @@ processed, returns nil.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Calculates the current frames-per-second, based on the<br />
+    <p>Calculates the current frames-per-second, based on the
 frame timings of <!-- raw HTML omitted -->frame_clock<!-- raw HTML omitted -->.</p>
 
 
@@ -526,7 +526,7 @@ frame timings of <!-- raw HTML omitted -->frame_clock<!-- raw HTML omitted -->.<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p><code>GdkFrameClock</code> maintains a 64-bit counter that increments for<br />
+    <p><code>GdkFrameClock</code> maintains a 64-bit counter that increments for
 each frame drawn.</p>
 
 
@@ -545,8 +545,8 @@ each frame drawn.</p>
       
       
         &mdash;
-        <div class='inline'><p>inside frame processing, the value of the frame counter<br />
-for the current frame. Outside of frame processing, the frame<br />
+        <div class='inline'><p>inside frame processing, the value of the frame counter
+for the current frame. Outside of frame processing, the frame
 counter for the last frame.</p>
 </div>
       
@@ -569,10 +569,10 @@ counter for the last frame.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the time that should currently be used for animations.</p>
-<p>Inside the processing of a frame, it’s the time used to compute the<br />
-animation position of everything in a frame. Outside of a frame, it's<br />
-the time of the conceptual “previous frame,” which may be either<br />
-the actual previous frame time, or if that’s too old, an updated<br />
+<p>Inside the processing of a frame, it’s the time used to compute the
+animation position of everything in a frame. Outside of a frame, it's
+the time of the conceptual “previous frame,” which may be either
+the actual previous frame time, or if that’s too old, an updated
 time.</p>
 
 
@@ -591,7 +591,7 @@ time.</p>
       
       
         &mdash;
-        <div class='inline'><p>a timestamp in microseconds, in the timescale of<br />
+        <div class='inline'><p>a timestamp in microseconds, in the timescale of
 of g_get_monotonic_time().</p>
 </div>
       
@@ -614,10 +614,10 @@ of g_get_monotonic_time().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Predicts a presentation time, based on history.</p>
-<p>Using the frame history stored in the frame clock, finds the last<br />
-known presentation time and refresh interval, and assuming that<br />
-presentation times are separated by the refresh interval,<br />
-predicts a presentation time that is a multiple of the refresh<br />
+<p>Using the frame history stored in the frame clock, finds the last
+known presentation time and refresh interval, and assuming that
+presentation times are separated by the refresh interval,
+predicts a presentation time that is a multiple of the refresh
 interval after the last presentation time, and later than <!-- raw HTML omitted -->base_time<!-- raw HTML omitted -->.</p>
 
 
@@ -652,8 +652,8 @@ interval after the last presentation time, and later than <!-- raw HTML omitted 
       
       
         &mdash;
-        <div class='inline'><p>a location to store the<br />
-determined refresh interval, or nil. A default refresh interval of<br />
+        <div class='inline'><p>a location to store the
+determined refresh interval, or nil. A default refresh interval of
 1/60th of a second will be stored if no history is present.</p>
 </div>
       
@@ -669,8 +669,8 @@ determined refresh interval, or nil. A default refresh interval of<br />
       
       
         &mdash;
-        <div class='inline'><p>a location to store the next<br />
-candidate presentation time after the given base time.<br />
+        <div class='inline'><p>a location to store the next
+candidate presentation time after the given base time.
 0 will be will be stored if no history is present.</p>
 </div>
       
@@ -706,10 +706,10 @@ candidate presentation time after the given base time.<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves a <code>GdkFrameTimings</code> object holding timing information<br />
+    <p>Retrieves a <code>GdkFrameTimings</code> object holding timing information
 for the current frame or a recent frame.</p>
-<p>The <code>GdkFrameTimings</code> object may not yet be complete: see<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameTimings.get_complete] and<br />
+<p>The <code>GdkFrameTimings</code> object may not yet be complete: see
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameTimings.get_complete] and
 [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_history_start].</p>
 
 
@@ -729,7 +729,7 @@ for the current frame or a recent frame.</p>
       
       
         &mdash;
-        <div class='inline'><p>the frame counter value identifying the frame to<br />
+        <div class='inline'><p>the frame counter value identifying the frame to
 be received</p>
 </div>
       
@@ -748,7 +748,7 @@ be received</p>
       
       
         &mdash;
-        <div class='inline'><p>the <code>GdkFrameTimings</code> object<br />
+        <div class='inline'><p>the <code>GdkFrameTimings</code> object
 for the specified frame, or nil if it is not available</p>
 </div>
       
@@ -771,11 +771,11 @@ for the specified frame, or nil if it is not available</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the frame counter for the oldest frame available in history.</p>
-<p><code>GdkFrameClock</code> internally keeps a history of <code>GdkFrameTimings</code><br />
-objects for recent frames that can be retrieved with<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_timings]. The set of stored frames<br />
-is the set from the counter values given by<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_history_start] and<br />
+<p><code>GdkFrameClock</code> internally keeps a history of <code>GdkFrameTimings</code>
+objects for recent frames that can be retrieved with
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_timings]. The set of stored frames
+is the set from the counter values given by
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_history_start] and
 [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_counter], inclusive.</p>
 
 
@@ -794,8 +794,8 @@ is the set from the counter values given by<br />
       
       
         &mdash;
-        <div class='inline'><p>the frame counter value for the oldest frame<br />
-that is available in the internal frame history of the<br />
+        <div class='inline'><p>the frame counter value for the oldest frame
+that is available in the internal frame history of the
 <code>GdkFrameClock</code></p>
 </div>
       
@@ -818,14 +818,14 @@ that is available in the internal frame history of the<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks the frame clock to run a particular phase.</p>
-<p>The signal corresponding the requested phase will be emitted the next<br />
-time the frame clock processes. Multiple calls to<br />
-gdk_frame_clock_request_phase() will be combined together<br />
-and only one frame processed. If you are displaying animated<br />
-content and want to continually request the<br />
-%GDK_FRAME_CLOCK_PHASE_UPDATE phase for a period of time,<br />
-you should use [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.begin_updating] instead,<br />
-since this allows GTK to adjust system parameters to get maximally<br />
+<p>The signal corresponding the requested phase will be emitted the next
+time the frame clock processes. Multiple calls to
+gdk_frame_clock_request_phase() will be combined together
+and only one frame processed. If you are displaying animated
+content and want to continually request the
+%GDK_FRAME_CLOCK_PHASE_UPDATE phase for a period of time,
+you should use [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.begin_updating] instead,
+since this allows GTK to adjust system parameters to get maximally
 smooth animations.</p>
 
 
@@ -876,7 +876,7 @@ smooth animations.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

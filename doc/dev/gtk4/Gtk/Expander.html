@@ -111,19 +111,19 @@
     <p>Allows the user to reveal or conceal a child widget.</p>
 <!-- raw HTML omitted -->
 <p>This is similar to the triangles used in a <code>GtkTreeView</code>.</p>
-<p>Normally you use an expander as you would use a frame; you create<br />
-the child widget and use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expander.set_child] to add it<br />
-to the expander. When the expander is toggled, it will take care of<br />
+<p>Normally you use an expander as you would use a frame; you create
+the child widget and use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expander.set_child] to add it
+to the expander. When the expander is toggled, it will take care of
 showing and hiding the child automatically.</p>
-<h1 id="special-usage">Special Usage<a href="#special-usage" aria-label="Link to heading 'Special Usage'" data-heading-content="Special Usage" class="anchor"></a></h1>
-<p>There are situations in which you may prefer to show and hide the<br />
-expanded widget yourself, such as when you want to actually create<br />
-the widget at expansion time. In this case, create a <code>GtkExpander</code><br />
-but do not add a child to it. The expander widget has an<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expander:expanded] property which can be used to<br />
-monitor its expansion state. You should watch this property with<br />
+<h1>Special Usage</h1>
+<p>There are situations in which you may prefer to show and hide the
+expanded widget yourself, such as when you want to actually create
+the widget at expansion time. In this case, create a <code>GtkExpander</code>
+but do not add a child to it. The expander widget has an
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expander:expanded] property which can be used to
+monitor its expansion state. You should watch this property with
 a signal connection as follows:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 expander_callback (GObject    *object,
                    GParamSpec *param_spec,
                    gpointer    user_data)
@@ -152,9 +152,9 @@ create_expander (void)
   // ...
 }
 </code></pre>
-<h1 id="gtkexpander-as-gtkbuildable">GtkExpander as GtkBuildable<a href="#gtkexpander-as-gtkbuildable" aria-label="Link to heading 'GtkExpander as GtkBuildable'" data-heading-content="GtkExpander as GtkBuildable" class="anchor"></a></h1>
+<h1>GtkExpander as GtkBuildable</h1>
 <p>An example of a UI definition fragment with GtkExpander:</p>
-<pre class="code xml"><code class="xml">&lt;object class=&quot;GtkExpander&quot;&gt;
+<pre class="code language-xml"><code class="language-xml">&lt;object class=&quot;GtkExpander&quot;&gt;
   &lt;property name=&quot;label-widget&quot;&gt;
     &lt;object class=&quot;GtkLabel&quot; id=&quot;expander-label&quot;/&gt;
   &lt;/property&gt;
@@ -163,7 +163,7 @@ create_expander (void)
   &lt;/property&gt;
 &lt;/object&gt;
 </code></pre>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby">expander-widget
 ╰── box
     ├── title
@@ -171,11 +171,11 @@ create_expander (void)
     │   ╰── &lt;label widget&gt;
     ╰── &lt;child&gt;
 </code></pre>
-<p><code>GtkExpander</code> has a main node <code>expander-widget</code>, and subnode <code>box</code> containing<br />
-the title and child widget. The box subnode <code>title</code> contains node <code>expander</code>,<br />
-i.e. the expand/collapse arrow; then the label widget if any. The arrow of an<br />
+<p><code>GtkExpander</code> has a main node <code>expander-widget</code>, and subnode <code>box</code> containing
+the title and child widget. The box subnode <code>title</code> contains node <code>expander</code>,
+i.e. the expand/collapse arrow; then the label widget if any. The arrow of an
 expander that is showing its child gets the <code>:checked</code> pseudoclass set on it.</p>
-<h1 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h1>
+<h1>Accessibility</h1>
 <p><code>GtkExpander</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.button] role.</p>
 
 
@@ -671,9 +671,9 @@ expander that is showing its child gets the <code>:checked</code> pseudoclass se
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new expander using <!-- raw HTML omitted -->label<!-- raw HTML omitted --> as the text of the label.</p>
-<p>If characters in <!-- raw HTML omitted -->label<!-- raw HTML omitted --> are preceded by an underscore, they are<br />
-underlined. If you need a literal underscore character in a label,<br />
-use “__” (two underscores). The first underlined character represents<br />
+<p>If characters in <!-- raw HTML omitted -->label<!-- raw HTML omitted --> are preceded by an underscore, they are
+underlined. If you need a literal underscore character in a label,
+use “__” (two underscores). The first underlined character represents
 a keyboard accelerator called a mnemonic.</p>
 <p>Pressing Alt and that key activates the button.</p>
 
@@ -694,7 +694,7 @@ a keyboard accelerator called a mnemonic.</p>
       
       
         &mdash;
-        <div class='inline'><p>the text of the label with an underscore<br />
+        <div class='inline'><p>the text of the label with an underscore
 in front of the mnemonic character</p>
 </div>
       
@@ -1188,7 +1188,7 @@ in front of the mnemonic character</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the expander will resize the toplevel widget<br />
+    <p>Returns whether the expander will resize the toplevel widget
 containing the expander upon resizing and collapsing.</p>
 
 
@@ -1228,7 +1228,7 @@ containing the expander upon resizing and collapsing.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>When this property is true, the expander will resize the toplevel<br />
+    <p>When this property is true, the expander will resize the toplevel
 widget containing the expander upon expanding and collapsing.</p>
 
 
@@ -1296,7 +1296,7 @@ widget containing the expander upon expanding and collapsing.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>When this property is true, the expander will resize the toplevel<br />
+    <p>When this property is true, the expander will resize the toplevel
 widget containing the expander upon expanding and collapsing.</p>
 
 
@@ -1499,7 +1499,7 @@ widget containing the expander upon expanding and collapsing.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if an embedded underline in the expander<br />
+        <div class='inline'><p>true if an embedded underline in the expander
 label indicates the mnemonic accelerator keys</p>
 </div>
       
@@ -1623,7 +1623,7 @@ label indicates the mnemonic accelerator keys</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

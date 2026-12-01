@@ -105,54 +105,54 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Provides a way to describe references to values.</p>
-<p>An important aspect of expressions is that the value can be obtained<br />
-from a source that is several steps away. For example, an expression<br />
-may describe ‘the value of property A of <code>object1</code>, which is itself the<br />
-value of a property of <code>object2</code>’. And <code>object1</code> may not even exist yet<br />
-at the time that the expression is created. This is contrast to <code>GObject</code><br />
-property bindings, which can only create direct connections between<br />
-the properties of two objects that must both exist for the duration<br />
+<p>An important aspect of expressions is that the value can be obtained
+from a source that is several steps away. For example, an expression
+may describe ‘the value of property A of <code>object1</code>, which is itself the
+value of a property of <code>object2</code>’. And <code>object1</code> may not even exist yet
+at the time that the expression is created. This is contrast to <code>GObject</code>
+property bindings, which can only create direct connections between
+the properties of two objects that must both exist for the duration
 of the binding.</p>
-<p>An expression needs to be &quot;evaluated&quot; to obtain the value that it currently<br />
-refers to. An evaluation always happens in the context of a current object<br />
-called <code>this</code> (it mirrors the behavior of object-oriented languages),<br />
-which may or may not influence the result of the evaluation. Use<br />
+<p>An expression needs to be &quot;evaluated&quot; to obtain the value that it currently
+refers to. An evaluation always happens in the context of a current object
+called <code>this</code> (it mirrors the behavior of object-oriented languages),
+which may or may not influence the result of the evaluation. Use
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.evaluate] for evaluating an expression.</p>
-<p>Various methods for defining expressions exist, from simple constants via<br />
-[ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstantExpression.new] to looking up properties in a <code>GObject</code><br />
-(even recursively) via [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PropertyExpression.new] or providing<br />
-custom functions to transform and combine expressions via<br />
+<p>Various methods for defining expressions exist, from simple constants via
+[ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstantExpression.new] to looking up properties in a <code>GObject</code>
+(even recursively) via [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PropertyExpression.new] or providing
+custom functions to transform and combine expressions via
 [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ClosureExpression.new].</p>
 <p>Here is an example of a complex expression:</p>
-<pre class="code c"><code class="c">  color_expr = gtk_property_expression_new (GTK_TYPE_LIST_ITEM,
+<pre class="code language-c"><code class="language-c">  color_expr = gtk_property_expression_new (GTK_TYPE_LIST_ITEM,
                                             NULL, &quot;item&quot;);
   expression = gtk_property_expression_new (GTK_TYPE_COLOR,
                                             color_expr, &quot;name&quot;);
 </code></pre>
-<p>when evaluated with <code>this</code> being a <code>GtkListItem</code>, it will obtain the<br />
-&quot;item&quot; property from the <code>GtkListItem</code>, and then obtain the &quot;name&quot; property<br />
+<p>when evaluated with <code>this</code> being a <code>GtkListItem</code>, it will obtain the
+&quot;item&quot; property from the <code>GtkListItem</code>, and then obtain the &quot;name&quot; property
 from the resulting object (which is assumed to be of type <code>GTK_TYPE_COLOR</code>).</p>
 <p>A more concise way to describe this would be</p>
 <pre class="code ruby"><code class="ruby">  this-&gt;item-&gt;name
 </code></pre>
-<p>The most likely place where you will encounter expressions is in the context<br />
-of list models and list widgets using them. For example, <code>GtkDropDown</code> is<br />
-evaluating a <code>GtkExpression</code> to obtain strings from the items in its model<br />
-that it can then use to match against the contents of its search entry.<br />
+<p>The most likely place where you will encounter expressions is in the context
+of list models and list widgets using them. For example, <code>GtkDropDown</code> is
+evaluating a <code>GtkExpression</code> to obtain strings from the items in its model
+that it can then use to match against the contents of its search entry.
 <code>GtkStringFilter</code> is using a <code>GtkExpression</code> for similar reasons.</p>
-<p>By default, expressions are not paying attention to changes and evaluation is<br />
-just a snapshot of the current state at a given time. To get informed about<br />
-changes, an expression needs to be &quot;watched&quot; via a [struct<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch],<br />
-which will cause a callback to be called whenever the value of the expression may<br />
-have changed; [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.watch] starts watching an expression, and<br />
+<p>By default, expressions are not paying attention to changes and evaluation is
+just a snapshot of the current state at a given time. To get informed about
+changes, an expression needs to be &quot;watched&quot; via a [struct<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch],
+which will cause a callback to be called whenever the value of the expression may
+have changed; [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.watch] starts watching an expression, and
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch.unwatch] stops.</p>
-<p>Watches can be created for automatically updating the property of an object,<br />
+<p>Watches can be created for automatically updating the property of an object,
 similar to GObject's <code>GBinding</code> mechanism, by using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.bind].</p>
-<h2 id="gtkexpression-in-gobject-properties">GtkExpression in GObject properties<a href="#gtkexpression-in-gobject-properties" aria-label="Link to heading 'GtkExpression in GObject properties'" data-heading-content="GtkExpression in GObject properties" class="anchor"></a></h2>
-<p>In order to use a <code>GtkExpression</code> as a <code>GObject</code> property, you must use the<br />
-[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.param_spec_expression] when creating a <code>GParamSpec</code> to install in the<br />
+<h2>GtkExpression in GObject properties</h2>
+<p>In order to use a <code>GtkExpression</code> as a <code>GObject</code> property, you must use the
+[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.param_spec_expression] when creating a <code>GParamSpec</code> to install in the
 <code>GObject</code> class being defined; for instance:</p>
-<pre class="code c"><code class="c">obj_props[PROP_EXPRESSION] =
+<pre class="code language-c"><code class="language-c">obj_props[PROP_EXPRESSION] =
   gtk_param_spec_expression (&quot;expression&quot;,
                              &quot;Expression&quot;,
                              &quot;The expression used by the widget&quot;,
@@ -160,11 +160,11 @@ similar to GObject's <code>GBinding</code> mechanism, by using [method<!-- raw H
                              G_PARAM_STATIC_STRINGS |
                              G_PARAM_EXPLICIT_NOTIFY);
 </code></pre>
-<p>When implementing the <code>GObjectClass.set_property</code> and <code>GObjectClass.get_property</code><br />
-virtual functions, you must use [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.value_get_expression], to retrieve the<br />
-stored <code>GtkExpression</code> from the <code>GValue</code> container, and [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.value_set_expression],<br />
+<p>When implementing the <code>GObjectClass.set_property</code> and <code>GObjectClass.get_property</code>
+virtual functions, you must use [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.value_get_expression], to retrieve the
+stored <code>GtkExpression</code> from the <code>GValue</code> container, and [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.value_set_expression],
 to store the <code>GtkExpression</code> into the <code>GValue</code>; for instance:</p>
-<pre class="code c"><code class="c">  // in set_property()...
+<pre class="code language-c"><code class="language-c">  // in set_property()...
   case PROP_EXPRESSION:
     foo_widget_set_expression (foo, gtk_value_get_expression (value));
     break;
@@ -174,69 +174,69 @@ to store the <code>GtkExpression</code> into the <code>GValue</code>; for instan
     gtk_value_set_expression (value, foo-&gt;expression);
     break;
 </code></pre>
-<h2 id="gtkexpression-in-ui-files">GtkExpression in .ui files<a href="#gtkexpression-in-ui-files" aria-label="Link to heading 'GtkExpression in .ui files'" data-heading-content="GtkExpression in .ui files" class="anchor"></a></h2>
-<p><code>GtkBuilder</code> has support for creating expressions. The syntax here can be used where<br />
-a <code>GtkExpression</code> object is needed like in a <code>&lt;property&gt;</code> tag for an expression<br />
+<h2>GtkExpression in .ui files</h2>
+<p><code>GtkBuilder</code> has support for creating expressions. The syntax here can be used where
+a <code>GtkExpression</code> object is needed like in a <code>&lt;property&gt;</code> tag for an expression
 property, or in a <code>&lt;binding name=&quot;property&quot;&gt;</code> tag to bind a property to an expression.</p>
-<p>To create a property expression, use the <code>&lt;lookup&gt;</code> element. It can have a <code>type</code><br />
-attribute to specify the object type, and a <code>name</code> attribute to specify the property<br />
-to look up. The content of <code>&lt;lookup&gt;</code> can either be a string that specifies the name<br />
-of the object to use, an element specifying an expression to provide an object, or<br />
+<p>To create a property expression, use the <code>&lt;lookup&gt;</code> element. It can have a <code>type</code>
+attribute to specify the object type, and a <code>name</code> attribute to specify the property
+to look up. The content of <code>&lt;lookup&gt;</code> can either be a string that specifies the name
+of the object to use, an element specifying an expression to provide an object, or
 empty to use the <code>this</code> object.</p>
 <p>Example:</p>
-<pre class="code xml"><code class="xml">  &lt;lookup name=&#39;search&#39;&gt;string_filter&lt;/lookup&gt;
+<pre class="code language-xml"><code class="language-xml">  &lt;lookup name=&#39;search&#39;&gt;string_filter&lt;/lookup&gt;
 </code></pre>
-<p>Since the <code>&lt;lookup&gt;</code> element creates an expression and its element content can<br />
-itself be an expression, this means that <code>&lt;lookup&gt;</code> tags can also be nested.<br />
-This is a common idiom when dealing with <code>GtkListItem</code>s. See<br />
+<p>Since the <code>&lt;lookup&gt;</code> element creates an expression and its element content can
+itself be an expression, this means that <code>&lt;lookup&gt;</code> tags can also be nested.
+This is a common idiom when dealing with <code>GtkListItem</code>s. See
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.BuilderListItemFactory] for an example of this technique.</p>
-<p>To create a constant expression, use the <code>&lt;constant&gt;</code> element. If the type attribute<br />
-is specified, the element content is interpreted as a value of that type, and the<br />
-initial attribute can be specified to get the initial value for that type. Otherwise,<br />
+<p>To create a constant expression, use the <code>&lt;constant&gt;</code> element. If the type attribute
+is specified, the element content is interpreted as a value of that type, and the
+initial attribute can be specified to get the initial value for that type. Otherwise,
 it is assumed to be an object. For instance:</p>
-<pre class="code xml"><code class="xml">  &lt;constant&gt;string_filter&lt;/constant&gt;
+<pre class="code language-xml"><code class="language-xml">  &lt;constant&gt;string_filter&lt;/constant&gt;
   &lt;constant type=&#39;gchararray&#39;&gt;Hello, world&lt;/constant&gt;
   &lt;constant type=&#39;gchararray&#39; initial=&#39;true&#39; /&gt; &lt;!-- NULL --&gt;
 </code></pre>
-<p>String (<code>type='gchararray'</code>) constants can be marked for translation with the<br />
-<code>translatable=</code> attribute, and will then be looked up in the<br />
+<p>String (<code>type='gchararray'</code>) constants can be marked for translation with the
+<code>translatable=</code> attribute, and will then be looked up in the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder:translation-domain] when the expression is constructed.</p>
-<pre class="code xml"><code class="xml">  &lt;constant type=&#39;gchararray&#39; translatable=&#39;yes&#39;&gt;I&#39;m translatable!&lt;/constant&gt;
+<pre class="code language-xml"><code class="language-xml">  &lt;constant type=&#39;gchararray&#39; translatable=&#39;yes&#39;&gt;I&#39;m translatable!&lt;/constant&gt;
 </code></pre>
-<p>As with other translatable strings in [type<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder], constants can<br />
+<p>As with other translatable strings in [type<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder], constants can
 also have a context and/or translation comment:</p>
-<pre class="code xml"><code class="xml">  &lt;constant type=&#39;gchararray&#39;
+<pre class="code language-xml"><code class="language-xml">  &lt;constant type=&#39;gchararray&#39;
             translatable=&#39;yes&#39;
             context=&#39;example&#39;
             comments=&#39;A sample string&#39;&gt;I&#39;m translatable!&lt;/constant&gt;
 </code></pre>
-<p>To create a closure expression, use the <code>&lt;closure&gt;</code> element. The <code>function</code><br />
-attribute specifies what function to use for the closure, and the <code>type</code><br />
-attribute specifies its return type. The content of the element contains the<br />
+<p>To create a closure expression, use the <code>&lt;closure&gt;</code> element. The <code>function</code>
+attribute specifies what function to use for the closure, and the <code>type</code>
+attribute specifies its return type. The content of the element contains the
 expressions for the parameters. For instance:</p>
-<pre class="code xml"><code class="xml">  &lt;closure type=&#39;gchararray&#39; function=&#39;combine_args_somehow&#39;&gt;
+<pre class="code language-xml"><code class="language-xml">  &lt;closure type=&#39;gchararray&#39; function=&#39;combine_args_somehow&#39;&gt;
     &lt;constant type=&#39;gchararray&#39;&gt;File size:&lt;/constant&gt;
     &lt;lookup type=&#39;GFile&#39; name=&#39;size&#39;&gt;myfile&lt;/lookup&gt;
   &lt;/closure&gt;
 </code></pre>
-<p>If an expression can fail, a <code>&lt;try&gt;</code> element can be used to provide fallbacks.<br />
-The expressions are tried from top to bottom until one of them succeeds.<br />
+<p>If an expression can fail, a <code>&lt;try&gt;</code> element can be used to provide fallbacks.
+The expressions are tried from top to bottom until one of them succeeds.
 If none of the expressions succeed, the expression fails as normal:</p>
-<pre class="code xml"><code class="xml">  &lt;try&gt;
+<pre class="code language-xml"><code class="language-xml">  &lt;try&gt;
     &lt;lookup type=&#39;GtkWindow&#39; name=&#39;title&#39;&gt;
       &lt;lookup type=&#39;GtkLabel&#39; name=&#39;root&#39;&gt;&lt;/lookup&gt;
     &lt;/lookup&gt;
     &lt;constant type=&#39;gchararray&#39;&gt;Hello World&lt;/constant&gt;
   &lt;/try&gt;
 </code></pre>
-<p>To create a property binding, use the <code>&lt;binding&gt;</code> element in place of where a<br />
-<code>&lt;property&gt;</code> tag would ordinarily be used. The <code>name</code> and <code>object</code> attributes are<br />
-supported. The <code>name</code> attribute is required, and pertains to the applicable property<br />
-name. The <code>object</code> attribute is optional. If provided, it will use the specified object<br />
-as the <code>this</code> object when the expression is evaluated. Here is an example in which the<br />
-<code>label</code> property of a <code>GtkLabel</code> is bound to the <code>string</code> property of another arbitrary<br />
+<p>To create a property binding, use the <code>&lt;binding&gt;</code> element in place of where a
+<code>&lt;property&gt;</code> tag would ordinarily be used. The <code>name</code> and <code>object</code> attributes are
+supported. The <code>name</code> attribute is required, and pertains to the applicable property
+name. The <code>object</code> attribute is optional. If provided, it will use the specified object
+as the <code>this</code> object when the expression is evaluated. Here is an example in which the
+<code>label</code> property of a <code>GtkLabel</code> is bound to the <code>string</code> property of another arbitrary
 object:</p>
-<pre class="code xml"><code class="xml">  &lt;object class=&#39;GtkLabel&#39;&gt;
+<pre class="code language-xml"><code class="language-xml">  &lt;object class=&#39;GtkLabel&#39;&gt;
     &lt;binding name=&#39;label&#39;&gt;
       &lt;lookup name=&#39;string&#39;&gt;some_other_object&lt;/lookup&gt;
     &lt;/binding&gt;
@@ -451,12 +451,12 @@ object:</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Bind <code>target</code>'s property named <code>property</code> to <code>self</code>.</p>
-<p>The value that <code>self</code> evaluates to is set via <code>g_object_set()</code> on<br />
-<code>target</code>. This is repeated whenever <code>self</code> changes to ensure that<br />
+<p>The value that <code>self</code> evaluates to is set via <code>g_object_set()</code> on
+<code>target</code>. This is repeated whenever <code>self</code> changes to ensure that
 the object's property stays synchronized with <code>self</code>.</p>
-<p>If <code>self</code>'s evaluation fails, <code>target</code>'s <code>property</code> is not updated.<br />
+<p>If <code>self</code>'s evaluation fails, <code>target</code>'s <code>property</code> is not updated.
 Use a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TryExpression] to provide a fallback for this case.</p>
-<p>Note that this function takes ownership of <code>self</code>. If you want<br />
+<p>Note that this function takes ownership of <code>self</code>. If you want
 to keep it around, you should [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.ref] it beforehand.</p>
 
 
@@ -506,7 +506,7 @@ to keep it around, you should [method<!-- raw HTML omitted -->Gtk<!-- raw HTML o
       
       
         &mdash;
-        <div class='inline'><p>the this argument for<br />
+        <div class='inline'><p>the this argument for
 the evaluation of <code>self</code></p>
 </div>
       
@@ -546,13 +546,13 @@ the evaluation of <code>self</code></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Evaluates the given expression and on success stores the result<br />
+    <p>Evaluates the given expression and on success stores the result
 in <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>The <code>GType</code> of <code>value</code> will be the type given by<br />
+<p>The <code>GType</code> of <code>value</code> will be the type given by
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.get_value_type].</p>
-<p>It is possible that expressions cannot be evaluated - for example<br />
-when the expression references objects that have been destroyed or<br />
-set to <code>NULL</code>. In that case <code>value</code> will remain empty and <code>FALSE</code><br />
+<p>It is possible that expressions cannot be evaluated - for example
+when the expression references objects that have been destroyed or
+set to <code>NULL</code>. In that case <code>value</code> will remain empty and <code>FALSE</code>
 will be returned.</p>
 
 
@@ -627,9 +627,9 @@ will be returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if the expression is static.</p>
-<p>A static expression will never change its result when<br />
+<p>A static expression will never change its result when
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.evaluate] is called on it with the same arguments.</p>
-<p>That means a call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.watch] is not necessary because<br />
+<p>That means a call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Expression.watch] is not necessary because
 it will never trigger a notify.</p>
 
 
@@ -709,7 +709,7 @@ it will never trigger a notify.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Releases a reference on the given <code>GtkExpression</code>.</p>
-<p>If the reference was the last, the resources associated to the <code>self</code> are<br />
+<p>If the reference was the last, the resources associated to the <code>self</code> are
 freed.</p>
 
 
@@ -746,7 +746,7 @@ freed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the <code>GType</code> that this expression evaluates to.</p>
-<p>This type is constant and will not change over the lifetime<br />
+<p>This type is constant and will not change over the lifetime
 of this expression.</p>
 
 
@@ -787,10 +787,10 @@ of this expression.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Watch the given <code>expression</code> for changes.</p>
-<p>The <!-- raw HTML omitted -->notify<!-- raw HTML omitted --> function will be called whenever the evaluation of <code>self</code><br />
+<p>The <!-- raw HTML omitted -->notify<!-- raw HTML omitted --> function will be called whenever the evaluation of <code>self</code>
 may have changed.</p>
-<p>GTK cannot guarantee that the evaluation did indeed change when the <!-- raw HTML omitted -->notify<!-- raw HTML omitted --><br />
-gets invoked, but it guarantees the opposite: When it did in fact change,<br />
+<p>GTK cannot guarantee that the evaluation did indeed change when the <!-- raw HTML omitted -->notify<!-- raw HTML omitted -->
+gets invoked, but it guarantees the opposite: When it did in fact change,
 the <!-- raw HTML omitted -->notify<!-- raw HTML omitted --> will be invoked.</p>
 
 
@@ -810,7 +810,7 @@ the <!-- raw HTML omitted -->notify<!-- raw HTML omitted --> will be invoked.</p
       
       
         &mdash;
-        <div class='inline'><p>the <code>this</code> argument to<br />
+        <div class='inline'><p>the <code>this</code> argument to
 watch</p>
 </div>
       
@@ -874,10 +874,10 @@ watch</p>
       
       
         &mdash;
-        <div class='inline'><p>The newly installed watch. Note that the only<br />
-reference held to the watch will be released when the watch is unwatched<br />
-which can happen automatically, and not just via<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch.unwatch]. You should call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch.ref]<br />
+        <div class='inline'><p>The newly installed watch. Note that the only
+reference held to the watch will be released when the watch is unwatched
+which can happen automatically, and not just via
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch.unwatch]. You should call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ExpressionWatch.ref]
 if you want to keep the watch around.</p>
 </div>
       
@@ -895,7 +895,7 @@ if you want to keep the watch around.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

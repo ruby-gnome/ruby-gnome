@@ -1567,7 +1567,7 @@
       
       
         &mdash;
-        <div class='inline'><p>the stroke width of the border on<br />
+        <div class='inline'><p>the stroke width of the border on
 the top, right, bottom and left side respectively.</p>
 </div>
       
@@ -1583,7 +1583,7 @@ the top, right, bottom and left side respectively.</p>
       
       
         &mdash;
-        <div class='inline'><p>the color used on the top, right,<br />
+        <div class='inline'><p>the color used on the top, right,
 bottom and left side.</p>
 </div>
       
@@ -1619,7 +1619,7 @@ bottom and left side.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.CairoNode] and appends it to the current<br />
+    <p>Creates a new [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.CairoNode] and appends it to the current
 render node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing the current node.</p>
 
 
@@ -1657,7 +1657,7 @@ render node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, witho
       
       
         &mdash;
-        <div class='inline'><p>a <code>cairo_t</code> suitable for drawing the contents of<br />
+        <div class='inline'><p>a <code>cairo_t</code> suitable for drawing the contents of
 the newly created render node</p>
 </div>
       
@@ -1679,10 +1679,10 @@ the newly created render node</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new render node drawing the <!-- raw HTML omitted -->color<!-- raw HTML omitted --> into the<br />
-given <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> and appends it to the current render node<br />
+    <p>Creates a new render node drawing the <!-- raw HTML omitted -->color<!-- raw HTML omitted --> into the
+given <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> and appends it to the current render node
 of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
-<p>You should try to avoid calling this function if<br />
+<p>You should try to avoid calling this function if
 <!-- raw HTML omitted -->color<!-- raw HTML omitted --> is transparent.</p>
 
 
@@ -1801,7 +1801,7 @@ of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>the clockwise rotation in degrees of the starting angle.<br />
+        <div class='inline'><p>the clockwise rotation in degrees of the starting angle.
 0 means the starting angle is the top.</p>
 </div>
       
@@ -1868,8 +1868,8 @@ of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A convenience method to fill a path with a color.</p>
-<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.push_fill] if you need<br />
-to fill a path with more complex content than<br />
+<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.push_fill] if you need
+to fill a path with more complex content than
 a color.</p>
 
 
@@ -2083,11 +2083,11 @@ a color.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates render nodes for rendering <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> in the given foregound <!-- raw HTML omitted -->color<!-- raw HTML omitted --><br />
-and appends them to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> without changing the<br />
-current node. The current theme's foreground color for a widget can be<br />
+    <p>Creates render nodes for rendering <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> in the given foregound <!-- raw HTML omitted -->color<!-- raw HTML omitted -->
+and appends them to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> without changing the
+current node. The current theme's foreground color for a widget can be
 obtained with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_color].</p>
-<p>Note that if the layout does not produce any visible output, then nodes<br />
+<p>Note that if the layout does not produce any visible output, then nodes
 may not be added to the <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
 
 
@@ -2271,9 +2271,9 @@ may not be added to the <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Appends <!-- raw HTML omitted -->node<!-- raw HTML omitted --> to the current render node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->,<br />
+    <p>Appends <!-- raw HTML omitted -->node<!-- raw HTML omitted --> to the current render node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->,
 without changing the current node.</p>
-<p>If <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> does not have a current node yet, <!-- raw HTML omitted -->node<!-- raw HTML omitted --><br />
+<p>If <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> does not have a current node yet, <!-- raw HTML omitted -->node<!-- raw HTML omitted -->
 will become the initial node.</p>
 
 
@@ -2457,7 +2457,7 @@ will become the initial node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new render node that pastes the contents<br />
+    <p>Creates a new render node that pastes the contents
 copied by a previous call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.push_copy]</p>
 
 
@@ -2492,7 +2492,7 @@ copied by a previous call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML om
       
       
         &mdash;
-        <div class='inline'><p>the index of the copy, with 0 being the latest<br />
+        <div class='inline'><p>the index of the copy, with 0 being the latest
 copy, 1 being the copy before that, and so on.</p>
 </div>
       
@@ -2960,11 +2960,11 @@ copy, 1 being the copy before that, and so on.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new render node drawing the <!-- raw HTML omitted -->texture<!-- raw HTML omitted --><br />
-into the given <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> and appends it to the<br />
+    <p>Creates a new render node drawing the <!-- raw HTML omitted -->texture<!-- raw HTML omitted -->
+into the given <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> and appends it to the
 current render node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
-<p>In contrast to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_texture],<br />
-this function provides control about how the filter<br />
+<p>In contrast to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_texture],
+this function provides control about how the filter
 that is used when scaling.</p>
 
 
@@ -3050,8 +3050,8 @@ that is used when scaling.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A convenience method to stroke a path with a color.</p>
-<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.push_stroke] if you need<br />
-to stroke a path with more complex content than<br />
+<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.push_stroke] if you need
+to stroke a path with more complex content than
 a color.</p>
 
 
@@ -3136,11 +3136,11 @@ a color.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new render node drawing the <!-- raw HTML omitted -->texture<!-- raw HTML omitted --><br />
-into the given <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> and appends it to the<br />
+    <p>Creates a new render node drawing the <!-- raw HTML omitted -->texture<!-- raw HTML omitted -->
+into the given <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> and appends it to the
 current render node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
-<p>If the texture needs to be scaled to fill <!-- raw HTML omitted -->bounds<!-- raw HTML omitted -->,<br />
-linear filtering is used. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_scaled_texture]<br />
+<p>If the texture needs to be scaled to fill <!-- raw HTML omitted -->bounds<!-- raw HTML omitted -->,
+linear filtering is used. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_scaled_texture]
 if you need other filtering, such as nearest-neighbour.</p>
 
 
@@ -3210,7 +3210,7 @@ if you need other filtering, such as nearest-neighbour.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the node that was constructed by <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --><br />
+    <p>Returns the node that was constructed by <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->
 and frees <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
 <p>See also [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.to_node].</p>
 
@@ -3251,7 +3251,7 @@ and frees <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a paintable for the node that was<br />
+    <p>Returns a paintable for the node that was
 constructed by <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> and frees <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
 
 
@@ -3271,7 +3271,7 @@ constructed by <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> and fr
       
       
         &mdash;
-        <div class='inline'><p>The size of the resulting paintable<br />
+        <div class='inline'><p>The size of the resulting paintable
 or nil to use the bounds of the snapshot</p>
 </div>
       
@@ -3311,10 +3311,10 @@ or nil to use the bounds of the snapshot</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes the top element from the stack of render nodes and<br />
+    <p>Removes the top element from the stack of render nodes and
 adds it to the nearest [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShaderNode] below it.</p>
-<p>This must be called the same number of times as the number<br />
-of textures is needed for the shader in<br />
+<p>This must be called the same number of times as the number
+of textures is needed for the shader in
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.push_gl_shader].</p>
 
 
@@ -3405,7 +3405,7 @@ of textures is needed for the shader in<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes the top element from the stack of render nodes,<br />
+    <p>Removes the top element from the stack of render nodes,
 and appends it to the node underneath it.</p>
 
 
@@ -3442,11 +3442,11 @@ and appends it to the node underneath it.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Blends together two images with the given blend mode.</p>
-<p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the<br />
-bottom image for the blend operation will be recorded.<br />
-After that call, the top image to be blended will be<br />
+<p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the
+bottom image for the blend operation will be recorded.
+After that call, the top image to be blended will be
 recorded until the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
-<p>Calling this function requires two subsequent calls<br />
+<p>Calling this function requires two subsequent calls
 to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
 
 
@@ -3611,12 +3611,12 @@ to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Modifies the colors of an image by applying an affine transformation<br />
+    <p>Modifies the colors of an image by applying an affine transformation
 in RGB space.</p>
 <p>In particular, the colors will be transformed by applying</p>
 <pre class="code ruby"><code class="ruby"><span class='id identifier rubyid_pixel'>pixel</span> <span class='op'>=</span> <span class='id identifier rubyid_transpose'>transpose</span><span class='lparen'>(</span><span class='id identifier rubyid_color_matrix'>color_matrix</span><span class='rparen'>)</span> <span class='op'>*</span> <span class='id identifier rubyid_pixel'>pixel</span> <span class='op'>+</span> <span class='id identifier rubyid_color_offset'>color_offset</span>
 </code></pre>
-<p>for every pixel. The transformation operates on unpremultiplied<br />
+<p>for every pixel. The transformation operates on unpremultiplied
 colors, with color components ordered R, G, B, A.</p>
 <p>The image is recorded until the next call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
 
@@ -3687,7 +3687,7 @@ colors, with color components ordered R, G, B, A.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Modifies the colors of an image by applying a transfer<br />
+    <p>Modifies the colors of an image by applying a transfer
 function for each component.</p>
 <p>The transfer functions operate on unpremultiplied colors.</p>
 <p>The image is recorded until the next call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
@@ -3789,9 +3789,9 @@ function for each component.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the<br />
+    <p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the
 mask image for the mask operation will be recorded.</p>
-<p>After that call, the child image will be recorded until<br />
+<p>After that call, the child image will be recorded until
 the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
 <p>Calling this function requires 2 subsequent calls to gtk_snapshot_pop().</p>
 
@@ -3847,7 +3847,7 @@ the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Stores the current rendering state for later pasting via<br />
+    <p>Stores the current rendering state for later pasting via
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_paste].</p>
 <p>Pasting is possible until the matching call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
 
@@ -3884,12 +3884,12 @@ the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Snapshots a cross-fade operation between two images with the<br />
+    <p>Snapshots a cross-fade operation between two images with the
 given <!-- raw HTML omitted -->progress<!-- raw HTML omitted -->.</p>
-<p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the start image<br />
-will be snapshot. After that call, the end image will be recorded<br />
+<p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the start image
+will be snapshot. After that call, the end image will be recorded
 until the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
-<p>Calling this function requires two subsequent calls<br />
+<p>Calling this function requires two subsequent calls
 to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
 
 
@@ -3945,8 +3945,8 @@ to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</
 </h3><div class="docstring">
   <div class="discussion">
     <p>Inserts a debug node with a message.</p>
-<p>Debug nodes don't affect the rendering at all, but can be<br />
-helpful in identifying parts of a render node tree dump,<br />
+<p>Debug nodes don't affect the rendering at all, but can be
+helpful in identifying parts of a render node tree dump,
 for example in the GTK inspector.</p>
 
 
@@ -4016,11 +4016,11 @@ for example in the GTK inspector.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Fills the area given by <!-- raw HTML omitted -->path<!-- raw HTML omitted --> and <!-- raw HTML omitted -->fill_rule<!-- raw HTML omitted --> with an image and discards everything<br />
+    <p>Fills the area given by <!-- raw HTML omitted -->path<!-- raw HTML omitted --> and <!-- raw HTML omitted -->fill_rule<!-- raw HTML omitted --> with an image and discards everything
 outside of it.</p>
 <p>The image is recorded until the next call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
-<p>If you want to fill the path with a color, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_fill]<br />
-than rendering new ones, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_fill]<br />
+<p>If you want to fill the path with a color, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_fill]
+than rendering new ones, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_fill]
 may be more convenient.</p>
 
 
@@ -4091,29 +4091,29 @@ may be more convenient.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Push a [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShaderNode].</p>
-<p>The node uses the given [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader] and uniform values<br />
-Additionally this takes a list of <!-- raw HTML omitted -->n_children<!-- raw HTML omitted --> other nodes<br />
+<p>The node uses the given [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader] and uniform values
+Additionally this takes a list of <!-- raw HTML omitted -->n_children<!-- raw HTML omitted --> other nodes
 which will be passed to the [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShaderNode].</p>
-<p>The <!-- raw HTML omitted -->take_args<!-- raw HTML omitted --> argument is a block of data to use for uniform<br />
-arguments, as per types and offsets defined by the <!-- raw HTML omitted -->shader<!-- raw HTML omitted -->.<br />
-Normally this is generated by [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader.format_args]<br />
+<p>The <!-- raw HTML omitted -->take_args<!-- raw HTML omitted --> argument is a block of data to use for uniform
+arguments, as per types and offsets defined by the <!-- raw HTML omitted -->shader<!-- raw HTML omitted -->.
+Normally this is generated by [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader.format_args]
 or [struct<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.ShaderArgsBuilder].</p>
-<p>The snapshotter takes ownership of <!-- raw HTML omitted -->take_args<!-- raw HTML omitted -->, so the caller should<br />
+<p>The snapshotter takes ownership of <!-- raw HTML omitted -->take_args<!-- raw HTML omitted -->, so the caller should
 not free it after this.</p>
-<p>If the renderer doesn't support GL shaders, or if there is any<br />
-problem when compiling the shader, then the node will draw pink.<br />
-You should use [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader.compile] to ensure the <!-- raw HTML omitted -->shader<!-- raw HTML omitted --><br />
+<p>If the renderer doesn't support GL shaders, or if there is any
+problem when compiling the shader, then the node will draw pink.
+You should use [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader.compile] to ensure the <!-- raw HTML omitted -->shader<!-- raw HTML omitted -->
 will work for the renderer before using it.</p>
-<p>If the shader requires textures (see [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader.get_n_textures]),<br />
-then it is expected that you call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.gl_shader_pop_texture]<br />
-the number of times that are required. Each of these calls will generate<br />
-a node that is added as a child to the <code>GskGLShaderNode</code>, which in turn<br />
+<p>If the shader requires textures (see [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader.get_n_textures]),
+then it is expected that you call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.gl_shader_pop_texture]
+the number of times that are required. Each of these calls will generate
+a node that is added as a child to the <code>GskGLShaderNode</code>, which in turn
 will render these offscreen and pass as a texture to the shader.</p>
-<p>Once all textures (if any) are pop:ed, you must call the regular<br />
+<p>Once all textures (if any) are pop:ed, you must call the regular
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
-<p>If you want to use pre-existing textures as input to the shader rather<br />
-than rendering new ones, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_texture] to<br />
-push a texture node. These will be used directly rather than being<br />
+<p>If you want to use pre-existing textures as input to the shader rather
+than rendering new ones, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_texture] to
+push a texture node. These will be used directly rather than being
 re-rendered.</p>
 <p>For details on how to write shaders, see [class<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.GLShader].</p>
 
@@ -4200,9 +4200,9 @@ re-rendered.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Isolates the following drawing operations from previous ones.</p>
-<p>You can express &quot;everything but these flags&quot; in a forward compatible<br />
-way by using bit math:<br />
-<code>GSK_ISOLATION_ALL &amp; ~(GSK_ISOLATION_BACKGROUND | GSK_ISOLATION_COPY_PASTE)</code><br />
+<p>You can express &quot;everything but these flags&quot; in a forward compatible
+way by using bit math:
+<code>GSK_ISOLATION_ALL &amp; ~(GSK_ISOLATION_BACKGROUND | GSK_ISOLATION_COPY_PASTE)</code>
 will isolate everything but background and copy/paste.</p>
 <p>For what isolation features exist, see [flags<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.Isolation].</p>
 <p>Content is isolated until the next call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
@@ -4259,9 +4259,9 @@ will isolate everything but background and copy/paste.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the<br />
+    <p>Until the first call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop], the
 mask image for the mask operation will be recorded.</p>
-<p>After that call, the source image will be recorded until<br />
+<p>After that call, the source image will be recorded until
 the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
 <p>Calling this function requires 2 subsequent calls to gtk_snapshot_pop().</p>
 
@@ -4407,7 +4407,7 @@ the second call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.
       
       
         &mdash;
-        <div class='inline'><p>the bounds of the child or nil<br />
+        <div class='inline'><p>the bounds of the child or nil
 to use the full size of the collected child node</p>
 </div>
       
@@ -4568,13 +4568,13 @@ to use the full size of the collected child node</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Strokes the given <!-- raw HTML omitted -->path<!-- raw HTML omitted --> with the attributes given by <!-- raw HTML omitted -->stroke<!-- raw HTML omitted --> and<br />
+    <p>Strokes the given <!-- raw HTML omitted -->path<!-- raw HTML omitted --> with the attributes given by <!-- raw HTML omitted -->stroke<!-- raw HTML omitted --> and
 an image.</p>
 <p>The image is recorded until the next call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.pop].</p>
-<p>Note that the strokes are subject to the same transformation as<br />
-everything else, so uneven scaling will cause horizontal and vertical<br />
+<p>Note that the strokes are subject to the same transformation as
+everything else, so uneven scaling will cause horizontal and vertical
 strokes to have different widths.</p>
-<p>If you want to stroke the path with a color, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_stroke]<br />
+<p>If you want to stroke the path with a color, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.append_stroke]
 may be more convenient.</p>
 
 
@@ -4644,8 +4644,8 @@ may be more convenient.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a render node for the CSS background according to <!-- raw HTML omitted -->context<!-- raw HTML omitted -->,<br />
-and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing<br />
+    <p>Creates a render node for the CSS background according to <!-- raw HTML omitted -->context<!-- raw HTML omitted -->,
+and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing
 the current node.</p>
 
 
@@ -4760,8 +4760,8 @@ the current node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a render node for the focus outline according to <!-- raw HTML omitted -->context<!-- raw HTML omitted -->,<br />
-and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing<br />
+    <p>Creates a render node for the focus outline according to <!-- raw HTML omitted -->context<!-- raw HTML omitted -->,
+and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing
 the current node.</p>
 
 
@@ -4876,8 +4876,8 @@ the current node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a render node for the CSS border according to <!-- raw HTML omitted -->context<!-- raw HTML omitted -->,<br />
-and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing<br />
+    <p>Creates a render node for the CSS border according to <!-- raw HTML omitted -->context<!-- raw HTML omitted -->,
+and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->, without changing
 the current node.</p>
 
 
@@ -5121,8 +5121,8 @@ the current node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a render node for rendering <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> according to the style<br />
-information in <!-- raw HTML omitted -->context<!-- raw HTML omitted -->, and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->,<br />
+    <p>Creates a render node for rendering <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> according to the style
+information in <!-- raw HTML omitted -->context<!-- raw HTML omitted -->, and appends it to the current node of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->,
 without changing the current node.</p>
 
 
@@ -5222,8 +5222,8 @@ without changing the current node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Restores <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> to the state saved by a preceding call to<br />
-[method<!-- raw HTML omitted -->Snapshot<!-- raw HTML omitted -->.save] and removes that state from the stack of<br />
+    <p>Restores <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> to the state saved by a preceding call to
+[method<!-- raw HTML omitted -->Snapshot<!-- raw HTML omitted -->.save] and removes that state from the stack of
 saved states.</p>
 
 
@@ -5259,8 +5259,8 @@ saved states.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Rotates @<!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->'s coordinate system by <!-- raw HTML omitted -->angle<!-- raw HTML omitted --> degrees in 2D space -<br />
-or in 3D speak, rotates around the Z axis. The rotation happens around<br />
+    <p>Rotates @<!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->'s coordinate system by <!-- raw HTML omitted -->angle<!-- raw HTML omitted --> degrees in 2D space -
+or in 3D speak, rotates around the Z axis. The rotation happens around
 the origin point of (0, 0) in the <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->'s current coordinate system.</p>
 <p>To rotate around axes other than the Z axis, use [method<!-- raw HTML omitted -->Gsk<!-- raw HTML omitted -->.Transform.rotate_3d].</p>
 
@@ -5386,14 +5386,14 @@ the origin point of (0, 0) in the <!-- raw HTML omitted -->snapshot<!-- raw HTML
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes a copy of the current state of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> and saves it<br />
+    <p>Makes a copy of the current state of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> and saves it
 on an internal stack.</p>
-<p>When [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore] is called, <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> will<br />
+<p>When [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore] is called, <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> will
 be restored to the saved state.</p>
-<p>Multiple calls to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.save] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore]<br />
-can be nested; each call to <code>gtk_snapshot_restore()</code> restores the state from<br />
+<p>Multiple calls to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.save] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore]
+can be nested; each call to <code>gtk_snapshot_restore()</code> restores the state from
 the matching paired <code>gtk_snapshot_save()</code>.</p>
-<p>It is necessary to clear all saved states with corresponding<br />
+<p>It is necessary to clear all saved states with corresponding
 calls to <code>gtk_snapshot_restore()</code>.</p>
 
 
@@ -5461,14 +5461,14 @@ calls to <code>gtk_snapshot_restore()</code>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes a copy of the current state of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> and saves it<br />
+    <p>Makes a copy of the current state of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> and saves it
 on an internal stack.</p>
-<p>When [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore] is called, <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> will<br />
+<p>When [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore] is called, <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> will
 be restored to the saved state.</p>
-<p>Multiple calls to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.save] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore]<br />
-can be nested; each call to <code>gtk_snapshot_restore()</code> restores the state from<br />
+<p>Multiple calls to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.save] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.restore]
+can be nested; each call to <code>gtk_snapshot_restore()</code> restores the state from
 the matching paired <code>gtk_snapshot_save()</code>.</p>
-<p>It is necessary to clear all saved states with corresponding<br />
+<p>It is necessary to clear all saved states with corresponding
 calls to <code>gtk_snapshot_restore()</code>.</p>
 
 
@@ -5518,7 +5518,7 @@ calls to <code>gtk_snapshot_restore()</code>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Scales <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->'s coordinate system in 2-dimensional space by<br />
+    <p>Scales <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->'s coordinate system in 2-dimensional space by
 the given factors.</p>
 <p>Use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.scale_3d] to scale in all 3 dimensions.</p>
 
@@ -5673,13 +5673,13 @@ the given factors.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the render node that was constructed<br />
+    <p>Returns the render node that was constructed
 by <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
-<p>Note that this function may return nil if nothing has been<br />
-added to the snapshot or if its content does not produce pixels<br />
+<p>Note that this function may return nil if nothing has been
+added to the snapshot or if its content does not produce pixels
 to be rendered.</p>
-<p>After calling this function, it is no longer possible to<br />
-add more nodes to <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->. The only function that should<br />
+<p>After calling this function, it is no longer possible to
+add more nodes to <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->. The only function that should
 be called after this is [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.unref].</p>
 
 
@@ -5698,7 +5698,7 @@ be called after this is [method<!-- raw HTML omitted -->GObject<!-- raw HTML omi
       
       
         &mdash;
-        <div class='inline'><p>the constructed <code>GskRenderNode</code> or<br />
+        <div class='inline'><p>the constructed <code>GskRenderNode</code> or
 nil if there are no nodes to render.</p>
 </div>
       
@@ -5720,10 +5720,10 @@ nil if there are no nodes to render.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a paintable encapsulating the render node<br />
+    <p>Returns a paintable encapsulating the render node
 that was constructed by <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->.</p>
-<p>After calling this function, it is no longer possible to<br />
-add more nodes to <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->. The only function that should<br />
+<p>After calling this function, it is no longer possible to
+add more nodes to <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->. The only function that should
 be called after this is [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.unref].</p>
 
 
@@ -5743,7 +5743,7 @@ be called after this is [method<!-- raw HTML omitted -->GObject<!-- raw HTML omi
       
       
         &mdash;
-        <div class='inline'><p>The size of the resulting paintable<br />
+        <div class='inline'><p>The size of the resulting paintable
 or nil to use the bounds of the snapshot</p>
 </div>
       
@@ -5995,7 +5995,7 @@ or nil to use the bounds of the snapshot</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

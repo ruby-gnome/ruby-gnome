@@ -117,28 +117,28 @@
   <div class="discussion">
     <p>Arranges its children in two panes, horizontally or vertically.</p>
 <!-- raw HTML omitted -->
-<p>The division between the two panes is adjustable by the user<br />
+<p>The division between the two panes is adjustable by the user
 by dragging a handle.</p>
-<p>Child widgets are added to the panes of the widget with<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned.set_start_child] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned.set_end_child].<br />
-The division between the two children is set by default from the size<br />
+<p>Child widgets are added to the panes of the widget with
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned.set_start_child] and [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned.set_end_child].
+The division between the two children is set by default from the size
 requests of the children, but it can be adjusted by the user.</p>
-<p>A paned widget draws a separator between the two child widgets and a<br />
-small handle that the user can drag to adjust the division. It does not<br />
-draw any relief around the children or around the separator. (The space<br />
-in which the separator is called the gutter.) Often, it is useful to put<br />
-each child inside a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Frame] so that the gutter appears as a<br />
+<p>A paned widget draws a separator between the two child widgets and a
+small handle that the user can drag to adjust the division. It does not
+draw any relief around the children or around the separator. (The space
+in which the separator is called the gutter.) Often, it is useful to put
+each child inside a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Frame] so that the gutter appears as a
 ridge. No separator is drawn if one of the children is missing.</p>
-<p>Each child has two options that can be set, &quot;resize&quot; and &quot;shrink&quot;. If<br />
-&quot;resize&quot; is true then, when the <code>GtkPaned</code> is resized, that child will<br />
-expand or shrink along with the paned widget. If &quot;shrink&quot; is true, then<br />
-that child can be made smaller than its requisition by the user.<br />
-Setting &quot;shrink&quot; to false allows the application to set a minimum size.<br />
-If &quot;resize&quot; is false for both children, then this is treated as if<br />
+<p>Each child has two options that can be set, &quot;resize&quot; and &quot;shrink&quot;. If
+&quot;resize&quot; is true then, when the <code>GtkPaned</code> is resized, that child will
+expand or shrink along with the paned widget. If &quot;shrink&quot; is true, then
+that child can be made smaller than its requisition by the user.
+Setting &quot;shrink&quot; to false allows the application to set a minimum size.
+If &quot;resize&quot; is false for both children, then this is treated as if
 &quot;resize&quot; is true for both children.</p>
-<p>The application can set the position of the slider as if it were set<br />
+<p>The application can set the position of the slider as if it were set
 by the user, by calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned.set_position].</p>
-<h1 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h1>
+<h1>Shortcuts and Gestures</h1>
 <p>The following signals have default keybindings:</p>
 <ul>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned::accept-position]</li>
@@ -148,21 +148,21 @@ by the user, by calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned::move-handle]</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned::toggle-handle-focus]</li>
 </ul>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby">paned
 ├── &lt;child&gt;
 ├── separator[.wide]
 ╰── &lt;child&gt;
 </code></pre>
-<p><code>GtkPaned</code> has a main CSS node with name paned, and a subnode for<br />
-the separator with name separator. The subnode gets a .wide style<br />
+<p><code>GtkPaned</code> has a main CSS node with name paned, and a subnode for
+the separator with name separator. The subnode gets a .wide style
 class when the paned is supposed to be wide.</p>
-<p>In horizontal orientation, the nodes are arranged based on the text<br />
-direction, so in left-to-right mode, :first-child will select the<br />
-leftmost child, while it will select the rightmost child in<br />
+<p>In horizontal orientation, the nodes are arranged based on the text
+direction, so in left-to-right mode, :first-child will select the
+leftmost child, while it will select the rightmost child in
 RTL layouts.</p>
-<h2 id="creating-a-paned-widget-with-minimum-sizes">Creating a paned widget with minimum sizes.<a href="#creating-a-paned-widget-with-minimum-sizes" aria-label="Link to heading 'Creating a paned widget with minimum sizes.'" data-heading-content="Creating a paned widget with minimum sizes." class="anchor"></a></h2>
-<pre class="code c"><code class="c">GtkWidget *hpaned = gtk_paned_new (GTK_ORIENTATION_HORIZONTAL);
+<h2>Creating a paned widget with minimum sizes.</h2>
+<pre class="code language-c"><code class="language-c">GtkWidget *hpaned = gtk_paned_new (GTK_ORIENTATION_HORIZONTAL);
 GtkWidget *frame1 = gtk_frame_new (NULL);
 GtkWidget *frame2 = gtk_frame_new (NULL);
 
@@ -1121,9 +1121,9 @@ gtk_widget_set_size_request (frame2, 50, -1);
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The largest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]<br />
+    <p>The largest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]
 property.</p>
-<p>This property is derived from the size and shrinkability<br />
+<p>This property is derived from the size and shrinkability
 of the widget's children.</p>
 
 
@@ -1163,9 +1163,9 @@ of the widget's children.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The largest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]<br />
+    <p>The largest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]
 property.</p>
-<p>This property is derived from the size and shrinkability<br />
+<p>This property is derived from the size and shrinkability
 of the widget's children.</p>
 
 
@@ -1233,9 +1233,9 @@ of the widget's children.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The smallest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]<br />
+    <p>The smallest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]
 property.</p>
-<p>This property is derived from the size and shrinkability<br />
+<p>This property is derived from the size and shrinkability
 of the widget's children.</p>
 
 
@@ -1275,9 +1275,9 @@ of the widget's children.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The smallest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]<br />
+    <p>The smallest possible value for the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Paned:position]
 property.</p>
-<p>This property is derived from the size and shrinkability<br />
+<p>This property is derived from the size and shrinkability
 of the widget's children.</p>
 
 
@@ -1596,7 +1596,7 @@ of the widget's children.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the second child expands and shrinks<br />
+    <p>Determines whether the second child expands and shrinks
 along with the paned widget.</p>
 
 
@@ -1664,7 +1664,7 @@ along with the paned widget.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the second child expands and shrinks<br />
+    <p>Determines whether the second child expands and shrinks
 along with the paned widget.</p>
 
 
@@ -1743,7 +1743,7 @@ along with the paned widget.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the first child expands and shrinks<br />
+    <p>Determines whether the first child expands and shrinks
 along with the paned widget.</p>
 
 
@@ -1811,7 +1811,7 @@ along with the paned widget.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the first child expands and shrinks<br />
+    <p>Determines whether the first child expands and shrinks
 along with the paned widget.</p>
 
 
@@ -2030,7 +2030,7 @@ along with the paned widget.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the second child can be made smaller<br />
+    <p>Determines whether the second child can be made smaller
 than its requisition.</p>
 
 
@@ -2098,7 +2098,7 @@ than its requisition.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the second child can be made smaller<br />
+    <p>Determines whether the second child can be made smaller
 than its requisition.</p>
 
 
@@ -2177,7 +2177,7 @@ than its requisition.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the first child can be made smaller<br />
+    <p>Determines whether the first child can be made smaller
 than its requisition.</p>
 
 
@@ -2245,7 +2245,7 @@ than its requisition.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the first child can be made smaller<br />
+    <p>Determines whether the first child can be made smaller
 than its requisition.</p>
 
 
@@ -2431,7 +2431,7 @@ than its requisition.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the <code>GtkPaned</code> should provide a stronger visual separation.</p>
-<p>For example, this could be set when a paned contains two<br />
+<p>For example, this could be set when a paned contains two
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Notebook]s, whose tab rows would otherwise merge visually.</p>
 
 
@@ -2500,7 +2500,7 @@ than its requisition.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the <code>GtkPaned</code> should provide a stronger visual separation.</p>
-<p>For example, this could be set when a paned contains two<br />
+<p>For example, this could be set when a paned contains two
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Notebook]s, whose tab rows would otherwise merge visually.</p>
 
 
@@ -2536,7 +2536,7 @@ than its requisition.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

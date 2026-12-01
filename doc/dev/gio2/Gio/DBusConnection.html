@@ -104,44 +104,44 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>The <code>GDBusConnection</code> type is used for D-Bus connections to remote<br />
+    <p>The <code>GDBusConnection</code> type is used for D-Bus connections to remote
 peers such as a message buses.</p>
-<p>It is a low-level API that offers a lot of flexibility. For instance,<br />
-it lets you establish a connection over any transport that can by represented<br />
+<p>It is a low-level API that offers a lot of flexibility. For instance,
+it lets you establish a connection over any transport that can by represented
 as a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.IOStream].</p>
-<p>This class is rarely used directly in D-Bus clients. If you are writing<br />
-a D-Bus client, it is often easier to use the [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_own_name],<br />
+<p>This class is rarely used directly in D-Bus clients. If you are writing
+a D-Bus client, it is often easier to use the [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_own_name],
 [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_watch_name] or [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusProxy.new_for_bus] APIs.</p>
-<p>As an exception to the usual GLib rule that a particular object must not<br />
-be used by two threads at the same time, <code>GDBusConnection</code>s methods may be<br />
-called from any thread. This is so that [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_get] and<br />
-[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_get_sync] can safely return the same <code>GDBusConnection</code> when<br />
+<p>As an exception to the usual GLib rule that a particular object must not
+be used by two threads at the same time, <code>GDBusConnection</code>s methods may be
+called from any thread. This is so that [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_get] and
+[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_get_sync] can safely return the same <code>GDBusConnection</code> when
 called from any thread.</p>
-<p>Most of the ways to obtain a <code>GDBusConnection</code> automatically initialize it<br />
-(i.e. connect to D-Bus): for instance, [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.new] and<br />
-[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_get], and the synchronous versions of those methods, give you<br />
-an initialized connection. Language bindings for GIO should use<br />
-[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Initable.new] or [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncInitable.new_async], which also<br />
+<p>Most of the ways to obtain a <code>GDBusConnection</code> automatically initialize it
+(i.e. connect to D-Bus): for instance, [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.new] and
+[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.bus_get], and the synchronous versions of those methods, give you
+an initialized connection. Language bindings for GIO should use
+[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Initable.new] or [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncInitable.new_async], which also
 initialize the connection.</p>
-<p>If you construct an uninitialized <code>GDBusConnection</code>, such as via<br />
-[ctor<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.new], you must initialize it via [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Initable.init] or<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncInitable.init_async] before using its methods or properties.<br />
-Calling methods or accessing properties on a <code>GDBusConnection</code> that has not<br />
-completed initialization successfully is considered to be invalid, and leads<br />
-to undefined behaviour. In particular, if initialization fails with a<br />
-<code>GError</code>, the only valid thing you can do with that <code>GDBusConnection</code> is to<br />
+<p>If you construct an uninitialized <code>GDBusConnection</code>, such as via
+[ctor<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.new], you must initialize it via [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Initable.init] or
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncInitable.init_async] before using its methods or properties.
+Calling methods or accessing properties on a <code>GDBusConnection</code> that has not
+completed initialization successfully is considered to be invalid, and leads
+to undefined behaviour. In particular, if initialization fails with a
+<code>GError</code>, the only valid thing you can do with that <code>GDBusConnection</code> is to
 free it with [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.unref].</p>
-<h2 id="an-example-d-bus-server">An example D-Bus server<a href="#an-example-d-bus-server" aria-label="Link to heading 'An example D-Bus server'" data-heading-content="An example D-Bus server" class="anchor"></a></h2>
-<p>Here is an example for a D-Bus server:<br />
+<h2>An example D-Bus server</h2>
+<p>Here is an example for a D-Bus server:
 <a href="https://gitlab.gnome.org/GNOME/glib/-/blob/HEAD/gio/tests/gdbus-example-server.c">gdbus-example-server.c</a></p>
-<h2 id="an-example-for-exporting-a-subtree">An example for exporting a subtree<a href="#an-example-for-exporting-a-subtree" aria-label="Link to heading 'An example for exporting a subtree'" data-heading-content="An example for exporting a subtree" class="anchor"></a></h2>
-<p>Here is an example for exporting a subtree:<br />
+<h2>An example for exporting a subtree</h2>
+<p>Here is an example for exporting a subtree:
 <a href="https://gitlab.gnome.org/GNOME/glib/-/blob/HEAD/gio/tests/gdbus-example-subtree.c">gdbus-example-subtree.c</a></p>
-<h2 id="an-example-for-file-descriptor-passing">An example for file descriptor passing<a href="#an-example-for-file-descriptor-passing" aria-label="Link to heading 'An example for file descriptor passing'" data-heading-content="An example for file descriptor passing" class="anchor"></a></h2>
-<p>Here is an example for passing UNIX file descriptors:<br />
+<h2>An example for file descriptor passing</h2>
+<p>Here is an example for passing UNIX file descriptors:
 <a href="https://gitlab.gnome.org/GNOME/glib/-/blob/HEAD/gio/tests/gdbus-example-unix-fd-client.c">gdbus-unix-fd-client.c</a></p>
-<h2 id="an-example-for-exporting-a-gobject">An example for exporting a GObject<a href="#an-example-for-exporting-a-gobject" aria-label="Link to heading 'An example for exporting a GObject'" data-heading-content="An example for exporting a GObject" class="anchor"></a></h2>
-<p>Here is an example for exporting a #GObject:<br />
+<h2>An example for exporting a GObject</h2>
+<p>Here is an example for exporting a #GObject:
 <a href="https://gitlab.gnome.org/GNOME/glib/-/blob/HEAD/gio/tests/gdbus-example-export.c">gdbus-example-export.c</a></p>
 
 
@@ -1460,16 +1460,16 @@ free it with [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Ob
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Synchronously sets up a D-Bus connection for exchanging D-Bus messages<br />
+    <p>Synchronously sets up a D-Bus connection for exchanging D-Bus messages
 with the end represented by <!-- raw HTML omitted -->stream<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> is a GSocket::Connection, then the corresponding #GSocket<br />
+<p>If <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> is a GSocket::Connection, then the corresponding #GSocket
 will be put into non-blocking mode.</p>
-<p>The D-Bus connection will interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> from a worker thread.<br />
-As a result, the caller should not interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> after this<br />
+<p>The D-Bus connection will interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> from a worker thread.
+As a result, the caller should not interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> after this
 method has been called, except by calling g_object_unref() on it.</p>
-<p>If <!-- raw HTML omitted -->observer<!-- raw HTML omitted --> is not nil it may be used to control the<br />
+<p>If <!-- raw HTML omitted -->observer<!-- raw HTML omitted --> is not nil it may be used to control the
 authentication process.</p>
-<p>This is a synchronous failable constructor. See<br />
+<p>This is a synchronous failable constructor. See
 g_dbus_connection_new() for the asynchronous version.</p>
 
 
@@ -1578,20 +1578,20 @@ g_dbus_connection_new() for the asynchronous version.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously sets up a D-Bus connection for exchanging D-Bus messages<br />
+    <p>Asynchronously sets up a D-Bus connection for exchanging D-Bus messages
 with the end represented by <!-- raw HTML omitted -->stream<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> is a GSocket::Connection, then the corresponding #GSocket<br />
+<p>If <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> is a GSocket::Connection, then the corresponding #GSocket
 will be put into non-blocking mode.</p>
-<p>The D-Bus connection will interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> from a worker thread.<br />
-As a result, the caller should not interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> after this<br />
+<p>The D-Bus connection will interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> from a worker thread.
+As a result, the caller should not interact with <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> after this
 method has been called, except by calling g_object_unref() on it.</p>
-<p>If <!-- raw HTML omitted -->observer<!-- raw HTML omitted --> is not nil it may be used to control the<br />
+<p>If <!-- raw HTML omitted -->observer<!-- raw HTML omitted --> is not nil it may be used to control the
 authentication process.</p>
-<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked. You can<br />
-then call g_dbus_connection_new_finish() to get the result of the<br />
+<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked. You can
+then call g_dbus_connection_new_finish() to get the result of the
 operation.</p>
-<p>This is an asynchronous failable constructor. See<br />
-g_dbus_connection_new_sync() for the synchronous<br />
+<p>This is an asynchronous failable constructor. See
+g_dbus_connection_new_sync() for the synchronous
 version.</p>
 
 
@@ -1736,23 +1736,23 @@ version.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously connects and sets up a D-Bus client connection for<br />
-exchanging D-Bus messages with an endpoint specified by <!-- raw HTML omitted -->address<!-- raw HTML omitted --><br />
-which must be in the<br />
+    <p>Asynchronously connects and sets up a D-Bus client connection for
+exchanging D-Bus messages with an endpoint specified by <!-- raw HTML omitted -->address<!-- raw HTML omitted -->
+which must be in the
 <a href="https://dbus.freedesktop.org/doc/dbus-specification.html#addresses">D-Bus address format</a>.</p>
-<p>This constructor can only be used to initiate client-side<br />
-connections - use g_dbus_connection_new() if you need to act as the<br />
-server. In particular, <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> cannot contain the<br />
-%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER,<br />
-%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_ALLOW_ANONYMOUS or<br />
+<p>This constructor can only be used to initiate client-side
+connections - use g_dbus_connection_new() if you need to act as the
+server. In particular, <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> cannot contain the
+%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER,
+%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_ALLOW_ANONYMOUS or
 %G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_REQUIRE_SAME_USER flags.</p>
-<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked. You can<br />
-then call g_dbus_connection_new_for_address_finish() to get the result of<br />
+<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked. You can
+then call g_dbus_connection_new_for_address_finish() to get the result of
 the operation.</p>
-<p>If <!-- raw HTML omitted -->observer<!-- raw HTML omitted --> is not nil it may be used to control the<br />
+<p>If <!-- raw HTML omitted -->observer<!-- raw HTML omitted --> is not nil it may be used to control the
 authentication process.</p>
-<p>This is an asynchronous failable constructor. See<br />
-g_dbus_connection_new_for_address_sync() for the synchronous<br />
+<p>This is an asynchronous failable constructor. See
+g_dbus_connection_new_for_address_sync() for the synchronous
 version.</p>
 
 
@@ -1888,29 +1888,29 @@ version.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds a message filter. Filters are handlers that are run on all<br />
-incoming and outgoing messages, prior to standard dispatch. Filters<br />
-are run in the order that they were added.  The same handler can be<br />
-added as a filter more than once, in which case it will be run more<br />
-than once.  Filters added during a filter callback won't be run on<br />
-the message being processed. Filter functions are allowed to modify<br />
+    <p>Adds a message filter. Filters are handlers that are run on all
+incoming and outgoing messages, prior to standard dispatch. Filters
+are run in the order that they were added.  The same handler can be
+added as a filter more than once, in which case it will be run more
+than once.  Filters added during a filter callback won't be run on
+the message being processed. Filter functions are allowed to modify
 and even drop messages.</p>
-<p>Note that filters are run in a dedicated message handling thread so<br />
-they can't block and, generally, can't do anything but signal a<br />
-worker thread. Also note that filters are rarely needed - use API<br />
-such as g_dbus_connection_send_message_with_reply(),<br />
+<p>Note that filters are run in a dedicated message handling thread so
+they can't block and, generally, can't do anything but signal a
+worker thread. Also note that filters are rarely needed - use API
+such as g_dbus_connection_send_message_with_reply(),
 g_dbus_connection_signal_subscribe() or g_dbus_connection_call() instead.</p>
-<p>If a filter consumes an incoming message the message is not<br />
-dispatched anywhere else - not even the standard dispatch machinery<br />
-(that API such as g_dbus_connection_signal_subscribe() and<br />
-g_dbus_connection_send_message_with_reply() relies on) will see the<br />
-message. Similarly, if a filter consumes an outgoing message, the<br />
+<p>If a filter consumes an incoming message the message is not
+dispatched anywhere else - not even the standard dispatch machinery
+(that API such as g_dbus_connection_signal_subscribe() and
+g_dbus_connection_send_message_with_reply() relies on) will see the
+message. Similarly, if a filter consumes an outgoing message, the
 message will not be sent to the other peer.</p>
-<p>If <!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted --> is non-nil, it will be called (in the<br />
-thread-default main context of the thread you are calling this<br />
-method from) at some point after <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> is no longer<br />
-needed. (It is not guaranteed to be called synchronously when the<br />
-filter is removed, and may be called after <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> has been<br />
+<p>If <!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted --> is non-nil, it will be called (in the
+thread-default main context of the thread you are calling this
+method from) at some point after <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> is no longer
+needed. (It is not guaranteed to be called synchronously when the
+filter is removed, and may be called after <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> has been
 destroyed.)</p>
 
 
@@ -1960,7 +1960,7 @@ destroyed.)</p>
       
       
         &mdash;
-        <div class='inline'><p>function to free <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> with when filter<br />
+        <div class='inline'><p>function to free <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> with when filter
 is removed or nil</p>
 </div>
       
@@ -1979,7 +1979,7 @@ is removed or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>a filter identifier that can be used with<br />
+        <div class='inline'><p>a filter identifier that can be used with
 g_dbus_connection_remove_filter()</p>
 </div>
       
@@ -2001,7 +2001,7 @@ g_dbus_connection_remove_filter()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A D-Bus address specifying potential endpoints that can be used<br />
+    <p>A D-Bus address specifying potential endpoints that can be used
 when establishing the connection.</p>
 
 
@@ -2110,20 +2110,20 @@ when establishing the connection.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously invokes the <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> method on the<br />
-<!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> D-Bus interface on the remote object at<br />
+    <p>Asynchronously invokes the <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> method on the
+<!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> D-Bus interface on the remote object at
 <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> owned by <!-- raw HTML omitted -->bus_name<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with<br />
-%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will<br />
-fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> contains a value<br />
-not compatible with the D-Bus protocol, the operation fails with<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with
+%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will
+fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> contains a value
+not compatible with the D-Bus protocol, the operation fails with
 %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>If <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> is non-nil then the reply will be checked for having this type and an<br />
-error will be raised if it does not match.  Said another way, if you give a <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --><br />
-then any non-nil return value will be of this type. Unless it’s<br />
-%G_VARIANT_TYPE_UNIT, the <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> will be a tuple containing one or more<br />
+<p>If <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> is non-nil then the reply will be checked for having this type and an
+error will be raised if it does not match.  Said another way, if you give a <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted -->
+then any non-nil return value will be of this type. Unless it’s
+%G_VARIANT_TYPE_UNIT, the <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> will be a tuple containing one or more
 values.</p>
-<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows<br />
+<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed. This allows
 convenient 'inline' use of g_variant_new(), e.g.:</p>
 <pre class="code ruby"><code class="ruby"> g_dbus_connection_call (connection,
                          &quot;org.freedesktop.StringThings&quot;,
@@ -2140,14 +2140,14 @@ convenient 'inline' use of g_variant_new(), e.g.:</p>
                          (GAsyncReadyCallback) two_strings_done,
                          NULL);
 </code></pre>
-<p>This is an asynchronous method. When the operation is finished,<br />
-<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
-of the thread you are calling this method from. You can then call<br />
-g_dbus_connection_call_finish() to get the result of the operation.<br />
-See g_dbus_connection_call_sync() for the synchronous version of this<br />
+<p>This is an asynchronous method. When the operation is finished,
+<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
+of the thread you are calling this method from. You can then call
+g_dbus_connection_call_finish() to get the result of the operation.
+See g_dbus_connection_call_sync() for the synchronous version of this
 function.</p>
-<p>If <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is nil then the D-Bus method call message will be sent with<br />
+<p>If <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is nil then the D-Bus method call message will be sent with
 the %G_DBUS_MESSAGE_FLAGS_NO_REPLY_EXPECTED flag set.</p>
 
 
@@ -2167,7 +2167,7 @@ the %G_DBUS_MESSAGE_FLAGS_NO_REPLY_EXPECTED flag set.</p>
       
       
         &mdash;
-        <div class='inline'><p>a unique or well-known bus name or nil if<br />
+        <div class='inline'><p>a unique or well-known bus name or nil if
 <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message bus connection</p>
 </div>
       
@@ -2228,7 +2228,7 @@ the %G_DBUS_MESSAGE_FLAGS_NO_REPLY_EXPECTED flag set.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GVariant tuple with parameters for the method<br />
+        <div class='inline'><p>a #GVariant tuple with parameters for the method
 or nil if not passing parameters</p>
 </div>
       
@@ -2244,7 +2244,7 @@ or nil if not passing parameters</p>
       
       
         &mdash;
-        <div class='inline'><p>the expected type of the reply (which will be a<br />
+        <div class='inline'><p>the expected type of the reply (which will be a
 tuple), or nil</p>
 </div>
       
@@ -2275,7 +2275,7 @@ tuple), or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>the timeout in milliseconds, -1 to use the default<br />
+        <div class='inline'><p>the timeout in milliseconds, -1 to use the default
 timeout or %G_MAXINT for no timeout</p>
 </div>
       
@@ -2306,8 +2306,8 @@ timeout or %G_MAXINT for no timeout</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call when the request<br />
-is satisfied or nil if you don't care about the result of the<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call when the request
+is satisfied or nil if you don't care about the result of the
 method invocation</p>
 </div>
       
@@ -2395,7 +2395,7 @@ method invocation</p>
       
       
         &mdash;
-        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating<br />
+        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating
 #GVariant tuple with return values. Free with g_variant_unref().</p>
 </div>
       
@@ -2417,19 +2417,19 @@ method invocation</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Synchronously invokes the <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> method on the<br />
-<!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> D-Bus interface on the remote object at<br />
+    <p>Synchronously invokes the <!-- raw HTML omitted -->method_name<!-- raw HTML omitted --> method on the
+<!-- raw HTML omitted -->interface_name<!-- raw HTML omitted --> D-Bus interface on the remote object at
 <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> owned by <!-- raw HTML omitted -->bus_name<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with<br />
-%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the<br />
-operation will fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --><br />
-contains a value not compatible with the D-Bus protocol, the operation<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with
+%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the
+operation will fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->parameters<!-- raw HTML omitted -->
+contains a value not compatible with the D-Bus protocol, the operation
 fails with %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>If <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> is non-nil then the reply will be checked for having<br />
-this type and an error will be raised if it does not match.  Said<br />
-another way, if you give a <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> then any non-nil return<br />
+<p>If <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> is non-nil then the reply will be checked for having
+this type and an error will be raised if it does not match.  Said
+another way, if you give a <!-- raw HTML omitted -->reply_type<!-- raw HTML omitted --> then any non-nil return
 value will be of this type.</p>
-<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed.<br />
+<p>If the <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> #GVariant is floating, it is consumed.
 This allows convenient 'inline' use of g_variant_new(), e.g.:</p>
 <pre class="code ruby"><code class="ruby"> g_dbus_connection_call_sync (connection,
                               &quot;org.freedesktop.StringThings&quot;,
@@ -2445,8 +2445,8 @@ This allows convenient 'inline' use of g_variant_new(), e.g.:</p>
                               NULL,
                               &amp;error);
 </code></pre>
-<p>The calling thread is blocked until a reply is received. See<br />
-g_dbus_connection_call() for the asynchronous version of<br />
+<p>The calling thread is blocked until a reply is received. See
+g_dbus_connection_call() for the asynchronous version of
 this method.</p>
 
 
@@ -2466,7 +2466,7 @@ this method.</p>
       
       
         &mdash;
-        <div class='inline'><p>a unique or well-known bus name or nil if<br />
+        <div class='inline'><p>a unique or well-known bus name or nil if
 <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message bus connection</p>
 </div>
       
@@ -2527,7 +2527,7 @@ this method.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GVariant tuple with parameters for the method<br />
+        <div class='inline'><p>a #GVariant tuple with parameters for the method
 or nil if not passing parameters</p>
 </div>
       
@@ -2573,7 +2573,7 @@ or nil if not passing parameters</p>
       
       
         &mdash;
-        <div class='inline'><p>the timeout in milliseconds, -1 to use the default<br />
+        <div class='inline'><p>the timeout in milliseconds, -1 to use the default
 timeout or %G_MAXINT for no timeout</p>
 </div>
       
@@ -2607,7 +2607,7 @@ timeout or %G_MAXINT for no timeout</p>
       
       
         &mdash;
-        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating<br />
+        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating
 #GVariant tuple with return values. Free with g_variant_unref().</p>
 </div>
       
@@ -2630,15 +2630,15 @@ timeout or %G_MAXINT for no timeout</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Like g_dbus_connection_call() but also takes a GUnix::FDList object.</p>
-<p>The file descriptors normally correspond to %G_VARIANT_TYPE_HANDLE<br />
-values in the body of the message. For example, if a message contains<br />
-two file descriptors, <!-- raw HTML omitted -->fd_list<!-- raw HTML omitted --> would have length 2, and<br />
-<code>g_variant_new_handle (0)</code> and <code>g_variant_new_handle (1)</code> would appear<br />
-somewhere in the body of the message (not necessarily in that order!)<br />
+<p>The file descriptors normally correspond to %G_VARIANT_TYPE_HANDLE
+values in the body of the message. For example, if a message contains
+two file descriptors, <!-- raw HTML omitted -->fd_list<!-- raw HTML omitted --> would have length 2, and
+<code>g_variant_new_handle (0)</code> and <code>g_variant_new_handle (1)</code> would appear
+somewhere in the body of the message (not necessarily in that order!)
 to represent the file descriptors at indexes 0 and 1 respectively.</p>
-<p>When designing D-Bus APIs that are intended to be interoperable,<br />
-please note that non-GDBus implementations of D-Bus can usually only<br />
-access file descriptors if they are referenced in this way by a<br />
+<p>When designing D-Bus APIs that are intended to be interoperable,
+please note that non-GDBus implementations of D-Bus can usually only
+access file descriptors if they are referenced in this way by a
 value of type %G_VARIANT_TYPE_HANDLE in the body of the message.</p>
 <p>This method is only available on UNIX.</p>
 
@@ -2659,7 +2659,7 @@ value of type %G_VARIANT_TYPE_HANDLE in the body of the message.</p>
       
       
         &mdash;
-        <div class='inline'><p>a unique or well-known bus name or nil if<br />
+        <div class='inline'><p>a unique or well-known bus name or nil if
 <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message bus connection</p>
 </div>
       
@@ -2720,7 +2720,7 @@ value of type %G_VARIANT_TYPE_HANDLE in the body of the message.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GVariant tuple with parameters for the method<br />
+        <div class='inline'><p>a #GVariant tuple with parameters for the method
 or nil if not passing parameters</p>
 </div>
       
@@ -2766,7 +2766,7 @@ or nil if not passing parameters</p>
       
       
         &mdash;
-        <div class='inline'><p>the timeout in milliseconds, -1 to use the default<br />
+        <div class='inline'><p>the timeout in milliseconds, -1 to use the default
 timeout or %G_MAXINT for no timeout</p>
 </div>
       
@@ -2812,8 +2812,8 @@ timeout or %G_MAXINT for no timeout</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call when the request is<br />
-satisfied or nil if you don't * care about the result of the<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call when the request is
+satisfied or nil if you don't * care about the result of the
 method invocation</p>
 </div>
       
@@ -2865,14 +2865,14 @@ method invocation</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finishes an operation started with g_dbus_connection_call_with_unix_fd_list().</p>
-<p>The file descriptors normally correspond to %G_VARIANT_TYPE_HANDLE<br />
-values in the body of the message. For example,<br />
-if g_variant_get_handle() returns 5, that is intended to be a reference<br />
-to the file descriptor that can be accessed by<br />
+<p>The file descriptors normally correspond to %G_VARIANT_TYPE_HANDLE
+values in the body of the message. For example,
+if g_variant_get_handle() returns 5, that is intended to be a reference
+to the file descriptor that can be accessed by
 <code>g_unix_fd_list_get (*out_fd_list, 5, ...)</code>.</p>
-<p>When designing D-Bus APIs that are intended to be interoperable,<br />
-please note that non-GDBus implementations of D-Bus can usually only<br />
-access file descriptors if they are referenced in this way by a<br />
+<p>When designing D-Bus APIs that are intended to be interoperable,
+please note that non-GDBus implementations of D-Bus can usually only
+access file descriptors if they are referenced in this way by a
 value of type %G_VARIANT_TYPE_HANDLE in the body of the message.</p>
 
 
@@ -2907,7 +2907,7 @@ value of type %G_VARIANT_TYPE_HANDLE in the body of the message.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed to<br />
+        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed to
 g_dbus_connection_call_with_unix_fd_list()</p>
 </div>
       
@@ -2926,7 +2926,7 @@ g_dbus_connection_call_with_unix_fd_list()</p>
       
       
         &mdash;
-        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating<br />
+        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating
 #GVariant tuple with return values. Free with g_variant_unref().</p>
 </div>
       
@@ -2948,8 +2948,8 @@ g_dbus_connection_call_with_unix_fd_list()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Like g_dbus_connection_call_sync() but also takes and returns GUnix::FDList objects.<br />
-See g_dbus_connection_call_with_unix_fd_list() and<br />
+    <p>Like g_dbus_connection_call_sync() but also takes and returns GUnix::FDList objects.
+See g_dbus_connection_call_with_unix_fd_list() and
 g_dbus_connection_call_with_unix_fd_list_finish() for more details.</p>
 <p>This method is only available on UNIX.</p>
 
@@ -2970,7 +2970,7 @@ g_dbus_connection_call_with_unix_fd_list_finish() for more details.</p>
       
       
         &mdash;
-        <div class='inline'><p>a unique or well-known bus name or nil<br />
+        <div class='inline'><p>a unique or well-known bus name or nil
 if <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message bus connection</p>
 </div>
       
@@ -3031,7 +3031,7 @@ if <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message
       
       
         &mdash;
-        <div class='inline'><p>a #GVariant tuple with parameters for<br />
+        <div class='inline'><p>a #GVariant tuple with parameters for
 the method or nil if not passing parameters</p>
 </div>
       
@@ -3077,7 +3077,7 @@ the method or nil if not passing parameters</p>
       
       
         &mdash;
-        <div class='inline'><p>the timeout in milliseconds, -1 to use the default<br />
+        <div class='inline'><p>the timeout in milliseconds, -1 to use the default
 timeout or %G_MAXINT for no timeout</p>
 </div>
       
@@ -3141,7 +3141,7 @@ timeout or %G_MAXINT for no timeout</p>
       
       
         &mdash;
-        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating<br />
+        <div class='inline'><p>nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set. Otherwise a non-floating
 #GVariant tuple with return values. Free with g_variant_unref().</p>
 </div>
       
@@ -3163,7 +3163,7 @@ timeout or %G_MAXINT for no timeout</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Flags from the GDBus::CapabilityFlags enumeration<br />
+    <p>Flags from the GDBus::CapabilityFlags enumeration
 representing connection features negotiated with the other peer.</p>
 
 
@@ -3203,7 +3203,7 @@ representing connection features negotiated with the other peer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Flags from the GDBus::CapabilityFlags enumeration<br />
+    <p>Flags from the GDBus::CapabilityFlags enumeration
 representing connection features negotiated with the other peer.</p>
 
 
@@ -3271,25 +3271,25 @@ representing connection features negotiated with the other peer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Closes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->. Note that this never causes the process to<br />
-exit (this might only happen if the other end of a shared message<br />
+    <p>Closes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->. Note that this never causes the process to
+exit (this might only happen if the other end of a shared message
 bus connection disconnects, see GDBus::Connection:exit-on-close).</p>
-<p>Once the connection is closed, operations such as sending a message<br />
-will return with the error %G_IO_ERROR_CLOSED. Closing a connection<br />
-will not automatically flush the connection so queued messages may<br />
+<p>Once the connection is closed, operations such as sending a message
+will return with the error %G_IO_ERROR_CLOSED. Closing a connection
+will not automatically flush the connection so queued messages may
 be lost. Use g_dbus_connection_flush() if you need such guarantees.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is already closed, this method fails with<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is already closed, this method fails with
 %G_IO_ERROR_CLOSED.</p>
-<p>When <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> has been closed, the GDBus::Connection::closed<br />
-signal is emitted in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
+<p>When <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> has been closed, the GDBus::Connection::closed
+signal is emitted in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
 of the thread that <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> was constructed in.</p>
-<p>This is an asynchronous method. When the operation is finished,<br />
-<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
-of the thread you are calling this method from. You can<br />
-then call g_dbus_connection_close_finish() to get the result of the<br />
-operation. See g_dbus_connection_close_sync() for the synchronous<br />
+<p>This is an asynchronous method. When the operation is finished,
+<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
+of the thread you are calling this method from. You can
+then call g_dbus_connection_close_finish() to get the result of the
+operation. See g_dbus_connection_close_sync() for the synchronous
 version.</p>
 
 
@@ -3324,7 +3324,7 @@ version.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call when the request is<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call when the request is
 satisfied or nil if you don't care about the result</p>
 </div>
       
@@ -3394,7 +3394,7 @@ satisfied or nil if you don't care about the result</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed<br />
+        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed
 to g_dbus_connection_close()</p>
 </div>
       
@@ -3434,9 +3434,9 @@ to g_dbus_connection_close()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Synchronously closes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->. The calling thread is blocked<br />
-until this is done. See g_dbus_connection_close() for the<br />
-asynchronous version of this method and more details about what it<br />
+    <p>Synchronously closes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->. The calling thread is blocked
+until this is done. See g_dbus_connection_close() for the
+asynchronous version of this method and more details about what it
 does.</p>
 
 
@@ -3603,8 +3603,8 @@ does.</p>
   <div class="discussion">
     <p>Emits a signal.</p>
 <p>If the parameters GVariant is floating, it is consumed.</p>
-<p>This can only fail if <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> is not compatible with the D-Bus protocol<br />
-(%G_IO_ERROR_INVALID_ARGUMENT), or if <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> has been closed<br />
+<p>This can only fail if <!-- raw HTML omitted -->parameters<!-- raw HTML omitted --> is not compatible with the D-Bus protocol
+(%G_IO_ERROR_INVALID_ARGUMENT), or if <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> has been closed
 (%G_IO_ERROR_CLOSED).</p>
 
 
@@ -3624,7 +3624,7 @@ does.</p>
       
       
         &mdash;
-        <div class='inline'><p>the unique bus name for the destination<br />
+        <div class='inline'><p>the unique bus name for the destination
 for the signal or nil to emit to all listeners</p>
 </div>
       
@@ -3685,7 +3685,7 @@ for the signal or nil to emit to all listeners</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GVariant tuple with parameters for the signal<br />
+        <div class='inline'><p>a #GVariant tuple with parameters for the signal
 or nil if not passing parameters</p>
 </div>
       
@@ -3725,8 +3725,8 @@ or nil if not passing parameters</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether the process is terminated when <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is<br />
-closed by the remote peer. See<br />
+    <p>Gets whether the process is terminated when <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is
+closed by the remote peer. See
 GDBus::Connection:exit-on-close for more details.</p>
 
 
@@ -3745,7 +3745,7 @@ GDBus::Connection:exit-on-close for more details.</p>
       
       
         &mdash;
-        <div class='inline'><p>whether the process is terminated when <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is<br />
+        <div class='inline'><p>whether the process is terminated when <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is
 closed by the remote peer</p>
 </div>
       
@@ -3767,10 +3767,10 @@ closed by the remote peer</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A boolean specifying whether the process will be terminated (by<br />
-calling <code>raise(SIGTERM)</code>) if the connection is closed by the<br />
+    <p>A boolean specifying whether the process will be terminated (by
+calling <code>raise(SIGTERM)</code>) if the connection is closed by the
 remote peer.</p>
-<p>Note that GDBus::Connection objects returned by g_bus_get_finish()<br />
+<p>Note that GDBus::Connection objects returned by g_bus_get_finish()
 and g_bus_get_sync() will (usually) have this property set to true.</p>
 
 
@@ -3838,10 +3838,10 @@ and g_bus_get_sync() will (usually) have this property set to true.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A boolean specifying whether the process will be terminated (by<br />
-calling <code>raise(SIGTERM)</code>) if the connection is closed by the<br />
+    <p>A boolean specifying whether the process will be terminated (by
+calling <code>raise(SIGTERM)</code>) if the connection is closed by the
 remote peer.</p>
-<p>Note that GDBus::Connection objects returned by g_bus_get_finish()<br />
+<p>Note that GDBus::Connection objects returned by g_bus_get_finish()
 and g_bus_get_sync() will (usually) have this property set to true.</p>
 
 
@@ -3882,21 +3882,21 @@ and g_bus_get_sync() will (usually) have this property set to true.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Exports <!-- raw HTML omitted -->action_group<!-- raw HTML omitted --> on <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted -->.</p>
-<p>The implemented D-Bus API should be considered private.  It is<br />
+<p>The implemented D-Bus API should be considered private.  It is
 subject to change in the future.</p>
-<p>A given object path can only have one action group exported on it.<br />
-If this constraint is violated, the export will fail and 0 will be<br />
+<p>A given object path can only have one action group exported on it.
+If this constraint is violated, the export will fail and 0 will be
 returned (with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set accordingly).</p>
-<p>You can unexport the action group using<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.unexport_action_group] with the return value of<br />
+<p>You can unexport the action group using
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.unexport_action_group] with the return value of
 this function.</p>
-<p>The thread default main context is taken at the time of this call.<br />
-All incoming action activations and state change requests are<br />
-reported from this context.  Any changes on the action group that<br />
-cause it to emit signals must also come from this same context.<br />
-Since incoming action activations and state change requests are<br />
-rather likely to cause changes on the action group, this effectively<br />
-limits a given action group to being exported from only one main<br />
+<p>The thread default main context is taken at the time of this call.
+All incoming action activations and state change requests are
+reported from this context.  Any changes on the action group that
+cause it to emit signals must also come from this same context.
+Since incoming action activations and state change requests are
+rather likely to cause changes on the action group, this effectively
+limits a given action group to being exported from only one main
 context.</p>
 
 
@@ -3971,16 +3971,16 @@ context.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Exports <!-- raw HTML omitted -->menu<!-- raw HTML omitted --> on <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted -->.</p>
-<p>The implemented D-Bus API should be considered private.<br />
+<p>The implemented D-Bus API should be considered private.
 It is subject to change in the future.</p>
-<p>An object path can only have one menu model exported on it. If this<br />
-constraint is violated, the export will fail and 0 will be<br />
+<p>An object path can only have one menu model exported on it. If this
+constraint is violated, the export will fail and 0 will be
 returned (with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set accordingly).</p>
-<p>Exporting menus with sections containing more than<br />
-%G_MENU_EXPORTER_MAX_SECTION_SIZE items is not supported and results in<br />
+<p>Exporting menus with sections containing more than
+%G_MENU_EXPORTER_MAX_SECTION_SIZE items is not supported and results in
 undefined behavior.</p>
-<p>You can unexport the menu model using<br />
-g_dbus_connection_unexport_menu_model() with the return value of<br />
+<p>You can unexport the menu model using
+g_dbus_connection_unexport_menu_model() with the return value of
 this function.</p>
 
 
@@ -4160,18 +4160,18 @@ this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously flushes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->, that is, writes all queued<br />
-outgoing messages to the transport and then flushes the transport<br />
-(using g_output_stream_flush_async()). This is useful in programs<br />
-that want to emit a D-Bus signal and then exit immediately. Without<br />
-flushing the connection, there is no guarantee that the message has<br />
+    <p>Asynchronously flushes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->, that is, writes all queued
+outgoing messages to the transport and then flushes the transport
+(using g_output_stream_flush_async()). This is useful in programs
+that want to emit a D-Bus signal and then exit immediately. Without
+flushing the connection, there is no guarantee that the message has
 been sent to the networking buffers in the OS kernel.</p>
-<p>This is an asynchronous method. When the operation is finished,<br />
-<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
-of the thread you are calling this method from. You can<br />
-then call g_dbus_connection_flush_finish() to get the result of the<br />
-operation. See g_dbus_connection_flush_sync() for the synchronous<br />
+<p>This is an asynchronous method. When the operation is finished,
+<!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
+of the thread you are calling this method from. You can
+then call g_dbus_connection_flush_finish() to get the result of the
+operation. See g_dbus_connection_flush_sync() for the synchronous
 version.</p>
 
 
@@ -4206,7 +4206,7 @@ version.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call when the<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call when the
 request is satisfied or nil if you don't care about the result</p>
 </div>
       
@@ -4276,7 +4276,7 @@ request is satisfied or nil if you don't care about the result</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed<br />
+        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed
 to g_dbus_connection_flush()</p>
 </div>
       
@@ -4316,9 +4316,9 @@ to g_dbus_connection_flush()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Synchronously flushes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->. The calling thread is blocked<br />
-until this is done. See g_dbus_connection_flush() for the<br />
-asynchronous version of this method and more details about what it<br />
+    <p>Synchronously flushes <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->. The calling thread is blocked
+until this is done. See g_dbus_connection_flush() for the
+asynchronous version of this method and more details about what it
 does.</p>
 
 
@@ -4377,23 +4377,23 @@ does.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The GUID of the peer performing the role of server when<br />
+    <p>The GUID of the peer performing the role of server when
 authenticating.</p>
-<p>If you are constructing a GDBus::Connection and pass<br />
-%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER in the<br />
-GDBus::Connection:flags property then you <strong>must</strong> also set this<br />
+<p>If you are constructing a GDBus::Connection and pass
+%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER in the
+GDBus::Connection:flags property then you <strong>must</strong> also set this
 property to a valid guid.</p>
-<p>If you are constructing a GDBus::Connection and pass<br />
-%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_CLIENT in the<br />
-GDBus::Connection:flags property you will be able to read the GUID<br />
-of the other peer here after the connection has been successfully<br />
+<p>If you are constructing a GDBus::Connection and pass
+%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_CLIENT in the
+GDBus::Connection:flags property you will be able to read the GUID
+of the other peer here after the connection has been successfully
 initialized.</p>
-<p>Note that the<br />
-<a href="https://dbus.freedesktop.org/doc/dbus-specification.html#addresses">D-Bus specification</a><br />
-uses the term ‘UUID’ to refer to this, whereas GLib consistently uses the<br />
+<p>Note that the
+<a href="https://dbus.freedesktop.org/doc/dbus-specification.html#addresses">D-Bus specification</a>
+uses the term ‘UUID’ to refer to this, whereas GLib consistently uses the
 term ‘GUID’ for historical reasons.</p>
-<p>Despite its name, the format of GDBus::Connection:guid does not follow<br />
-<a href="https://datatracker.ietf.org/doc/html/rfc4122">RFC 4122</a> or the Microsoft<br />
+<p>Despite its name, the format of GDBus::Connection:guid does not follow
+<a href="https://datatracker.ietf.org/doc/html/rfc4122">RFC 4122</a> or the Microsoft
 GUID format.</p>
 
 
@@ -4433,23 +4433,23 @@ GUID format.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The GUID of the peer performing the role of server when<br />
+    <p>The GUID of the peer performing the role of server when
 authenticating.</p>
-<p>If you are constructing a GDBus::Connection and pass<br />
-%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER in the<br />
-GDBus::Connection:flags property then you <strong>must</strong> also set this<br />
+<p>If you are constructing a GDBus::Connection and pass
+%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER in the
+GDBus::Connection:flags property then you <strong>must</strong> also set this
 property to a valid guid.</p>
-<p>If you are constructing a GDBus::Connection and pass<br />
-%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_CLIENT in the<br />
-GDBus::Connection:flags property you will be able to read the GUID<br />
-of the other peer here after the connection has been successfully<br />
+<p>If you are constructing a GDBus::Connection and pass
+%G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_CLIENT in the
+GDBus::Connection:flags property you will be able to read the GUID
+of the other peer here after the connection has been successfully
 initialized.</p>
-<p>Note that the<br />
-<a href="https://dbus.freedesktop.org/doc/dbus-specification.html#addresses">D-Bus specification</a><br />
-uses the term ‘UUID’ to refer to this, whereas GLib consistently uses the<br />
+<p>Note that the
+<a href="https://dbus.freedesktop.org/doc/dbus-specification.html#addresses">D-Bus specification</a>
+uses the term ‘UUID’ to refer to this, whereas GLib consistently uses the
 term ‘GUID’ for historical reasons.</p>
-<p>Despite its name, the format of GDBus::Connection:guid does not follow<br />
-<a href="https://datatracker.ietf.org/doc/html/rfc4122">RFC 4122</a> or the Microsoft<br />
+<p>Despite its name, the format of GDBus::Connection:guid does not follow
+<a href="https://datatracker.ietf.org/doc/html/rfc4122">RFC 4122</a> or the Microsoft
 GUID format.</p>
 
 
@@ -4556,10 +4556,10 @@ GUID format.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the last serial number assigned to a GDBus::Message on<br />
-the current thread. This includes messages sent via both low-level<br />
-API such as g_dbus_connection_send_message() as well as<br />
-high-level API such as g_dbus_connection_emit_signal(),<br />
+    <p>Retrieves the last serial number assigned to a GDBus::Message on
+the current thread. This includes messages sent via both low-level
+API such as g_dbus_connection_send_message() as well as
+high-level API such as g_dbus_connection_emit_signal(),
 g_dbus_connection_call() or g_dbus_proxy_call().</p>
 
 
@@ -4578,7 +4578,7 @@ g_dbus_connection_call() or g_dbus_proxy_call().</p>
       
       
         &mdash;
-        <div class='inline'><p>the last used serial or zero when no message has been sent<br />
+        <div class='inline'><p>the last used serial or zero when no message has been sent
 within the current thread</p>
 </div>
       
@@ -4600,13 +4600,13 @@ within the current thread</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the credentials of the authenticated peer. This will always<br />
-return nil unless <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> acted as a server<br />
-(e.g. %G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER was passed)<br />
-when set up and the client passed credentials as part of the<br />
+    <p>Gets the credentials of the authenticated peer. This will always
+return nil unless <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> acted as a server
+(e.g. %G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_SERVER was passed)
+when set up and the client passed credentials as part of the
 authentication process.</p>
-<p>In a message bus setup, the message bus is always the server and<br />
-each application is a client. So this method will always return<br />
+<p>In a message bus setup, the message bus is always the server and
+each application is a client. So this method will always return
 nil for message bus clients.</p>
 
 
@@ -4625,7 +4625,7 @@ nil for message bus clients.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GCredentials or nil if not<br />
+        <div class='inline'><p>a #GCredentials or nil if not
 available. Do not free this object, it is owned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->.</p>
 </div>
       
@@ -4647,36 +4647,36 @@ available. Do not free this object, it is owned by <!-- raw HTML omitted -->conn
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Registers callbacks for exported objects at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> with the<br />
+    <p>Registers callbacks for exported objects at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> with the
 D-Bus interface that is described in <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted -->.</p>
-<p>Calls to functions in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> (and <!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted -->) will happen<br />
-in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
+<p>Calls to functions in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> (and <!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted -->) will happen
+in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
 of the thread you are calling this method from.</p>
-<p>Note that all #GVariant values passed to functions in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> will match<br />
-the signature given in <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted --> - if a remote caller passes<br />
-incorrect values, the <code>org.freedesktop.DBus.Error.InvalidArgs</code><br />
+<p>Note that all #GVariant values passed to functions in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> will match
+the signature given in <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted --> - if a remote caller passes
+incorrect values, the <code>org.freedesktop.DBus.Error.InvalidArgs</code>
 is returned to the remote caller.</p>
-<p>Additionally, if the remote caller attempts to invoke methods or<br />
-access properties not mentioned in <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted --> the<br />
-<code>org.freedesktop.DBus.Error.UnknownMethod</code> resp.<br />
-<code>org.freedesktop.DBus.Error.InvalidArgs</code> errors<br />
+<p>Additionally, if the remote caller attempts to invoke methods or
+access properties not mentioned in <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted --> the
+<code>org.freedesktop.DBus.Error.UnknownMethod</code> resp.
+<code>org.freedesktop.DBus.Error.InvalidArgs</code> errors
 are returned to the caller.</p>
-<p>It is considered a programming error if the<br />
-GDBus::InterfaceGetPropertyFunc function in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> returns a<br />
+<p>It is considered a programming error if the
+GDBus::InterfaceGetPropertyFunc function in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> returns a
 #GVariant of incorrect type.</p>
-<p>If an existing callback is already registered at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> and<br />
+<p>If an existing callback is already registered at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> and
 <!-- raw HTML omitted -->interface_name<!-- raw HTML omitted -->, then <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set to %G_IO_ERROR_EXISTS.</p>
-<p>GDBus automatically implements the standard D-Bus interfaces<br />
-org.freedesktop.DBus.Properties, org.freedesktop.DBus.Introspectable<br />
-and org.freedesktop.Peer, so you don't have to implement those for the<br />
-objects you export. You can implement org.freedesktop.DBus.Properties<br />
+<p>GDBus automatically implements the standard D-Bus interfaces
+org.freedesktop.DBus.Properties, org.freedesktop.DBus.Introspectable
+and org.freedesktop.Peer, so you don't have to implement those for the
+objects you export. You can implement org.freedesktop.DBus.Properties
 yourself, e.g. to handle getting and setting of properties asynchronously.</p>
-<p>Note that the reference count on <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted --> will be<br />
-incremented by 1 (unless allocated statically, e.g. if the<br />
-reference count is -1, see g_dbus_interface_info_ref()) for as long<br />
+<p>Note that the reference count on <!-- raw HTML omitted -->interface_info<!-- raw HTML omitted --> will be
+incremented by 1 (unless allocated statically, e.g. if the
+reference count is -1, see g_dbus_interface_info_ref()) for as long
 as the object is exported. Also note that <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> will be copied.</p>
-<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]<br />
+<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]
 for an example of how to use this method.</p>
 
 
@@ -4774,7 +4774,7 @@ for an example of how to use this method.</p>
       
       
         &mdash;
-        <div class='inline'><p>0 if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, otherwise a registration id (never 0)<br />
+        <div class='inline'><p>0 if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, otherwise a registration id (never 0)
 that can be used with g_dbus_connection_unregister_object()</p>
 </div>
       
@@ -4796,12 +4796,12 @@ that can be used with g_dbus_connection_unregister_object()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Version of g_dbus_connection_register_object() using closures instead of a<br />
+    <p>Version of g_dbus_connection_register_object() using closures instead of a
 GDBus::InterfaceVTable for easier binding in other languages.</p>
-<p>Note that the reference counting semantics of the function wrapped by<br />
-<!-- raw HTML omitted -->method_call_closure<!-- raw HTML omitted --> are the same as those of<br />
-[callback<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusInterfaceMethodCallFunc]: ownership of a reference to the<br />
-[class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusMethodInvocation] is transferred to the function.<br />
+<p>Note that the reference counting semantics of the function wrapped by
+<!-- raw HTML omitted -->method_call_closure<!-- raw HTML omitted --> are the same as those of
+[callback<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusInterfaceMethodCallFunc]: ownership of a reference to the
+[class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusMethodInvocation] is transferred to the function.
 that can be used with g_dbus_connection_unregister_object() .</p>
 
 
@@ -4920,17 +4920,17 @@ that can be used with g_dbus_connection_unregister_object() .</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.register_object] using closures instead<br />
+    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.register_object] using closures instead
 of a [type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusInterfaceVTable] for easier binding in other languages.</p>
-<p>In contrast to [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.register_object] and<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.register_object_with_closures], the reference<br />
-counting semantics of the function wrapped by <!-- raw HTML omitted -->method_call_closure<!-- raw HTML omitted --> are <em>not</em><br />
-the same as those of [callback<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusInterfaceMethodCallFunc]. Ownership of<br />
-a reference to the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusMethodInvocation] is <em>not</em> transferred to<br />
-the function. Bindings must ensure that they add a reference to the<br />
-[class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusMethodInvocation] before calling any<br />
-<code>g_dbus_method_invocation_return_*()</code> methods on it. This should be automatic<br />
-as a result of the introspection annotations on those methods.<br />
+<p>In contrast to [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.register_object] and
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.register_object_with_closures], the reference
+counting semantics of the function wrapped by <!-- raw HTML omitted -->method_call_closure<!-- raw HTML omitted --> are <em>not</em>
+the same as those of [callback<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusInterfaceMethodCallFunc]. Ownership of
+a reference to the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusMethodInvocation] is <em>not</em> transferred to
+the function. Bindings must ensure that they add a reference to the
+[class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusMethodInvocation] before calling any
+<code>g_dbus_method_invocation_return_*()</code> methods on it. This should be automatic
+as a result of the introspection annotations on those methods.
 that can be used with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.unregister_object].</p>
 
 
@@ -5050,32 +5050,32 @@ that can be used with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -
 </h3><div class="docstring">
   <div class="discussion">
     <p>Registers a whole subtree of dynamic objects.</p>
-<p>The <!-- raw HTML omitted -->enumerate<!-- raw HTML omitted --> and <!-- raw HTML omitted -->introspection<!-- raw HTML omitted --> functions in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> are used to<br />
-convey, to remote callers, what nodes exist in the subtree rooted<br />
+<p>The <!-- raw HTML omitted -->enumerate<!-- raw HTML omitted --> and <!-- raw HTML omitted -->introspection<!-- raw HTML omitted --> functions in <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> are used to
+convey, to remote callers, what nodes exist in the subtree rooted
 by <!-- raw HTML omitted -->object_path<!-- raw HTML omitted -->.</p>
-<p>When handling remote calls into any node in the subtree, first the<br />
-<!-- raw HTML omitted -->enumerate<!-- raw HTML omitted --> function is used to check if the node exists. If the node exists<br />
-or the %G_DBUS_SUBTREE_FLAGS_DISPATCH_TO_UNENUMERATED_NODES flag is set<br />
-the <!-- raw HTML omitted -->introspection<!-- raw HTML omitted --> function is used to check if the node supports the<br />
-requested method. If so, the <!-- raw HTML omitted -->dispatch<!-- raw HTML omitted --> function is used to determine<br />
-where to dispatch the call. The collected GDBus::InterfaceVTable and<br />
-#gpointer will be used to call into the interface vtable for processing<br />
+<p>When handling remote calls into any node in the subtree, first the
+<!-- raw HTML omitted -->enumerate<!-- raw HTML omitted --> function is used to check if the node exists. If the node exists
+or the %G_DBUS_SUBTREE_FLAGS_DISPATCH_TO_UNENUMERATED_NODES flag is set
+the <!-- raw HTML omitted -->introspection<!-- raw HTML omitted --> function is used to check if the node supports the
+requested method. If so, the <!-- raw HTML omitted -->dispatch<!-- raw HTML omitted --> function is used to determine
+where to dispatch the call. The collected GDBus::InterfaceVTable and
+#gpointer will be used to call into the interface vtable for processing
 the request.</p>
-<p>All calls into user-provided code will be invoked in the thread-default<br />
-main context (see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
+<p>All calls into user-provided code will be invoked in the thread-default
+main context (see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
 of the thread you are calling this method from.</p>
-<p>If an existing subtree is already registered at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> or<br />
+<p>If an existing subtree is already registered at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> or
 then <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set to %G_IO_ERROR_EXISTS.</p>
-<p>Note that it is valid to register regular objects (using<br />
-g_dbus_connection_register_object()) in a subtree registered with<br />
-g_dbus_connection_register_subtree() - if so, the subtree handler<br />
-is tried as the last resort. One way to think about a subtree<br />
-handler is to consider it a fallback handler for object paths not<br />
+<p>Note that it is valid to register regular objects (using
+g_dbus_connection_register_object()) in a subtree registered with
+g_dbus_connection_register_subtree() - if so, the subtree handler
+is tried as the last resort. One way to think about a subtree
+handler is to consider it a fallback handler for object paths not
 registered via g_dbus_connection_register_object() or other bindings.</p>
-<p>Note that <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> will be copied so you cannot change it after<br />
+<p>Note that <!-- raw HTML omitted -->vtable<!-- raw HTML omitted --> will be copied so you cannot change it after
 registration.</p>
-<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-exporting-a-subtree]<br />
-for an example of how to use this method.<br />
+<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-exporting-a-subtree]
+for an example of how to use this method.
 that can be used with g_dbus_connection_unregister_subtree()</p>
 
 
@@ -5110,7 +5110,7 @@ that can be used with g_dbus_connection_unregister_subtree()</p>
       
       
         &mdash;
-        <div class='inline'><p>a GDBus::SubtreeVTable to enumerate, introspect and<br />
+        <div class='inline'><p>a GDBus::SubtreeVTable to enumerate, introspect and
 dispatch nodes in the subtree</p>
 </div>
       
@@ -5196,11 +5196,11 @@ dispatch nodes in the subtree</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Removes a filter.</p>
-<p>Note that since filters run in a different thread, there is a race<br />
-condition where it is possible that the filter will be running even<br />
-after calling g_dbus_connection_remove_filter(), so you cannot just<br />
-free data that the filter might be using. Instead, you should pass<br />
-a GDestroy::Notify to g_dbus_connection_add_filter(), which will be<br />
+<p>Note that since filters run in a different thread, there is a race
+condition where it is possible that the filter will be running even
+after calling g_dbus_connection_remove_filter(), so you cannot just
+free data that the filter might be using. Instead, you should pass
+a GDestroy::Notify to g_dbus_connection_add_filter(), which will be
 called when it is guaranteed that the data is no longer needed.</p>
 
 
@@ -5256,22 +5256,22 @@ called when it is guaranteed that the data is no longer needed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asynchronously sends <!-- raw HTML omitted -->message<!-- raw HTML omitted --> to the peer represented by <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->.</p>
-<p>Unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the<br />
-%G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag, the serial number<br />
-will be assigned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and set on <!-- raw HTML omitted -->message<!-- raw HTML omitted --> via<br />
-g_dbus_message_set_serial(). If <!-- raw HTML omitted -->out_serial<!-- raw HTML omitted --> is not nil, then the<br />
-serial number used will be written to this location prior to<br />
-submitting the message to the underlying transport. While it has a <code>volatile</code><br />
-qualifier, this is a historical artifact and the argument passed to it should<br />
+<p>Unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the
+%G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag, the serial number
+will be assigned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and set on <!-- raw HTML omitted -->message<!-- raw HTML omitted --> via
+g_dbus_message_set_serial(). If <!-- raw HTML omitted -->out_serial<!-- raw HTML omitted --> is not nil, then the
+serial number used will be written to this location prior to
+submitting the message to the underlying transport. While it has a <code>volatile</code>
+qualifier, this is a historical artifact and the argument passed to it should
 not be <code>volatile</code>.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with<br />
-%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->message<!-- raw HTML omitted --> is not well-formed,<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with
+%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->message<!-- raw HTML omitted --> is not well-formed,
 the operation fails with %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]<br />
-and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]<br />
-for an example of how to use this low-level API to send and receive<br />
+<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]
+and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]
+for an example of how to use this low-level API to send and receive
 UNIX file descriptors.</p>
-<p>Note that <!-- raw HTML omitted -->message<!-- raw HTML omitted --> must be unlocked, unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the<br />
+<p>Note that <!-- raw HTML omitted -->message<!-- raw HTML omitted --> must be unlocked, unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the
 %G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag.</p>
 
 
@@ -5321,7 +5321,7 @@ UNIX file descriptors.</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for serial number assigned<br />
+        <div class='inline'><p>return location for serial number assigned
 to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> when sending it or nil</p>
 </div>
       
@@ -5340,7 +5340,7 @@ to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> when sending it or 
       
       
         &mdash;
-        <div class='inline'><p>true if the message was well-formed and queued for<br />
+        <div class='inline'><p>true if the message was well-formed and queued for
 transmission, false if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set</p>
 </div>
       
@@ -5363,29 +5363,29 @@ transmission, false if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> i
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asynchronously sends <!-- raw HTML omitted -->message<!-- raw HTML omitted --> to the peer represented by <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->.</p>
-<p>Unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the<br />
-%G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag, the serial number<br />
-will be assigned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and set on <!-- raw HTML omitted -->message<!-- raw HTML omitted --> via<br />
-g_dbus_message_set_serial(). If <!-- raw HTML omitted -->out_serial<!-- raw HTML omitted --> is not nil, then the<br />
-serial number used will be written to this location prior to<br />
-submitting the message to the underlying transport. While it has a <code>volatile</code><br />
-qualifier, this is a historical artifact and the argument passed to it should<br />
+<p>Unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the
+%G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag, the serial number
+will be assigned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and set on <!-- raw HTML omitted -->message<!-- raw HTML omitted --> via
+g_dbus_message_set_serial(). If <!-- raw HTML omitted -->out_serial<!-- raw HTML omitted --> is not nil, then the
+serial number used will be written to this location prior to
+submitting the message to the underlying transport. While it has a <code>volatile</code>
+qualifier, this is a historical artifact and the argument passed to it should
 not be <code>volatile</code>.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with<br />
-%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will<br />
-fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->message<!-- raw HTML omitted --> is not well-formed,<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with
+%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will
+fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->message<!-- raw HTML omitted --> is not well-formed,
 the operation fails with %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>This is an asynchronous method. When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --><br />
-will be invoked in the thread-default main context<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
-of the thread you are calling this method from. You can then call<br />
-g_dbus_connection_send_message_with_reply_finish() to get the result of the operation.<br />
+<p>This is an asynchronous method. When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted -->
+will be invoked in the thread-default main context
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
+of the thread you are calling this method from. You can then call
+g_dbus_connection_send_message_with_reply_finish() to get the result of the operation.
 See g_dbus_connection_send_message_with_reply_sync() for the synchronous version.</p>
-<p>Note that <!-- raw HTML omitted -->message<!-- raw HTML omitted --> must be unlocked, unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the<br />
+<p>Note that <!-- raw HTML omitted -->message<!-- raw HTML omitted --> must be unlocked, unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the
 %G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag.</p>
-<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]<br />
-and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]<br />
-for an example of how to use this low-level API to send and receive<br />
+<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]
+and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]
+for an example of how to use this low-level API to send and receive
 UNIX file descriptors.</p>
 
 
@@ -5435,7 +5435,7 @@ UNIX file descriptors.</p>
       
       
         &mdash;
-        <div class='inline'><p>the timeout in milliseconds, -1 to use the default<br />
+        <div class='inline'><p>the timeout in milliseconds, -1 to use the default
 timeout or %G_MAXINT for no timeout</p>
 </div>
       
@@ -5451,7 +5451,7 @@ timeout or %G_MAXINT for no timeout</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for serial number assigned<br />
+        <div class='inline'><p>return location for serial number assigned
 to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> when sending it or nil</p>
 </div>
       
@@ -5482,7 +5482,7 @@ to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> when sending it or 
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call when the request<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call when the request
 is satisfied or nil if you don't care about the result</p>
 </div>
       
@@ -5534,13 +5534,13 @@ is satisfied or nil if you don't care about the result</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finishes an operation started with g_dbus_connection_send_message_with_reply().</p>
-<p>Note that <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is only set if a local in-process error<br />
-occurred. That is to say that the returned GDBus::Message object may<br />
-be of type %G_DBUS_MESSAGE_TYPE_ERROR. Use<br />
+<p>Note that <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is only set if a local in-process error
+occurred. That is to say that the returned GDBus::Message object may
+be of type %G_DBUS_MESSAGE_TYPE_ERROR. Use
 g_dbus_message_to_gerror() to transcode this to a #GError.</p>
-<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]<br />
-and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]<br />
-for an example of how to use this low-level API to send and receive<br />
+<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]
+and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]
+for an example of how to use this low-level API to send and receive
 UNIX file descriptors.</p>
 
 
@@ -5560,7 +5560,7 @@ UNIX file descriptors.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed to<br />
+        <div class='inline'><p>a GAsync::Result obtained from the #GAsyncReadyCallback passed to
 g_dbus_connection_send_message_with_reply()</p>
 </div>
       
@@ -5600,31 +5600,31 @@ g_dbus_connection_send_message_with_reply()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Synchronously sends <!-- raw HTML omitted -->message<!-- raw HTML omitted --> to the peer represented by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --><br />
-and blocks the calling thread until a reply is received or the<br />
-timeout is reached. See g_dbus_connection_send_message_with_reply()<br />
+    <p>Synchronously sends <!-- raw HTML omitted -->message<!-- raw HTML omitted --> to the peer represented by <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->
+and blocks the calling thread until a reply is received or the
+timeout is reached. See g_dbus_connection_send_message_with_reply()
 for the asynchronous version of this method.</p>
-<p>Unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the<br />
-%G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag, the serial number<br />
-will be assigned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and set on <!-- raw HTML omitted -->message<!-- raw HTML omitted --> via<br />
-g_dbus_message_set_serial(). If <!-- raw HTML omitted -->out_serial<!-- raw HTML omitted --> is not nil, then the<br />
-serial number used will be written to this location prior to<br />
-submitting the message to the underlying transport. While it has a <code>volatile</code><br />
-qualifier, this is a historical artifact and the argument passed to it should<br />
+<p>Unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the
+%G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag, the serial number
+will be assigned by <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and set on <!-- raw HTML omitted -->message<!-- raw HTML omitted --> via
+g_dbus_message_set_serial(). If <!-- raw HTML omitted -->out_serial<!-- raw HTML omitted --> is not nil, then the
+serial number used will be written to this location prior to
+submitting the message to the underlying transport. While it has a <code>volatile</code>
+qualifier, this is a historical artifact and the argument passed to it should
 not be <code>volatile</code>.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with<br />
-%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will<br />
-fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->message<!-- raw HTML omitted --> is not well-formed,<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is closed then the operation will fail with
+%G_IO_ERROR_CLOSED. If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is canceled, the operation will
+fail with %G_IO_ERROR_CANCELLED. If <!-- raw HTML omitted -->message<!-- raw HTML omitted --> is not well-formed,
 the operation fails with %G_IO_ERROR_INVALID_ARGUMENT.</p>
-<p>Note that <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is only set if a local in-process error<br />
-occurred. That is to say that the returned GDBus::Message object may<br />
-be of type %G_DBUS_MESSAGE_TYPE_ERROR. Use<br />
+<p>Note that <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is only set if a local in-process error
+occurred. That is to say that the returned GDBus::Message object may
+be of type %G_DBUS_MESSAGE_TYPE_ERROR. Use
 g_dbus_message_to_gerror() to transcode this to a #GError.</p>
-<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]<br />
-and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]<br />
-for an example of how to use this low-level API to send and receive<br />
+<p>See this [server][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-d-bus-server]
+and [client][class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection#an-example-for-file-descriptor-passing]
+for an example of how to use this low-level API to send and receive
 UNIX file descriptors.</p>
-<p>Note that <!-- raw HTML omitted -->message<!-- raw HTML omitted --> must be unlocked, unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the<br />
+<p>Note that <!-- raw HTML omitted -->message<!-- raw HTML omitted --> must be unlocked, unless <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> contain the
 %G_DBUS_SEND_MESSAGE_FLAGS_PRESERVE_SERIAL flag.</p>
 
 
@@ -5674,7 +5674,7 @@ UNIX file descriptors.</p>
       
       
         &mdash;
-        <div class='inline'><p>the timeout in milliseconds, -1 to use the default<br />
+        <div class='inline'><p>the timeout in milliseconds, -1 to use the default
 timeout or %G_MAXINT for no timeout</p>
 </div>
       
@@ -5690,7 +5690,7 @@ timeout or %G_MAXINT for no timeout</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for serial number<br />
+        <div class='inline'><p>return location for serial number
 assigned to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> when sending it or nil</p>
 </div>
       
@@ -5724,7 +5724,7 @@ assigned to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> when sendi
       
       
         &mdash;
-        <div class='inline'><p>a locked GDBus::Message that is the reply<br />
+        <div class='inline'><p>a locked GDBus::Message that is the reply
 to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> or nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set</p>
 </div>
       
@@ -5746,45 +5746,45 @@ to <!-- raw HTML omitted -->message<!-- raw HTML omitted --> or nil if <!-- raw 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subscribes to signals on <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and invokes <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> whenever<br />
-the signal is received. Note that <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the<br />
-thread-default main context (see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
+    <p>Subscribes to signals on <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> and invokes <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> whenever
+the signal is received. Note that <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked in the
+thread-default main context (see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
 of the thread you are calling this method from.</p>
-<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message bus connection, <!-- raw HTML omitted -->sender<!-- raw HTML omitted --> must be<br />
+<p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> is not a message bus connection, <!-- raw HTML omitted -->sender<!-- raw HTML omitted --> must be
 nil.</p>
-<p>If <!-- raw HTML omitted -->sender<!-- raw HTML omitted --> is a well-known name note that <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is invoked with<br />
-the unique name for the owner of <!-- raw HTML omitted -->sender<!-- raw HTML omitted -->, not the well-known name<br />
-as one would expect. This is because the message bus rewrites the<br />
-name. As such, to avoid certain race conditions, users should be<br />
-tracking the name owner of the well-known name and use that when<br />
+<p>If <!-- raw HTML omitted -->sender<!-- raw HTML omitted --> is a well-known name note that <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is invoked with
+the unique name for the owner of <!-- raw HTML omitted -->sender<!-- raw HTML omitted -->, not the well-known name
+as one would expect. This is because the message bus rewrites the
+name. As such, to avoid certain race conditions, users should be
+tracking the name owner of the well-known name and use that when
 processing the received signal.</p>
-<p>If one of %G_DBUS_SIGNAL_FLAGS_MATCH_ARG0_NAMESPACE or<br />
-%G_DBUS_SIGNAL_FLAGS_MATCH_ARG0_PATH are given, <!-- raw HTML omitted -->arg0<!-- raw HTML omitted --> is<br />
-interpreted as part of a namespace or path.  The first argument<br />
+<p>If one of %G_DBUS_SIGNAL_FLAGS_MATCH_ARG0_NAMESPACE or
+%G_DBUS_SIGNAL_FLAGS_MATCH_ARG0_PATH are given, <!-- raw HTML omitted -->arg0<!-- raw HTML omitted --> is
+interpreted as part of a namespace or path.  The first argument
 of a signal is matched against that part as specified by D-Bus.</p>
-<p>If <!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted --> is non-nil, it will be called (in the<br />
-thread-default main context of the thread you are calling this<br />
-method from) at some point after <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> is no longer<br />
-needed. (It is not guaranteed to be called synchronously when the<br />
-signal is unsubscribed from, and may be called after <!-- raw HTML omitted -->connection<!-- raw HTML omitted --><br />
+<p>If <!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted --> is non-nil, it will be called (in the
+thread-default main context of the thread you are calling this
+method from) at some point after <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> is no longer
+needed. (It is not guaranteed to be called synchronously when the
+signal is unsubscribed from, and may be called after <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->
 has been destroyed.)</p>
-<p>As <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is potentially invoked in a different thread from where it’s<br />
-emitted, it’s possible for this to happen after<br />
-g_dbus_connection_signal_unsubscribe() has been called in another thread.<br />
-Due to this, <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> should have a strong reference which is freed with<br />
-<!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted -->, rather than pointing to data whose lifecycle is tied<br />
-to the signal subscription. For example, if a #GObject is used to store the<br />
-subscription ID from g_dbus_connection_signal_subscribe(), a strong reference<br />
-to that #GObject must be passed to <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -->, and g_object_unref() passed to<br />
-<!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted -->. You are responsible for breaking the resulting<br />
-reference count cycle by explicitly unsubscribing from the signal when<br />
-dropping the last external reference to the #GObject. Alternatively, a weak<br />
+<p>As <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is potentially invoked in a different thread from where it’s
+emitted, it’s possible for this to happen after
+g_dbus_connection_signal_unsubscribe() has been called in another thread.
+Due to this, <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> should have a strong reference which is freed with
+<!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted -->, rather than pointing to data whose lifecycle is tied
+to the signal subscription. For example, if a #GObject is used to store the
+subscription ID from g_dbus_connection_signal_subscribe(), a strong reference
+to that #GObject must be passed to <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -->, and g_object_unref() passed to
+<!-- raw HTML omitted -->user_data_free_func<!-- raw HTML omitted -->. You are responsible for breaking the resulting
+reference count cycle by explicitly unsubscribing from the signal when
+dropping the last external reference to the #GObject. Alternatively, a weak
 reference may be used.</p>
-<p>It is guaranteed that if you unsubscribe from a signal using<br />
-g_dbus_connection_signal_unsubscribe() from the same thread which made the<br />
-corresponding g_dbus_connection_signal_subscribe() call, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will not<br />
+<p>It is guaranteed that if you unsubscribe from a signal using
+g_dbus_connection_signal_unsubscribe() from the same thread which made the
+corresponding g_dbus_connection_signal_subscribe() call, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will not
 be invoked after g_dbus_connection_signal_unsubscribe() returns.</p>
-<p>The returned subscription identifier is an opaque value which is guaranteed<br />
+<p>The returned subscription identifier is an opaque value which is guaranteed
 to never be zero.</p>
 <p>This function can never fail.</p>
 
@@ -5805,7 +5805,7 @@ to never be zero.</p>
       
       
         &mdash;
-        <div class='inline'><p>sender name to match on (unique or well-known name)<br />
+        <div class='inline'><p>sender name to match on (unique or well-known name)
 or nil to listen from all senders</p>
 </div>
       
@@ -5821,7 +5821,7 @@ or nil to listen from all senders</p>
       
       
         &mdash;
-        <div class='inline'><p>D-Bus interface name to match on or nil to<br />
+        <div class='inline'><p>D-Bus interface name to match on or nil to
 match on all interfaces</p>
 </div>
       
@@ -5837,7 +5837,7 @@ match on all interfaces</p>
       
       
         &mdash;
-        <div class='inline'><p>D-Bus signal name to match on or nil to match on<br />
+        <div class='inline'><p>D-Bus signal name to match on or nil to match on
 all signals</p>
 </div>
       
@@ -5853,7 +5853,7 @@ all signals</p>
       
       
         &mdash;
-        <div class='inline'><p>object path to match on or nil to match on<br />
+        <div class='inline'><p>object path to match on or nil to match on
 all object paths</p>
 </div>
       
@@ -5869,7 +5869,7 @@ all object paths</p>
       
       
         &mdash;
-        <div class='inline'><p>contents of first string argument to match on or nil<br />
+        <div class='inline'><p>contents of first string argument to match on or nil
 to match on all kinds of arguments</p>
 </div>
       
@@ -5885,7 +5885,7 @@ to match on all kinds of arguments</p>
       
       
         &mdash;
-        <div class='inline'><p>GDBus::SignalFlags describing how arg0 is used in subscribing to the<br />
+        <div class='inline'><p>GDBus::SignalFlags describing how arg0 is used in subscribing to the
 signal</p>
 </div>
       
@@ -5931,7 +5931,7 @@ signal</p>
       
       
         &mdash;
-        <div class='inline'><p>function to free <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> with when<br />
+        <div class='inline'><p>function to free <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> with when
 subscription is removed or nil</p>
 </div>
       
@@ -5972,15 +5972,15 @@ subscription is removed or nil</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Unsubscribes from signals.</p>
-<p>Note that there may still be D-Bus traffic to process (relating to this<br />
-signal subscription) in the current thread-default GMain::Context after this<br />
-function has returned. You should continue to iterate the GMain::Context<br />
-until the GDestroy::Notify function passed to<br />
-g_dbus_connection_signal_subscribe() is called, in order to avoid memory<br />
-leaks through callbacks queued on the GMain::Context after it’s stopped being<br />
-iterated.<br />
-Alternatively, any idle source with a priority lower than %G_PRIORITY_DEFAULT<br />
-that was scheduled after unsubscription, also indicates that all resources<br />
+<p>Note that there may still be D-Bus traffic to process (relating to this
+signal subscription) in the current thread-default GMain::Context after this
+function has returned. You should continue to iterate the GMain::Context
+until the GDestroy::Notify function passed to
+g_dbus_connection_signal_subscribe() is called, in order to avoid memory
+leaks through callbacks queued on the GMain::Context after it’s stopped being
+iterated.
+Alternatively, any idle source with a priority lower than %G_PRIORITY_DEFAULT
+that was scheduled after unsubscription, also indicates that all resources
 of this subscription are released.</p>
 
 
@@ -6000,7 +6000,7 @@ of this subscription are released.</p>
       
       
         &mdash;
-        <div class='inline'><p>a subscription id obtained from<br />
+        <div class='inline'><p>a subscription id obtained from
 g_dbus_connection_signal_subscribe()</p>
 </div>
       
@@ -6036,9 +6036,9 @@ g_dbus_connection_signal_subscribe()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> was created with<br />
-%G_DBUS_CONNECTION_FLAGS_DELAY_MESSAGE_PROCESSING, this method<br />
-starts processing messages. Does nothing on if <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> wasn't<br />
+    <p>If <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> was created with
+%G_DBUS_CONNECTION_FLAGS_DELAY_MESSAGE_PROCESSING, this method
+starts processing messages. Does nothing on if <!-- raw HTML omitted -->connection<!-- raw HTML omitted --> wasn't
 created with this flag or if the method has already been called.</p>
 
 
@@ -6075,10 +6075,10 @@ created with this flag or if the method has already been called.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The underlying #GIOStream used for I/O.</p>
-<p>If this is passed on construction and is a GSocket::Connection,<br />
+<p>If this is passed on construction and is a GSocket::Connection,
 then the corresponding #GSocket will be put into non-blocking mode.</p>
-<p>While the GDBus::Connection is active, it will interact with this<br />
-stream from a worker thread, so it is not safe to interact with<br />
+<p>While the GDBus::Connection is active, it will interact with this
+stream from a worker thread, so it is not safe to interact with
 the stream directly.</p>
 
 
@@ -6119,10 +6119,10 @@ the stream directly.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The underlying #GIOStream used for I/O.</p>
-<p>If this is passed on construction and is a GSocket::Connection,<br />
+<p>If this is passed on construction and is a GSocket::Connection,
 then the corresponding #GSocket will be put into non-blocking mode.</p>
-<p>While the GDBus::Connection is active, it will interact with this<br />
-stream from a worker thread, so it is not safe to interact with<br />
+<p>While the GDBus::Connection is active, it will interact with this
+stream from a worker thread, so it is not safe to interact with
 the stream directly.</p>
 
 
@@ -6190,10 +6190,10 @@ the stream directly.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reverses the effect of a previous call to<br />
+    <p>Reverses the effect of a previous call to
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.export_action_group].</p>
-<p>It is an error to call this function with an ID that wasn’t returned from<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.export_action_group] or to call it with the same<br />
+<p>It is an error to call this function with an ID that wasn’t returned from
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.export_action_group] or to call it with the same
 ID more than once.</p>
 
 
@@ -6248,10 +6248,10 @@ ID more than once.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reverses the effect of a previous call to<br />
+    <p>Reverses the effect of a previous call to
 g_dbus_connection_export_menu_model().</p>
-<p>It is an error to call this function with an ID that wasn't returned<br />
-from g_dbus_connection_export_menu_model() or to call it with the<br />
+<p>It is an error to call this function with an ID that wasn't returned
+from g_dbus_connection_export_menu_model() or to call it with the
 same ID more than once.</p>
 
 
@@ -6306,7 +6306,7 @@ same ID more than once.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The unique name as assigned by the message bus or nil if the<br />
+    <p>The unique name as assigned by the message bus or nil if the
 connection is not open or not a message bus connection.</p>
 
 
@@ -6346,7 +6346,7 @@ connection is not open or not a message bus connection.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The unique name as assigned by the message bus or nil if the<br />
+    <p>The unique name as assigned by the message bus or nil if the
 connection is not open or not a message bus connection.</p>
 
 
@@ -6433,7 +6433,7 @@ connection is not open or not a message bus connection.</p>
       
       
         &mdash;
-        <div class='inline'><p>a registration id obtained from<br />
+        <div class='inline'><p>a registration id obtained from
 g_dbus_connection_register_object()</p>
 </div>
       
@@ -6492,7 +6492,7 @@ g_dbus_connection_register_object()</p>
       
       
         &mdash;
-        <div class='inline'><p>a subtree registration id obtained from<br />
+        <div class='inline'><p>a subtree registration id obtained from
 g_dbus_connection_register_subtree()</p>
 </div>
       
@@ -6528,7 +6528,7 @@ g_dbus_connection_register_subtree()</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

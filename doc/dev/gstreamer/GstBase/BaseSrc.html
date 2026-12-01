@@ -106,8 +106,8 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>Subclasses can override any of the available virtual methods or not, as<br />
-needed. At the minimum, the <!-- raw HTML omitted -->create<!-- raw HTML omitted --> method should be overridden to produce<br />
+    <p>Subclasses can override any of the available virtual methods or not, as
+needed. At the minimum, the <!-- raw HTML omitted -->create<!-- raw HTML omitted --> method should be overridden to produce
 buffers.</p>
 
 
@@ -831,9 +831,9 @@ buffers.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Configure async behaviour in <!-- raw HTML omitted -->src<!-- raw HTML omitted -->, no state change will block. The open,<br />
-close, start, stop, play and pause virtual methods will be executed in a<br />
-different thread and are thus allowed to perform blocking operations. Any<br />
+    <p>Configure async behaviour in <!-- raw HTML omitted -->src<!-- raw HTML omitted -->, no state change will block. The open,
+close, start, stop, play and pause virtual methods will be executed in a
+different thread and are thus allowed to perform blocking operations. Any
 blocking operation should be unblocked with the unlock vmethod.</p>
 
 
@@ -1340,8 +1340,8 @@ blocking operation should be unblocked with the unlock vmethod.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If not <!-- raw HTML omitted -->dynamic<!-- raw HTML omitted -->, size is only updated when needed, such as when trying to<br />
-read past current tracked size.  Otherwise, size is checked for upon each<br />
+    <p>If not <!-- raw HTML omitted -->dynamic<!-- raw HTML omitted -->, size is only updated when needed, such as when trying to
+read past current tracked size.  Otherwise, size is checked for upon each
 read.</p>
 
 
@@ -1396,9 +1396,9 @@ read.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the default format of the source. This will be the format used<br />
+    <p>Sets the default format of the source. This will be the format used
 for sending SEGMENT events and for performing seeks.</p>
-<p>If a format of GST_FORMAT_BYTES is set, the element will be able to<br />
+<p>If a format of GST_FORMAT_BYTES is set, the element will be able to
 operate in pull mode if the Gst::BaseSrcClass::is_seekable returns true.</p>
 <p>This function must only be called in states &lt; %GST_STATE_PAUSED.</p>
 
@@ -1454,9 +1454,9 @@ operate in pull mode if the Gst::BaseSrcClass::is_seekable returns true.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Lets Gst::BaseSrc sub-classes to know the memory <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --><br />
+    <p>Lets Gst::BaseSrc sub-classes to know the memory <!-- raw HTML omitted -->allocator<!-- raw HTML omitted -->
 used by the base class and its <!-- raw HTML omitted -->params<!-- raw HTML omitted -->.</p>
-<p>Unref the <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --> after usage.<br />
+<p>Unref the <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --> after usage.
 used</p>
 
 
@@ -1604,12 +1604,12 @@ used</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the element listens to a live source, <!-- raw HTML omitted -->live<!-- raw HTML omitted --> should<br />
+    <p>If the element listens to a live source, <!-- raw HTML omitted -->live<!-- raw HTML omitted --> should
 be set to true.</p>
-<p>A live source will not produce data in the PAUSED state and<br />
-will therefore not be able to participate in the PREROLL phase<br />
-of a pipeline. To signal this fact to the application and the<br />
-pipeline, the state change return value of the live source will<br />
+<p>A live source will not produce data in the PAUSED state and
+will therefore not be able to participate in the PREROLL phase
+of a pipeline. To signal this fact to the application and the
+pipeline, the state change return value of the live source will
 be GST_STATE_CHANGE_NO_PREROLL.</p>
 
 
@@ -1664,11 +1664,11 @@ be GST_STATE_CHANGE_NO_PREROLL.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Negotiates src pad caps with downstream elements.<br />
-Unmarks GST_PAD_FLAG_NEED_RECONFIGURE in any case. But marks it again<br />
+    <p>Negotiates src pad caps with downstream elements.
+Unmarks GST_PAD_FLAG_NEED_RECONFIGURE in any case. But marks it again
 if Gst::BaseSrcClass::negotiate fails.</p>
-<p>Do not call this in the Gst::BaseSrcClass::fill vmethod. Call this in<br />
-Gst::BaseSrcClass::create or in #GstBaseSrcClass::alloc, <em>before</em> any<br />
+<p>Do not call this in the Gst::BaseSrcClass::fill vmethod. Call this in
+Gst::BaseSrcClass::create or in #GstBaseSrcClass::alloc, <em>before</em> any
 buffer is allocated.</p>
 
 
@@ -1708,10 +1708,10 @@ buffer is allocated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Prepare a new seamless segment for emission downstream. This function must<br />
-only be called by derived sub-classes, and only from the Gst::BaseSrcClass::create function,<br />
+    <p>Prepare a new seamless segment for emission downstream. This function must
+only be called by derived sub-classes, and only from the Gst::BaseSrcClass::create function,
 as the stream-lock needs to be held.</p>
-<p>The format for the new segment will be the current format of the source, as<br />
+<p>The format for the new segment will be the current format of the source, as
 configured with gst_base_src_set_format()</p>
 
 
@@ -1800,12 +1800,12 @@ configured with gst_base_src_set_format()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Prepare a new segment for emission downstream. This function must<br />
-only be called by derived sub-classes, and only from the Gst::BaseSrcClass::create function,<br />
+    <p>Prepare a new segment for emission downstream. This function must
+only be called by derived sub-classes, and only from the Gst::BaseSrcClass::create function,
 as the stream-lock needs to be held.</p>
-<p>The format for the <!-- raw HTML omitted -->segment<!-- raw HTML omitted --> must be identical with the current format<br />
+<p>The format for the <!-- raw HTML omitted -->segment<!-- raw HTML omitted --> must be identical with the current format
 of the source, as configured with gst_base_src_set_format().</p>
-<p>The format of <!-- raw HTML omitted -->src<!-- raw HTML omitted --> must not be %GST_FORMAT_UNDEFINED and the format<br />
+<p>The format of <!-- raw HTML omitted -->src<!-- raw HTML omitted --> must not be %GST_FORMAT_UNDEFINED and the format
 should be configured via gst_base_src_set_format() before calling this method.</p>
 
 
@@ -1969,16 +1969,16 @@ should be configured via gst_base_src_set_format() before calling this method.</
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Send a new segment downstream. This function must<br />
-only be called by derived sub-classes, and only from the Gst::BaseSrcClass::create function,<br />
-as the stream-lock needs to be held.<br />
-This method also requires that an out caps has been configured, so<br />
+    <p>Send a new segment downstream. This function must
+only be called by derived sub-classes, and only from the Gst::BaseSrcClass::create function,
+as the stream-lock needs to be held.
+This method also requires that an out caps has been configured, so
 gst_base_src_set_caps() needs to have been called before.</p>
-<p>The format for the <!-- raw HTML omitted -->segment<!-- raw HTML omitted --> must be identical with the current format<br />
+<p>The format for the <!-- raw HTML omitted -->segment<!-- raw HTML omitted --> must be identical with the current format
 of the source, as configured with gst_base_src_set_format().</p>
-<p>The format of <!-- raw HTML omitted -->src<!-- raw HTML omitted --> must not be %GST_FORMAT_UNDEFINED and the format<br />
+<p>The format of <!-- raw HTML omitted -->src<!-- raw HTML omitted --> must not be %GST_FORMAT_UNDEFINED and the format
 should be configured via gst_base_src_set_format() before calling this method.</p>
-<p>This is a variant of gst_base_src_new_segment() sending the segment right away,<br />
+<p>This is a variant of gst_base_src_new_segment() sending the segment right away,
 which can be useful to ensure events ordering.</p>
 
 
@@ -2037,9 +2037,9 @@ which can be useful to ensure events ordering.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Query the source for the latency parameters. <!-- raw HTML omitted -->live<!-- raw HTML omitted --> will be true when <!-- raw HTML omitted -->src<!-- raw HTML omitted --> is<br />
-configured as a live source. <!-- raw HTML omitted -->min_latency<!-- raw HTML omitted --> and <!-- raw HTML omitted -->max_latency<!-- raw HTML omitted --> will be set<br />
-to the difference between the running time and the timestamp of the first<br />
+    <p>Query the source for the latency parameters. <!-- raw HTML omitted -->live<!-- raw HTML omitted --> will be true when <!-- raw HTML omitted -->src<!-- raw HTML omitted --> is
+configured as a live source. <!-- raw HTML omitted -->min_latency<!-- raw HTML omitted --> and <!-- raw HTML omitted -->max_latency<!-- raw HTML omitted --> will be set
+to the difference between the running time and the timestamp of the first
 buffer.</p>
 <p>This function is mostly used by subclasses.</p>
 
@@ -2129,9 +2129,9 @@ buffer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Complete an asynchronous start operation. When the subclass overrides the<br />
-start method, it should call gst_base_src_start_complete() when the start<br />
-operation completes either from the same thread or from an asynchronous<br />
+    <p>Complete an asynchronous start operation. When the subclass overrides the
+start method, it should call gst_base_src_start_complete() when the start
+operation completes either from the same thread or from an asynchronous
 helper thread.</p>
 
 
@@ -2225,19 +2225,19 @@ helper thread.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclasses can call this from their create virtual method implementation<br />
-to submit a buffer list to be pushed out later. This is useful in<br />
-cases where the create function wants to produce multiple buffers to be<br />
-pushed out in one go in form of a Gst::BufferList, which can reduce overhead<br />
-drastically, especially for packetised inputs (for data streams where<br />
-the packetisation/chunking is not important it is usually more efficient<br />
+    <p>Subclasses can call this from their create virtual method implementation
+to submit a buffer list to be pushed out later. This is useful in
+cases where the create function wants to produce multiple buffers to be
+pushed out in one go in form of a Gst::BufferList, which can reduce overhead
+drastically, especially for packetised inputs (for data streams where
+the packetisation/chunking is not important it is usually more efficient
 to return larger buffers instead).</p>
-<p>Subclasses that use this function from their create function must return<br />
-%GST_FLOW_OK and no buffer from their create virtual method implementation.<br />
-If a buffer is returned after a buffer list has also been submitted via this<br />
+<p>Subclasses that use this function from their create function must return
+%GST_FLOW_OK and no buffer from their create virtual method implementation.
+If a buffer is returned after a buffer list has also been submitted via this
 function the behaviour is undefined.</p>
-<p>Subclasses must only call this function once per create function call and<br />
-subclasses must only call this function when the source operates in push<br />
+<p>Subclasses must only call this function once per create function call and
+subclasses must only call this function when the source operates in push
 mode.</p>
 
 
@@ -2397,13 +2397,13 @@ mode.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the Gst::BaseSrcClass::create method performs its own synchronisation<br />
-against the clock it must unblock when going from PLAYING to the PAUSED state<br />
+    <p>If the Gst::BaseSrcClass::create method performs its own synchronisation
+against the clock it must unblock when going from PLAYING to the PAUSED state
 and call this method before continuing to produce the remaining data.</p>
-<p>This function will block until a state change to PLAYING happens (in which<br />
-case this function returns %GST_FLOW_OK) or the processing must be stopped due<br />
-to a state change to READY or a FLUSH event (in which case this function<br />
-returns %GST_FLOW_FLUSHING).<br />
+<p>This function will block until a state change to PLAYING happens (in which
+case this function returns %GST_FLOW_OK) or the processing must be stopped due
+to a state change to READY or a FLUSH event (in which case this function
+returns %GST_FLOW_FLUSHING).
 continue. Any other return value should be returned from the create vmethod.</p>
 
 
@@ -2439,7 +2439,7 @@ continue. Any other return value should be returned from the create vmethod.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

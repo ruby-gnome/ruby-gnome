@@ -461,7 +461,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the maximum time between two button press events, as set<br />
+    <p>Gets the maximum time between two button press events, as set
 by clutter_backend_set_double_click_time().</p>
 
 
@@ -501,7 +501,7 @@ by clutter_backend_set_double_click_time().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the maximum time between two button press events, used to<br />
+    <p>Sets the maximum time between two button press events, used to
 verify whether it's a double click event or not.</p>
 
 
@@ -556,7 +556,7 @@ verify whether it's a double click event or not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the default font name as set by<br />
+    <p>Retrieves the default font name as set by
 clutter_backend_set_font_name().</p>
 
 
@@ -575,7 +575,7 @@ clutter_backend_set_font_name().</p>
       
       
         &mdash;
-        <div class='inline'><p>the font name for the backend. The returned string is<br />
+        <div class='inline'><p>the font name for the backend. The returned string is
 owned by the Clutter::Backend and should never be modified or freed</p>
 </div>
       
@@ -597,9 +597,9 @@ owned by the Clutter::Backend and should never be modified or freed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the default font to be used by Clutter. The <!-- raw HTML omitted -->font_name<!-- raw HTML omitted --> string<br />
-must either be nil, which means that the font name from the<br />
-default Clutter::Backend will be used; or be something that can<br />
+    <p>Sets the default font to be used by Clutter. The <!-- raw HTML omitted -->font_name<!-- raw HTML omitted --> string
+must either be nil, which means that the font name from the
+default Clutter::Backend will be used; or be something that can
 be parsed by the pango_font_description_from_string() function.</p>
 
 
@@ -672,8 +672,8 @@ be parsed by the pango_font_description_from_string() function.</p>
       
       
         &mdash;
-        <div class='inline'><p>the font options of the Clutter::Backend.<br />
-The returned #cairo_font_options_t is owned by the backend and should<br />
+        <div class='inline'><p>the font options of the Clutter::Backend.
+The returned #cairo_font_options_t is owned by the backend and should
 not be modified or freed</p>
 </div>
       
@@ -695,12 +695,12 @@ not be modified or freed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the new font options for <!-- raw HTML omitted -->backend<!-- raw HTML omitted -->. The Clutter::Backend will<br />
+    <p>Sets the new font options for <!-- raw HTML omitted -->backend<!-- raw HTML omitted -->. The Clutter::Backend will
 copy the #cairo_font_options_t.</p>
-<p>If <!-- raw HTML omitted -->options<!-- raw HTML omitted --> is nil, the first following call to<br />
-clutter_backend_get_font_options() will return the default font<br />
+<p>If <!-- raw HTML omitted -->options<!-- raw HTML omitted --> is nil, the first following call to
+clutter_backend_get_font_options() will return the default font
 options for <!-- raw HTML omitted -->backend<!-- raw HTML omitted -->.</p>
-<p>This function is intended for actors creating a Pango layout<br />
+<p>This function is intended for actors creating a Pango layout
 using the PangoCairo API.</p>
 
 
@@ -756,12 +756,12 @@ using the PangoCairo API.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the resolution for font handling on the screen.</p>
-<p>The resolution is a scale factor between points specified in a<br />
-Pango::FontDescription and cairo units. The default value is 96.0,<br />
-meaning that a 10 point font will be 13 units<br />
+<p>The resolution is a scale factor between points specified in a
+Pango::FontDescription and cairo units. The default value is 96.0,
+meaning that a 10 point font will be 13 units
 high (10 * 96. / 72. = 13.3).</p>
-<p>Clutter will set the resolution using the current backend when<br />
-initializing; the resolution is also stored in the<br />
+<p>Clutter will set the resolution using the current backend when
+initializing; the resolution is also stored in the
 Clutter::Settings:font-dpi property.</p>
 
 
@@ -780,7 +780,7 @@ Clutter::Settings:font-dpi property.</p>
       
       
         &mdash;
-        <div class='inline'><p>the current resolution, or -1 if no resolution<br />
+        <div class='inline'><p>the current resolution, or -1 if no resolution
 has been set.</p>
 </div>
       
@@ -802,9 +802,9 @@ has been set.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the resolution for font handling on the screen. This is a<br />
-scale factor between points specified in a Pango::FontDescription<br />
-and cairo units. The default value is 96, meaning that a 10 point<br />
+    <p>Sets the resolution for font handling on the screen. This is a
+scale factor between points specified in a Pango::FontDescription
+and cairo units. The default value is 96, meaning that a 10 point
 font will be 13 units high. (10 * 96. / 72. = 13.3).</p>
 <p>Applications should never need to call this function.</p>
 
@@ -825,7 +825,7 @@ font will be 13 units high. (10 * 96. / 72. = 13.3).</p>
       
       
         &mdash;
-        <div class='inline'><p>the resolution in &quot;dots per inch&quot; (Physical inches aren't<br />
+        <div class='inline'><p>the resolution in &quot;dots per inch&quot; (Physical inches aren't
 actually involved; the terminology is conventional).</p>
 </div>
       
@@ -857,7 +857,7 @@ actually involved; the terminology is conventional).</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

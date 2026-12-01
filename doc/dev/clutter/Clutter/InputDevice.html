@@ -1195,10 +1195,10 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves a pointer to the Clutter::InputDevice that has been<br />
+    <p>Retrieves a pointer to the Clutter::InputDevice that has been
 associated to <!-- raw HTML omitted -->device<!-- raw HTML omitted -->.</p>
-<p>If the Clutter::InputDevice:device-mode property of <!-- raw HTML omitted -->device<!-- raw HTML omitted --> is<br />
-set to %CLUTTER_INPUT_MODE_MASTER, this function will return<br />
+<p>If the Clutter::InputDevice:device-mode property of <!-- raw HTML omitted -->device<!-- raw HTML omitted --> is
+set to %CLUTTER_INPUT_MODE_MASTER, this function will return
 nil.</p>
 
 
@@ -1612,8 +1612,8 @@ nil.</p>
       
       
         &mdash;
-        <div class='inline'><p>the name of the device, or nil. The returned string<br />
-is owned by the Clutter::InputDevice and should never be modified<br />
+        <div class='inline'><p>the name of the device, or nil. The returned string
+is owned by the Clutter::InputDevice and should never be modified
 or freed</p>
 </div>
       
@@ -1781,7 +1781,7 @@ or freed</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the device is enabled.</p>
-<p>A device with the Clutter::InputDevice:device-mode property set<br />
+<p>A device with the Clutter::InputDevice:device-mode property set
 to %CLUTTER_INPUT_MODE_MASTER cannot be disabled.</p>
 <p>A device must be enabled in order to receive events from it.</p>
 
@@ -1851,7 +1851,7 @@ to %CLUTTER_INPUT_MODE_MASTER cannot be disabled.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the device is enabled.</p>
-<p>A device with the Clutter::InputDevice:device-mode property set<br />
+<p>A device with the Clutter::InputDevice:device-mode property set
 to %CLUTTER_INPUT_MODE_MASTER cannot be disabled.</p>
 <p>A device must be enabled in order to receive events from it.</p>
 
@@ -1950,16 +1950,16 @@ to %CLUTTER_INPUT_MODE_MASTER cannot be disabled.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Extracts the value of the given <!-- raw HTML omitted -->axis<!-- raw HTML omitted --> of a Clutter::InputDevice from<br />
+    <p>Extracts the value of the given <!-- raw HTML omitted -->axis<!-- raw HTML omitted --> of a Clutter::InputDevice from
 an array of axis values.</p>
 <p>An example of typical usage for this function is:</p>
-<p>|[<br />
-ClutterInputDevice *device = clutter_event_get_device (event);<br />
-gdouble *axes = clutter_event_get_axes (event, NULL);<br />
+<p>|[
+ClutterInputDevice *device = clutter_event_get_device (event);
+gdouble *axes = clutter_event_get_axes (event, NULL);
 gdouble pressure_value = 0;</p>
-<p>clutter_input_device_get_axis_value (device, axes,<br />
-CLUTTER_INPUT_AXIS_PRESSURE,<br />
-&amp;pressure_value);<br />
+<p>clutter_input_device_get_axis_value (device, axes,
+CLUTTER_INPUT_AXIS_PRESSURE,
+&amp;pressure_value);
 ]|</p>
 
 
@@ -1979,7 +1979,7 @@ CLUTTER_INPUT_AXIS_PRESSURE,<br />
       
       
         &mdash;
-        <div class='inline'><p>an array of axes values, typically<br />
+        <div class='inline'><p>an array of axes values, typically
 coming from clutter_event_get_axes()</p>
 </div>
       
@@ -2049,7 +2049,7 @@ coming from clutter_event_get_axes()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the latest coordinates of a pointer or touch point of<br />
+    <p>Retrieves the latest coordinates of a pointer or touch point of
 <!-- raw HTML omitted -->device<!-- raw HTML omitted -->.</p>
 
 
@@ -2069,7 +2069,7 @@ coming from clutter_event_get_axes()</p>
       
       
         &mdash;
-        <div class='inline'><p>a Clutter::EventSequence, or nil if<br />
+        <div class='inline'><p>a Clutter::EventSequence, or nil if
 the device is not touch-based</p>
 </div>
       
@@ -2085,7 +2085,7 @@ the device is not touch-based</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the pointer<br />
+        <div class='inline'><p>return location for the pointer
 or touch point</p>
 </div>
       
@@ -2104,7 +2104,7 @@ or touch point</p>
       
       
         &mdash;
-        <div class='inline'><p>false if the device's sequence hasn't been found,<br />
+        <div class='inline'><p>false if the device's sequence hasn't been found,
 and true otherwise.</p>
 </div>
       
@@ -2284,12 +2284,12 @@ and true otherwise.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Acquires a grab on <!-- raw HTML omitted -->actor<!-- raw HTML omitted --> for the given <!-- raw HTML omitted -->device<!-- raw HTML omitted -->.</p>
-<p>Any event coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted --> will be delivered to <!-- raw HTML omitted -->actor<!-- raw HTML omitted -->, bypassing<br />
-the usual event delivery mechanism, until the grab is released by<br />
+<p>Any event coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted --> will be delivered to <!-- raw HTML omitted -->actor<!-- raw HTML omitted -->, bypassing
+the usual event delivery mechanism, until the grab is released by
 calling clutter_input_device_ungrab().</p>
-<p>The grab is client-side: even if the windowing system used by the Clutter<br />
+<p>The grab is client-side: even if the windowing system used by the Clutter
 backend has the concept of &quot;device grabs&quot;, Clutter will not use them.</p>
-<p>Only Clutter::InputDevice of types %CLUTTER_POINTER_DEVICE and<br />
+<p>Only Clutter::InputDevice of types %CLUTTER_POINTER_DEVICE and
 %CLUTTER_KEYBOARD_DEVICE can hold a grab.</p>
 
 
@@ -2344,7 +2344,7 @@ backend has the concept of &quot;device grabs&quot;, Clutter will not use them.<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves a pointer to the Clutter::Actor currently grabbing all<br />
+    <p>Retrieves a pointer to the Clutter::Actor currently grabbing all
 the events coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted -->.</p>
 
 
@@ -2384,7 +2384,7 @@ the events coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted -->.
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves whether <!-- raw HTML omitted -->device<!-- raw HTML omitted --> has a pointer that follows the<br />
+    <p>Retrieves whether <!-- raw HTML omitted -->device<!-- raw HTML omitted --> has a pointer that follows the
 device motion.</p>
 
 
@@ -2636,10 +2636,10 @@ device motion.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Translates a hardware keycode from a Clutter::KeyEvent to the<br />
-equivalent evdev keycode. Note that depending on the input backend<br />
-used by Clutter this function can fail if there is no obvious<br />
-mapping between the key codes. The hardware keycode can be taken<br />
+    <p>Translates a hardware keycode from a Clutter::KeyEvent to the
+equivalent evdev keycode. Note that depending on the input backend
+used by Clutter this function can fail if there is no obvious
+mapping between the key codes. The hardware keycode can be taken
 from the Clutter::KeyEvent.hardware_keycode member of #ClutterKeyEvent.</p>
 
 
@@ -2713,7 +2713,7 @@ from the Clutter::KeyEvent.hardware_keycode member of #ClutterKeyEvent.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the current modifiers state of the device, as seen<br />
+    <p>Retrieves the current modifiers state of the device, as seen
 by the last event Clutter processed.</p>
 
 
@@ -3188,7 +3188,7 @@ by the last event Clutter processed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves a pointer to the Clutter::Actor currently grabbing the<br />
+    <p>Retrieves a pointer to the Clutter::Actor currently grabbing the
 touch events coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted --> given the <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->.</p>
 
 
@@ -3247,13 +3247,13 @@ touch events coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted --
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Acquires a grab on <!-- raw HTML omitted -->actor<!-- raw HTML omitted --> for the given <!-- raw HTML omitted -->device<!-- raw HTML omitted --> and the given touch<br />
+    <p>Acquires a grab on <!-- raw HTML omitted -->actor<!-- raw HTML omitted --> for the given <!-- raw HTML omitted -->device<!-- raw HTML omitted --> and the given touch
 <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->.</p>
-<p>Any touch event coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted --> and from <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> will be<br />
-delivered to <!-- raw HTML omitted -->actor<!-- raw HTML omitted -->, bypassing the usual event delivery mechanism,<br />
-until the grab is released by calling<br />
+<p>Any touch event coming from <!-- raw HTML omitted -->device<!-- raw HTML omitted --> and from <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> will be
+delivered to <!-- raw HTML omitted -->actor<!-- raw HTML omitted -->, bypassing the usual event delivery mechanism,
+until the grab is released by calling
 clutter_input_device_sequence_ungrab().</p>
-<p>The grab is client-side: even if the windowing system used by the Clutter<br />
+<p>The grab is client-side: even if the windowing system used by the Clutter
 backend has the concept of &quot;device grabs&quot;, Clutter will not use them.</p>
 
 
@@ -3323,7 +3323,7 @@ backend has the concept of &quot;device grabs&quot;, Clutter will not use them.<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Releases the grab on the <!-- raw HTML omitted -->device<!-- raw HTML omitted --> for the given <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->, if one is<br />
+    <p>Releases the grab on the <!-- raw HTML omitted -->device<!-- raw HTML omitted --> for the given <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->, if one is
 in place.</p>
 
 
@@ -3379,7 +3379,7 @@ in place.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the keyval and modifiers at the given <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> for <!-- raw HTML omitted -->device<!-- raw HTML omitted -->.</p>
-<p>Clutter will use the keyval and modifiers set when filling out<br />
+<p>Clutter will use the keyval and modifiers set when filling out
 an event coming from the same input device.</p>
 
 
@@ -3482,8 +3482,8 @@ an event coming from the same input device.</p>
       
       
         &mdash;
-        <div class='inline'><p>a<br />
-list of Clutter::InputDevice, or nil. The contents of the list are<br />
+        <div class='inline'><p>a
+list of Clutter::InputDevice, or nil. The contents of the list are
 owned by the device. Use g_list_free() when done</p>
 </div>
       
@@ -3541,41 +3541,41 @@ owned by the device. Use g_list_free() when done</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Forcibly updates the state of the <!-- raw HTML omitted -->device<!-- raw HTML omitted --> using a Clutter::Event</p>
-<p>This function should never be used by applications: it is meant<br />
+<p>This function should never be used by applications: it is meant
 for integration with embedding toolkits, like clutter-gtk</p>
-<p>Embedding toolkits that disable the event collection inside Clutter<br />
-need to use this function to update the state of input devices depending<br />
-on a Clutter::Event that they are going to submit to the event handling code<br />
-in Clutter though clutter_do_event(). Since the input devices hold the state<br />
-that is going to be used to fill in fields like the Clutter::ButtonEvent<br />
-click count, or to emit synthesized events like %CLUTTER_ENTER and<br />
-%CLUTTER_LEAVE, it is necessary for embedding toolkits to also be<br />
+<p>Embedding toolkits that disable the event collection inside Clutter
+need to use this function to update the state of input devices depending
+on a Clutter::Event that they are going to submit to the event handling code
+in Clutter though clutter_do_event(). Since the input devices hold the state
+that is going to be used to fill in fields like the Clutter::ButtonEvent
+click count, or to emit synthesized events like %CLUTTER_ENTER and
+%CLUTTER_LEAVE, it is necessary for embedding toolkits to also be
 responsible of updating the input device state.</p>
-<p>For instance, this might be the code to translate an embedding toolkit<br />
-native motion notification into a Clutter Clutter::MotionEvent and ask<br />
+<p>For instance, this might be the code to translate an embedding toolkit
+native motion notification into a Clutter Clutter::MotionEvent and ask
 Clutter to process it:</p>
-<p>|[<br />
+<p>|[
 ClutterEvent c_event;</p>
 <p>translate_native_event_to_clutter (native_event, &amp;c_event);</p>
-<p>clutter_do_event (&amp;c_event);<br />
+<p>clutter_do_event (&amp;c_event);
 ]|</p>
-<p>Before letting clutter_do_event() process the event, it is necessary to call<br />
+<p>Before letting clutter_do_event() process the event, it is necessary to call
 clutter_input_device_update_from_event():</p>
-<p>|[<br />
-ClutterEvent c_event;<br />
-ClutterDeviceManager *manager;<br />
+<p>|[
+ClutterEvent c_event;
+ClutterDeviceManager *manager;
 ClutterInputDevice *device;</p>
 <p>translate_native_event_to_clutter (native_event, &amp;c_event);</p>
-<p>// get the device manager<br />
+<p>// get the device manager
 manager = clutter_device_manager_get_default ();</p>
-<p>// use the default Core Pointer that Clutter backends register by default<br />
+<p>// use the default Core Pointer that Clutter backends register by default
 device = clutter_device_manager_get_core_device (manager, %CLUTTER_POINTER_DEVICE);</p>
-<p>// update the state of the input device<br />
+<p>// update the state of the input device
 clutter_input_device_update_from_event (device, &amp;c_event, FALSE);</p>
-<p>clutter_do_event (&amp;c_event);<br />
+<p>clutter_do_event (&amp;c_event);
 ]|</p>
-<p>The <!-- raw HTML omitted -->update_stage<!-- raw HTML omitted --> boolean argument should be used when the input device<br />
-enters and leaves a Clutter::Stage; it will use the #ClutterStage field<br />
+<p>The <!-- raw HTML omitted -->update_stage<!-- raw HTML omitted --> boolean argument should be used when the input device
+enters and leaves a Clutter::Stage; it will use the #ClutterStage field
 of the passed <!-- raw HTML omitted -->event<!-- raw HTML omitted --> to update the stage associated to the input device.</p>
 
 
@@ -3610,7 +3610,7 @@ of the passed <!-- raw HTML omitted -->event<!-- raw HTML omitted --> to update 
       
       
         &mdash;
-        <div class='inline'><p>whether to update the Clutter::Stage of the <!-- raw HTML omitted -->device<!-- raw HTML omitted --><br />
+        <div class='inline'><p>whether to update the Clutter::Stage of the <!-- raw HTML omitted -->device<!-- raw HTML omitted -->
 using the stage of the event</p>
 </div>
       
@@ -3748,7 +3748,7 @@ using the stage of the event</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

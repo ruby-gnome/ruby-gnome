@@ -1452,14 +1452,14 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new, non-default stage. A non-default stage is a new<br />
-top-level actor which can be used as another container. It works<br />
-exactly like the default stage, but while clutter_stage_get_default()<br />
-will always return the same instance, you will have to keep a pointer<br />
+    <p>Creates a new, non-default stage. A non-default stage is a new
+top-level actor which can be used as another container. It works
+exactly like the default stage, but while clutter_stage_get_default()
+will always return the same instance, you will have to keep a pointer
 to any Clutter::Stage returned by clutter_stage_new().</p>
-<p>The ability to support multiple stages depends on the current<br />
-backend. Use clutter_feature_available() and<br />
-%CLUTTER_FEATURE_STAGE_MULTIPLE to check at runtime whether a<br />
+<p>The ability to support multiple stages depends on the current
+backend. Use clutter_feature_available() and
+%CLUTTER_FEATURE_STAGE_MULTIPLE to check at runtime whether a
 backend supports multiple stages.</p>
 
 
@@ -1490,18 +1490,18 @@ backend supports multiple stages.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves a Clutter::Stage singleton.</p>
-<p>This function is not as useful as it sounds, and will most likely<br />
-by deprecated in the future. Application code should only create<br />
-a Clutter::Stage instance using clutter_stage_new(), and manage the<br />
+<p>This function is not as useful as it sounds, and will most likely
+by deprecated in the future. Application code should only create
+a Clutter::Stage instance using clutter_stage_new(), and manage the
 lifetime of the stage manually.</p>
-<p>The default stage singleton has a platform-specific behaviour: on<br />
-platforms without the %CLUTTER_FEATURE_STAGE_MULTIPLE feature flag<br />
-set, the first Clutter::Stage instance will also be set to be the<br />
-default stage instance, and this function will always return a<br />
+<p>The default stage singleton has a platform-specific behaviour: on
+platforms without the %CLUTTER_FEATURE_STAGE_MULTIPLE feature flag
+set, the first Clutter::Stage instance will also be set to be the
+default stage instance, and this function will always return a
 pointer to it.</p>
-<p>On platforms with the %CLUTTER_FEATURE_STAGE_MULTIPLE feature flag<br />
-set, the default stage will be created by the first call to this<br />
-function, and every following call will return the same pointer to<br />
+<p>On platforms with the %CLUTTER_FEATURE_STAGE_MULTIPLE feature flag
+set, the default stage will be created by the first call to this
+function, and every following call will return the same pointer to
 it.</p>
 
 
@@ -1520,8 +1520,8 @@ it.</p>
       
       
         &mdash;
-        <div class='inline'><p>the main<br />
-Clutter::Stage. You should never destroy or unref the returned<br />
+        <div class='inline'><p>the main
+Clutter::Stage. You should never destroy or unref the returned
 actor.</p>
 </div>
       
@@ -1567,7 +1567,7 @@ actor.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the Clutter::Stage should accept focus, and false<br />
+        <div class='inline'><p>true if the Clutter::Stage should accept focus, and false
 otherwise</p>
 </div>
       
@@ -1907,8 +1907,8 @@ otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This function essentially makes sure the right GL context is<br />
-current for the passed stage. It is not intended to<br />
+    <p>This function essentially makes sure the right GL context is
+current for the passed stage. It is not intended to
 be used by applications.</p>
 
 
@@ -1945,8 +1945,8 @@ be used by applications.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Ensures that <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> is redrawn</p>
-<p>This function should not be called by applications: it is<br />
-used when embedding a Clutter::Stage into a toolkit with<br />
+<p>This function should not be called by applications: it is
+used when embedding a Clutter::Stage into a toolkit with
 another windowing system, like GTK+.</p>
 
 
@@ -1982,11 +1982,11 @@ another windowing system, like GTK+.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Ensures that the GL viewport is updated with the current<br />
+    <p>Ensures that the GL viewport is updated with the current
 stage window size.</p>
 <p>This function will queue a redraw of <!-- raw HTML omitted -->stage<!-- raw HTML omitted -->.</p>
-<p>This function should not be called by applications; it is used<br />
-when embedding a Clutter::Stage into a toolkit with another<br />
+<p>This function should not be called by applications; it is used
+when embedding a Clutter::Stage into a toolkit with another
 windowing system, like GTK+.</p>
 
 
@@ -2023,7 +2023,7 @@ windowing system, like GTK+.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>This function is used to emit an event on the main stage.</p>
-<p>You should rarely need to use this function, except for<br />
+<p>You should rarely need to use this function, except for
 synthetised events.</p>
 
 
@@ -2082,7 +2082,7 @@ synthetised events.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The settings for the GL &quot;fog&quot;, used only if Clutter::Stage:use-fog<br />
+    <p>The settings for the GL &quot;fog&quot;, used only if Clutter::Stage:use-fog
 is set to true</p>
 
 
@@ -2122,7 +2122,7 @@ is set to true</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The settings for the GL &quot;fog&quot;, used only if Clutter::Stage:use-fog<br />
+    <p>The settings for the GL &quot;fog&quot;, used only if Clutter::Stage:use-fog
 is set to true</p>
 
 
@@ -2229,15 +2229,15 @@ is set to true</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks to place the stage window in the fullscreen or unfullscreen<br />
+    <p>Asks to place the stage window in the fullscreen or unfullscreen
 states.</p>
-<p>( Note that you shouldn't assume the window is definitely full screen<br />
-afterward, because other entities (e.g. the user or window manager)<br />
-could unfullscreen it again, and not all window managers honor<br />
+<p>( Note that you shouldn't assume the window is definitely full screen
+afterward, because other entities (e.g. the user or window manager)
+could unfullscreen it again, and not all window managers honor
 requests to fullscreen windows.</p>
-<p>If you want to receive notification of the fullscreen state you<br />
-should either use the Clutter::Stage::fullscreen and<br />
-Clutter::Stage::unfullscreen signals, or use the notify signal<br />
+<p>If you want to receive notification of the fullscreen state you
+should either use the Clutter::Stage::fullscreen and
+Clutter::Stage::unfullscreen signals, or use the notify signal
 for the Clutter::Stage:fullscreen-set property</p>
 
 
@@ -2397,9 +2397,9 @@ for the Clutter::Stage:fullscreen-set property</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks the scene at the coordinates <!-- raw HTML omitted -->x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y<!-- raw HTML omitted --> and returns a pointer<br />
+    <p>Checks the scene at the coordinates <!-- raw HTML omitted -->x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y<!-- raw HTML omitted --> and returns a pointer
 to the Clutter::Actor at those coordinates.</p>
-<p>By using <!-- raw HTML omitted -->pick_mode<!-- raw HTML omitted --> it is possible to control which actors will be<br />
+<p>By using <!-- raw HTML omitted -->pick_mode<!-- raw HTML omitted --> it is possible to control which actors will be
 painted and thus available.</p>
 
 
@@ -2467,7 +2467,7 @@ painted and thus available.</p>
       
       
         &mdash;
-        <div class='inline'><p>the actor at the specified coordinates,<br />
+        <div class='inline'><p>the actor at the specified coordinates,
 if any</p>
 </div>
       
@@ -2597,10 +2597,10 @@ if any</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the minimum size for a stage window as set using<br />
+    <p>Retrieves the minimum size for a stage window as set using
 clutter_stage_set_minimum_size().</p>
-<p>The returned size may not correspond to the actual minimum size and<br />
-it is specific to the Clutter::Stage implementation inside the<br />
+<p>The returned size may not correspond to the actual minimum size and
+it is specific to the Clutter::Stage implementation inside the
 Clutter backend</p>
 
 
@@ -2620,7 +2620,7 @@ Clutter backend</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the minimum width, in pixels,<br />
+        <div class='inline'><p>return location for the minimum width, in pixels,
 or nil</p>
 </div>
       
@@ -2636,7 +2636,7 @@ or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the minimum height, in pixels,<br />
+        <div class='inline'><p>return location for the minimum height, in pixels,
 or nil</p>
 </div>
       
@@ -2691,7 +2691,7 @@ or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for a<br />
+        <div class='inline'><p>return location for a
 Clutter::Perspective</p>
 </div>
       
@@ -2727,14 +2727,14 @@ Clutter::Perspective</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the bounds of the current redraw for <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> in stage pixel<br />
-coordinates. E.g., if only a single actor has queued a redraw then<br />
-Clutter may redraw the stage with a clip so that it doesn't have to<br />
-paint every pixel in the stage. This function would then return the<br />
-bounds of that clip. An application can use this information to<br />
-avoid some extra work if it knows that some regions of the stage<br />
-aren't going to be painted. This should only be called while the<br />
-stage is being painted. If there is no current redraw clip then<br />
+    <p>Gets the bounds of the current redraw for <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> in stage pixel
+coordinates. E.g., if only a single actor has queued a redraw then
+Clutter may redraw the stage with a clip so that it doesn't have to
+paint every pixel in the stage. This function would then return the
+bounds of that clip. An application can use this information to
+avoid some extra work if it knows that some regions of the stage
+aren't going to be painted. This should only be called while the
+stage is being painted. If there is no current redraw clip then
 this function will set <!-- raw HTML omitted -->clip<!-- raw HTML omitted --> to the full extents of the stage.</p>
 
 
@@ -2824,7 +2824,7 @@ this function will set <!-- raw HTML omitted -->clip<!-- raw HTML omitted --> to
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks if <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> is the default stage, or an instance created using<br />
+    <p>Checks if <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> is the default stage, or an instance created using
 clutter_stage_new() but internally using the same implementation.</p>
 
 
@@ -2864,7 +2864,7 @@ clutter_stage_new() but internally using the same implementation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The Clutter::Actor that will receive key events from the underlying<br />
+    <p>The Clutter::Actor that will receive key events from the underlying
 windowing system.</p>
 <p>If nil, the Clutter::Stage will receive the events.</p>
 
@@ -2905,7 +2905,7 @@ windowing system.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The Clutter::Actor that will receive key events from the underlying<br />
+    <p>The Clutter::Actor that will receive key events from the underlying
 windowing system.</p>
 <p>If nil, the Clutter::Stage will receive the events.</p>
 
@@ -2992,7 +2992,7 @@ windowing system.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the per-actor motion event delivery is enabled<br />
+        <div class='inline'><p>true if the per-actor motion event delivery is enabled
 and false otherwise</p>
 </div>
       
@@ -3014,10 +3014,10 @@ and false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets whether per-actor motion events (and relative crossing<br />
+    <p>Sets whether per-actor motion events (and relative crossing
 events) should be disabled or not.</p>
 <p>The default is true.</p>
-<p>If <!-- raw HTML omitted -->enable<!-- raw HTML omitted --> is false the following signals will not be emitted<br />
+<p>If <!-- raw HTML omitted -->enable<!-- raw HTML omitted --> is false the following signals will not be emitted
 by the actors children of <!-- raw HTML omitted -->stage<!-- raw HTML omitted -->:</p>
 <ul>
 <li>Clutter::Actor::motion-event</li>
@@ -3025,11 +3025,11 @@ by the actors children of <!-- raw HTML omitted -->stage<!-- raw HTML omitted --
 <li>Clutter::Actor::leave-event</li>
 </ul>
 <p>The events will still be delivered to the Clutter::Stage.</p>
-<p>The main side effect of this function is that disabling the motion<br />
-events will disable picking to detect the Clutter::Actor underneath<br />
-the pointer for each motion event. This is useful, for instance,<br />
-when dragging a Clutter::Actor across the <!-- raw HTML omitted -->stage<!-- raw HTML omitted -->: the actor underneath<br />
-the pointer is not going to change, so it's meaningless to perform<br />
+<p>The main side effect of this function is that disabling the motion
+events will disable picking to detect the Clutter::Actor underneath
+the pointer for each motion event. This is useful, for instance,
+when dragging a Clutter::Actor across the <!-- raw HTML omitted -->stage<!-- raw HTML omitted -->: the actor underneath
+the pointer is not going to change, so it's meaningless to perform
 a pick.</p>
 
 
@@ -3049,7 +3049,7 @@ a pick.</p>
       
       
         &mdash;
-        <div class='inline'><p>true to enable the motion events delivery, and false<br />
+        <div class='inline'><p>true to enable the motion events delivery, and false
 otherwise</p>
 </div>
       
@@ -3103,7 +3103,7 @@ otherwise</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the stage should not clear itself on every paint<br />
+        <div class='inline'><p>true if the stage should not clear itself on every paint
 cycle, and false otherwise</p>
 </div>
       
@@ -3125,7 +3125,7 @@ cycle, and false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether or not the Clutter::Stage should clear its contents<br />
+    <p>Whether or not the Clutter::Stage should clear its contents
 before each paint cycle.</p>
 <p>See clutter_stage_set_no_clear_hint() for further information.</p>
 
@@ -3194,7 +3194,7 @@ before each paint cycle.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether or not the Clutter::Stage should clear its contents<br />
+    <p>Whether or not the Clutter::Stage should clear its contents
 before each paint cycle.</p>
 <p>See clutter_stage_set_no_clear_hint() for further information.</p>
 
@@ -3341,7 +3341,7 @@ before each paint cycle.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The parameters used for the perspective projection from 3D<br />
+    <p>The parameters used for the perspective projection from 3D
 coordinates to 2D</p>
 
 
@@ -3381,7 +3381,7 @@ coordinates to 2D</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The parameters used for the perspective projection from 3D<br />
+    <p>The parameters used for the perspective projection from 3D
 coordinates to 2D</p>
 
 
@@ -3450,7 +3450,7 @@ coordinates to 2D</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Queues a redraw for the passed stage.</p>
-<p>Applications should call clutter_actor_queue_redraw() and not<br />
+<p>Applications should call clutter_actor_queue_redraw() and not
 this function.</p>
 
 
@@ -3486,9 +3486,9 @@ this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes a screenshot of the stage in RGBA 8bit data, returns a<br />
+    <p>Makes a screenshot of the stage in RGBA 8bit data, returns a
 linear buffer with <!-- raw HTML omitted -->width<!-- raw HTML omitted --> * 4 as rowstride.</p>
-<p>The alpha data contained in the returned buffer is driver-dependent,<br />
+<p>The alpha data contained in the returned buffer is driver-dependent,
 and not guaranteed to hold any sensible value.</p>
 
 
@@ -3538,7 +3538,7 @@ and not guaranteed to hold any sensible value.</p>
       
       
         &mdash;
-        <div class='inline'><p>Width dimention of pixels to be read, or -1 for the<br />
+        <div class='inline'><p>Width dimention of pixels to be read, or -1 for the
 entire stage width</p>
 </div>
       
@@ -3554,7 +3554,7 @@ entire stage width</p>
       
       
         &mdash;
-        <div class='inline'><p>Height dimention of pixels to be read, or -1 for the<br />
+        <div class='inline'><p>Height dimention of pixels to be read, or -1 for the
 entire stage height</p>
 </div>
       
@@ -3573,8 +3573,8 @@ entire stage height</p>
       
       
         &mdash;
-        <div class='inline'><p>a pointer to newly allocated memory with the buffer<br />
-or nil if the read failed. Use g_free() on the returned data<br />
+        <div class='inline'><p>a pointer to newly allocated memory with the buffer
+or nil if the read failed. Use g_free() on the returned data
 to release the resources it has allocated.</p>
 </div>
       
@@ -3596,11 +3596,11 @@ to release the resources it has allocated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the minimum size for a stage window, if the default backend<br />
+    <p>Sets the minimum size for a stage window, if the default backend
 uses Clutter::Stage inside a window</p>
-<p>This is a convenience function, and it is equivalent to setting the<br />
+<p>This is a convenience function, and it is equivalent to setting the
 Clutter::Actor:min-width and #ClutterActor:min-height on <!-- raw HTML omitted -->stage<!-- raw HTML omitted --></p>
-<p>If the current size of <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> is smaller than the minimum size, the<br />
+<p>If the current size of <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> is smaller than the minimum size, the
 <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> will be resized to the new <!-- raw HTML omitted -->width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->height<!-- raw HTML omitted --></p>
 <p>This function has no effect if <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> is fullscreen</p>
 
@@ -3724,7 +3724,7 @@ Clutter::Actor:min-width and #ClutterActor:min-height on <!-- raw HTML omitted -
       
       
         &mdash;
-        <div class='inline'><p>true if the motion events are being throttled,<br />
+        <div class='inline'><p>true if the motion events are being throttled,
 and false otherwise</p>
 </div>
       
@@ -3746,12 +3746,12 @@ and false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets whether motion events received between redraws should<br />
-be throttled or not. If motion events are throttled, those<br />
-events received by the windowing system between redraws will<br />
-be compressed so that only the last event will be propagated<br />
+    <p>Sets whether motion events received between redraws should
+be throttled or not. If motion events are throttled, those
+events received by the windowing system between redraws will
+be compressed so that only the last event will be propagated
 to the <!-- raw HTML omitted -->stage<!-- raw HTML omitted --> and its actors.</p>
-<p>This function should only be used if you want to have all<br />
+<p>This function should only be used if you want to have all
 the motion events delivered to your application code.</p>
 
 
@@ -3930,7 +3930,7 @@ the motion events delivered to your application code.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the stage should honour the opacity and the<br />
+        <div class='inline'><p>true if the stage should honour the opacity and the
 alpha channel of the stage color</p>
 </div>
       
@@ -3952,9 +3952,9 @@ alpha channel of the stage color</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the Clutter::Stage should honour the alpha component of the<br />
-Clutter::Stage:color property when painting. If Clutter is run under<br />
-a compositing manager this will result in the stage being blended<br />
+    <p>Whether the Clutter::Stage should honour the alpha component of the
+Clutter::Stage:color property when painting. If Clutter is run under
+a compositing manager this will result in the stage being blended
 with the underlying window(s)</p>
 
 
@@ -4022,9 +4022,9 @@ with the underlying window(s)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the Clutter::Stage should honour the alpha component of the<br />
-Clutter::Stage:color property when painting. If Clutter is run under<br />
-a compositing manager this will result in the stage being blended<br />
+    <p>Whether the Clutter::Stage should honour the alpha component of the
+Clutter::Stage:color property when painting. If Clutter is run under
+a compositing manager this will result in the stage being blended
 with the underlying window(s)</p>
 
 
@@ -4103,8 +4103,8 @@ with the underlying window(s)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the stage should use a linear GL &quot;fog&quot; in creating the<br />
-depth-cueing effect, to enhance the perception of depth by fading<br />
+    <p>Whether the stage should use a linear GL &quot;fog&quot; in creating the
+depth-cueing effect, to enhance the perception of depth by fading
 actors farther from the viewpoint.</p>
 
 
@@ -4172,8 +4172,8 @@ actors farther from the viewpoint.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the stage should use a linear GL &quot;fog&quot; in creating the<br />
-depth-cueing effect, to enhance the perception of depth by fading<br />
+    <p>Whether the stage should use a linear GL &quot;fog&quot; in creating the
+depth-cueing effect, to enhance the perception of depth by fading
 actors farther from the viewpoint.</p>
 
 
@@ -4354,7 +4354,7 @@ actors farther from the viewpoint.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

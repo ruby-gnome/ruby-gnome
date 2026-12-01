@@ -105,21 +105,21 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Stores page size, orientation and margins for printing.</p>
-<p>The idea is that you can get one of these from the page setup dialog<br />
-and then pass it to the <code>GtkPrintOperation</code> when printing.<br />
-The benefit of splitting this out of the <code>GtkPrintSettings</code> is that<br />
-these affect the actual layout of the page, and thus need to be set<br />
+<p>The idea is that you can get one of these from the page setup dialog
+and then pass it to the <code>GtkPrintOperation</code> when printing.
+The benefit of splitting this out of the <code>GtkPrintSettings</code> is that
+these affect the actual layout of the page, and thus need to be set
 long before user prints.</p>
-<h2 id="margins">Margins<a href="#margins" aria-label="Link to heading 'Margins'" data-heading-content="Margins" class="anchor"></a></h2>
-<p>The margins specified in this object are the “print margins”, i.e. the<br />
-parts of the page that the printer cannot print on. These are different<br />
-from the layout margins that a word processor uses; they are typically<br />
+<h2>Margins</h2>
+<p>The margins specified in this object are the “print margins”, i.e. the
+parts of the page that the printer cannot print on. These are different
+from the layout margins that a word processor uses; they are typically
 used to determine the minimal size for the layout margins.</p>
-<p>To obtain a <code>GtkPageSetup</code> use [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.new] to get the defaults,<br />
-or use [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.print_run_page_setup_dialog] to show the page setup dialog<br />
+<p>To obtain a <code>GtkPageSetup</code> use [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.new] to get the defaults,
+or use [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.print_run_page_setup_dialog] to show the page setup dialog
 and receive the resulting page setup.</p>
-<h2 id="a-page-setup-dialog">A page setup dialog<a href="#a-page-setup-dialog" aria-label="Link to heading 'A page setup dialog'" data-heading-content="A page setup dialog" class="anchor"></a></h2>
-<pre class="code c"><code class="c">static GtkPrintSettings *settings = NULL;
+<h2>A page setup dialog</h2>
+<pre class="code language-c"><code class="language-c">static GtkPrintSettings *settings = NULL;
 static GtkPageSetup *page_setup = NULL;
 
 static void
@@ -733,9 +733,9 @@ do_page_setup (void)
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reads the page setup from the group <!-- raw HTML omitted -->group_name<!-- raw HTML omitted --> in the key file<br />
+    <p>Reads the page setup from the group <!-- raw HTML omitted -->group_name<!-- raw HTML omitted --> in the key file
 <!-- raw HTML omitted -->key_file<!-- raw HTML omitted -->.</p>
-<p>Returns a new <code>GtkPageSetup</code> object with the restored<br />
+<p>Returns a new <code>GtkPageSetup</code> object with the restored
 page setup, or nil if an error occurred.</p>
 
 
@@ -770,7 +770,7 @@ page setup, or nil if an error occurred.</p>
       
       
         &mdash;
-        <div class='inline'><p>the name of the group in the key_file to read<br />
+        <div class='inline'><p>the name of the group in the key_file to read
 to use the default name “Page Setup”</p>
 </div>
       
@@ -956,8 +956,8 @@ to use the default name “Page Setup”</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the page height in units of <!-- raw HTML omitted -->unit<!-- raw HTML omitted -->.</p>
-<p>Note that this function takes orientation<br />
-and margins into consideration.<br />
+<p>Note that this function takes orientation
+and margins into consideration.
 See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_paper_height].</p>
 
 
@@ -1017,8 +1017,8 @@ See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_p
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the page width in units of <!-- raw HTML omitted -->unit<!-- raw HTML omitted -->.</p>
-<p>Note that this function takes orientation<br />
-and margins into consideration.<br />
+<p>Note that this function takes orientation
+and margins into consideration.
 See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_paper_width].</p>
 
 
@@ -1078,8 +1078,8 @@ See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_p
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the paper height in units of <!-- raw HTML omitted -->unit<!-- raw HTML omitted -->.</p>
-<p>Note that this function takes orientation,<br />
-but not margins into consideration.<br />
+<p>Note that this function takes orientation,
+but not margins into consideration.
 See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_page_height].</p>
 
 
@@ -1139,8 +1139,8 @@ See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_p
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the paper width in units of <!-- raw HTML omitted -->unit<!-- raw HTML omitted -->.</p>
-<p>Note that this function takes orientation,<br />
-but not margins into consideration.<br />
+<p>Note that this function takes orientation,
+but not margins into consideration.
 See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_page_width].</p>
 
 
@@ -1374,7 +1374,7 @@ See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_p
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reads the page setup from the group <!-- raw HTML omitted -->group_name<!-- raw HTML omitted --> in the key file<br />
+    <p>Reads the page setup from the group <!-- raw HTML omitted -->group_name<!-- raw HTML omitted --> in the key file
 <!-- raw HTML omitted -->key_file<!-- raw HTML omitted -->.</p>
 
 
@@ -1409,7 +1409,7 @@ See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.get_p
       
       
         &mdash;
-        <div class='inline'><p>the name of the group in the key_file to read<br />
+        <div class='inline'><p>the name of the group in the key_file to read
 to use the default name “Page Setup”</p>
 </div>
       
@@ -1581,7 +1581,7 @@ to use the default name “Page Setup”</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the paper size of the <code>GtkPageSetup</code> without<br />
+    <p>Sets the paper size of the <code>GtkPageSetup</code> without
 changing the margins.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PageSetup.set_paper_size_and_default_margins].</p>
 
@@ -1637,7 +1637,7 @@ changing the margins.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the paper size of the <code>GtkPageSetup</code> and modifies<br />
+    <p>Sets the paper size of the <code>GtkPageSetup</code> and modifies
 the margins according to the new paper size.</p>
 
 
@@ -2099,7 +2099,7 @@ the margins according to the new paper size.</p>
       
       
         &mdash;
-        <div class='inline'><p>the group to add the settings to in <!-- raw HTML omitted -->key_file<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>the group to add the settings to in <!-- raw HTML omitted -->key_file<!-- raw HTML omitted -->,
 or nil to use the default name “Page Setup”</p>
 </div>
       
@@ -2131,7 +2131,7 @@ or nil to use the default name “Page Setup”</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

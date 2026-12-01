@@ -1799,13 +1799,13 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the access time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and returns it as a<br />
+    <p>Gets the access time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and returns it as a
 GDate::Time.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
-%G_FILE_ATTRIBUTE_TIME_ACCESS. If %G_FILE_ATTRIBUTE_TIME_ACCESS_USEC is<br />
-provided, the resulting GDate::Time will additionally have microsecond<br />
+<p>It is an error to call this if the GFile::Info does not contain
+%G_FILE_ATTRIBUTE_TIME_ACCESS. If %G_FILE_ATTRIBUTE_TIME_ACCESS_USEC is
+provided, the resulting GDate::Time will additionally have microsecond
 precision.</p>
-<p>If nanosecond precision is needed, %G_FILE_ATTRIBUTE_TIME_ACCESS_NSEC must<br />
+<p>If nanosecond precision is needed, %G_FILE_ATTRIBUTE_TIME_ACCESS_NSEC must
 be queried separately using g_file_info_get_attribute_uint32().</p>
 
 
@@ -1845,8 +1845,8 @@ be queried separately using g_file_info_get_attribute_uint32().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the %G_FILE_ATTRIBUTE_TIME_ACCESS and<br />
-%G_FILE_ATTRIBUTE_TIME_ACCESS_USEC attributes in the file info to the<br />
+    <p>Sets the %G_FILE_ATTRIBUTE_TIME_ACCESS and
+%G_FILE_ATTRIBUTE_TIME_ACCESS_USEC attributes in the file info to the
 given date/time value.</p>
 <p>%G_FILE_ATTRIBUTE_TIME_ACCESS_NSEC will be cleared.</p>
 
@@ -1992,8 +1992,8 @@ given date/time value.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the file's content type.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
-%G_FILE_ATTRIBUTE_STANDARD_CONTENT_TYPE.<br />
+<p>It is an error to call this if the GFile::Info does not contain
+%G_FILE_ATTRIBUTE_STANDARD_CONTENT_TYPE.
 or nil if unknown.</p>
 
 
@@ -2033,7 +2033,7 @@ or nil if unknown.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the content type attribute for a given GFile::Info.<br />
+    <p>Sets the content type attribute for a given GFile::Info.
 See %G_FILE_ATTRIBUTE_STANDARD_CONTENT_TYPE.</p>
 
 
@@ -2088,7 +2088,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_CONTENT_TYPE.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>First clears all of the <a href="file-attributes.html#file-attributes">GFileAttribute</a> of<br />
+    <p>First clears all of the <a href="file-attributes.html#file-attributes">GFileAttribute</a> of
 <!-- raw HTML omitted -->dest_info<!-- raw HTML omitted -->, and then copies all of the file attributes from <!-- raw HTML omitted -->src_info<!-- raw HTML omitted --> to <!-- raw HTML omitted -->dest_info<!-- raw HTML omitted -->.</p>
 
 
@@ -2143,13 +2143,13 @@ See %G_FILE_ATTRIBUTE_STANDARD_CONTENT_TYPE.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the creation time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and returns it as a<br />
+    <p>Gets the creation time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and returns it as a
 GDate::Time.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
-%G_FILE_ATTRIBUTE_TIME_CREATED. If %G_FILE_ATTRIBUTE_TIME_CREATED_USEC is<br />
-provided, the resulting GDate::Time will additionally have microsecond<br />
+<p>It is an error to call this if the GFile::Info does not contain
+%G_FILE_ATTRIBUTE_TIME_CREATED. If %G_FILE_ATTRIBUTE_TIME_CREATED_USEC is
+provided, the resulting GDate::Time will additionally have microsecond
 precision.</p>
-<p>If nanosecond precision is needed, %G_FILE_ATTRIBUTE_TIME_CREATED_NSEC must<br />
+<p>If nanosecond precision is needed, %G_FILE_ATTRIBUTE_TIME_CREATED_NSEC must
 be queried separately using g_file_info_get_attribute_uint32().</p>
 
 
@@ -2189,8 +2189,8 @@ be queried separately using g_file_info_get_attribute_uint32().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the %G_FILE_ATTRIBUTE_TIME_CREATED and<br />
-%G_FILE_ATTRIBUTE_TIME_CREATED_USEC attributes in the file info to the<br />
+    <p>Sets the %G_FILE_ATTRIBUTE_TIME_CREATED and
+%G_FILE_ATTRIBUTE_TIME_CREATED_USEC attributes in the file info to the
 given date/time value.</p>
 <p>%G_FILE_ATTRIBUTE_TIME_CREATED_NSEC will be cleared.</p>
 
@@ -2246,8 +2246,8 @@ given date/time value.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the GDate::Time representing the deletion date of the file, as<br />
-available in %G_FILE_ATTRIBUTE_TRASH_DELETION_DATE. If the<br />
+    <p>Returns the GDate::Time representing the deletion date of the file, as
+available in %G_FILE_ATTRIBUTE_TRASH_DELETION_DATE. If the
 %G_FILE_ATTRIBUTE_TRASH_DELETION_DATE attribute is unset, nil is returned.</p>
 
 
@@ -2288,7 +2288,7 @@ available in %G_FILE_ATTRIBUTE_TRASH_DELETION_DATE. If the<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets a display name for a file. This is guaranteed to always be set.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME.</p>
 
 
@@ -2328,7 +2328,7 @@ available in %G_FILE_ATTRIBUTE_TRASH_DELETION_DATE. If the<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the display name for the current GFile::Info.<br />
+    <p>Sets the display name for the current GFile::Info.
 See %G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME.</p>
 
 
@@ -2423,7 +2423,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the edit name for a file.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_EDIT_NAME.</p>
 
 
@@ -2463,7 +2463,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the edit name for the current file.<br />
+    <p>Sets the edit name for the current file.
 See %G_FILE_ATTRIBUTE_STANDARD_EDIT_NAME.</p>
 
 
@@ -2518,9 +2518,9 @@ See %G_FILE_ATTRIBUTE_STANDARD_EDIT_NAME.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the [entity tag][iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File#entity-tags] for a given<br />
+    <p>Gets the [entity tag][iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File#entity-tags] for a given
 GFile::Info. See %G_FILE_ATTRIBUTE_ETAG_VALUE.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_ETAG_VALUE.</p>
 
 
@@ -2560,9 +2560,9 @@ GFile::Info. See %G_FILE_ATTRIBUTE_ETAG_VALUE.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a file's type (whether it is a regular file, symlink, etc).<br />
+    <p>Gets a file's type (whether it is a regular file, symlink, etc).
 This is different from the file's content type, see g_file_info_get_content_type().</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_TYPE.</p>
 
 
@@ -2602,7 +2602,7 @@ This is different from the file's content type, see g_file_info_get_content_type
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the file type in a GFile::Info to <!-- raw HTML omitted -->type<!-- raw HTML omitted -->.<br />
+    <p>Sets the file type in a GFile::Info to <!-- raw HTML omitted -->type<!-- raw HTML omitted -->.
 See %G_FILE_ATTRIBUTE_STANDARD_TYPE.</p>
 
 
@@ -2658,13 +2658,13 @@ See %G_FILE_ATTRIBUTE_STANDARD_TYPE.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the value of an attribute, formatted as a human readable string.</p>
-<p>This escapes things as needed to make the string valid UTF-8 and readable by<br />
-humans. It’s not meant to be a machine readable or reversible escaping<br />
+<p>This escapes things as needed to make the string valid UTF-8 and readable by
+humans. It’s not meant to be a machine readable or reversible escaping
 format.</p>
-<p>To format file name attributes of type<br />
-[enum<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileAttributeType.BYTE_STRING] for output as UTF-8, use<br />
+<p>To format file name attributes of type
+[enum<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileAttributeType.BYTE_STRING] for output as UTF-8, use
 [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.filename_to_utf8] instead:</p>
-<pre class="code c"><code class="c">const char *trash_orig_path_byte_string;
+<pre class="code language-c"><code class="language-c">const char *trash_orig_path_byte_string;
 g_autofree char *trash_orig_path_utf8 = NULL;
 
 trash_orig_path_byte_string = g_file_info_get_attribute_byte_string (info, G_FILE_ATTRIBUTE_TRASH_ORIG_PATH);
@@ -2708,8 +2708,8 @@ if (trash_orig_path_utf8 != NULL)
       
       
         &mdash;
-        <div class='inline'><p>a UTF-8 string associated with the given <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->, or<br />
-nil if the attribute wasn’t set.<br />
+        <div class='inline'><p>a UTF-8 string associated with the given <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->, or
+nil if the attribute wasn’t set.
 When you're done with the string it must be freed with g_free().</p>
 </div>
       
@@ -2731,7 +2731,7 @@ When you're done with the string it must be freed with g_free().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of a boolean attribute. If the attribute does not<br />
+    <p>Gets the value of a boolean attribute. If the attribute does not
 contain a boolean value, false will be returned.</p>
 
 
@@ -2790,8 +2790,8 @@ contain a boolean value, false will be returned.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of a byte string attribute. If the attribute does<br />
-not contain a byte string, nil will be returned.<br />
+    <p>Gets the value of a byte string attribute. If the attribute does
+not contain a byte string, nil will be returned.
 nil otherwise.</p>
 
 
@@ -2899,7 +2899,7 @@ nil otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the<br />
+        <div class='inline'><p>return location for the
 attribute value, or nil; the attribute value will not be nil</p>
 </div>
       
@@ -2933,7 +2933,7 @@ attribute value, or nil; the attribute value will not be nil</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->info<!-- raw HTML omitted --> has an attribute named <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->info<!-- raw HTML omitted --> has an attribute named <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->,
 false otherwise.</p>
 </div>
       
@@ -2957,8 +2957,8 @@ false otherwise.</p>
   <div class="discussion">
     <p>Gets the value of a byte string attribute as a file path.</p>
 <p>If the attribute does not contain a byte string, <code>NULL</code> will be returned.</p>
-<p>This function is meant to be used by language bindings that have specific<br />
-handling for Unix paths.<br />
+<p>This function is meant to be used by language bindings that have specific
+handling for Unix paths.
 a file path, or nil otherwise.</p>
 
 
@@ -3017,8 +3017,8 @@ a file path, or nil otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a signed 32-bit integer contained within the attribute. If the<br />
-attribute does not contain a signed 32-bit integer, or is invalid,<br />
+    <p>Gets a signed 32-bit integer contained within the attribute. If the
+attribute does not contain a signed 32-bit integer, or is invalid,
 0 will be returned.</p>
 
 
@@ -3077,8 +3077,8 @@ attribute does not contain a signed 32-bit integer, or is invalid,<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a signed 64-bit integer contained within the attribute. If the<br />
-attribute does not contain a signed 64-bit integer, or is invalid,<br />
+    <p>Gets a signed 64-bit integer contained within the attribute. If the
+attribute does not contain a signed 64-bit integer, or is invalid,
 0 will be returned.</p>
 
 
@@ -3137,8 +3137,8 @@ attribute does not contain a signed 64-bit integer, or is invalid,<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of a #GObject attribute. If the attribute does<br />
-not contain a #GObject, nil will be returned.<br />
+    <p>Gets the value of a #GObject attribute. If the attribute does
+not contain a #GObject, nil will be returned.
 or nil otherwise.</p>
 
 
@@ -3234,7 +3234,7 @@ or nil otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::AttributeStatus for the given <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->, or<br />
+        <div class='inline'><p>a GFile::AttributeStatus for the given <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->, or
 %G_FILE_ATTRIBUTE_STATUS_UNSET if the key is invalid.</p>
 </div>
       
@@ -3256,8 +3256,8 @@ or nil otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of a string attribute. If the attribute does<br />
-not contain a string, nil will be returned.<br />
+    <p>Gets the value of a string attribute. If the attribute does
+not contain a string, nil will be returned.
 or nil otherwise.</p>
 
 
@@ -3316,8 +3316,8 @@ or nil otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of a stringv attribute. If the attribute does<br />
-not contain a stringv, nil will be returned.<br />
+    <p>Gets the value of a stringv attribute. If the attribute does
+not contain a stringv, nil will be returned.
 or nil otherwise. Do not free. These returned strings are UTF-8.</p>
 
 
@@ -3376,7 +3376,7 @@ or nil otherwise. Do not free. These returned strings are UTF-8.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the attribute type for an attribute key.<br />
+    <p>Gets the attribute type for an attribute key.
 %G_FILE_ATTRIBUTE_TYPE_INVALID if the key is not set.</p>
 
 
@@ -3435,8 +3435,8 @@ or nil otherwise. Do not free. These returned strings are UTF-8.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets an unsigned 32-bit integer contained within the attribute. If the<br />
-attribute does not contain an unsigned 32-bit integer, or is invalid,<br />
+    <p>Gets an unsigned 32-bit integer contained within the attribute. If the
+attribute does not contain an unsigned 32-bit integer, or is invalid,
 0 will be returned.</p>
 
 
@@ -3495,8 +3495,8 @@ attribute does not contain an unsigned 32-bit integer, or is invalid,<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a unsigned 64-bit integer contained within the attribute. If the<br />
-attribute does not contain an unsigned 64-bit integer, or is invalid,<br />
+    <p>Gets a unsigned 64-bit integer contained within the attribute. If the
+attribute does not contain an unsigned 64-bit integer, or is invalid,
 0 will be returned.</p>
 
 
@@ -3555,10 +3555,10 @@ attribute does not contain an unsigned 64-bit integer, or is invalid,<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the modification time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and sets it<br />
+    <p>Gets the modification time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and sets it
 in <!-- raw HTML omitted -->result<!-- raw HTML omitted -->.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
-%G_FILE_ATTRIBUTE_TIME_MODIFIED. If %G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC is<br />
+<p>It is an error to call this if the GFile::Info does not contain
+%G_FILE_ATTRIBUTE_TIME_MODIFIED. If %G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC is
 provided it will be used too.</p>
 
 
@@ -3650,7 +3650,7 @@ provided it will be used too.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->info<!-- raw HTML omitted --> has an attribute named <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->info<!-- raw HTML omitted --> has an attribute named <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->,
 false otherwise.</p>
 </div>
       
@@ -3672,7 +3672,7 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks if a file info structure has an attribute in the<br />
+    <p>Checks if a file info structure has an attribute in the
 specified <!-- raw HTML omitted -->name_space<!-- raw HTML omitted -->.</p>
 
 
@@ -3710,7 +3710,7 @@ specified <!-- raw HTML omitted -->name_space<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->info<!-- raw HTML omitted --> has an attribute in <!-- raw HTML omitted -->name_space<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->info<!-- raw HTML omitted --> has an attribute in <!-- raw HTML omitted -->name_space<!-- raw HTML omitted -->,
 false otherwise.</p>
 </div>
       
@@ -3733,7 +3733,7 @@ false otherwise.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the icon for a file.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_ICON.</p>
 
 
@@ -3773,7 +3773,7 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the icon for a given GFile::Info.<br />
+    <p>Sets the icon for a given GFile::Info.
 See %G_FILE_ATTRIBUTE_STANDARD_ICON.</p>
 
 
@@ -3829,11 +3829,11 @@ See %G_FILE_ATTRIBUTE_STANDARD_ICON.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if a file is a backup file.</p>
-<p>The exact semantics of what constitutes a backup file are<br />
-backend-specific. For local files, a file is considered a backup<br />
-if its name ends with <code>~</code> and it is a regular file. This follows<br />
+<p>The exact semantics of what constitutes a backup file are
+backend-specific. For local files, a file is considered a backup
+if its name ends with <code>~</code> and it is a regular file. This follows
 the POSIX convention used by text editors such as Emacs.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_IS_BACKUP.</p>
 
 
@@ -3874,7 +3874,7 @@ the POSIX convention used by text editors such as Emacs.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if a file is hidden.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_IS_HIDDEN.</p>
 
 
@@ -3914,7 +3914,7 @@ the POSIX convention used by text editors such as Emacs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the &quot;is_hidden&quot; attribute in a GFile::Info according to <!-- raw HTML omitted -->is_hidden<!-- raw HTML omitted -->.<br />
+    <p>Sets the &quot;is_hidden&quot; attribute in a GFile::Info according to <!-- raw HTML omitted -->is_hidden<!-- raw HTML omitted -->.
 See %G_FILE_ATTRIBUTE_STANDARD_IS_HIDDEN.</p>
 
 
@@ -3970,7 +3970,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_IS_HIDDEN.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if a file is a symlink.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_IS_SYMLINK.</p>
 
 
@@ -4010,7 +4010,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_IS_HIDDEN.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the &quot;is_symlink&quot; attribute in a GFile::Info according to <!-- raw HTML omitted -->is_symlink<!-- raw HTML omitted -->.<br />
+    <p>Sets the &quot;is_symlink&quot; attribute in a GFile::Info according to <!-- raw HTML omitted -->is_symlink<!-- raw HTML omitted -->.
 See %G_FILE_ATTRIBUTE_STANDARD_IS_SYMLINK.</p>
 
 
@@ -4065,8 +4065,8 @@ See %G_FILE_ATTRIBUTE_STANDARD_IS_SYMLINK.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Lists the file info structure's attributes.<br />
-null-terminated array of strings of all of the possible attribute<br />
+    <p>Lists the file info structure's attributes.
+null-terminated array of strings of all of the possible attribute
 types for the given <!-- raw HTML omitted -->name_space<!-- raw HTML omitted -->, or nil on error.</p>
 
 
@@ -4086,7 +4086,7 @@ types for the given <!-- raw HTML omitted -->name_space<!-- raw HTML omitted -->
       
       
         &mdash;
-        <div class='inline'><p>a file attribute key's namespace, or nil to list<br />
+        <div class='inline'><p>a file attribute key's namespace, or nil to list
 all attributes.</p>
 </div>
       
@@ -4126,13 +4126,13 @@ all attributes.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the modification time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and returns it as a<br />
+    <p>Gets the modification time of the current <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and returns it as a
 GDate::Time.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
-%G_FILE_ATTRIBUTE_TIME_MODIFIED. If %G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC is<br />
-provided, the resulting GDate::Time will additionally have microsecond<br />
+<p>It is an error to call this if the GFile::Info does not contain
+%G_FILE_ATTRIBUTE_TIME_MODIFIED. If %G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC is
+provided, the resulting GDate::Time will additionally have microsecond
 precision.</p>
-<p>If nanosecond precision is needed, %G_FILE_ATTRIBUTE_TIME_MODIFIED_NSEC must<br />
+<p>If nanosecond precision is needed, %G_FILE_ATTRIBUTE_TIME_MODIFIED_NSEC must
 be queried separately using g_file_info_get_attribute_uint32().</p>
 
 
@@ -4172,8 +4172,8 @@ be queried separately using g_file_info_get_attribute_uint32().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the %G_FILE_ATTRIBUTE_TIME_MODIFIED and<br />
-%G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC attributes in the file info to the<br />
+    <p>Sets the %G_FILE_ATTRIBUTE_TIME_MODIFIED and
+%G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC attributes in the file info to the
 given date/time value.</p>
 <p>%G_FILE_ATTRIBUTE_TIME_MODIFIED_NSEC will be cleared.</p>
 
@@ -4229,8 +4229,8 @@ given date/time value.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the %G_FILE_ATTRIBUTE_TIME_MODIFIED and<br />
-%G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC attributes in the file info to the<br />
+    <p>Sets the %G_FILE_ATTRIBUTE_TIME_MODIFIED and
+%G_FILE_ATTRIBUTE_TIME_MODIFIED_USEC attributes in the file info to the
 given time value.</p>
 <p>%G_FILE_ATTRIBUTE_TIME_MODIFIED_NSEC will be cleared.</p>
 
@@ -4287,7 +4287,7 @@ given time value.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the name for a file. This is guaranteed to always be set.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_NAME.</p>
 
 
@@ -4327,7 +4327,7 @@ given time value.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the name attribute for the current GFile::Info.<br />
+    <p>Sets the name attribute for the current GFile::Info.
 See %G_FILE_ATTRIBUTE_STANDARD_NAME.</p>
 
 
@@ -4436,7 +4436,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_NAME.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given value, if possible. To unset the<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given value, if possible. To unset the
 attribute, use %G_FILE_ATTRIBUTE_TYPE_INVALID for <!-- raw HTML omitted -->type<!-- raw HTML omitted -->.</p>
 
 
@@ -4521,7 +4521,7 @@ attribute, use %G_FILE_ATTRIBUTE_TYPE_INVALID for <!-- raw HTML omitted -->type<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -4591,7 +4591,7 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -4661,9 +4661,9 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
-<p>This function is meant to be used by language bindings that have specific<br />
+<p>This function is meant to be used by language bindings that have specific
 handling for Unix paths.</p>
 
 
@@ -4733,7 +4733,7 @@ handling for Unix paths.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -4803,7 +4803,7 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -4873,7 +4873,7 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -4943,10 +4943,10 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the attribute status for an attribute key. This is only<br />
-needed by external code that implement g_file_set_attributes_from_info()<br />
+    <p>Sets the attribute status for an attribute key. This is only
+needed by external code that implement g_file_set_attributes_from_info()
 or similar functions.</p>
-<p>The attribute must exist in <!-- raw HTML omitted -->info<!-- raw HTML omitted --> for this to work. Otherwise false<br />
+<p>The attribute must exist in <!-- raw HTML omitted -->info<!-- raw HTML omitted --> for this to work. Otherwise false
 is returned and <!-- raw HTML omitted -->info<!-- raw HTML omitted --> is unchanged.</p>
 
 
@@ -5020,7 +5020,7 @@ is returned and <!-- raw HTML omitted -->info<!-- raw HTML omitted --> is unchan
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -5090,7 +5090,7 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 <p>Sinze: 2.22</p>
 
@@ -5126,7 +5126,7 @@ if possible.</p>
       
       
         &mdash;
-        <div class='inline'><p>a nil<br />
+        <div class='inline'><p>a nil
 terminated array of UTF-8 strings.</p>
 </div>
       
@@ -5162,7 +5162,7 @@ terminated array of UTF-8 strings.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -5232,7 +5232,7 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,<br />
+    <p>Sets the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> to contain the given <!-- raw HTML omitted -->attr_value<!-- raw HTML omitted -->,
 if possible.</p>
 
 
@@ -5302,10 +5302,10 @@ if possible.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the file's size (in bytes). The size is retrieved through the value of<br />
-the %G_FILE_ATTRIBUTE_STANDARD_SIZE attribute and is converted<br />
+    <p>Gets the file's size (in bytes). The size is retrieved through the value of
+the %G_FILE_ATTRIBUTE_STANDARD_SIZE attribute and is converted
 from #guint64 to #goffset before returning the result.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_SIZE.</p>
 
 
@@ -5345,7 +5345,7 @@ from #guint64 to #goffset before returning the result.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the %G_FILE_ATTRIBUTE_STANDARD_SIZE attribute in the file info<br />
+    <p>Sets the %G_FILE_ATTRIBUTE_STANDARD_SIZE attribute in the file info
 to the given size.</p>
 
 
@@ -5400,9 +5400,9 @@ to the given size.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of the sort_order attribute from the GFile::Info.<br />
+    <p>Gets the value of the sort_order attribute from the GFile::Info.
 See %G_FILE_ATTRIBUTE_STANDARD_SORT_ORDER.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_SORT_ORDER.</p>
 
 
@@ -5442,7 +5442,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_SORT_ORDER.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the sort order attribute in the file info structure. See<br />
+    <p>Sets the sort order attribute in the file info structure. See
 %G_FILE_ATTRIBUTE_STANDARD_SORT_ORDER.</p>
 
 
@@ -5498,7 +5498,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_SORT_ORDER.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the symbolic icon for a file.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_SYMBOLIC_ICON.</p>
 
 
@@ -5538,7 +5538,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_SORT_ORDER.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the symbolic icon for a given GFile::Info.<br />
+    <p>Sets the symbolic icon for a given GFile::Info.
 See %G_FILE_ATTRIBUTE_STANDARD_SYMBOLIC_ICON.</p>
 
 
@@ -5594,7 +5594,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_SYMBOLIC_ICON.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the symlink target for a given GFile::Info.</p>
-<p>It is an error to call this if the GFile::Info does not contain<br />
+<p>It is an error to call this if the GFile::Info does not contain
 %G_FILE_ATTRIBUTE_STANDARD_SYMLINK_TARGET.</p>
 
 
@@ -5634,7 +5634,7 @@ See %G_FILE_ATTRIBUTE_STANDARD_SYMBOLIC_ICON.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the %G_FILE_ATTRIBUTE_STANDARD_SYMLINK_TARGET attribute in the file info<br />
+    <p>Sets the %G_FILE_ATTRIBUTE_STANDARD_SYMLINK_TARGET attribute in the file info
 to the given symlink target.</p>
 
 
@@ -5689,7 +5689,7 @@ to the given symlink target.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Unsets a mask set by g_file_info_set_attribute_mask(), if one<br />
+    <p>Unsets a mask set by g_file_info_set_attribute_mask(), if one
 is set.</p>
 
 
@@ -5721,7 +5721,7 @@ is set.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

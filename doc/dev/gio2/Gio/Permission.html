@@ -511,15 +511,15 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Attempts to acquire the permission represented by <!-- raw HTML omitted -->permission<!-- raw HTML omitted -->.</p>
-<p>The precise method by which this happens depends on the permission<br />
-and the underlying authentication mechanism.  A simple example is<br />
+<p>The precise method by which this happens depends on the permission
+and the underlying authentication mechanism.  A simple example is
 that a dialog may appear asking the user to enter their password.</p>
-<p>You should check with g_permission_get_can_acquire() before calling<br />
+<p>You should check with g_permission_get_can_acquire() before calling
 this function.</p>
-<p>If the permission is acquired then true is returned.  Otherwise,<br />
+<p>If the permission is acquired then true is returned.  Otherwise,
 false is returned and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set appropriately.</p>
-<p>This call is blocking, likely for a very long time (in the case that<br />
-user interaction is required).  See g_permission_acquire_async() for<br />
+<p>This call is blocking, likely for a very long time (in the case that
+user interaction is required).  See g_permission_acquire_async() for
 the non-blocking version.</p>
 
 
@@ -579,7 +579,7 @@ the non-blocking version.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Attempts to acquire the permission represented by <!-- raw HTML omitted -->permission<!-- raw HTML omitted -->.</p>
-<p>This is the first half of the asynchronous version of<br />
+<p>This is the first half of the asynchronous version of
 g_permission_acquire().</p>
 
 
@@ -664,9 +664,9 @@ g_permission_acquire().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Collects the result of attempting to acquire the permission<br />
+    <p>Collects the result of attempting to acquire the permission
 represented by <!-- raw HTML omitted -->permission<!-- raw HTML omitted -->.</p>
-<p>This is the second half of the asynchronous version of<br />
+<p>This is the second half of the asynchronous version of
 g_permission_acquire().</p>
 
 
@@ -725,8 +725,8 @@ g_permission_acquire().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of the 'allowed' property.  This property is true if<br />
-the caller currently has permission to perform the action that<br />
+    <p>Gets the value of the 'allowed' property.  This property is true if
+the caller currently has permission to perform the action that
 <!-- raw HTML omitted -->permission<!-- raw HTML omitted --> represents the permission to perform.</p>
 
 
@@ -766,7 +766,7 @@ the caller currently has permission to perform the action that<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if the caller currently has permission to perform the action that<br />
+    <p>true if the caller currently has permission to perform the action that
 <!-- raw HTML omitted -->permission<!-- raw HTML omitted --> represents the permission to perform.</p>
 
 
@@ -834,7 +834,7 @@ the caller currently has permission to perform the action that<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if the caller currently has permission to perform the action that<br />
+    <p>true if the caller currently has permission to perform the action that
 <!-- raw HTML omitted -->permission<!-- raw HTML omitted --> represents the permission to perform.</p>
 
 
@@ -874,8 +874,8 @@ the caller currently has permission to perform the action that<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of the 'can-acquire' property.  This property is true<br />
-if it is generally possible to acquire the permission by calling<br />
+    <p>Gets the value of the 'can-acquire' property.  This property is true
+if it is generally possible to acquire the permission by calling
 g_permission_acquire().</p>
 
 
@@ -915,7 +915,7 @@ g_permission_acquire().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if it is generally possible to acquire the permission by calling<br />
+    <p>true if it is generally possible to acquire the permission by calling
 g_permission_acquire().</p>
 
 
@@ -983,7 +983,7 @@ g_permission_acquire().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if it is generally possible to acquire the permission by calling<br />
+    <p>true if it is generally possible to acquire the permission by calling
 g_permission_acquire().</p>
 
 
@@ -1023,8 +1023,8 @@ g_permission_acquire().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value of the 'can-release' property.  This property is true<br />
-if it is generally possible to release the permission by calling<br />
+    <p>Gets the value of the 'can-release' property.  This property is true
+if it is generally possible to release the permission by calling
 g_permission_release().</p>
 
 
@@ -1064,7 +1064,7 @@ g_permission_release().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if it is generally possible to release the permission by calling<br />
+    <p>true if it is generally possible to release the permission by calling
 g_permission_release().</p>
 
 
@@ -1132,7 +1132,7 @@ g_permission_release().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if it is generally possible to release the permission by calling<br />
+    <p>true if it is generally possible to release the permission by calling
 g_permission_release().</p>
 
 
@@ -1172,8 +1172,8 @@ g_permission_release().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This function is called by the #GPermission implementation to update<br />
-the properties of the permission.  You should never call this<br />
+    <p>This function is called by the #GPermission implementation to update
+the properties of the permission.  You should never call this
 function except from a #GPermission implementation.</p>
 <p>GObject notify signals are generated, as appropriate.</p>
 
@@ -1260,15 +1260,15 @@ function except from a #GPermission implementation.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Attempts to release the permission represented by <!-- raw HTML omitted -->permission<!-- raw HTML omitted -->.</p>
-<p>The precise method by which this happens depends on the permission<br />
-and the underlying authentication mechanism.  In most cases the<br />
+<p>The precise method by which this happens depends on the permission
+and the underlying authentication mechanism.  In most cases the
 permission will be dropped immediately without further action.</p>
-<p>You should check with g_permission_get_can_release() before calling<br />
+<p>You should check with g_permission_get_can_release() before calling
 this function.</p>
-<p>If the permission is released then true is returned.  Otherwise,<br />
+<p>If the permission is released then true is returned.  Otherwise,
 false is returned and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set appropriately.</p>
-<p>This call is blocking, likely for a very long time (in the case that<br />
-user interaction is required).  See g_permission_release_async() for<br />
+<p>This call is blocking, likely for a very long time (in the case that
+user interaction is required).  See g_permission_release_async() for
 the non-blocking version.</p>
 
 
@@ -1328,7 +1328,7 @@ the non-blocking version.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Attempts to release the permission represented by <!-- raw HTML omitted -->permission<!-- raw HTML omitted -->.</p>
-<p>This is the first half of the asynchronous version of<br />
+<p>This is the first half of the asynchronous version of
 g_permission_release().</p>
 
 
@@ -1413,9 +1413,9 @@ g_permission_release().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Collects the result of attempting to release the permission<br />
+    <p>Collects the result of attempting to release the permission
 represented by <!-- raw HTML omitted -->permission<!-- raw HTML omitted -->.</p>
-<p>This is the second half of the asynchronous version of<br />
+<p>This is the second half of the asynchronous version of
 g_permission_release().</p>
 
 
@@ -1470,7 +1470,7 @@ g_permission_release().</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

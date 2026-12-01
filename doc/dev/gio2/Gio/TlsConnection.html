@@ -921,8 +921,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The list of application-layer protocols that the connection<br />
-advertises that it is willing to speak. See<br />
+    <p>The list of application-layer protocols that the connection
+advertises that it is willing to speak. See
 g_tls_connection_set_advertised_protocols().</p>
 
 
@@ -962,8 +962,8 @@ g_tls_connection_set_advertised_protocols().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The list of application-layer protocols that the connection<br />
-advertises that it is willing to speak. See<br />
+    <p>The list of application-layer protocols that the connection
+advertises that it is willing to speak. See
 g_tls_connection_set_advertised_protocols().</p>
 
 
@@ -1031,10 +1031,10 @@ g_tls_connection_set_advertised_protocols().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The #GIOStream that the connection wraps. The connection holds a reference<br />
-to this stream, and may run operations on the stream from other threads<br />
-throughout its lifetime. Consequently, after the #GIOStream has been<br />
-constructed, application code may only run its own operations on this<br />
+    <p>The #GIOStream that the connection wraps. The connection holds a reference
+to this stream, and may run operations on the stream from other threads
+throughout its lifetime. Consequently, after the #GIOStream has been
+constructed, application code may only run its own operations on this
 stream when no #GIOStream operations are running.</p>
 
 
@@ -1074,10 +1074,10 @@ stream when no #GIOStream operations are running.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The #GIOStream that the connection wraps. The connection holds a reference<br />
-to this stream, and may run operations on the stream from other threads<br />
-throughout its lifetime. Consequently, after the #GIOStream has been<br />
-constructed, application code may only run its own operations on this<br />
+    <p>The #GIOStream that the connection wraps. The connection holds a reference
+to this stream, and may run operations on the stream from other threads
+throughout its lifetime. Consequently, after the #GIOStream has been
+constructed, application code may only run its own operations on this
 stream when no #GIOStream operations are running.</p>
 
 
@@ -1145,7 +1145,7 @@ stream when no #GIOStream operations are running.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The connection's certificate; see<br />
+    <p>The connection's certificate; see
 g_tls_connection_set_certificate().</p>
 
 
@@ -1185,7 +1185,7 @@ g_tls_connection_set_certificate().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The connection's certificate; see<br />
+    <p>The connection's certificate; see
 g_tls_connection_set_certificate().</p>
 
 
@@ -1359,20 +1359,20 @@ g_tls_connection_set_certificate().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The certificate database to use when verifying this TLS connection.<br />
-If no certificate database is set, then the default database will be<br />
+    <p>The certificate database to use when verifying this TLS connection.
+If no certificate database is set, then the default database will be
 used. See g_tls_backend_get_default_database().</p>
-<p>When using a non-default database, GTls::Connection must fall back to using<br />
-the GTls::Database to perform certificate verification using<br />
-g_tls_database_verify_chain(), which means certificate verification will<br />
-not be able to make use of TLS session context. This may be less secure.<br />
-For example, if you create your own GTls::Database that just wraps the<br />
-default GTls::Database, you might expect that you have not changed anything,<br />
-but this is not true because you may have altered the behavior of<br />
-GTls::Connection by causing it to use g_tls_database_verify_chain(). See the<br />
-documentation of g_tls_database_verify_chain() for more details on specific<br />
-security checks that may not be performed. Accordingly, setting a<br />
-non-default database is discouraged except for specialty applications with<br />
+<p>When using a non-default database, GTls::Connection must fall back to using
+the GTls::Database to perform certificate verification using
+g_tls_database_verify_chain(), which means certificate verification will
+not be able to make use of TLS session context. This may be less secure.
+For example, if you create your own GTls::Database that just wraps the
+default GTls::Database, you might expect that you have not changed anything,
+but this is not true because you may have altered the behavior of
+GTls::Connection by causing it to use g_tls_database_verify_chain(). See the
+documentation of g_tls_database_verify_chain() for more details on specific
+security checks that may not be performed. Accordingly, setting a
+non-default database is discouraged except for specialty applications with
 unusual security requirements.</p>
 
 
@@ -1412,20 +1412,20 @@ unusual security requirements.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The certificate database to use when verifying this TLS connection.<br />
-If no certificate database is set, then the default database will be<br />
+    <p>The certificate database to use when verifying this TLS connection.
+If no certificate database is set, then the default database will be
 used. See g_tls_backend_get_default_database().</p>
-<p>When using a non-default database, GTls::Connection must fall back to using<br />
-the GTls::Database to perform certificate verification using<br />
-g_tls_database_verify_chain(), which means certificate verification will<br />
-not be able to make use of TLS session context. This may be less secure.<br />
-For example, if you create your own GTls::Database that just wraps the<br />
-default GTls::Database, you might expect that you have not changed anything,<br />
-but this is not true because you may have altered the behavior of<br />
-GTls::Connection by causing it to use g_tls_database_verify_chain(). See the<br />
-documentation of g_tls_database_verify_chain() for more details on specific<br />
-security checks that may not be performed. Accordingly, setting a<br />
-non-default database is discouraged except for specialty applications with<br />
+<p>When using a non-default database, GTls::Connection must fall back to using
+the GTls::Database to perform certificate verification using
+g_tls_database_verify_chain(), which means certificate verification will
+not be able to make use of TLS session context. This may be less secure.
+For example, if you create your own GTls::Database that just wraps the
+default GTls::Database, you might expect that you have not changed anything,
+but this is not true because you may have altered the behavior of
+GTls::Connection by causing it to use g_tls_database_verify_chain(). See the
+documentation of g_tls_database_verify_chain() for more details on specific
+security checks that may not be performed. Accordingly, setting a
+non-default database is discouraged except for specialty applications with
 unusual security requirements.</p>
 
 
@@ -1493,7 +1493,7 @@ unusual security requirements.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Used by GTls::Connection implementations to emit the<br />
+    <p>Used by GTls::Connection implementations to emit the
 GTls::Connection::accept-certificate signal.</p>
 
 
@@ -1546,7 +1546,7 @@ GTls::Connection::accept-certificate signal.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if one of the signal handlers has returned<br />
+        <div class='inline'><p>true if one of the signal handlers has returned
 true to accept <!-- raw HTML omitted -->peer_cert<!-- raw HTML omitted --></p>
 </div>
       
@@ -1569,16 +1569,16 @@ true to accept <!-- raw HTML omitted -->peer_cert<!-- raw HTML omitted --></p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Query the TLS backend for TLS channel binding data of <!-- raw HTML omitted -->type<!-- raw HTML omitted --> for <!-- raw HTML omitted -->conn<!-- raw HTML omitted -->.</p>
-<p>This call retrieves TLS channel binding data as specified in RFC<br />
-<a href="https://tools.ietf.org/html/rfc5056">5056</a>, RFC<br />
-<a href="https://tools.ietf.org/html/rfc5929">5929</a>, and related RFCs.  The<br />
-binding data is returned in <!-- raw HTML omitted -->data<!-- raw HTML omitted -->.  The <!-- raw HTML omitted -->data<!-- raw HTML omitted --> is resized by the callee<br />
-using GByte::Array buffer management and will be freed when the <!-- raw HTML omitted -->data<!-- raw HTML omitted --><br />
-is destroyed by g_byte_array_unref(). If <!-- raw HTML omitted -->data<!-- raw HTML omitted --> is nil, it will only<br />
-check whether TLS backend is able to fetch the data (e.g. whether <!-- raw HTML omitted -->type<!-- raw HTML omitted --><br />
-is supported by the TLS backend). It does not guarantee that the data<br />
-will be available though.  That could happen if TLS connection does not<br />
-support <!-- raw HTML omitted -->type<!-- raw HTML omitted --> or the binding data is not available yet due to additional<br />
+<p>This call retrieves TLS channel binding data as specified in RFC
+<a href="https://tools.ietf.org/html/rfc5056">5056</a>, RFC
+<a href="https://tools.ietf.org/html/rfc5929">5929</a>, and related RFCs.  The
+binding data is returned in <!-- raw HTML omitted -->data<!-- raw HTML omitted -->.  The <!-- raw HTML omitted -->data<!-- raw HTML omitted --> is resized by the callee
+using GByte::Array buffer management and will be freed when the <!-- raw HTML omitted -->data<!-- raw HTML omitted -->
+is destroyed by g_byte_array_unref(). If <!-- raw HTML omitted -->data<!-- raw HTML omitted --> is nil, it will only
+check whether TLS backend is able to fetch the data (e.g. whether <!-- raw HTML omitted -->type<!-- raw HTML omitted -->
+is supported by the TLS backend). It does not guarantee that the data
+will be available though.  That could happen if TLS connection does not
+support <!-- raw HTML omitted -->type<!-- raw HTML omitted --> or the binding data is not available yet due to additional
 negotiation or input required.</p>
 
 
@@ -1613,7 +1613,7 @@ negotiation or input required.</p>
       
       
         &mdash;
-        <div class='inline'><p>GByte::Array is<br />
+        <div class='inline'><p>GByte::Array is
 filled with the binding data, or nil</p>
 </div>
       
@@ -1654,30 +1654,30 @@ filled with the binding data, or nil</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Attempts a TLS handshake on <!-- raw HTML omitted -->conn<!-- raw HTML omitted -->.</p>
-<p>On the client side, it is never necessary to call this method;<br />
-although the connection needs to perform a handshake after<br />
-connecting (or after sending a &quot;STARTTLS&quot;-type command),<br />
-GTls::Connection will handle this for you automatically when you try<br />
-to send or receive data on the connection. You can call<br />
-g_tls_connection_handshake() manually if you want to know whether<br />
-the initial handshake succeeded or failed (as opposed to just<br />
-immediately trying to use <!-- raw HTML omitted -->conn<!-- raw HTML omitted --> to read or write, in which case,<br />
-if it fails, it may not be possible to tell if it failed before or<br />
-after completing the handshake), but beware that servers may reject<br />
-client authentication after the handshake has completed, so a<br />
+<p>On the client side, it is never necessary to call this method;
+although the connection needs to perform a handshake after
+connecting (or after sending a &quot;STARTTLS&quot;-type command),
+GTls::Connection will handle this for you automatically when you try
+to send or receive data on the connection. You can call
+g_tls_connection_handshake() manually if you want to know whether
+the initial handshake succeeded or failed (as opposed to just
+immediately trying to use <!-- raw HTML omitted -->conn<!-- raw HTML omitted --> to read or write, in which case,
+if it fails, it may not be possible to tell if it failed before or
+after completing the handshake), but beware that servers may reject
+client authentication after the handshake has completed, so a
 successful handshake does not indicate the connection will be usable.</p>
-<p>Likewise, on the server side, although a handshake is necessary at<br />
-the beginning of the communication, you do not need to call this<br />
+<p>Likewise, on the server side, although a handshake is necessary at
+the beginning of the communication, you do not need to call this
 function explicitly unless you want clearer error reporting.</p>
-<p>Previously, calling g_tls_connection_handshake() after the initial<br />
-handshake would trigger a rehandshake; however, this usage was<br />
-deprecated in GLib 2.60 because rehandshaking was removed from the<br />
-TLS protocol in TLS 1.3. Since GLib 2.64, calling this function after<br />
+<p>Previously, calling g_tls_connection_handshake() after the initial
+handshake would trigger a rehandshake; however, this usage was
+deprecated in GLib 2.60 because rehandshaking was removed from the
+TLS protocol in TLS 1.3. Since GLib 2.64, calling this function after
 the initial handshake will no longer do anything.</p>
-<p>When using a GTls::Connection created by #GSocketClient, the<br />
-GSocket::Client performs the initial handshake, so calling this<br />
+<p>When using a GTls::Connection created by #GSocketClient, the
+GSocket::Client performs the initial handshake, so calling this
 function manually is not recommended.</p>
-<p>GTls::Connection::accept_certificate may be emitted during the<br />
+<p>GTls::Connection::accept_certificate may be emitted during the
 handshake.</p>
 
 
@@ -1736,7 +1736,7 @@ handshake.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously performs a TLS handshake on <!-- raw HTML omitted -->conn<!-- raw HTML omitted -->. See<br />
+    <p>Asynchronously performs a TLS handshake on <!-- raw HTML omitted -->conn<!-- raw HTML omitted -->. See
 g_tls_connection_handshake() for more information.</p>
 
 
@@ -1836,8 +1836,8 @@ g_tls_connection_handshake() for more information.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finish an asynchronous TLS handshake operation. See<br />
-g_tls_connection_handshake() for more information.<br />
+    <p>Finish an asynchronous TLS handshake operation. See
+g_tls_connection_handshake() for more information.
 case <!-- raw HTML omitted -->error<!-- raw HTML omitted --> will be set.</p>
 
 
@@ -1896,8 +1896,8 @@ case <!-- raw HTML omitted -->error<!-- raw HTML omitted --> will be set.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A GTls::Interaction object to be used when the connection or certificate<br />
-database need to interact with the user. This will be used to prompt the<br />
+    <p>A GTls::Interaction object to be used when the connection or certificate
+database need to interact with the user. This will be used to prompt the
 user for passwords where necessary.</p>
 
 
@@ -1937,8 +1937,8 @@ user for passwords where necessary.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A GTls::Interaction object to be used when the connection or certificate<br />
-database need to interact with the user. This will be used to prompt the<br />
+    <p>A GTls::Interaction object to be used when the connection or certificate
+database need to interact with the user. This will be used to prompt the
 user for passwords where necessary.</p>
 
 
@@ -2006,7 +2006,7 @@ user for passwords where necessary.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The application-layer protocol negotiated during the TLS<br />
+    <p>The application-layer protocol negotiated during the TLS
 handshake. See g_tls_connection_get_negotiated_protocol().</p>
 
 
@@ -2046,7 +2046,7 @@ handshake. See g_tls_connection_get_negotiated_protocol().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The application-layer protocol negotiated during the TLS<br />
+    <p>The application-layer protocol negotiated during the TLS
 handshake. See g_tls_connection_get_negotiated_protocol().</p>
 
 
@@ -2114,10 +2114,10 @@ handshake. See g_tls_connection_get_negotiated_protocol().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The connection's peer's certificate, after the TLS handshake has<br />
-completed or failed. Note in particular that this is not yet set<br />
+    <p>The connection's peer's certificate, after the TLS handshake has
+completed or failed. Note in particular that this is not yet set
 during the emission of GTls::Connection::accept-certificate.</p>
-<p>(You can watch for a #GObject::notify signal on this property to<br />
+<p>(You can watch for a #GObject::notify signal on this property to
 detect when a handshake has occurred.)</p>
 
 
@@ -2157,10 +2157,10 @@ detect when a handshake has occurred.)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The connection's peer's certificate, after the TLS handshake has<br />
-completed or failed. Note in particular that this is not yet set<br />
+    <p>The connection's peer's certificate, after the TLS handshake has
+completed or failed. Note in particular that this is not yet set
 during the emission of GTls::Connection::accept-certificate.</p>
-<p>(You can watch for a #GObject::notify signal on this property to<br />
+<p>(You can watch for a #GObject::notify signal on this property to
 detect when a handshake has occurred.)</p>
 
 
@@ -2228,18 +2228,18 @@ detect when a handshake has occurred.)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The errors noticed while verifying<br />
-GTls::Connection:peer-certificate. Normally this should be 0, but<br />
-it may not be if GTls::ClientConnection:validation-flags is not<br />
-%G_TLS_CERTIFICATE_VALIDATE_ALL, or if<br />
-GTls::Connection::accept-certificate overrode the default<br />
+    <p>The errors noticed while verifying
+GTls::Connection:peer-certificate. Normally this should be 0, but
+it may not be if GTls::ClientConnection:validation-flags is not
+%G_TLS_CERTIFICATE_VALIDATE_ALL, or if
+GTls::Connection::accept-certificate overrode the default
 behavior.</p>
-<p>GLib guarantees that if certificate verification fails, at least<br />
-one error will be set, but it does not guarantee that all possible<br />
-errors will be set. Accordingly, you may not safely decide to<br />
-ignore any particular type of error. For example, it would be<br />
-incorrect to mask %G_TLS_CERTIFICATE_EXPIRED if you want to allow<br />
-expired certificates, because this could potentially be the only<br />
+<p>GLib guarantees that if certificate verification fails, at least
+one error will be set, but it does not guarantee that all possible
+errors will be set. Accordingly, you may not safely decide to
+ignore any particular type of error. For example, it would be
+incorrect to mask %G_TLS_CERTIFICATE_EXPIRED if you want to allow
+expired certificates, because this could potentially be the only
 error flag set even if other problems exist with the certificate.</p>
 
 
@@ -2279,18 +2279,18 @@ error flag set even if other problems exist with the certificate.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The errors noticed while verifying<br />
-GTls::Connection:peer-certificate. Normally this should be 0, but<br />
-it may not be if GTls::ClientConnection:validation-flags is not<br />
-%G_TLS_CERTIFICATE_VALIDATE_ALL, or if<br />
-GTls::Connection::accept-certificate overrode the default<br />
+    <p>The errors noticed while verifying
+GTls::Connection:peer-certificate. Normally this should be 0, but
+it may not be if GTls::ClientConnection:validation-flags is not
+%G_TLS_CERTIFICATE_VALIDATE_ALL, or if
+GTls::Connection::accept-certificate overrode the default
 behavior.</p>
-<p>GLib guarantees that if certificate verification fails, at least<br />
-one error will be set, but it does not guarantee that all possible<br />
-errors will be set. Accordingly, you may not safely decide to<br />
-ignore any particular type of error. For example, it would be<br />
-incorrect to mask %G_TLS_CERTIFICATE_EXPIRED if you want to allow<br />
-expired certificates, because this could potentially be the only<br />
+<p>GLib guarantees that if certificate verification fails, at least
+one error will be set, but it does not guarantee that all possible
+errors will be set. Accordingly, you may not safely decide to
+ignore any particular type of error. For example, it would be
+incorrect to mask %G_TLS_CERTIFICATE_EXPIRED if you want to allow
+expired certificates, because this could potentially be the only
 error flag set even if other problems exist with the certificate.</p>
 
 
@@ -2464,7 +2464,7 @@ error flag set even if other problems exist with the certificate.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The rehandshaking mode. See<br />
+    <p>The rehandshaking mode. See
 g_tls_connection_set_rehandshake_mode().</p>
 
 
@@ -2504,7 +2504,7 @@ g_tls_connection_set_rehandshake_mode().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The rehandshaking mode. See<br />
+    <p>The rehandshaking mode. See
 g_tls_connection_set_rehandshake_mode().</p>
 
 
@@ -2572,9 +2572,9 @@ g_tls_connection_set_rehandshake_mode().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Tests whether or not <!-- raw HTML omitted -->conn<!-- raw HTML omitted --> expects a proper TLS close notification<br />
-when the connection is closed. See<br />
-g_tls_connection_set_require_close_notify() for details.<br />
+    <p>Tests whether or not <!-- raw HTML omitted -->conn<!-- raw HTML omitted --> expects a proper TLS close notification
+when the connection is closed. See
+g_tls_connection_set_require_close_notify() for details.
 notification.</p>
 
 
@@ -2614,7 +2614,7 @@ notification.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether or not proper TLS close notification is required.<br />
+    <p>Whether or not proper TLS close notification is required.
 See g_tls_connection_set_require_close_notify().</p>
 
 
@@ -2682,7 +2682,7 @@ See g_tls_connection_set_require_close_notify().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether or not proper TLS close notification is required.<br />
+    <p>Whether or not proper TLS close notification is required.
 See g_tls_connection_set_require_close_notify().</p>
 
 
@@ -2722,7 +2722,7 @@ See g_tls_connection_set_require_close_notify().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->conn<!-- raw HTML omitted --> uses the system certificate database to verify<br />
+    <p>Gets whether <!-- raw HTML omitted -->conn<!-- raw HTML omitted --> uses the system certificate database to verify
 peer certificates. See g_tls_connection_set_use_system_certdb().</p>
 
 
@@ -2762,8 +2762,8 @@ peer certificates. See g_tls_connection_set_use_system_certdb().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether or not the system certificate database will be used to<br />
-verify peer certificates. See<br />
+    <p>Whether or not the system certificate database will be used to
+verify peer certificates. See
 g_tls_connection_set_use_system_certdb().</p>
 
 
@@ -2831,8 +2831,8 @@ g_tls_connection_set_use_system_certdb().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether or not the system certificate database will be used to<br />
-verify peer certificates. See<br />
+    <p>Whether or not the system certificate database will be used to
+verify peer certificates. See
 g_tls_connection_set_use_system_certdb().</p>
 
 
@@ -2868,7 +2868,7 @@ g_tls_connection_set_use_system_certdb().</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

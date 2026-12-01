@@ -104,7 +104,7 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>The <code>PangoFontMapClass</code> structure holds the virtual functions for<br />
+    <p>The <code>PangoFontMapClass</code> structure holds the virtual functions for
 a particular <code>PangoFontMap</code> implementation.</p>
 
 
@@ -453,7 +453,7 @@ a particular <code>PangoFontMap</code> implementation.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Loads a font file with one or more fonts into the <code>PangoFontMap</code>.</p>
-<p>The added fonts will take precedence over preexisting<br />
+<p>The added fonts will take precedence over preexisting
 fonts with the same name.</p>
 
 
@@ -491,7 +491,7 @@ fonts with the same name.</p>
       
       
         &mdash;
-        <div class='inline'><p>True if the font file is successfully loaded<br />
+        <div class='inline'><p>True if the font file is successfully loaded
 into the fontmap, false if an error occurred.</p>
 </div>
       
@@ -513,11 +513,11 @@ into the fontmap, false if an error occurred.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Forces a change in the fontmap, which will cause any <code>PangoContext</code><br />
+    <p>Forces a change in the fontmap, which will cause any <code>PangoContext</code>
 using this fontmap to change.</p>
-<p>This function is only useful when implementing a new backend<br />
-for Pango, something applications won't do. Backends should<br />
-call this function if they have attached extra data to the<br />
+<p>This function is only useful when implementing a new backend
+for Pango, something applications won't do. Backends should
+call this function if they have attached extra data to the
 fontmap and such data is changed.</p>
 
 
@@ -554,11 +554,11 @@ fontmap and such data is changed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a <code>PangoContext</code> connected to <!-- raw HTML omitted -->fontmap<!-- raw HTML omitted -->.</p>
-<p>This is equivalent to [ctor<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Context.new] followed by<br />
+<p>This is equivalent to [ctor<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Context.new] followed by
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Context.set_font_map].</p>
-<p>If you are using Pango as part of a higher-level system,<br />
-that system may have it's own way of create a <code>PangoContext</code>.<br />
-For instance, the GTK toolkit has, among others,<br />
+<p>If you are using Pango as part of a higher-level system,
+that system may have it's own way of create a <code>PangoContext</code>.
+For instance, the GTK toolkit has, among others,
 gtk_widget_get_pango_context(). Use those instead.</p>
 
 
@@ -577,7 +577,7 @@ gtk_widget_get_pango_context(). Use those instead.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated <code>PangoContext</code>,<br />
+        <div class='inline'><p>the newly allocated <code>PangoContext</code>,
 which should be freed with g_object_unref().</p>
 </div>
       
@@ -765,7 +765,7 @@ which should be freed with g_object_unref().</p>
   <div class="discussion">
     <p>List all families for a fontmap.</p>
 <p>Note that the returned families are not in any particular order.</p>
-<p><code>PangoFontMap</code> also implemented the [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ListModel] interface<br />
+<p><code>PangoFontMap</code> also implemented the [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ListModel] interface
 for enumerating families.</p>
 
 
@@ -785,8 +785,8 @@ for enumerating families.</p>
       
       
         &mdash;
-        <div class='inline'><p>location to<br />
-store a pointer to an array of <code>PangoFontFamily</code> *.<br />
+        <div class='inline'><p>location to
+store a pointer to an array of <code>PangoFontFamily</code> *.
 This array should be freed with g_free().</p>
 </div>
       
@@ -889,7 +889,7 @@ This array should be freed with g_free().</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated <code>PangoFont</code><br />
+        <div class='inline'><p>the newly allocated <code>PangoFont</code>
 loaded, or nil if no font matched.</p>
 </div>
       
@@ -911,7 +911,7 @@ loaded, or nil if no font matched.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Load a set of fonts in the fontmap that can be used to render<br />
+    <p>Load a set of fonts in the fontmap that can be used to render
 a font matching <!-- raw HTML omitted -->desc<!-- raw HTML omitted -->.</p>
 
 
@@ -979,7 +979,7 @@ a font matching <!-- raw HTML omitted -->desc<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
+        <div class='inline'><p>the newly allocated
 <code>PangoFontset</code> loaded, or nil if no font matched.</p>
 </div>
       
@@ -1107,12 +1107,12 @@ a font matching <!-- raw HTML omitted -->desc<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a new font that is like <!-- raw HTML omitted -->font<!-- raw HTML omitted -->, except that it is scaled<br />
-by <!-- raw HTML omitted -->scale<!-- raw HTML omitted -->, its backend-dependent configuration (e.g. cairo font options)<br />
-is replaced by the one in <!-- raw HTML omitted -->context<!-- raw HTML omitted -->, and its variations are replaced<br />
+    <p>Returns a new font that is like <!-- raw HTML omitted -->font<!-- raw HTML omitted -->, except that it is scaled
+by <!-- raw HTML omitted -->scale<!-- raw HTML omitted -->, its backend-dependent configuration (e.g. cairo font options)
+is replaced by the one in <!-- raw HTML omitted -->context<!-- raw HTML omitted -->, and its variations are replaced
 by <!-- raw HTML omitted -->variations<!-- raw HTML omitted -->.</p>
-<p>Note that the scaling here is meant to be linear, so this<br />
-scaling can be used to render a font on a hi-dpi display<br />
+<p>Note that the scaling here is meant to be linear, so this
+scaling can be used to render a font on a hi-dpi display
 without changing its optical size.</p>
 
 
@@ -1217,13 +1217,13 @@ without changing its optical size.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the current serial number of <!-- raw HTML omitted -->fontmap<!-- raw HTML omitted -->.</p>
-<p>The serial number is initialized to an small number larger than zero<br />
-when a new fontmap is created and is increased whenever the fontmap<br />
-is changed. It may wrap, but will never have the value 0. Since it can<br />
+<p>The serial number is initialized to an small number larger than zero
+when a new fontmap is created and is increased whenever the fontmap
+is changed. It may wrap, but will never have the value 0. Since it can
 wrap, never compare it with &quot;less than&quot;, always use &quot;not equals&quot;.</p>
-<p>The fontmap can only be changed using backend-specific API, like changing<br />
+<p>The fontmap can only be changed using backend-specific API, like changing
 fontmap resolution.</p>
-<p>This can be used to automatically detect changes to a <code>PangoFontMap</code>,<br />
+<p>This can be used to automatically detect changes to a <code>PangoFontMap</code>,
 like in <code>PangoContext</code>.</p>
 
 
@@ -1259,7 +1259,7 @@ like in <code>PangoContext</code>.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

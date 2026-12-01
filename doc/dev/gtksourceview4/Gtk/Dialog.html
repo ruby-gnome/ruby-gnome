@@ -472,21 +472,21 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>GtkDialog</code> with the given title and transient parent.</p>
-<p>The <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> argument can be used to make the dialog modal, have it<br />
+<p>The <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> argument can be used to make the dialog modal, have it
 destroyed along with its transient parent, or make it use a headerbar.</p>
-<p>Button text/response ID pairs should be listed in pairs, with a nil<br />
-pointer ending the list. Button text can be arbitrary text. A response<br />
-ID can be any positive number, or one of the values in the<br />
-[enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ResponseType] enumeration. If the user clicks one of these<br />
-buttons, <code>GtkDialog</code> will emit the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog::response] signal<br />
+<p>Button text/response ID pairs should be listed in pairs, with a nil
+pointer ending the list. Button text can be arbitrary text. A response
+ID can be any positive number, or one of the values in the
+[enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ResponseType] enumeration. If the user clicks one of these
+buttons, <code>GtkDialog</code> will emit the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog::response] signal
 with the corresponding response ID.</p>
-<p>If a <code>GtkDialog</code> receives a delete event, it will emit ::response with a<br />
+<p>If a <code>GtkDialog</code> receives a delete event, it will emit ::response with a
 response ID of %GTK_RESPONSE_DELETE_EVENT.</p>
-<p>However, destroying a dialog does not emit the ::response signal;<br />
-so be careful relying on ::response when using the<br />
+<p>However, destroying a dialog does not emit the ::response signal;
+so be careful relying on ::response when using the
 %GTK_DIALOG_DESTROY_WITH_PARENT flag.</p>
 <p>Here’s a simple example:</p>
-<pre class="code c"><code class="c">GtkWindow *main_app_window; // Window the dialog should show up on
+<pre class="code language-c"><code class="language-c">GtkWindow *main_app_window; // Window the dialog should show up on
 GtkWidget *dialog;
 GtkDialogFlags flags = GTK_DIALOG_MODAL | GTK_DIALOG_DESTROY_WITH_PARENT;
 dialog = gtk_dialog_new_with_buttons (&quot;My dialog&quot;,
@@ -606,11 +606,11 @@ dialog = gtk_dialog_new_with_buttons (&quot;My dialog&quot;,
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds an activatable widget to the action area of a <code>GtkDialog</code>.</p>
-<p>GTK connects a signal handler that will emit the<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog::response] signal on the dialog when the widget<br />
-is activated. The widget is appended to the end of the dialog’s action<br />
+<p>GTK connects a signal handler that will emit the
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog::response] signal on the dialog when the widget
+is activated. The widget is appended to the end of the dialog’s action
 area.</p>
-<p>If you want to add a non-activatable widget, simply pack it into<br />
+<p>If you want to add a non-activatable widget, simply pack it into
 the <!-- raw HTML omitted -->action_area<!-- raw HTML omitted --> field of the <code>GtkDialog</code> struct.</p>
 
 
@@ -681,9 +681,9 @@ the <!-- raw HTML omitted -->action_area<!-- raw HTML omitted --> field of the <
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a button with the given text.</p>
-<p>GTK arranges things so that clicking the button will emit the<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog::response] signal with the given <!-- raw HTML omitted -->response_id<!-- raw HTML omitted -->.<br />
-The button is appended to the end of the dialog’s action area.<br />
+<p>GTK arranges things so that clicking the button will emit the
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog::response] signal with the given <!-- raw HTML omitted -->response_id<!-- raw HTML omitted -->.
+The button is appended to the end of the dialog’s action area.
 The button widget is returned, but usually you don’t need it.</p>
 
 
@@ -758,9 +758,9 @@ The button widget is returned, but usually you don’t need it.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds multiple buttons.</p>
-<p>This is the same as calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog.add_button]<br />
-repeatedly. The variable argument list should be nil-terminated<br />
-as with [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog.new_with_buttons]. Each button must have both<br />
+<p>This is the same as calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog.add_button]
+repeatedly. The variable argument list should be nil-terminated
+as with [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog.new_with_buttons]. Each button must have both
 text and response ID.</p>
 
 
@@ -924,7 +924,7 @@ text and response ID.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the response id of a widget in the action area<br />
+    <p>Gets the response id of a widget in the action area
 of a dialog.</p>
 
 
@@ -962,7 +962,7 @@ of a dialog.</p>
       
       
         &mdash;
-        <div class='inline'><p>the response id of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->, or %GTK_RESPONSE_NONE<br />
+        <div class='inline'><p>the response id of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->, or %GTK_RESPONSE_NONE
 if <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> doesn’t have a response id set.</p>
 </div>
       
@@ -984,7 +984,7 @@ if <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> doesn’t have a res
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the widget button that uses the given response ID in the action area<br />
+    <p>Gets the widget button that uses the given response ID in the action area
 of a dialog.</p>
 
 
@@ -1022,7 +1022,7 @@ of a dialog.</p>
       
       
         &mdash;
-        <div class='inline'><p>the <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> button that uses the given<br />
+        <div class='inline'><p>the <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> button that uses the given
 <!-- raw HTML omitted -->response_id<!-- raw HTML omitted --></p>
 </div>
       
@@ -1045,7 +1045,7 @@ of a dialog.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the header bar of <!-- raw HTML omitted -->dialog<!-- raw HTML omitted -->.</p>
-<p>Note that the headerbar is only used by the dialog if the<br />
+<p>Note that the headerbar is only used by the dialog if the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Dialog:use-header-bar] property is true.</p>
 
 
@@ -1141,7 +1141,7 @@ of a dialog.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A convenient way to sensitize/desensitize dialog buttons.</p>
-<p>Calls <code>gtk_widget_set_sensitive (widget, &lt;b&gt;setting&lt;/b&gt;)</code><br />
+<p>Calls <code>gtk_widget_set_sensitive (widget, &lt;b&gt;setting&lt;/b&gt;)</code>
 for each widget in the dialog’s action area with the given <!-- raw HTML omitted -->response_id<!-- raw HTML omitted -->.</p>
 
 
@@ -1211,16 +1211,16 @@ for each widget in the dialog’s action area with the given <!-- raw HTML omitt
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if the dialog uses a headerbar for action buttons<br />
+    <p>true if the dialog uses a headerbar for action buttons
 instead of the action-area.</p>
-<p>For technical reasons, this property is declared as an integer<br />
+<p>For technical reasons, this property is declared as an integer
 property, but you should only set it to true or false.</p>
-<h2 id="creating-a-dialog-with-headerbar">Creating a dialog with headerbar<a href="#creating-a-dialog-with-headerbar" aria-label="Link to heading 'Creating a dialog with headerbar'" data-heading-content="Creating a dialog with headerbar" class="anchor"></a></h2>
-<p>Builtin <code>GtkDialog</code> subclasses such as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ColorChooserDialog]<br />
-set this property according to platform conventions (using the<br />
+<h2>Creating a dialog with headerbar</h2>
+<p>Builtin <code>GtkDialog</code> subclasses such as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ColorChooserDialog]
+set this property according to platform conventions (using the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-dialogs-use-header] setting).</p>
 <p>Here is how you can achieve the same:</p>
-<pre class="code c"><code class="c">g_object_get (settings, &quot;gtk-dialogs-use-header&quot;, &amp;header, NULL);
+<pre class="code language-c"><code class="language-c">g_object_get (settings, &quot;gtk-dialogs-use-header&quot;, &amp;header, NULL);
 dialog = g_object_new (GTK_TYPE_DIALOG, header, TRUE, NULL);
 </code></pre>
 
@@ -1261,16 +1261,16 @@ dialog = g_object_new (GTK_TYPE_DIALOG, header, TRUE, NULL);
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if the dialog uses a headerbar for action buttons<br />
+    <p>true if the dialog uses a headerbar for action buttons
 instead of the action-area.</p>
-<p>For technical reasons, this property is declared as an integer<br />
+<p>For technical reasons, this property is declared as an integer
 property, but you should only set it to true or false.</p>
-<h2 id="creating-a-dialog-with-headerbar">Creating a dialog with headerbar<a href="#creating-a-dialog-with-headerbar" aria-label="Link to heading 'Creating a dialog with headerbar'" data-heading-content="Creating a dialog with headerbar" class="anchor"></a></h2>
-<p>Builtin <code>GtkDialog</code> subclasses such as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ColorChooserDialog]<br />
-set this property according to platform conventions (using the<br />
+<h2>Creating a dialog with headerbar</h2>
+<p>Builtin <code>GtkDialog</code> subclasses such as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ColorChooserDialog]
+set this property according to platform conventions (using the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-dialogs-use-header] setting).</p>
 <p>Here is how you can achieve the same:</p>
-<pre class="code c"><code class="c">g_object_get (settings, &quot;gtk-dialogs-use-header&quot;, &amp;header, NULL);
+<pre class="code language-c"><code class="language-c">g_object_get (settings, &quot;gtk-dialogs-use-header&quot;, &amp;header, NULL);
 dialog = g_object_new (GTK_TYPE_DIALOG, header, TRUE, NULL);
 </code></pre>
 
@@ -1335,7 +1335,7 @@ dialog = g_object_new (GTK_TYPE_DIALOG, header, TRUE, NULL);
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

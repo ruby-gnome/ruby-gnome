@@ -5022,7 +5022,7 @@
       
       
         &mdash;
-        <div class='inline'><p>the new default direction, either [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextDirection.ltr]<br />
+        <div class='inline'><p>the new default direction, either [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextDirection.ltr]
 or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextDirection.rtl]</p>
 </div>
       
@@ -5065,7 +5065,7 @@ or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextDirection.rtl]
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the accessible role used by the given widget class.</p>
-<p>Different accessible roles have different states, and are rendered<br />
+<p>Different accessible roles have different states, and are rendered
 differently by assistive technologies.</p>
 <p>See also: [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Accessible.get_accessible_role].</p>
 
@@ -5107,7 +5107,7 @@ differently by assistive technologies.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the accessible role used by the given widget class.</p>
-<p>Different accessible roles have different states, and are<br />
+<p>Different accessible roles have different states, and are
 rendered differently by assistive technologies.</p>
 
 
@@ -5162,7 +5162,7 @@ rendered differently by assistive technologies.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Enables or disables an action installed with<br />
+    <p>Enables or disables an action installed with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.install_action].</p>
 
 
@@ -5233,13 +5233,13 @@ rendered differently by assistive technologies.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Activates the widget.</p>
-<p>The activation will emit the signal set using<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_activate_signal]<br />
+<p>The activation will emit the signal set using
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_activate_signal]
 during class initialization.</p>
-<p>Activation is what happens when you press <!-- raw HTML omitted -->Enter<!-- raw HTML omitted --><br />
+<p>Activation is what happens when you press <!-- raw HTML omitted -->Enter<!-- raw HTML omitted -->
 on a widget.</p>
-<p>If you wish to handle the activation keybinding yourself,<br />
-it is recommended to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut]<br />
+<p>If you wish to handle the activation keybinding yourself,
+it is recommended to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut]
 with an action created with [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SignalAction.new].</p>
 <p>If <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not activatable, the function returns false.</p>
 
@@ -5281,9 +5281,9 @@ with an action created with [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitt
 </h3><div class="docstring">
   <div class="discussion">
     <p>Activates an action for the widget.</p>
-<p>The action is looked up in the action groups associated with<br />
+<p>The action is looked up in the action groups associated with
 <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> and its ancestors.</p>
-<p>This is a wrapper around [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.activate_action_variant]<br />
+<p>This is a wrapper around [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.activate_action_variant]
 that constructs the <!-- raw HTML omitted -->args<!-- raw HTML omitted --> variant according to <!-- raw HTML omitted -->format_string<!-- raw HTML omitted -->.</p>
 
 
@@ -5373,13 +5373,13 @@ that constructs the <!-- raw HTML omitted -->args<!-- raw HTML omitted --> varia
 </h3><div class="docstring">
   <div class="discussion">
     <p>Activates an action for the widget.</p>
-<p>The action is looked up in the action groups associated with<br />
+<p>The action is looked up in the action groups associated with
 <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> and its ancestors.</p>
-<p>If the action is in an action group added with<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.insert_action_group], the <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is expected<br />
-to be prefixed with the prefix that was used when the group was<br />
+<p>If the action is in an action group added with
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.insert_action_group], the <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is expected
+to be prefixed with the prefix that was used when the group was
 inserted.</p>
-<p>The arguments must match the actions expected parameter type,<br />
+<p>The arguments must match the actions expected parameter type,
 as returned by [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Action.get_parameter_type].</p>
 
 
@@ -5454,7 +5454,7 @@ as returned by [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Acti
 </h3><div class="docstring">
   <div class="discussion">
     <p>Activates the <code>default.activate</code> action for the widget.</p>
-<p>The action is looked up in the same was as for<br />
+<p>The action is looked up in the same was as for
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.activate_action].</p>
 
 
@@ -5491,7 +5491,7 @@ as returned by [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Acti
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the signal id for the activation signal.</p>
-<p>The activation signal is set using<br />
+<p>The activation signal is set using
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_activate_signal].</p>
 
 
@@ -5510,7 +5510,7 @@ as returned by [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Acti
       
       
         &mdash;
-        <div class='inline'><p>a signal id, or 0 if the widget class does not<br />
+        <div class='inline'><p>a signal id, or 0 if the widget class does not
 specify an activation signal</p>
 </div>
       
@@ -5534,7 +5534,7 @@ specify an activation signal</p>
   <div class="discussion">
     <p>Sets the activation signal for a widget class.</p>
 <p>The signal will be emitted when calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.activate].</p>
-<p>The <!-- raw HTML omitted -->signal_id<!-- raw HTML omitted --> must have been registered with [function.GObject.signal_new]<br />
+<p>The <!-- raw HTML omitted -->signal_id<!-- raw HTML omitted --> must have been registered with [function.GObject.signal_new]
 or [func<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.signal_newv] before calling this function.</p>
 
 
@@ -5592,7 +5592,7 @@ or [func<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.signal_newv] b
     <p>Sets the activation signal for a widget class.</p>
 <p>The signal id will by looked up by <!-- raw HTML omitted -->signal_name<!-- raw HTML omitted -->.</p>
 <p>The signal will be emitted when calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.activate].</p>
-<p>The <!-- raw HTML omitted -->signal_name<!-- raw HTML omitted --> must have been registered with [function.GObject.signal_new]<br />
+<p>The <!-- raw HTML omitted -->signal_name<!-- raw HTML omitted --> must have been registered with [function.GObject.signal_new]
 or [func<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.signal_newv] before calling this function.</p>
 
 
@@ -5647,14 +5647,14 @@ or [func<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.signal_newv] b
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new shortcut for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> that calls the given <!-- raw HTML omitted -->callback<!-- raw HTML omitted --><br />
+    <p>Creates a new shortcut for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> that calls the given <!-- raw HTML omitted -->callback<!-- raw HTML omitted -->
 with arguments according to <!-- raw HTML omitted -->format_string<!-- raw HTML omitted -->.</p>
-<p>The arguments and format string must be provided in the same way as<br />
+<p>The arguments and format string must be provided in the same way as
 with [ctor<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.new].</p>
-<p>This function is a convenience wrapper around<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] and must be called during class<br />
-initialization. It does not provide for user data, if you need that,<br />
-you will have to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] with a custom<br />
+<p>This function is a convenience wrapper around
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] and must be called during class
+initialization. It does not provide for user data, if you need that,
+you will have to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] with a custom
 shortcut.</p>
 
 
@@ -5769,12 +5769,12 @@ shortcut.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new shortcut for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> that activates the given<br />
+    <p>Creates a new shortcut for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> that activates the given
 <!-- raw HTML omitted -->action_name<!-- raw HTML omitted --> with arguments read according to <!-- raw HTML omitted -->format_string<!-- raw HTML omitted -->.</p>
-<p>The arguments and format string must be provided in the same way as<br />
+<p>The arguments and format string must be provided in the same way as
 with [ctor<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.new].</p>
-<p>This function is a convenience wrapper around<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] and must be called during class<br />
+<p>This function is a convenience wrapper around
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] and must be called during class
 initialization.</p>
 
 
@@ -5889,12 +5889,12 @@ initialization.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new shortcut for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> that emits the given action<br />
+    <p>Creates a new shortcut for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> that emits the given action
 <!-- raw HTML omitted -->signal<!-- raw HTML omitted --> with arguments read according to <!-- raw HTML omitted -->format_string<!-- raw HTML omitted -->.</p>
-<p>The arguments and format string must be provided in the same way as<br />
+<p>The arguments and format string must be provided in the same way as
 with [ctor<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.new].</p>
-<p>This function is a convenience wrapper around<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] and must be called during class<br />
+<p>This function is a convenience wrapper around
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.add_shortcut] and must be called during class
 initialization.</p>
 
 
@@ -6010,9 +6010,9 @@ initialization.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds an event controller to the widget.</p>
-<p>The event controllers of a widget handle the events that are<br />
+<p>The event controllers of a widget handle the events that are
 propagated to the widget.</p>
-<p>You will usually want to call this function right after<br />
+<p>You will usually want to call this function right after
 creating any kind of [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EventController].</p>
 
 
@@ -6032,7 +6032,7 @@ creating any kind of [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->
       
       
         &mdash;
-        <div class='inline'><p>an event controller that hasn't been<br />
+        <div class='inline'><p>an event controller that hasn't been
 added to a widget yet</p>
 </div>
       
@@ -6069,9 +6069,9 @@ added to a widget yet</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a style class to the widget.</p>
-<p>After calling this function, the widget’s style will match<br />
+<p>After calling this function, the widget’s style will match
 for <!-- raw HTML omitted -->css_class<!-- raw HTML omitted -->, according to CSS matching rules.</p>
-<p>Use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.remove_css_class] to remove the<br />
+<p>Use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.remove_css_class] to remove the
 style again.</p>
 
 
@@ -6128,8 +6128,8 @@ style again.</p>
   <div class="discussion">
     <p>Adds a widget to the list of mnemonic labels for this widget.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.list_mnemonic_labels].</p>
-<p>Note that the list of mnemonic labels for the widget is cleared<br />
-when the widget is destroyed, so the caller must make sure<br />
+<p>Note that the list of mnemonic labels for the widget is cleared
+when the widget is destroyed, so the caller must make sure
 to update its internal state at this point as well.</p>
 
 
@@ -6185,11 +6185,11 @@ to update its internal state at this point as well.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Installs a shortcut in <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted -->.</p>
-<p>Every instance created for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> or its subclasses will<br />
+<p>Every instance created for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> or its subclasses will
 inherit this shortcut and trigger it.</p>
-<p>Shortcuts added this way will be triggered in the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PropagationPhase.bubble]<br />
+<p>Shortcuts added this way will be triggered in the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PropagationPhase.bubble]
 phase, which means they may also trigger if child widgets have focus.</p>
-<p>This function must only be used in class initialization functions<br />
+<p>This function must only be used in class initialization functions
 otherwise it is not guaranteed that the shortcut will be installed.</p>
 
 
@@ -6244,26 +6244,26 @@ otherwise it is not guaranteed that the shortcut will be installed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queues an animation frame update and adds a callback to be called<br />
+    <p>Queues an animation frame update and adds a callback to be called
 before each frame.</p>
-<p>Until the tick callback is removed, it will be called frequently<br />
-(usually at the frame rate of the output device or as quickly as<br />
-the application can be repainted, whichever is slower). For this<br />
-reason, is most suitable for handling graphics that change every<br />
+<p>Until the tick callback is removed, it will be called frequently
+(usually at the frame rate of the output device or as quickly as
+the application can be repainted, whichever is slower). For this
+reason, is most suitable for handling graphics that change every
 frame or every few frames.</p>
-<p>The tick callback does not automatically imply a relayout or repaint.<br />
-If you want a repaint or relayout, and aren’t changing widget properties<br />
-that would trigger that (for example, changing the text of a label),<br />
-then you will have to call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_resize] or<br />
+<p>The tick callback does not automatically imply a relayout or repaint.
+If you want a repaint or relayout, and aren’t changing widget properties
+that would trigger that (for example, changing the text of a label),
+then you will have to call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_resize] or
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_draw] yourself.</p>
-<p>[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time] should generally be used<br />
-for timing continuous animations and<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameTimings.get_predicted_presentation_time] should be<br />
+<p>[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time] should generally be used
+for timing continuous animations and
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameTimings.get_predicted_presentation_time] should be
 used if you are trying to display isolated frames at particular times.</p>
-<p>This is a more convenient alternative to connecting directly to the<br />
-[signal<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock::update] signal of the frame clock, since you<br />
+<p>This is a more convenient alternative to connecting directly to the
+[signal<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock::update] signal of the frame clock, since you
 don't have to worry about when a frame clock is assigned to a widget.</p>
-<p>To remove a tick callback, pass the ID that is returned by this function<br />
+<p>To remove a tick callback, pass the ID that is returned by this function
 to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.remove_tick_callback].</p>
 
 
@@ -6283,7 +6283,7 @@ to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.remove_ti
       
       
         &mdash;
-        <div class='inline'><p>function<br />
+        <div class='inline'><p>function
 to call for updating animations</p>
 </div>
       
@@ -6353,13 +6353,13 @@ to call for updating animations</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Assigns size, position, (optionally) a baseline and transform<br />
+    <p>Assigns size, position, (optionally) a baseline and transform
 to a child widget.</p>
-<p>In this function, the allocation and baseline may be adjusted.<br />
-The given allocation will be forced to be bigger than the<br />
+<p>In this function, the allocation and baseline may be adjusted.
+The given allocation will be forced to be bigger than the
 widget's minimum size, as well as at least 0×0 in size.</p>
 <p>This function is only used by widget implementations.</p>
-<p>For a version that does not take a transform, see<br />
+<p>For a version that does not take a transform, see
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate].</p>
 
 
@@ -6460,8 +6460,8 @@ widget's minimum size, as well as at least 0×0 in size.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the baseline that has currently been allocated to the widget.</p>
-<p>This function is intended to be used when implementing handlers<br />
-for the <code>GtkWidget</code>Class.snapshot() function, and when allocating<br />
+<p>This function is intended to be used when implementing handlers
+for the <code>GtkWidget</code>Class.snapshot() function, and when allocating
 child widgets in <code>GtkWidget</code>Class.size_allocate().</p>
 
 
@@ -6502,7 +6502,7 @@ child widgets in <code>GtkWidget</code>Class.size_allocate().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the height that has currently been allocated to the widget.</p>
-<p>To learn more about widget sizes, see the coordinate<br />
+<p>To learn more about widget sizes, see the coordinate
 system <a href="coordinates.html">overview</a>.</p>
 
 
@@ -6543,7 +6543,7 @@ system <a href="coordinates.html">overview</a>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the width that has currently been allocated to the widget.</p>
-<p>To learn more about widget sizes, see the coordinate<br />
+<p>To learn more about widget sizes, see the coordinate
 system <a href="coordinates.html">overview</a>.</p>
 
 
@@ -6584,8 +6584,8 @@ system <a href="coordinates.html">overview</a>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the baseline that has currently been allocated to the widget.</p>
-<p>This function is intended to be used when implementing handlers<br />
-for the <code>GtkWidgetClass.snapshot()</code> function, and when allocating<br />
+<p>This function is intended to be used when implementing handlers
+for the <code>GtkWidgetClass.snapshot()</code> function, and when allocating
 child widgets in <code>GtkWidgetClass.size_allocate()</code>.</p>
 
 
@@ -6626,10 +6626,10 @@ child widgets in <code>GtkWidgetClass.size_allocate()</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Associates a name to be used in GtkBuilder XML with a symbol.</p>
-<p>This function is not supported after [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template_scope]<br />
+<p>This function is not supported after [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template_scope]
 has been used on <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted -->.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.BuilderCScope.add_callback_symbol].</p>
-<p>Note that this must be called from a composite widget classes<br />
+<p>Note that this must be called from a composite widget classes
 class initializer after calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template].</p>
 
 
@@ -6699,28 +6699,28 @@ class initializer after calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Assigns an object declared in the class template XML to be set to<br />
-a location on a freshly built instance’s private data, or<br />
+    <p>Assigns an object declared in the class template XML to be set to
+a location on a freshly built instance’s private data, or
 alternatively accessible via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_template_child].</p>
-<p>The struct can point either into the public instance, then you should<br />
-use <code>G_STRUCT_OFFSET(WidgetType, member)</code> for <!-- raw HTML omitted -->struct_offset<!-- raw HTML omitted -->, or in the<br />
+<p>The struct can point either into the public instance, then you should
+use <code>G_STRUCT_OFFSET(WidgetType, member)</code> for <!-- raw HTML omitted -->struct_offset<!-- raw HTML omitted -->, or in the
 private struct, then you should use <code>G_PRIVATE_OFFSET(WidgetType, member)</code>.</p>
-<p>An explicit strong reference will be held automatically for the duration<br />
-of your instance’s life cycle, it will be released automatically when<br />
-<code>GObjectClass.dispose()</code> runs on your instance and if a nonzero <!-- raw HTML omitted -->struct_offset<!-- raw HTML omitted --><br />
-is specified, then the automatic location in your instance public or private<br />
-data will be set to <code>NULL</code>. You can however access an automated child pointer<br />
-the first time your classes <code>GObjectClass.dispose()</code> runs, or alternatively<br />
+<p>An explicit strong reference will be held automatically for the duration
+of your instance’s life cycle, it will be released automatically when
+<code>GObjectClass.dispose()</code> runs on your instance and if a nonzero <!-- raw HTML omitted -->struct_offset<!-- raw HTML omitted -->
+is specified, then the automatic location in your instance public or private
+data will be set to <code>NULL</code>. You can however access an automated child pointer
+the first time your classes <code>GObjectClass.dispose()</code> runs, or alternatively
 in [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::destroy].</p>
-<p>If <!-- raw HTML omitted -->internal_child<!-- raw HTML omitted --> is specified, [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Buildable.get_internal_child]<br />
-will be automatically implemented by the widget class so there is no<br />
+<p>If <!-- raw HTML omitted -->internal_child<!-- raw HTML omitted --> is specified, [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Buildable.get_internal_child]
+will be automatically implemented by the widget class so there is no
 need to implement it manually.</p>
-<p>The wrapper macros [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child],<br />
-[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child_internal],<br />
-[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child_private] and<br />
-[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child_internal_private]<br />
+<p>The wrapper macros [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child],
+[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child_internal],
+[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child_private] and
+[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.widget_class_bind_template_child_internal_private]
 might be more convenient to use.</p>
-<p>Note that this must be called from a composite widget classes class<br />
+<p>Note that this must be called from a composite widget classes class
 initializer after calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template].</p>
 
 
@@ -6755,7 +6755,7 @@ initializer after calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitt
       
       
         &mdash;
-        <div class='inline'><p>whether the child should be accessible as an “internal-child”<br />
+        <div class='inline'><p>whether the child should be accessible as an “internal-child”
 when this class is used in GtkBuilder XML</p>
 </div>
       
@@ -6771,8 +6771,8 @@ when this class is used in GtkBuilder XML</p>
       
       
         &mdash;
-        <div class='inline'><p>The offset into the composite widget’s instance<br />
-public or private structure where the automated child pointer should be set,<br />
+        <div class='inline'><p>The offset into the composite widget’s instance
+public or private structure where the automated child pointer should be set,
 or 0 to not assign the pointer</p>
 </div>
       
@@ -6808,7 +6808,7 @@ or 0 to not assign the pointer</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the input focus can enter the widget or any<br />
+    <p>Determines whether the input focus can enter the widget or any
 of its children.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_can_focus].</p>
 
@@ -6849,9 +6849,9 @@ of its children.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the widget or any of its descendents can accept<br />
+    <p>Whether the widget or any of its descendents can accept
 the input focus.</p>
-<p>This property is meant to be set by widget implementations,<br />
+<p>This property is meant to be set by widget implementations,
 typically in their instance init function.</p>
 
 
@@ -6919,9 +6919,9 @@ typically in their instance init function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the widget or any of its descendents can accept<br />
+    <p>Whether the widget or any of its descendents can accept
 the input focus.</p>
-<p>This property is meant to be set by widget implementations,<br />
+<p>This property is meant to be set by widget implementations,
 typically in their instance init function.</p>
 
 
@@ -7106,21 +7106,21 @@ typically in their instance init function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Called by widgets as the user moves around the window using<br />
+    <p>Called by widgets as the user moves around the window using
 keyboard shortcuts.</p>
-<p>The <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> argument indicates what kind of motion is taking<br />
+<p>The <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> argument indicates what kind of motion is taking
 place (up, down, left, right, tab forward, tab backward).</p>
-<p>This function calls the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.focus] virtual function;<br />
-widgets can override the virtual function in order to implement<br />
+<p>This function calls the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.focus] virtual function;
+widgets can override the virtual function in order to implement
 appropriate focus behavior.</p>
-<p>The default <code>focus()</code> virtual function for a widget should return<br />
-true if moving in <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> left the focus on a focusable location<br />
-inside that widget, and false if moving in <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> moved the focus<br />
-outside the widget. When returning true, widgets normally call<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] to place the focus accordingly;<br />
+<p>The default <code>focus()</code> virtual function for a widget should return
+true if moving in <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> left the focus on a focusable location
+inside that widget, and false if moving in <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> moved the focus
+outside the widget. When returning true, widgets normally call
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] to place the focus accordingly;
 when returning false, they don’t modify the current focus location.</p>
-<p>This function is used by custom widget implementations; if you're<br />
-writing an app, you’d use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] to move<br />
+<p>This function is used by custom widget implementations; if you're
+writing an app, you’d use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] to move
 the focus to a particular widget.</p>
 
 
@@ -7180,9 +7180,9 @@ the focus to a particular widget.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the value set with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_child_visible].</p>
-<p>If you feel a need to use this function, your code probably<br />
+<p>If you feel a need to use this function, your code probably
 needs reorganization.</p>
-<p>This function is only useful for widget implementations<br />
+<p>This function is only useful for widget implementations
 and should never be called by an application.</p>
 
 
@@ -7223,17 +7223,17 @@ and should never be called by an application.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets whether the widget should be mapped along with its parent.</p>
-<p>The child visibility can be set for widget before it is added<br />
-to a container with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_parent], to avoid<br />
-mapping children unnecessary before immediately unmapping them.<br />
-However it will be reset to its default state of true when the<br />
+<p>The child visibility can be set for widget before it is added
+to a container with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_parent], to avoid
+mapping children unnecessary before immediately unmapping them.
+However it will be reset to its default state of true when the
 widget is removed from a container.</p>
-<p>Note that changing the child visibility of a widget does not<br />
-queue a resize on the widget. Most of the time, the size of<br />
-a widget is computed from all visible children, whether or<br />
-not they are mapped. If this is not the case, the container<br />
+<p>Note that changing the child visibility of a widget does not
+queue a resize on the widget. Most of the time, the size of
+a widget is computed from all visible children, whether or
+not they are mapped. If this is not the case, the container
 can queue a resize itself.</p>
-<p>This function is only useful for widget implementations<br />
+<p>This function is only useful for widget implementations
 and should never be called by an application.</p>
 
 
@@ -7253,7 +7253,7 @@ and should never be called by an application.</p>
       
       
         &mdash;
-        <div class='inline'><p>whether <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> should be mapped along<br />
+        <div class='inline'><p>whether <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> should be mapped along
 with its parent</p>
 </div>
       
@@ -7290,9 +7290,9 @@ with its parent</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the clipboard object for the widget.</p>
-<p>This is a utility function to get the clipboard object for the<br />
+<p>This is a utility function to get the clipboard object for the
 display that <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is using.</p>
-<p>Note that this function always works, even when <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not<br />
+<p>Note that this function always works, even when <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not
 realized yet.</p>
 
 
@@ -7333,12 +7333,12 @@ realized yet.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Computes the bounds for <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> in the coordinate space of <!-- raw HTML omitted -->target<!-- raw HTML omitted -->.</p>
-<p>The bounds of widget are (the bounding box of) the region that it is<br />
-expected to draw in. See the <a href="coordinates.html">coordinate system</a><br />
+<p>The bounds of widget are (the bounding box of) the region that it is
+expected to draw in. See the <a href="coordinates.html">coordinate system</a>
 overview to learn more.</p>
-<p>If the operation is successful, true is returned. If <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> has no<br />
-bounds or the bounds cannot be expressed in <!-- raw HTML omitted -->target<!-- raw HTML omitted -->'s coordinate space<br />
-(for example if both widgets are in different windows), false is<br />
+<p>If the operation is successful, true is returned. If <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> has no
+bounds or the bounds cannot be expressed in <!-- raw HTML omitted -->target<!-- raw HTML omitted -->'s coordinate space
+(for example if both widgets are in different windows), false is
 returned and <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> is set to the zero rectangle.</p>
 <p>It is valid for <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->target<!-- raw HTML omitted --> to be the same widget.</p>
 
@@ -7413,15 +7413,15 @@ returned and <!-- raw HTML omitted -->bounds<!-- raw HTML omitted --> is set to 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Computes whether a parent widget should give this widget<br />
+    <p>Computes whether a parent widget should give this widget
 extra space when possible.</p>
-<p>Widgets with children should check this, rather than looking at<br />
+<p>Widgets with children should check this, rather than looking at
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_hexpand] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_vexpand].</p>
-<p>This function already checks whether the widget is visible, so<br />
-visibility does not need to be checked separately. Non-visible<br />
+<p>This function already checks whether the widget is visible, so
+visibility does not need to be checked separately. Non-visible
 widgets are not expanded.</p>
-<p>The computed expand value uses either the expand setting explicitly<br />
-set on the widget itself, or, if none has been explicitly set,<br />
+<p>The computed expand value uses either the expand setting explicitly
+set on the widget itself, or, if none has been explicitly set,
 the widget may expand if some of its children do.</p>
 
 
@@ -7480,10 +7480,10 @@ the widget may expand if some of its children do.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Translates the given <!-- raw HTML omitted -->point<!-- raw HTML omitted --> in <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s coordinates to coordinates<br />
+    <p>Translates the given <!-- raw HTML omitted -->point<!-- raw HTML omitted --> in <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s coordinates to coordinates
 in <!-- raw HTML omitted -->target<!-- raw HTML omitted -->’s coordinate system.</p>
-<p>In order to perform this operation, both widgets must share a<br />
-a common ancestor. If that is not the case, <!-- raw HTML omitted -->out_point<!-- raw HTML omitted --> is set<br />
+<p>In order to perform this operation, both widgets must share a
+a common ancestor. If that is not the case, <!-- raw HTML omitted -->out_point<!-- raw HTML omitted --> is set
 to (0, 0) and false is returned.</p>
 
 
@@ -7533,7 +7533,7 @@ to (0, 0) and false is returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>set to the corresponding coordinates in<br />
+        <div class='inline'><p>set to the corresponding coordinates in
 <!-- raw HTML omitted -->target<!-- raw HTML omitted -->'s coordinate system</p>
 </div>
       
@@ -7552,7 +7552,7 @@ to (0, 0) and false is returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->src_widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->dest_widget<!-- raw HTML omitted --> have a common<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->src_widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->dest_widget<!-- raw HTML omitted --> have a common
 ancestor, false otherwise</p>
 </div>
       
@@ -7574,12 +7574,12 @@ ancestor, false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Computes a matrix suitable to describe a transformation from<br />
+    <p>Computes a matrix suitable to describe a transformation from
 <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s coordinate system into <!-- raw HTML omitted -->target<!-- raw HTML omitted -->'s coordinate system.</p>
-<p>The transform can not be computed in certain cases, for example<br />
-when <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->target<!-- raw HTML omitted --> do not share a common ancestor. In that<br />
+<p>The transform can not be computed in certain cases, for example
+when <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->target<!-- raw HTML omitted --> do not share a common ancestor. In that
 case <!-- raw HTML omitted -->out_transform<!-- raw HTML omitted --> gets set to the identity matrix.</p>
-<p>To learn more about widget coordinate systems, see the coordinate<br />
+<p>To learn more about widget coordinate systems, see the coordinate
 system <a href="coordinates.html">overview</a>.</p>
 
 
@@ -7614,7 +7614,7 @@ system <a href="coordinates.html">overview</a>.</p>
       
       
         &mdash;
-        <div class='inline'><p>location to<br />
+        <div class='inline'><p>location to
 store the final transformation</p>
 </div>
       
@@ -7655,7 +7655,7 @@ store the final transformation</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Tests if a given point is contained in the widget.</p>
-<p>The coordinates for (x, y) must be in widget coordinates, so<br />
+<p>The coordinates for (x, y) must be in widget coordinates, so
 (0, 0) is assumed to be the top left of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s content area.</p>
 
 
@@ -7730,7 +7730,7 @@ store the final transformation</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>PangoContext</code> that is configured for the widget.</p>
-<p>The <code>PangoContext</code> will have the appropriate font map,<br />
+<p>The <code>PangoContext</code> will have the appropriate font map,
 font options, font description, and base direction set.</p>
 <p>See also [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_pango_context].</p>
 
@@ -7772,11 +7772,11 @@ font options, font description, and base direction set.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>PangoLayout</code> that is configured for the widget.</p>
-<p>The <code>PangoLayout</code> will have the appropriate font map,<br />
+<p>The <code>PangoLayout</code> will have the appropriate font map,
 font description, and base direction set.</p>
-<p>If you keep a <code>PangoLayout</code> created in this way around,<br />
-you need to re-create it when the widgets <code>PangoContext</code><br />
-is replaced. This can be tracked by listening to changes<br />
+<p>If you keep a <code>PangoLayout</code> created in this way around,
+you need to re-create it when the widgets <code>PangoContext</code>
+is replaced. This can be tracked by listening to changes
 of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:root] property on the widget.</p>
 
 
@@ -7982,8 +7982,8 @@ of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:roo
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the name to be used for CSS matching of widgets.</p>
-<p>If this function is not called for a given class, the name<br />
-set on the parent class is used. By default, <code>GtkWidget</code><br />
+<p>If this function is not called for a given class, the name
+set on the parent class is used. By default, <code>GtkWidget</code>
 uses the name &quot;widget&quot;.</p>
 
 
@@ -8144,14 +8144,14 @@ uses the name &quot;widget&quot;.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the cursor to be shown when the pointer hovers over<br />
+    <p>Sets the cursor to be shown when the pointer hovers over
 the widget.</p>
-<p>This is a utility function that creates a cursor via<br />
-[ctor<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Cursor.new_from_name] and then sets it on <!-- raw HTML omitted -->widget<!-- raw HTML omitted --><br />
-with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_cursor]. See those functions for<br />
+<p>This is a utility function that creates a cursor via
+[ctor<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Cursor.new_from_name] and then sets it on <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->
+with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_cursor]. See those functions for
 details.</p>
-<p>On top of that, this function allows <!-- raw HTML omitted -->name<!-- raw HTML omitted --> to be <code>NULL</code>, which<br />
-will do the same as calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_cursor]<br />
+<p>On top of that, this function allows <!-- raw HTML omitted -->name<!-- raw HTML omitted --> to be <code>NULL</code>, which
+will do the same as calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_cursor]
 with a <code>NULL</code> cursor.</p>
 
 
@@ -8247,16 +8247,16 @@ with a <code>NULL</code> cursor.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the reading direction on the widget.</p>
-<p>This direction controls the primary direction for widgets<br />
-containing text, and also the direction in which the children<br />
-of a container are packed. The ability to set the direction is<br />
-present in order so that correct localization into languages with<br />
+<p>This direction controls the primary direction for widgets
+containing text, and also the direction in which the children
+of a container are packed. The ability to set the direction is
+present in order so that correct localization into languages with
 right-to-left reading directions can be done.</p>
-<p>Generally, applications will let the default reading direction<br />
-prevail, except for widgets where the children are arranged in<br />
-an order that is explicitly visual rather than logical (such as<br />
+<p>Generally, applications will let the default reading direction
+prevail, except for widgets where the children are arranged in
+an order that is explicitly visual rather than logical (such as
 buttons for text justification).</p>
-<p>If the direction is set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextDirection.none], then<br />
+<p>If the direction is set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextDirection.none], then
 the value set by [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_default_direction] will be used.</p>
 
 
@@ -8312,10 +8312,10 @@ the value set by [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widg
 </h3><div class="docstring">
   <div class="discussion">
     <p>Get the display for the window that the widget belongs to.</p>
-<p>This function can only be called after the widget has been<br />
+<p>This function can only be called after the widget has been
 added to a widget hierarchy with a <code>GtkRoot</code> at the top.</p>
-<p>In general, you should only create display-specific<br />
-resources when a widget has been realized, and you should<br />
+<p>In general, you should only create display-specific
+resources when a widget has been realized, and you should
 free those resources when the widget is unrealized.</p>
 
 
@@ -8356,16 +8356,16 @@ free those resources when the widget is unrealized.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Clears the template children for the widget.</p>
-<p>This function is the opposite of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template],<br />
-and it is used to clear all the template children from a widget<br />
-instance. If you bound a template child to a field in the instance<br />
-structure, or in the instance private data structure, the field will<br />
+<p>This function is the opposite of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template],
+and it is used to clear all the template children from a widget
+instance. If you bound a template child to a field in the instance
+structure, or in the instance private data structure, the field will
 be set to <code>NULL</code> after this function returns.</p>
-<p>You should call this function inside the <code>GObjectClass.dispose()</code><br />
-implementation of any widget that called [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template].<br />
-Typically, you will want to call this function last, right before<br />
+<p>You should call this function inside the <code>GObjectClass.dispose()</code>
+implementation of any widget that called [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template].
+Typically, you will want to call this function last, right before
 chaining up to the parent type's dispose implementation, e.g.</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 some_widget_dispose (GObject *gobject)
 {
   SomeWidget *self = SOME_WIDGET (gobject);
@@ -8533,10 +8533,10 @@ some_widget_dispose (GObject *gobject)
 </h3><div class="docstring">
   <div class="discussion">
     <p>Notifies the user about an input-related error on the widget.</p>
-<p>If the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-error-bell] setting is true,<br />
+<p>If the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-error-bell] setting is true,
 it calls [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Surface.beep], otherwise it does nothing.</p>
-<p>Note that the effect of [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Surface.beep] can be configured<br />
-in many ways, depending on the windowing backend and the desktop<br />
+<p>Note that the effect of [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Surface.beep] can be configured
+in many ways, depending on the windowing backend and the desktop
 environment or window manager that is used.</p>
 
 
@@ -8630,7 +8630,7 @@ environment or window manager that is used.</p>
       
       
         &mdash;
-        <div class='inline'><p>the current focus<br />
+        <div class='inline'><p>the current focus
 child of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --></p>
 </div>
       
@@ -8653,8 +8653,8 @@ child of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --></p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Set the focus child of the widget.</p>
-<p>This function is only suitable for widget implementations.<br />
-If you want a certain widget to get the input focus, call<br />
+<p>This function is only suitable for widget implementations.
+If you want a certain widget to get the input focus, call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] on it.</p>
 
 
@@ -8674,7 +8674,7 @@ If you want a certain widget to get the input focus, call<br />
       
       
         &mdash;
-        <div class='inline'><p>a direct child widget of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --><br />
+        <div class='inline'><p>a direct child widget of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->
 or <code>NULL</code> to unset the focus child</p>
 </div>
       
@@ -8710,7 +8710,7 @@ or <code>NULL</code> to unset the focus child</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the widget should grab focus when it is clicked<br />
+    <p>Returns whether the widget should grab focus when it is clicked
 with the mouse.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_focus_on_click].</p>
 
@@ -8730,7 +8730,7 @@ with the mouse.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the widget should grab focus when it is<br />
+        <div class='inline'><p>true if the widget should grab focus when it is
 clicked with the mouse</p>
 </div>
       
@@ -9047,9 +9047,9 @@ clicked with the mouse</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the font map to use for text rendering in the widget.</p>
-<p>The font map is the object that is used to look up fonts.<br />
-Setting a custom font map can be useful in special situations,<br />
-e.g. when you need to add application-specific fonts to the set<br />
+<p>The font map is the object that is used to look up fonts.
+Setting a custom font map can be useful in special situations,
+e.g. when you need to add application-specific fonts to the set
 of available fonts.</p>
 <p>When not set, the widget will inherit the font map from its parent.</p>
 
@@ -9145,9 +9145,9 @@ of available fonts.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the <code>cairo_font_options_t</code> used for text rendering<br />
+    <p>Sets the <code>cairo_font_options_t</code> used for text rendering
 in the widget.</p>
-<p>When not set, the default font options for the <code>GdkDisplay</code><br />
+<p>When not set, the default font options for the <code>GdkDisplay</code>
 will be used.</p>
 
 
@@ -9167,7 +9167,7 @@ will be used.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>cairo_font_options_t</code> struct<br />
+        <div class='inline'><p>a <code>cairo_font_options_t</code> struct
 to unset any previously set default font options</p>
 </div>
       
@@ -9204,21 +9204,21 @@ to unset any previously set default font options</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Obtains the frame clock for a widget.</p>
-<p>The frame clock is a global “ticker” that can be used to drive<br />
-animations and repaints. The most common reason to get the frame<br />
-clock is to call [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time], in order<br />
-to get a time to use for animating. For example you might record<br />
-the start of the animation with an initial value from<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time], and then update the animation<br />
+<p>The frame clock is a global “ticker” that can be used to drive
+animations and repaints. The most common reason to get the frame
+clock is to call [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time], in order
+to get a time to use for animating. For example you might record
+the start of the animation with an initial value from
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time], and then update the animation
 by calling [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.get_frame_time] again during each repaint.</p>
-<p>[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.request_phase] will result in a new frame on the<br />
-clock, but won’t necessarily repaint any widgets. To repaint a widget,<br />
-you have to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_draw] which invalidates the<br />
-widget (thus scheduling it to receive a draw on the next frame).<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_draw] will also end up requesting a frame<br />
+<p>[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.FrameClock.request_phase] will result in a new frame on the
+clock, but won’t necessarily repaint any widgets. To repaint a widget,
+you have to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_draw] which invalidates the
+widget (thus scheduling it to receive a draw on the next frame).
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_draw] will also end up requesting a frame
 on the appropriate frame clock.</p>
-<p>A widget’s frame clock will not change while the widget is mapped.<br />
-Reparenting a widget (which implies a temporary unmap) can change<br />
+<p>A widget’s frame clock will not change while the widget is mapped.
+Reparenting a widget (which implies a temporary unmap) can change
 the widget’s frame clock.</p>
 <p>Unrealized widgets do not have a frame clock.</p>
 
@@ -9260,17 +9260,17 @@ the widget’s frame clock.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the widget’s allocation.</p>
-<p>Note, when implementing a layout widget: a widget’s allocation<br />
-will be its “adjusted” allocation, that is, the widget’s parent<br />
-typically calls [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate] with an allocation,<br />
-and that allocation is then adjusted (to handle margin<br />
-and alignment for example) before assignment to the widget.<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_allocation] returns the adjusted allocation that<br />
-was actually assigned to the widget. The adjusted allocation is<br />
-guaranteed to be completely contained within the<br />
+<p>Note, when implementing a layout widget: a widget’s allocation
+will be its “adjusted” allocation, that is, the widget’s parent
+typically calls [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate] with an allocation,
+and that allocation is then adjusted (to handle margin
+and alignment for example) before assignment to the widget.
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_allocation] returns the adjusted allocation that
+was actually assigned to the widget. The adjusted allocation is
+guaranteed to be completely contained within the
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate] allocation, however.</p>
-<p>So a layout widget is guaranteed that its children stay inside<br />
-the assigned bounds, but not that they have exactly the bounds the<br />
+<p>So a layout widget is guaranteed that its children stay inside
+the assigned bounds, but not that they have exactly the bounds the
 widget assigned.</p>
 
 
@@ -9326,11 +9326,11 @@ widget assigned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the first ancestor of the widget with type <!-- raw HTML omitted -->widget_type<!-- raw HTML omitted -->.</p>
-<p>For example, <code>gtk_widget_get_ancestor (widget, GTK_TYPE_BOX)</code><br />
-gets the first <code>GtkBox</code> that’s an ancestor of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->. No<br />
-reference will be added to the returned widget; it should<br />
+<p>For example, <code>gtk_widget_get_ancestor (widget, GTK_TYPE_BOX)</code>
+gets the first <code>GtkBox</code> that’s an ancestor of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->. No
+reference will be added to the returned widget; it should
 not be unreferenced.</p>
-<p>Note that unlike [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_ancestor], this function<br />
+<p>Note that unlike [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_ancestor], this function
 considers <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> to be an ancestor of itself.</p>
 
 
@@ -9390,8 +9390,8 @@ considers <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> to be an ance
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the current foreground color for the widget’s style.</p>
-<p>This function should only be used in snapshot<br />
-implementations that need to do custom drawing<br />
+<p>This function should only be used in snapshot
+implementations that need to do custom drawing
 with the foreground color.</p>
 
 
@@ -9446,15 +9446,15 @@ with the foreground color.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the minimum and natural size of a widget, taking<br />
+    <p>Retrieves the minimum and natural size of a widget, taking
 into account the widget’s preference for height-for-width management.</p>
-<p>This is used to retrieve a suitable size by container widgets which do<br />
-not impose any restrictions on the child placement. It can be used<br />
-to deduce toplevel window and menu sizes as well as child widgets in<br />
+<p>This is used to retrieve a suitable size by container widgets which do
+not impose any restrictions on the child placement. It can be used
+to deduce toplevel window and menu sizes as well as child widgets in
 free-form containers such as <code>GtkFixed</code>.</p>
-<p>Handle with care. Note that the natural height of a height-for-width<br />
-widget will generally be a smaller size than the minimum height, since<br />
-the required height for the natural width is generally smaller than the<br />
+<p>Handle with care. Note that the natural height of a height-for-width
+widget will generally be a smaller size than the minimum height, since
+the required height for the natural width is generally smaller than the
 required height for the minimum width.</p>
 <p>Use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.measure] if you want to support baseline alignment.</p>
 
@@ -9527,12 +9527,12 @@ required height for the minimum width.</p>
   <div class="discussion">
     <p>Returns the content width or height of the widget.</p>
 <p>Which dimension is returned depends on <!-- raw HTML omitted -->orientation<!-- raw HTML omitted -->.</p>
-<p>This is equivalent to calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_width]<br />
-for [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Orientation.horizontal] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_height]<br />
-for [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Orientation.vertical], but can be used when<br />
-writing orientation-independent code, such as when<br />
+<p>This is equivalent to calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_width]
+for [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Orientation.horizontal] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_height]
+for [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Orientation.vertical], but can be used when
+writing orientation-independent code, such as when
 implementing [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Orientable] widgets.</p>
-<p>To learn more about widget sizes, see the coordinate<br />
+<p>To learn more about widget sizes, see the coordinate
 system <a href="coordinates.html">overview</a>.</p>
 
 
@@ -9592,11 +9592,11 @@ system <a href="coordinates.html">overview</a>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the size request that was explicitly set for the widget.</p>
-<p>A value of -1 stored in <!-- raw HTML omitted -->width<!-- raw HTML omitted --> or <!-- raw HTML omitted -->height<!-- raw HTML omitted --> indicates that that<br />
-dimension has not been set explicitly and the natural requisition<br />
+<p>A value of -1 stored in <!-- raw HTML omitted -->width<!-- raw HTML omitted --> or <!-- raw HTML omitted -->height<!-- raw HTML omitted --> indicates that that
+dimension has not been set explicitly and the natural requisition
 of the widget will be used instead.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request].</p>
-<p>To get the size a widget will actually request, call<br />
+<p>To get the size a widget will actually request, call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.measure] instead of this function.</p>
 
 
@@ -9666,13 +9666,13 @@ of the widget will be used instead.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Fetches an object build from the template XML for <!-- raw HTML omitted -->widget_type<!-- raw HTML omitted --> in<br />
+    <p>Fetches an object build from the template XML for <!-- raw HTML omitted -->widget_type<!-- raw HTML omitted --> in
 the widget.</p>
-<p>This will only report children which were previously declared<br />
-with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.bind_template_child_full] or one of its<br />
+<p>This will only report children which were previously declared
+with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.bind_template_child_full] or one of its
 variants.</p>
-<p>This function is only meant to be called for code which is private<br />
-to the <!-- raw HTML omitted -->widget_type<!-- raw HTML omitted --> which declared the child and is meant for language<br />
+<p>This function is only meant to be called for code which is private
+to the <!-- raw HTML omitted -->widget_type<!-- raw HTML omitted --> which declared the child and is meant for language
 bindings which cannot easily make use of the GObject structure offsets.</p>
 
 
@@ -9725,7 +9725,7 @@ bindings which cannot easily make use of the GObject structure offsets.</p>
       
       
         &mdash;
-        <div class='inline'><p>the object built in the template XML with<br />
+        <div class='inline'><p>the object built in the template XML with
 the id <!-- raw HTML omitted -->name<!-- raw HTML omitted --></p>
 </div>
       
@@ -9747,12 +9747,12 @@ the id <!-- raw HTML omitted -->name<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Causes <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> to have the keyboard focus for the window<br />
+    <p>Causes <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> to have the keyboard focus for the window
 that it belongs to.</p>
-<p>If <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not focusable, or its [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus]<br />
-implementation cannot transfer the focus to a descendant of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --><br />
+<p>If <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not focusable, or its [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus]
+implementation cannot transfer the focus to a descendant of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->
 that is focusable, it will not take focus and false will be returned.</p>
-<p>Calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] on an already focused widget<br />
+<p>Calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] on an already focused widget
 is allowed, should not have an effect, and return true.</p>
 
 
@@ -9956,7 +9956,7 @@ is allowed, should not have an effect, and return true.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the widget is the current default widget<br />
+    <p>Determines whether the widget is the current default widget
 within its toplevel.</p>
 
 
@@ -9975,7 +9975,7 @@ within its toplevel.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is the current default widget<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is the current default widget
 within its toplevel</p>
 </div>
       
@@ -10104,8 +10104,8 @@ within its toplevel</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Determines if the widget has the global input focus.</p>
-<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_focus] for the difference between<br />
-having the global input focus, and only having the focus<br />
+<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_focus] for the difference between
+having the global input focus, and only having the focus
 within a toplevel.</p>
 
 
@@ -10290,10 +10290,10 @@ within a toplevel.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Enables or disables the emission of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip]<br />
+    <p>Enables or disables the emission of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip]
 signal on <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->.</p>
-<p>A true value indicates that <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> can have a tooltip, in this case<br />
-the widget will be queried using [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] to<br />
+<p>A true value indicates that <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> can have a tooltip, in this case
+the widget will be queried using [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] to
 determine whether it will provide a tooltip or not.</p>
 
 
@@ -10361,10 +10361,10 @@ determine whether it will provide a tooltip or not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Enables or disables the emission of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip]<br />
+    <p>Enables or disables the emission of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip]
 signal on <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->.</p>
-<p>A true value indicates that <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> can have a tooltip, in this case<br />
-the widget will be queried using [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] to<br />
+<p>A true value indicates that <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> can have a tooltip, in this case
+the widget will be queried using [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] to
 determine whether it will provide a tooltip or not.</p>
 
 
@@ -10404,13 +10404,13 @@ determine whether it will provide a tooltip or not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines if the widget should show a visible indication that<br />
+    <p>Determines if the widget should show a visible indication that
 it has the global input focus.</p>
-<p>This is a convenience function that takes into account whether<br />
-focus indication should currently be shown in the toplevel window<br />
-of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.get_focus_visible] for more<br />
+<p>This is a convenience function that takes into account whether
+focus indication should currently be shown in the toplevel window
+of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.get_focus_visible] for more
 information about focus indication.</p>
-<p>To find out if the widget has the global input focus, use<br />
+<p>To find out if the widget has the global input focus, use
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.has_focus].</p>
 
 
@@ -10451,11 +10451,11 @@ information about focus indication.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the content height of the widget.</p>
-<p>This function returns the height passed to its<br />
-size-allocate implementation, which is the height you<br />
+<p>This function returns the height passed to its
+size-allocate implementation, which is the height you
 should be using in [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot].</p>
 <p>For pointer events, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.contains].</p>
-<p>To learn more about widget sizes, see the coordinate<br />
+<p>To learn more about widget sizes, see the coordinate
 system <a href="coordinates.html">overview</a>.</p>
 
 
@@ -10603,17 +10603,17 @@ system <a href="coordinates.html">overview</a>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether the widget would like any available extra horizontal<br />
+    <p>Gets whether the widget would like any available extra horizontal
 space.</p>
-<p>When a user resizes a window, widgets with expand set to true generally<br />
-receive the extra space. For example, a list or scrollable area<br />
+<p>When a user resizes a window, widgets with expand set to true generally
+receive the extra space. For example, a list or scrollable area
 or document in your window would often be set to expand.</p>
-<p>Widgets with children should use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.compute_expand]<br />
-rather than this function, to see whether any of its children,<br />
-has the expand flag set. If any child of a widget wants to<br />
+<p>Widgets with children should use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.compute_expand]
+rather than this function, to see whether any of its children,
+has the expand flag set. If any child of a widget wants to
 expand, the parent may ask to expand also.</p>
-<p>This function only looks at the widget’s own hexpand flag, rather<br />
-than computing whether the entire widget tree rooted at this widget<br />
+<p>This function only looks at the widget’s own hexpand flag, rather
+than computing whether the entire widget tree rooted at this widget
 wants to expand.</p>
 
 
@@ -10760,11 +10760,11 @@ wants to expand.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets whether the <code>hexpand</code> flag has been explicitly set.</p>
-<p>If [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:hexpand] property is set, then it<br />
-overrides any computed expand value based on child widgets.<br />
-If <code>hexpand</code> is not set, then the expand value depends on<br />
+<p>If [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:hexpand] property is set, then it
+overrides any computed expand value based on child widgets.
+If <code>hexpand</code> is not set, then the expand value depends on
 whether any children of the widget would like to expand.</p>
-<p>There are few reasons to use this function, but it’s here<br />
+<p>There are few reasons to use this function, but it’s here
 for completeness and consistency.</p>
 
 
@@ -10947,7 +10947,7 @@ for completeness and consistency.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns whether the widget is currently being destroyed.</p>
-<p>This information can sometimes be used to avoid doing<br />
+<p>This information can sometimes be used to avoid doing
 unnecessary work.</p>
 
 
@@ -10988,22 +10988,22 @@ unnecessary work.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates and initializes child widgets defined in templates.</p>
-<p>This function must be called in the instance initializer<br />
-for any class which assigned itself a template using<br />
+<p>This function must be called in the instance initializer
+for any class which assigned itself a template using
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template].</p>
-<p>It is important to call this function in the instance initializer<br />
-of a widget subclass and not in <code>GObject.constructed()</code> or<br />
+<p>It is important to call this function in the instance initializer
+of a widget subclass and not in <code>GObject.constructed()</code> or
 <code>GObject.constructor()</code> for two reasons:</p>
 <ul>
-<li>derived widgets will assume that the composite widgets<br />
-defined by its parent classes have been created in their<br />
+<li>derived widgets will assume that the composite widgets
+defined by its parent classes have been created in their
 relative instance initializers</li>
-<li>when calling <code>g_object_new()</code> on a widget with composite templates,<br />
-it’s important to build the composite widgets before the construct<br />
-properties are set. Properties passed to <code>g_object_new()</code> should<br />
+<li>when calling <code>g_object_new()</code> on a widget with composite templates,
+it’s important to build the composite widgets before the construct
+properties are set. Properties passed to <code>g_object_new()</code> should
 take precedence over properties set in the private template XML</li>
 </ul>
-<p>A good rule of thumb is to call this function as the first thing in<br />
+<p>A good rule of thumb is to call this function as the first thing in
 an instance initialization function.</p>
 
 
@@ -11040,14 +11040,14 @@ an instance initialization function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Inserts an action group into the widget's actions.</p>
-<p>Children of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> that implement [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Actionable] can<br />
-then be associated with actions in <!-- raw HTML omitted -->group<!-- raw HTML omitted --> by setting their<br />
+<p>Children of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> that implement [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Actionable] can
+then be associated with actions in <!-- raw HTML omitted -->group<!-- raw HTML omitted --> by setting their
 “action-name” to <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->.<code>action-name</code>.</p>
-<p>Note that inheritance is defined for individual actions. I.e.<br />
-even if you insert a group with prefix <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->, actions with<br />
-the same prefix will still be inherited from the parent, unless<br />
+<p>Note that inheritance is defined for individual actions. I.e.
+even if you insert a group with prefix <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->, actions with
+the same prefix will still be inherited from the parent, unless
 the group contains an action with the same name.</p>
-<p>If <!-- raw HTML omitted -->group<!-- raw HTML omitted --> is <code>NULL</code>, a previously inserted group for <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is<br />
+<p>If <!-- raw HTML omitted -->group<!-- raw HTML omitted --> is <code>NULL</code>, a previously inserted group for <!-- raw HTML omitted -->name<!-- raw HTML omitted --> is
 removed from <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->.</p>
 
 
@@ -11118,17 +11118,17 @@ removed from <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the parent widget of the widget.</p>
-<p>In contrast to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_parent], this function<br />
-inserts <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> at a specific position into the list of children<br />
+<p>In contrast to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_parent], this function
+inserts <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> at a specific position into the list of children
 of the <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> widget.</p>
-<p>It will be placed after <!-- raw HTML omitted -->previous_sibling<!-- raw HTML omitted -->, or at the beginning if<br />
+<p>It will be placed after <!-- raw HTML omitted -->previous_sibling<!-- raw HTML omitted -->, or at the beginning if
 <!-- raw HTML omitted -->previous_sibling<!-- raw HTML omitted --> is <code>NULL</code>.</p>
-<p>After calling this function, <code>gtk_widget_get_prev_sibling (widget)</code><br />
+<p>After calling this function, <code>gtk_widget_get_prev_sibling (widget)</code>
 will return <!-- raw HTML omitted -->previous_sibling<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is already set as the parent widget of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->, this<br />
-function can also be used to reorder <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> in the child widget<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is already set as the parent widget of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->, this
+function can also be used to reorder <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> in the child widget
 list of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->.</p>
-<p>This function is primarily meant for widget implementations; if you are<br />
+<p>This function is primarily meant for widget implementations; if you are
 just using a widget, you <em>must</em> use its own API for adding children.</p>
 
 
@@ -11199,16 +11199,16 @@ just using a widget, you <em>must</em> use its own API for adding children.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the parent widget of the widget.</p>
-<p>In contrast to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_parent], this function<br />
-inserts <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> at a specific position into the list of children<br />
+<p>In contrast to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_parent], this function
+inserts <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> at a specific position into the list of children
 of the <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> widget.</p>
-<p>It will be placed before <!-- raw HTML omitted -->next_sibling<!-- raw HTML omitted -->, or at the end if<br />
+<p>It will be placed before <!-- raw HTML omitted -->next_sibling<!-- raw HTML omitted -->, or at the end if
 <!-- raw HTML omitted -->next_sibling<!-- raw HTML omitted --> is <code>NULL</code>.</p>
-<p>After calling this function, <code>gtk_widget_get_next_sibling (widget)</code><br />
+<p>After calling this function, <code>gtk_widget_get_next_sibling (widget)</code>
 will return <!-- raw HTML omitted -->next_sibling<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is already set as the parent widget of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->, this function<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is already set as the parent widget of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->, this function
 can also be used to reorder <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> in the child widget list of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->.</p>
-<p>This function is primarily meant for widget implementations; if you are<br />
+<p>This function is primarily meant for widget implementations; if you are
 just using a widget, you <em>must</em> use its own API for adding children.</p>
 
 
@@ -11280,8 +11280,8 @@ just using a widget, you <em>must</em> use its own API for adding children.</p>
   <div class="discussion">
     <p>Adds an action for all instances of a widget class.</p>
 <p>This function should be called at class initialization time.</p>
-<p>Actions installed by this function are stateless. The only state<br />
-they have is whether they are enabled or not (which can be changed<br />
+<p>Actions installed by this function are stateless. The only state
+they have is whether they are enabled or not (which can be changed
 with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.action_set_enabled]).</p>
 
 
@@ -11366,17 +11366,17 @@ with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.action_
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Installs an action called <!-- raw HTML omitted -->action_name<!-- raw HTML omitted --> on <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> and<br />
+    <p>Installs an action called <!-- raw HTML omitted -->action_name<!-- raw HTML omitted --> on <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --> and
 binds its state to the value of the <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> property.</p>
-<p>This function will perform a few sanity checks on the property selected<br />
-via <!-- raw HTML omitted -->property_name<!-- raw HTML omitted -->. Namely, the property must exist, must be readable,<br />
-writable and must not be construct-only. There are also restrictions<br />
-on the type of the given property, it must be boolean, int, unsigned int,<br />
-double or string. If any of these conditions are not met, a critical<br />
+<p>This function will perform a few sanity checks on the property selected
+via <!-- raw HTML omitted -->property_name<!-- raw HTML omitted -->. Namely, the property must exist, must be readable,
+writable and must not be construct-only. There are also restrictions
+on the type of the given property, it must be boolean, int, unsigned int,
+double or string. If any of these conditions are not met, a critical
 warning will be printed and no action will be added.</p>
 <p>The state type of the action matches the property type.</p>
-<p>If the property is boolean, the action will have no parameter and<br />
-toggle the property value. Otherwise, the action will have a parameter<br />
+<p>If the property is boolean, the action will have no parameter and
+toggle the property value. Otherwise, the action will have a parameter
 of the same type as the property.</p>
 
 
@@ -11411,7 +11411,7 @@ of the same type as the property.</p>
       
       
         &mdash;
-        <div class='inline'><p>name of a property in instances of <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --><br />
+        <div class='inline'><p>name of a property in instances of <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted -->
 or any parent class</p>
 </div>
       
@@ -11484,7 +11484,7 @@ or any parent class</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->ancestor<!-- raw HTML omitted --> contains <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> as a child,<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->ancestor<!-- raw HTML omitted --> contains <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> as a child,
 grandchild, great grandchild, etc</p>
 </div>
       
@@ -11546,11 +11546,11 @@ grandchild, great grandchild, etc</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines if the widget is the focus widget within its<br />
+    <p>Determines if the widget is the focus widget within its
 toplevel.</p>
-<p>This does not mean that the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-focus]<br />
-property is necessarily set; [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-focus]<br />
-will only be set if the toplevel widget additionally has the<br />
+<p>This does not mean that the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-focus]
+property is necessarily set; [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-focus]
+will only be set if the toplevel widget additionally has the
 global input focus.</p>
 
 
@@ -11591,7 +11591,7 @@ global input focus.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the widget’s effective sensitivity.</p>
-<p>This means it is sensitive itself and also its<br />
+<p>This means it is sensitive itself and also its
 parent widget is sensitive.</p>
 
 
@@ -11631,10 +11631,10 @@ parent widget is sensitive.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the widget and all its parents are marked as<br />
+    <p>Determines whether the widget and all its parents are marked as
 visible.</p>
 <p>This function does not check if the widget is obscured in any way.</p>
-<p>See also [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_visible] and<br />
+<p>See also [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_visible] and
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_visible].</p>
 
 
@@ -11675,27 +11675,27 @@ visible.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Emits the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::keynav-failed] signal on the widget.</p>
-<p>This function should be called whenever keyboard navigation<br />
+<p>This function should be called whenever keyboard navigation
 within a single widget hits a boundary.</p>
-<p>The return value of this function should be interpreted<br />
-in a way similar to the return value of<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.child_focus]. When true is returned,<br />
-stay in the widget, the failed keyboard navigation is ok<br />
-and/or there is nowhere we can/should move the focus to.<br />
-When false is returned, the caller should continue with<br />
-keyboard navigation outside the widget, e.g. by calling<br />
+<p>The return value of this function should be interpreted
+in a way similar to the return value of
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.child_focus]. When true is returned,
+stay in the widget, the failed keyboard navigation is ok
+and/or there is nowhere we can/should move the focus to.
+When false is returned, the caller should continue with
+keyboard navigation outside the widget, e.g. by calling
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.child_focus] on the widget’s toplevel.</p>
-<p>The default [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::keynav-failed] handler returns<br />
-false for [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DirectionType.tab-forward] and<br />
-[enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DirectionType.tab-backward]. For the other values<br />
+<p>The default [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::keynav-failed] handler returns
+false for [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DirectionType.tab-forward] and
+[enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DirectionType.tab-backward]. For the other values
 of [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DirectionType] it returns true.</p>
-<p>Whenever the default handler returns true, it also calls<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.error_bell] to notify the user of the<br />
+<p>Whenever the default handler returns true, it also calls
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.error_bell] to notify the user of the
 failed keyboard navigation.</p>
-<p>A use case for providing an own implementation of <code>::keynav-failed</code><br />
-(either by connecting to it or by overriding it) would be a row of<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry] widgets where the user should be able to navigate<br />
-the entire row with the cursor keys, as e.g. known from user<br />
+<p>A use case for providing an own implementation of <code>::keynav-failed</code>
+(either by connecting to it or by overriding it) would be a row of
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry] widgets where the user should be able to navigate
+the entire row with the cursor keys, as e.g. known from user
 interfaces that require entering license keys.</p>
 
 
@@ -11733,8 +11733,8 @@ interfaces that require entering license keys.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if stopping keyboard navigation is fine, false<br />
-if the emitting widget should try to handle the keyboard<br />
+        <div class='inline'><p>true if stopping keyboard navigation is fine, false
+if the emitting widget should try to handle the keyboard
 navigation attempt in its parent widget</p>
 </div>
       
@@ -11796,9 +11796,9 @@ navigation attempt in its parent widget</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager] instance to use to compute<br />
+    <p>The [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager] instance to use to compute
 the preferred size of the widget, and allocate its children.</p>
-<p>This property is meant to be set by widget implementations,<br />
+<p>This property is meant to be set by widget implementations,
 typically in their instance init function.</p>
 
 
@@ -11838,9 +11838,9 @@ typically in their instance init function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager] instance to use to compute<br />
+    <p>The [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager] instance to use to compute
 the preferred size of the widget, and allocate its children.</p>
-<p>This property is meant to be set by widget implementations,<br />
+<p>This property is meant to be set by widget implementations,
 typically in their instance init function.</p>
 
 
@@ -11908,7 +11908,7 @@ typically in their instance init function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the type of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager]<br />
+    <p>Retrieves the type of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager]
 used by widgets of class <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted -->.</p>
 <p>See also: [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_layout_manager_type].</p>
 
@@ -11949,10 +11949,10 @@ used by widgets of class <!-- raw HTML omitted -->widget_class<!-- raw HTML omit
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the type to be used for creating layout managers for<br />
+    <p>Sets the type to be used for creating layout managers for
 widgets of <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted -->.</p>
 <p>The given <!-- raw HTML omitted -->type<!-- raw HTML omitted --> must be a subtype of [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.LayoutManager].</p>
-<p>This function should only be called from class init functions<br />
+<p>This function should only be called from class init functions
 of widgets.</p>
 
 
@@ -11972,7 +11972,7 @@ of widgets.</p>
       
       
         &mdash;
-        <div class='inline'><p>the object type that implements the <code>GtkLayoutManager</code><br />
+        <div class='inline'><p>the object type that implements the <code>GtkLayoutManager</code>
 for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --></p>
 </div>
       
@@ -12043,10 +12043,10 @@ for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes this widget act like a modal dialog, with respect to<br />
+    <p>Makes this widget act like a modal dialog, with respect to
 event delivery.</p>
-<p>Global event controllers will not handle events with targets<br />
-inside the widget, unless they are set up to ignore propagation<br />
+<p>Global event controllers will not handle events with targets
+inside the widget, unless they are set up to ignore propagation
 limits. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EventController.set_propagation_limit].</p>
 
 
@@ -12114,10 +12114,10 @@ limits. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EventCo
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes this widget act like a modal dialog, with respect to<br />
+    <p>Makes this widget act like a modal dialog, with respect to
 event delivery.</p>
-<p>Global event controllers will not handle events with targets<br />
-inside the widget, unless they are set up to ignore propagation<br />
+<p>Global event controllers will not handle events with targets
+inside the widget, unless they are set up to ignore propagation
 limits. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EventController.set_propagation_limit].</p>
 
 
@@ -12157,14 +12157,14 @@ limits. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EventCo
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the widgets for which this widget is the target of a<br />
+    <p>Returns the widgets for which this widget is the target of a
 mnemonic.</p>
-<p>Typically, these widgets will be labels. See, for example,<br />
+<p>Typically, these widgets will be labels. See, for example,
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Label.set_mnemonic_widget].</p>
-<p>The widgets in the list are not individually referenced.<br />
-If you want to iterate through the list and perform actions<br />
-involving callbacks that might destroy the widgets, you<br />
-must call <code>g_list_foreach (result, (GFunc)g_object_ref, NULL)</code><br />
+<p>The widgets in the list are not individually referenced.
+If you want to iterate through the list and perform actions
+involving callbacks that might destroy the widgets, you
+must call <code>g_list_foreach (result, (GFunc)g_object_ref, NULL)</code>
 first, and then unref all the widgets afterwards.</p>
 
 
@@ -12183,7 +12183,7 @@ first, and then unref all the widgets afterwards.</p>
       
       
         &mdash;
-        <div class='inline'><p>the list<br />
+        <div class='inline'><p>the list
 of mnemonic labels</p>
 </div>
       
@@ -12281,8 +12281,8 @@ of mnemonic labels</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on bottom side of widget.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12323,8 +12323,8 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on bottom side of widget.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12393,10 +12393,10 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on end of widget, horizontally.</p>
-<p>This property supports left-to-right and right-to-left text<br />
+<p>This property supports left-to-right and right-to-left text
 directions.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12437,10 +12437,10 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on end of widget, horizontally.</p>
-<p>This property supports left-to-right and right-to-left text<br />
+<p>This property supports left-to-right and right-to-left text
 directions.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12509,10 +12509,10 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on start of widget, horizontally.</p>
-<p>This property supports left-to-right and right-to-left text<br />
+<p>This property supports left-to-right and right-to-left text
 directions.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12553,10 +12553,10 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on start of widget, horizontally.</p>
-<p>This property supports left-to-right and right-to-left text<br />
+<p>This property supports left-to-right and right-to-left text
 directions.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12625,8 +12625,8 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on top side of widget.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12667,8 +12667,8 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Margin on top side of widget.</p>
-<p>This property adds margin outside of the widget's normal size<br />
-request, the margin will be added in addition to the size from<br />
+<p>This property adds margin outside of the widget's normal size
+request, the margin will be added in addition to the size from
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request] for example.</p>
 
 
@@ -12737,10 +12737,10 @@ request, the margin will be added in addition to the size from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Measures <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> in the orientation <!-- raw HTML omitted -->orientation<!-- raw HTML omitted --> and for the given <!-- raw HTML omitted -->for_size<!-- raw HTML omitted -->.</p>
-<p>As an example, if <!-- raw HTML omitted -->orientation<!-- raw HTML omitted --> is %GTK_ORIENTATION_HORIZONTAL and <!-- raw HTML omitted -->for_size<!-- raw HTML omitted --><br />
-is 300, this functions will compute the minimum and natural width of <!-- raw HTML omitted -->widget<!-- raw HTML omitted --><br />
+<p>As an example, if <!-- raw HTML omitted -->orientation<!-- raw HTML omitted --> is %GTK_ORIENTATION_HORIZONTAL and <!-- raw HTML omitted -->for_size<!-- raw HTML omitted -->
+is 300, this functions will compute the minimum and natural width of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->
 if it is allocated at a height of 300 pixels.</p>
-<p>See <a href="class.Widget.html#height-for-width-geometry-management">GtkWidget’s geometry management section</a> for<br />
+<p>See <a href="class.Widget.html#height-for-width-geometry-management">GtkWidget’s geometry management section</a> for
 a more details on implementing <code>GtkWidgetClass.measure()</code>.</p>
 
 
@@ -12775,10 +12775,10 @@ a more details on implementing <code>GtkWidgetClass.measure()</code>.</p>
       
       
         &mdash;
-        <div class='inline'><p>Size for the opposite of <!-- raw HTML omitted -->orientation<!-- raw HTML omitted -->, i.e.<br />
-if <!-- raw HTML omitted -->orientation<!-- raw HTML omitted --> is %GTK_ORIENTATION_HORIZONTAL, this is<br />
-the height the widget should be measured with. The %GTK_ORIENTATION_VERTICAL<br />
-case is analogous. This way, both height-for-width and width-for-height<br />
+        <div class='inline'><p>Size for the opposite of <!-- raw HTML omitted -->orientation<!-- raw HTML omitted -->, i.e.
+if <!-- raw HTML omitted -->orientation<!-- raw HTML omitted --> is %GTK_ORIENTATION_HORIZONTAL, this is
+the height the widget should be measured with. The %GTK_ORIENTATION_VERTICAL
+case is analogous. This way, both height-for-width and width-for-height
 requests can be implemented. If no size is known, -1 can be passed.</p>
 </div>
       
@@ -12824,7 +12824,7 @@ requests can be implemented. If no size is known, -1 can be passed.</p>
       
       
         &mdash;
-        <div class='inline'><p>location to store the baseline<br />
+        <div class='inline'><p>location to store the baseline
 position for the minimum size, or -1 to report no baseline</p>
 </div>
       
@@ -12840,7 +12840,7 @@ position for the minimum size, or -1 to report no baseline</p>
       
       
         &mdash;
-        <div class='inline'><p>location to store the baseline<br />
+        <div class='inline'><p>location to store the baseline
 position for the natural size, or -1 to report no baseline</p>
 </div>
       
@@ -13041,7 +13041,7 @@ position for the natural size, or -1 to report no baseline</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the nearest <code>GtkNative</code> ancestor of the widget.</p>
-<p>This function will return <code>NULL</code> if the widget is not<br />
+<p>This function will return <code>NULL</code> if the widget is not
 contained inside a widget tree with a native ancestor.</p>
 <p><code>GtkNative</code> widgets will return themselves here.</p>
 
@@ -13123,10 +13123,10 @@ contained inside a widget tree with a native ancestor.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns a list model to track the children of the widget.</p>
-<p>Calling this function will enable extra internal bookkeeping<br />
-to track children and emit signals on the returned listmodel.<br />
+<p>Calling this function will enable extra internal bookkeeping
+to track children and emit signals on the returned listmodel.
 It may slow down operations a lot.</p>
-<p>Applications should try hard to avoid calling this function<br />
+<p>Applications should try hard to avoid calling this function
 because of the slowdowns.</p>
 
 
@@ -13167,10 +13167,10 @@ because of the slowdowns.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns a list model to track the event controllers of the widget.</p>
-<p>Calling this function will enable extra internal bookkeeping<br />
-to track controllers and emit signals on the returned listmodel.<br />
+<p>Calling this function will enable extra internal bookkeeping
+to track controllers and emit signals on the returned listmodel.
 It may slow down operations a lot.</p>
-<p>Applications should try hard to avoid calling this function<br />
+<p>Applications should try hard to avoid calling this function
 because of the slowdowns.</p>
 
 
@@ -13317,7 +13317,7 @@ because of the slowdowns.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>How content outside the widget's content area is treated.</p>
-<p>This property is meant to be set by widget implementations,<br />
+<p>This property is meant to be set by widget implementations,
 typically in their instance init function.</p>
 
 
@@ -13358,7 +13358,7 @@ typically in their instance init function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>How content outside the widget's content area is treated.</p>
-<p>This property is meant to be set by widget implementations,<br />
+<p>This property is meant to be set by widget implementations,
 typically in their instance init function.</p>
 
 
@@ -13427,13 +13427,13 @@ typically in their instance init function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets a <code>PangoContext</code> that is configured for the widget.</p>
-<p>The <code>PangoContext</code> will have the appropriate font map, font description,<br />
+<p>The <code>PangoContext</code> will have the appropriate font map, font description,
 and base direction set.</p>
-<p>Unlike the context returned by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.create_pango_context],<br />
-this context is owned by the widget (it can be used until the screen<br />
-for the widget changes or the widget is removed from its toplevel),<br />
-and will be updated to match any changes to the widget’s attributes.<br />
-This can be tracked by listening to changes of the<br />
+<p>Unlike the context returned by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.create_pango_context],
+this context is owned by the widget (it can be used until the screen
+for the widget changes or the widget is removed from its toplevel),
+and will be updated to match any changes to the widget’s attributes.
+This can be tracked by listening to changes of the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:root] property on the widget.</p>
 
 
@@ -13580,15 +13580,15 @@ This can be tracked by listening to changes of the<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finds the descendant of the widget closest to a point.</p>
-<p>The point (x, y) must be given in widget coordinates, so (0, 0)<br />
+<p>The point (x, y) must be given in widget coordinates, so (0, 0)
 is assumed to be the top left of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s content area.</p>
-<p>Usually widgets will return <code>NULL</code> if the given coordinate is not<br />
-contained in <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> checked via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.contains].<br />
-Otherwise they will recursively try to find a child that does<br />
-not return <code>NULL</code>. Widgets are however free to customize their<br />
+<p>Usually widgets will return <code>NULL</code> if the given coordinate is not
+contained in <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> checked via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.contains].
+Otherwise they will recursively try to find a child that does
+not return <code>NULL</code>. Widgets are however free to customize their
 picking algorithm.</p>
-<p>This function is used on the toplevel to determine the widget<br />
-below the mouse cursor for purposes of hover highlighting and<br />
+<p>This function is used on the toplevel to determine the widget
+below the mouse cursor for purposes of hover highlighting and
 delivering events.</p>
 
 
@@ -13718,9 +13718,9 @@ delivering events.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the primary clipboard of the widget.</p>
-<p>This is a utility function to get the primary clipboard object<br />
+<p>This is a utility function to get the primary clipboard object
 for the display that <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is using.</p>
-<p>Note that this function always works, even when <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not<br />
+<p>Note that this function always works, even when <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is not
 realized yet.</p>
 
 
@@ -13760,12 +13760,12 @@ realized yet.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns details about an action that has been<br />
+    <p>Returns details about an action that has been
 installed for <!-- raw HTML omitted -->widget_class<!-- raw HTML omitted -->.</p>
-<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.install_action] for details on<br />
+<p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.install_action] for details on
 how to install actions.</p>
-<p>Note that this function will also return actions defined<br />
-by parent classes. You can identify those by looking<br />
+<p>Note that this function will also return actions defined
+by parent classes. You can identify those by looking
 at <!-- raw HTML omitted -->owner<!-- raw HTML omitted -->.</p>
 
 
@@ -13884,10 +13884,10 @@ at <!-- raw HTML omitted -->owner<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Flags the widget for a rerun of the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate]<br />
+    <p>Flags the widget for a rerun of the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate]
 function.</p>
-<p>Use this function instead of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_resize]<br />
-when the <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s size request didn't change but it wants to<br />
+<p>Use this function instead of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.queue_resize]
+when the <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s size request didn't change but it wants to
 reposition its contents.</p>
 <p>An example user of this function is [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_halign].</p>
 <p>This function is only for use in widget implementations.</p>
@@ -13926,9 +13926,9 @@ reposition its contents.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Schedules this widget to be redrawn.</p>
-<p>The redraw will happen in the paint phase<br />
+<p>The redraw will happen in the paint phase
 of the current or the next frame.</p>
-<p>This means <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot]<br />
+<p>This means <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot]
 implementation will be called.</p>
 
 
@@ -13965,13 +13965,13 @@ implementation will be called.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Flags a widget to have its size renegotiated.</p>
-<p>This should be called when a widget for some reason has a new<br />
-size request. For example, when you change the text in a<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Label], the label queues a resize to ensure there’s<br />
+<p>This should be called when a widget for some reason has a new
+size request. For example, when you change the text in a
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Label], the label queues a resize to ensure there’s
 enough space for the new text.</p>
-<p>Note that you cannot call gtk_widget_queue_resize() on a widget<br />
-from inside its implementation of the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate]<br />
-virtual method. Calls to gtk_widget_queue_resize() from inside<br />
+<p>Note that you cannot call gtk_widget_queue_resize() on a widget
+from inside its implementation of the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate]
+virtual method. Calls to gtk_widget_queue_resize() from inside
 [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.size_allocate] will be silently ignored.</p>
 <p>This function is only for use in widget implementations.</p>
 
@@ -14009,17 +14009,17 @@ virtual method. Calls to gtk_widget_queue_resize() from inside<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates the GDK resources associated with a widget.</p>
-<p>Normally realization happens implicitly; if you show a widget<br />
-and all its parent containers, then the widget will be realized<br />
+<p>Normally realization happens implicitly; if you show a widget
+and all its parent containers, then the widget will be realized
 and mapped automatically.</p>
-<p>Realizing a widget requires all the widget’s parent widgets to be<br />
-realized; calling this function realizes the widget’s parents<br />
-in addition to <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> itself. If a widget is not yet inside a<br />
+<p>Realizing a widget requires all the widget’s parent widgets to be
+realized; calling this function realizes the widget’s parents
+in addition to <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> itself. If a widget is not yet inside a
 toplevel window when you realize it, bad things will happen.</p>
-<p>This function is primarily used in widget implementations, and<br />
-isn’t very useful otherwise. Many times when you think you might<br />
-need it, a better approach is to connect to a signal that will be<br />
-called after the widget is realized automatically, such as<br />
+<p>This function is primarily used in widget implementations, and
+isn’t very useful otherwise. Many times when you think you might
+need it, a better approach is to connect to a signal that will be
+called after the widget is realized automatically, such as
 [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::realize].</p>
 
 
@@ -14094,8 +14094,8 @@ called after the widget is realized automatically, such as<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the widget is always treated as the default widget<br />
-within its toplevel when it has the focus, even if another widget<br />
+    <p>Determines whether the widget is always treated as the default widget
+within its toplevel when it has the focus, even if another widget
 is the default.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_receives_default].</p>
 
@@ -14243,9 +14243,9 @@ is the default.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Removes an event controller from the widget.</p>
-<p>The removed event controller will not receive any more events,<br />
+<p>The removed event controller will not receive any more events,
 and should not be used again.</p>
-<p>Widgets will remove all event controllers automatically when they<br />
+<p>Widgets will remove all event controllers automatically when they
 are destroyed, there is normally no need to call this function.</p>
 
 
@@ -14357,7 +14357,7 @@ are destroyed, there is normally no need to call this function.</p>
   <div class="discussion">
     <p>Removes a widget from the list of mnemonic labels for this widget.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.list_mnemonic_labels].</p>
-<p>The widget must have previously been added to the list with<br />
+<p>The widget must have previously been added to the list with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.add_mnemonic_label].</p>
 
 
@@ -14412,7 +14412,7 @@ are destroyed, there is normally no need to call this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes a tick callback previously registered with<br />
+    <p>Removes a tick callback previously registered with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.add_tick_callback].</p>
 
 
@@ -14467,11 +14467,11 @@ are destroyed, there is normally no need to call this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether the widget prefers a height-for-width layout<br />
+    <p>Gets whether the widget prefers a height-for-width layout
 or a width-for-height layout.</p>
-<p>Single-child widgets generally propagate the preference of<br />
-their child, more complex widgets need to request something<br />
-either in context of their children or in context of their<br />
+<p>Single-child widgets generally propagate the preference of
+their child, more complex widgets need to request something
+either in context of their children or in context of their
 allocation capabilities.</p>
 
 
@@ -14726,10 +14726,10 @@ allocation capabilities.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the widget’s sensitivity.</p>
-<p>This function returns the value that has been set using<br />
+<p>This function returns the value that has been set using
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_sensitive]).</p>
-<p>The effective sensitivity of a widget is however determined<br />
-by both its own and its parent widget’s sensitivity.<br />
+<p>The effective sensitivity of a widget is however determined
+by both its own and its parent widget’s sensitivity.
 See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_sensitive].</p>
 
 
@@ -14876,32 +14876,32 @@ See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_sensi
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the minimum size of the widget.</p>
-<p>That is, the widget’s size request will be at least <!-- raw HTML omitted -->width<!-- raw HTML omitted --><br />
-by <!-- raw HTML omitted -->height<!-- raw HTML omitted -->. You can use this function to force a widget to<br />
+<p>That is, the widget’s size request will be at least <!-- raw HTML omitted -->width<!-- raw HTML omitted -->
+by <!-- raw HTML omitted -->height<!-- raw HTML omitted -->. You can use this function to force a widget to
 be larger than it normally would be.</p>
-<p>In most cases, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_default_size] is a better<br />
-choice for toplevel windows than this function; setting the default<br />
-size will still allow users to shrink the window. Setting the size<br />
-request will force them to leave the window at least as large as<br />
+<p>In most cases, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_default_size] is a better
+choice for toplevel windows than this function; setting the default
+size will still allow users to shrink the window. Setting the size
+request will force them to leave the window at least as large as
 the size request.</p>
-<p>Note the inherent danger of setting any fixed size - themes,<br />
-translations into other languages, different fonts, and user action<br />
-can all change the appropriate size for a given widget. So, it is<br />
+<p>Note the inherent danger of setting any fixed size - themes,
+translations into other languages, different fonts, and user action
+can all change the appropriate size for a given widget. So, it is
 basically impossible to hardcode a size that will always work.</p>
-<p>The size request of a widget is the smallest size a widget can<br />
-accept while still functioning well and drawing itself correctly.<br />
-However in some strange cases a widget may be allocated less than<br />
-its requested size, and in many cases a widget may be allocated more<br />
+<p>The size request of a widget is the smallest size a widget can
+accept while still functioning well and drawing itself correctly.
+However in some strange cases a widget may be allocated less than
+its requested size, and in many cases a widget may be allocated more
 space than it requested.</p>
-<p>If the size request in a given direction is -1 (unset), then<br />
+<p>If the size request in a given direction is -1 (unset), then
 the “natural” size request of the widget will be used instead.</p>
-<p>The size request set here does not include any margin from the<br />
-properties<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-start],<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-end],<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-top], and<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-bottom], but it does include pretty<br />
-much all other padding or border properties set by any subclass<br />
+<p>The size request set here does not include any margin from the
+properties
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-start],
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-end],
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-top], and
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:margin-bottom], but it does include pretty
+much all other padding or border properties set by any subclass
 of <code>GtkWidget</code>.</p>
 
 
@@ -14973,8 +14973,8 @@ of <code>GtkWidget</code>.</p>
   <div class="discussion">
     <p>Turns on flag values in the current widget state.</p>
 <p>Typical widget states are insensitive, prelighted, etc.</p>
-<p>This function accepts the values [flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags.dir-ltr] and<br />
-[flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags.dir-rtl] but ignores them. If you want to set<br />
+<p>This function accepts the values [flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags.dir-ltr] and
+[flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags.dir-rtl] but ignores them. If you want to set
 the widget's direction, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_direction].</p>
 <p>This function is for use in widget implementations.</p>
 
@@ -15046,9 +15046,9 @@ the widget's direction, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omi
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the settings object holding the settings used for the widget.</p>
-<p>Note that this function can only be called when the <code>GtkWidget</code><br />
-is attached to a toplevel, since the settings object is specific<br />
-to a particular display. If you want to monitor the widget for<br />
+<p>Note that this function can only be called when the <code>GtkWidget</code>
+is attached to a toplevel, since the settings object is specific
+to a particular display. If you want to monitor the widget for
 changes in its settings, connect to the <code>notify::display</code> signal.</p>
 
 
@@ -15088,10 +15088,10 @@ changes in its settings, connect to the <code>notify::display</code> signal.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the widget should contribute to<br />
+    <p>Returns whether the widget should contribute to
 the measuring and allocation of its parent.</p>
-<p>This is false for invisible children, but also<br />
-for children that have their own surface, such<br />
+<p>This is false for invisible children, but also
+for children that have their own surface, such
 as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Popover] instances.</p>
 
 
@@ -15110,7 +15110,7 @@ as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Popover] instance
       
       
         &mdash;
-        <div class='inline'><p>true if child should be included in<br />
+        <div class='inline'><p>true if child should be included in
 measuring and allocating</p>
 </div>
       
@@ -15134,10 +15134,10 @@ measuring and allocating</p>
   <div class="discussion">
     <p>Flags a widget to be displayed.</p>
 <p>Any widget that isn’t shown will not appear on the screen.</p>
-<p>Remember that you have to show the containers containing a widget,<br />
+<p>Remember that you have to show the containers containing a widget,
 in addition to the widget itself, before it will appear onscreen.</p>
-<p>When a toplevel widget is shown, it is immediately realized and<br />
-mapped; other shown widgets are realized and mapped when their<br />
+<p>When a toplevel widget is shown, it is immediately realized and
+mapped; other shown widgets are realized and mapped when their
 toplevel widget is realized and mapped.</p>
 
 
@@ -15173,7 +15173,7 @@ toplevel widget is realized and mapped.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Allocates widget with a transformation that translates<br />
+    <p>Allocates widget with a transformation that translates
 the origin to the position in <!-- raw HTML omitted -->allocation<!-- raw HTML omitted -->.</p>
 <p>This is a simple form of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.allocate].</p>
 
@@ -15245,14 +15245,14 @@ the origin to the position in <!-- raw HTML omitted -->allocation<!-- raw HTML o
 </h3><div class="docstring">
   <div class="discussion">
     <p>Snapshots a child of the widget.</p>
-<p>When a widget receives a call to the snapshot function,<br />
-it must send synthetic [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot] calls<br />
-to all children. This function provides a convenient way<br />
-of doing this. A widget, when it receives a call to its<br />
-[vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot] function, calls<br />
-gtk_widget_snapshot_child() once for each child, passing in<br />
+<p>When a widget receives a call to the snapshot function,
+it must send synthetic [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot] calls
+to all children. This function provides a convenient way
+of doing this. A widget, when it receives a call to its
+[vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot] function, calls
+gtk_widget_snapshot_child() once for each child, passing in
 the <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted --> the widget received.</p>
-<p>This function takes care of translating the origin of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->,<br />
+<p>This function takes care of translating the origin of <!-- raw HTML omitted -->snapshot<!-- raw HTML omitted -->,
 and deciding whether the child needs to be snapshot.</p>
 <p>It does nothing for children that implement <code>GtkNative</code>.</p>
 
@@ -15288,8 +15288,8 @@ and deciding whether the child needs to be snapshot.</p>
       
       
         &mdash;
-        <div class='inline'><p>snapshot as passed to the widget. In particular, no<br />
-calls to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.translate] or other transform calls<br />
+        <div class='inline'><p>snapshot as passed to the widget. In particular, no
+calls to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Snapshot.translate] or other transform calls
 should have been made</p>
 </div>
       
@@ -15326,11 +15326,11 @@ should have been made</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the widget state as a flag set.</p>
-<p>It is worth mentioning that the effective [flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags.insensitive]<br />
-state will be returned, that is, also based on parent insensitivity,<br />
+<p>It is worth mentioning that the effective [flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags.insensitive]
+state will be returned, that is, also based on parent insensitivity,
 even if <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> itself is sensitive.</p>
-<p>Also note that if you are looking for a way to obtain the<br />
-[flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags] to pass to a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StyleContext]<br />
+<p>Also note that if you are looking for a way to obtain the
+[flags<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StateFlags] to pass to a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StyleContext]
 method, you should look at [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.StyleContext.get_state].</p>
 
 
@@ -15371,7 +15371,7 @@ method, you should look at [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omit
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the style context associated to the widget.</p>
-<p>The returned object is guaranteed to be the same<br />
+<p>The returned object is guaranteed to be the same
 for the lifetime of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->.</p>
 
 
@@ -15411,11 +15411,11 @@ for the lifetime of <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->.</p
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This should be called at class initialization time to specify<br />
+    <p>This should be called at class initialization time to specify
 the <code>GtkBuilder</code> XML to be used to extend a widget.</p>
-<p>For convenience, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template_from_resource]<br />
+<p>For convenience, [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template_from_resource]
 is also provided.</p>
-<p>Note that any class that installs templates must call<br />
+<p>Note that any class that installs templates must call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template] in the widget’s instance initializer.</p>
 
 
@@ -15470,10 +15470,10 @@ is also provided.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A convenience function that calls [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template]<br />
+    <p>A convenience function that calls [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template]
 with the contents of a resource.</p>
-<p>Note that any class that installs templates must call<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template] in the widget’s instance<br />
+<p>Note that any class that installs templates must call
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.init_template] in the widget’s instance
 initializer.</p>
 
 
@@ -15530,7 +15530,7 @@ initializer.</p>
   <div class="discussion">
     <p>Overrides the default scope to be used when parsing the class template.</p>
 <p>This function is intended for language bindings.</p>
-<p>Note that this must be called from a composite widget classes class<br />
+<p>Note that this must be called from a composite widget classes class
 initializer after calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.WidgetClass.set_template].</p>
 
 
@@ -15550,7 +15550,7 @@ initializer after calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitt
       
       
         &mdash;
-        <div class='inline'><p><code>GtkBuilderScope</code> to use when loading<br />
+        <div class='inline'><p><code>GtkBuilderScope</code> to use when loading
 the class template</p>
 </div>
       
@@ -15586,15 +15586,15 @@ the class template</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the text of tooltip to be the given string, which is marked up<br />
+    <p>Sets the text of tooltip to be the given string, which is marked up
 with Pango markup.</p>
 <p>Also see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Tooltip.set_markup].</p>
-<p>This is a convenience property which will take care of getting the<br />
-tooltip shown if the given string is not <code>NULL</code>:<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true<br />
-and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in<br />
+<p>This is a convenience property which will take care of getting the
+tooltip shown if the given string is not <code>NULL</code>:
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true
+and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in
 the default signal handler.</p>
-<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and<br />
+<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-markup] are set, the last one wins.</p>
 
 
@@ -15634,15 +15634,15 @@ the default signal handler.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the text of tooltip to be the given string, which is marked up<br />
+    <p>Sets the text of tooltip to be the given string, which is marked up
 with Pango markup.</p>
 <p>Also see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Tooltip.set_markup].</p>
-<p>This is a convenience property which will take care of getting the<br />
-tooltip shown if the given string is not <code>NULL</code>:<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true<br />
-and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in<br />
+<p>This is a convenience property which will take care of getting the
+tooltip shown if the given string is not <code>NULL</code>:
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true
+and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in
 the default signal handler.</p>
-<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and<br />
+<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-markup] are set, the last one wins.</p>
 
 
@@ -15712,12 +15712,12 @@ the default signal handler.</p>
   <div class="discussion">
     <p>Sets the text of tooltip to be the given string.</p>
 <p>Also see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Tooltip.set_text].</p>
-<p>This is a convenience property which will take care of getting the<br />
-tooltip shown if the given string is not <code>NULL</code>:<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true<br />
-and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in<br />
+<p>This is a convenience property which will take care of getting the
+tooltip shown if the given string is not <code>NULL</code>:
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true
+and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in
 the default signal handler.</p>
-<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and<br />
+<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-markup] are set, the last one wins.</p>
 
 
@@ -15759,12 +15759,12 @@ the default signal handler.</p>
   <div class="discussion">
     <p>Sets the text of tooltip to be the given string.</p>
 <p>Also see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Tooltip.set_text].</p>
-<p>This is a convenience property which will take care of getting the<br />
-tooltip shown if the given string is not <code>NULL</code>:<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true<br />
-and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in<br />
+<p>This is a convenience property which will take care of getting the
+tooltip shown if the given string is not <code>NULL</code>:
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:has-tooltip] will automatically be set to true
+and there will be taken care of [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget::query-tooltip] in
 the default signal handler.</p>
-<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and<br />
+<p>Note that if both [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-text] and
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:tooltip-markup] are set, the last one wins.</p>
 
 
@@ -15832,10 +15832,10 @@ the default signal handler.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Translates coordinates relative to <!-- raw HTML omitted -->src_widget<!-- raw HTML omitted -->’s allocation<br />
+    <p>Translates coordinates relative to <!-- raw HTML omitted -->src_widget<!-- raw HTML omitted -->’s allocation
 to coordinates relative to <!-- raw HTML omitted -->dest_widget<!-- raw HTML omitted -->’s allocations.</p>
-<p>In order to perform this operation, both widget must share<br />
-a common ancestor. If that is not the case, <!-- raw HTML omitted -->dest_x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->dest_y<!-- raw HTML omitted --><br />
+<p>In order to perform this operation, both widget must share
+a common ancestor. If that is not the case, <!-- raw HTML omitted -->dest_x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->dest_y<!-- raw HTML omitted -->
 are set to 0 and false is returned.</p>
 
 
@@ -15933,7 +15933,7 @@ are set to 0 and false is returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->src_widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->dest_widget<!-- raw HTML omitted --> have a common<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->src_widget<!-- raw HTML omitted --> and <!-- raw HTML omitted -->dest_widget<!-- raw HTML omitted --> have a common
 ancestor, false otherwise</p>
 </div>
       
@@ -16027,7 +16027,7 @@ ancestor, false otherwise</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Removes <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> from its parent.</p>
-<p>This function is only for use in widget implementations,<br />
+<p>This function is only for use in widget implementations,
 typically in dispose.</p>
 
 
@@ -16262,7 +16262,7 @@ typically in dispose.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether the widget would like any available extra vertical<br />
+    <p>Gets whether the widget would like any available extra vertical
 space.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_hexpand] for more detail.</p>
 
@@ -16556,10 +16556,10 @@ space.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Determines whether the widget is visible.</p>
-<p>If you want to take into account whether the widget’s<br />
-parent is also marked as visible, use<br />
+<p>If you want to take into account whether the widget’s
+parent is also marked as visible, use
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.is_visible] instead.</p>
-<p>This function does not check if the widget is<br />
+<p>This function does not check if the widget is
 obscured in any way.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_visible].</p>
 
@@ -16707,11 +16707,11 @@ obscured in any way.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the content width of the widget.</p>
-<p>This function returns the width passed to its<br />
-size-allocate implementation, which is the width you<br />
+<p>This function returns the width passed to its
+size-allocate implementation, which is the width you
 should be using in [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.snapshot].</p>
 <p>For pointer events, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.contains].</p>
-<p>To learn more about widget sizes, see the coordinate<br />
+<p>To learn more about widget sizes, see the coordinate
 system <a href="coordinates.html">overview</a>.</p>
 
 
@@ -16855,7 +16855,7 @@ system <a href="coordinates.html">overview</a>.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -109,33 +109,33 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>A single-line text entry.</p>
-<p><code>GtkText</code> is the common implementation of single-line text editing<br />
-that is shared between [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry], [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PasswordEntry],<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton], and other widgets. In all of these, a <code>GtkText</code><br />
+<p><code>GtkText</code> is the common implementation of single-line text editing
+that is shared between [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry], [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PasswordEntry],
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton], and other widgets. In all of these, a <code>GtkText</code>
 instance is used as the delegate for the [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable] implementation.</p>
-<p>A large number of key bindings s supported by default. If the entered<br />
-text is longer than the allocation of the widget, the widget will scroll<br />
+<p>A large number of key bindings s supported by default. If the entered
+text is longer than the allocation of the widget, the widget will scroll
 so that the cursor position is visible.</p>
-<p>When using an entry for passwords and other sensitive information,<br />
-it can be put into “password mode” using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text.set_visibility].<br />
-In this mode, entered text is displayed using an “invisible” character.<br />
-By default, GTK picks the best invisible character that is available<br />
-in the current font, but it can be changed with<br />
+<p>When using an entry for passwords and other sensitive information,
+it can be put into “password mode” using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text.set_visibility].
+In this mode, entered text is displayed using an “invisible” character.
+By default, GTK picks the best invisible character that is available
+in the current font, but it can be changed with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text.set_invisible_char].</p>
-<p>If you want to add icons or progress display in an entry, look at<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry]. There are other alternatives for more specialized<br />
+<p>If you want to add icons or progress display in an entry, look at
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry]. There are other alternatives for more specialized
 use cases, such as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry].</p>
 <p>If you need multi-line editable text, use [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextView].</p>
-<h1 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h1>
+<h1>Shortcuts and Gestures</h1>
 <p><code>GtkText</code> supports the following keyboard shortcuts:</p>
 <ul>
 <li><!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->F10<!-- raw HTML omitted --> or <!-- raw HTML omitted -->Menu<!-- raw HTML omitted --> opens the context menu.</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->A<!-- raw HTML omitted --> or <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->/<!-- raw HTML omitted --><br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->A<!-- raw HTML omitted --> or <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->/<!-- raw HTML omitted -->
 selects all the text.</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->A<!-- raw HTML omitted --> or<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->A<!-- raw HTML omitted --> or
 <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->\<!-- raw HTML omitted --> unselects all.</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Z<!-- raw HTML omitted --> undoes the last modification.</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Y<!-- raw HTML omitted --> or <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Z<!-- raw HTML omitted --><br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Y<!-- raw HTML omitted --> or <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Z<!-- raw HTML omitted -->
 redoes the last undone modification.</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->T<!-- raw HTML omitted --> toggles the text direction.</li>
 <li><!-- raw HTML omitted -->Clear<!-- raw HTML omitted --> clears the content.</li>
@@ -152,11 +152,11 @@ redoes the last undone modification.</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text::paste-clipboard]</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text::toggle-overwrite]</li>
 </ul>
-<h1 id="actions">Actions<a href="#actions" aria-label="Link to heading 'Actions'" data-heading-content="Actions" class="anchor"></a></h1>
+<h1>Actions</h1>
 <p><code>GtkText</code> defines a set of built-in actions:</p>
 <ul>
 <li><code>clipboard.copy</code> copies the contents to the clipboard.</li>
-<li><code>clipboard.cut</code> copies the contents to the clipboard and deletes it from<br />
+<li><code>clipboard.cut</code> copies the contents to the clipboard and deletes it from
 the widget.</li>
 <li><code>clipboard.paste</code> inserts the contents of the clipboard into the widget.</li>
 <li><code>menu.popup</code> opens the context menu.</li>
@@ -169,7 +169,7 @@ the widget.</li>
 <li><code>text.undo</code> undoes the last change to the contents.</li>
 <li><code>text.clear</code> removes all content.</li>
 </ul>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby">text[.read-only]
 ├── placeholder
 ├── undershoot.left
@@ -181,24 +181,24 @@ the widget.</li>
 ├── [cursor-handle[.top/.bottom][.insertion-cursor]]
 ╰── [window.popup]
 </code></pre>
-<p><code>GtkText</code> has a main node with the name <code>text</code>. Depending on the properties<br />
+<p><code>GtkText</code> has a main node with the name <code>text</code>. Depending on the properties
 of the widget, the <code>.read-only</code> style class may appear.</p>
 <p>When the entry has a selection, it adds a subnode with the name <code>selection</code>.</p>
-<p>When the entry is in overwrite mode, it adds a subnode with the name<br />
+<p>When the entry is in overwrite mode, it adds a subnode with the name
 <code>block-cursor</code> that determines how the block cursor is drawn.</p>
 <p>The CSS node for a context menu is added as a subnode with the name <code>popup</code>.</p>
-<p>The <code>undershoot</code> nodes are used to draw the underflow indication when content<br />
-is scrolled out of view. These nodes get the <code>.left</code> or <code>.right</code> style class<br />
+<p>The <code>undershoot</code> nodes are used to draw the underflow indication when content
+is scrolled out of view. These nodes get the <code>.left</code> or <code>.right</code> style class
 added depending on where the indication is drawn.</p>
-<p>When touch is used and touch selection handles are shown, they are using<br />
-CSS nodes with name <code>cursor-handle</code>. They get the <code>.top</code> or <code>.bottom</code> style<br />
-class depending on where they are shown in relation to the selection. If<br />
-there is just a single handle for the text cursor, it gets the style class<br />
+<p>When touch is used and touch selection handles are shown, they are using
+CSS nodes with name <code>cursor-handle</code>. They get the <code>.top</code> or <code>.bottom</code> style
+class depending on where they are shown in relation to the selection. If
+there is just a single handle for the text cursor, it gets the style class
 <code>.insertion-cursor</code>.</p>
-<h1 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h1>
-<p><code>GtkText</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.none] role, which causes it to be<br />
-skipped for accessibility. This is because <code>GtkText</code> is expected to be used<br />
-as a delegate for a <code>GtkEditable</code> implementation that will be represented<br />
+<h1>Accessibility</h1>
+<p><code>GtkText</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.none] role, which causes it to be
+skipped for accessibility. This is because <code>GtkText</code> is expected to be used
+as a delegate for a <code>GtkEditable</code> implementation that will be represented
 to accessibility.</p>
 
 
@@ -1384,7 +1384,7 @@ to accessibility.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether pressing <!-- raw HTML omitted -->Enter<!-- raw HTML omitted --> will activate<br />
+    <p>Returns whether pressing <!-- raw HTML omitted -->Enter<!-- raw HTML omitted --> will activate
 the default widget for the window containing the widget.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text.set_activates_default].</p>
 
@@ -1533,7 +1533,7 @@ the default widget for the window containing the widget.</p>
   <div class="discussion">
     <p>A list of Pango attributes to apply to the text.</p>
 <p>This is mainly useful to change the size or weight of the text.</p>
-<p>The <code>PangoAttribute</code>'s <!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> and <!-- raw HTML omitted -->end_index<!-- raw HTML omitted --> must refer to the<br />
+<p>The <code>PangoAttribute</code>'s <!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> and <!-- raw HTML omitted -->end_index<!-- raw HTML omitted --> must refer to the
 <code>GtkEntryBuffer</code> text, i.e. without the preedit string.</p>
 
 
@@ -1575,7 +1575,7 @@ the default widget for the window containing the widget.</p>
   <div class="discussion">
     <p>A list of Pango attributes to apply to the text.</p>
 <p>This is mainly useful to change the size or weight of the text.</p>
-<p>The <code>PangoAttribute</code>'s <!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> and <!-- raw HTML omitted -->end_index<!-- raw HTML omitted --> must refer to the<br />
+<p>The <code>PangoAttribute</code>'s <!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> and <!-- raw HTML omitted -->end_index<!-- raw HTML omitted --> must refer to the
 <code>GtkEntryBuffer</code> text, i.e. without the preedit string.</p>
 
 
@@ -1749,12 +1749,12 @@ the default widget for the window containing the widget.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the positions of the strong and weak cursors for a<br />
+    <p>Determines the positions of the strong and weak cursors for a
 given character position.</p>
-<p>The position of each cursor is stored as a zero-width rectangle.<br />
-The strong cursor location is the location where characters of<br />
-the directionality equal to the base direction are inserted.<br />
-The weak cursor location is the location where characters of<br />
+<p>The position of each cursor is stored as a zero-width rectangle.
+The strong cursor location is the location where characters of
+the directionality equal to the base direction are inserted.
+The weak cursor location is the location where characters of
 the directionality opposite to the base direction are inserted.</p>
 <p>The rectangle positions are in widget coordinates.</p>
 
@@ -2092,10 +2092,10 @@ the directionality opposite to the base direction are inserted.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Causes the text widget to have the keyboard focus.</p>
-<p>It behaves like [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus],<br />
+<p>It behaves like [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus],
 except that it does not select the contents of <!-- raw HTML omitted -->self<!-- raw HTML omitted -->.</p>
-<p>You only want to call this on some special entries<br />
-which the user usually doesn't want to replace all<br />
+<p>You only want to call this on some special entries
+which the user usually doesn't want to replace all
 text in, such as search-as-you-type entries.</p>
 
 
@@ -2137,8 +2137,8 @@ text in, such as search-as-you-type entries.</p>
   <div class="discussion">
     <p>Which input method module should be used.</p>
 <p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IMMulticontext].</p>
-<p>Setting this to a non-<code>NULL</code> value overrides the system-wide<br />
-input method. See the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-im-module]<br />
+<p>Setting this to a non-<code>NULL</code> value overrides the system-wide
+input method. See the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-im-module]
 setting.</p>
 
 
@@ -2180,8 +2180,8 @@ setting.</p>
   <div class="discussion">
     <p>Which input method module should be used.</p>
 <p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IMMulticontext].</p>
-<p>Setting this to a non-<code>NULL</code> value overrides the system-wide<br />
-input method. See the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-im-module]<br />
+<p>Setting this to a non-<code>NULL</code> value overrides the system-wide
+input method. See the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-im-module]
 setting.</p>
 
 
@@ -2249,7 +2249,7 @@ setting.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Additional hints that allow input methods to fine-tune<br />
+    <p>Additional hints that allow input methods to fine-tune
 their behaviour.</p>
 
 
@@ -2289,7 +2289,7 @@ their behaviour.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Additional hints that allow input methods to fine-tune<br />
+    <p>Additional hints that allow input methods to fine-tune
 their behaviour.</p>
 
 
@@ -2358,10 +2358,10 @@ their behaviour.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The purpose of this text field.</p>
-<p>This information can be used by on-screen keyboards and other input<br />
+<p>This information can be used by on-screen keyboards and other input
 methods to adjust their behaviour.</p>
-<p>Note that setting the purpose to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.password]<br />
-or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.pin] is independent from setting<br />
+<p>Note that setting the purpose to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.password]
+or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.pin] is independent from setting
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text:visibility].</p>
 
 
@@ -2402,10 +2402,10 @@ or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.pin] 
 </h3><div class="docstring">
   <div class="discussion">
     <p>The purpose of this text field.</p>
-<p>This information can be used by on-screen keyboards and other input<br />
+<p>This information can be used by on-screen keyboards and other input
 methods to adjust their behaviour.</p>
-<p>Note that setting the purpose to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.password]<br />
-or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.pin] is independent from setting<br />
+<p>Note that setting the purpose to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.password]
+or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.pin] is independent from setting
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text:visibility].</p>
 
 
@@ -2939,7 +2939,7 @@ or [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.InputPurpose.pin] 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The text that will be displayed in the <code>GtkText</code> when it is empty<br />
+    <p>The text that will be displayed in the <code>GtkText</code> when it is empty
 and unfocused.</p>
 
 
@@ -2979,7 +2979,7 @@ and unfocused.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The text that will be displayed in the <code>GtkText</code> when it is empty<br />
+    <p>The text that will be displayed in the <code>GtkText</code> when it is empty
 and unfocused.</p>
 
 
@@ -3047,7 +3047,7 @@ and unfocused.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the text widget will grow and shrink<br />
+    <p>Returns whether the text widget will grow and shrink
 with the content.</p>
 
 
@@ -3406,7 +3406,7 @@ with the content.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the length of the contents.</p>
-<p>This is equivalent to getting <!-- raw HTML omitted -->self<!-- raw HTML omitted -->'s <code>GtkEntryBuffer</code><br />
+<p>This is equivalent to getting <!-- raw HTML omitted -->self<!-- raw HTML omitted -->'s <code>GtkEntryBuffer</code>
 and calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EntryBuffer.get_length] on it.</p>
 
 
@@ -3768,7 +3768,7 @@ and calling [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.EntryBu
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

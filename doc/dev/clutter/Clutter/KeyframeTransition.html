@@ -110,7 +110,7 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>The <code>ClutterKeyframeTransitionClass</code> structure contains only<br />
+    <p>The <code>ClutterKeyframeTransitionClass</code> structure contains only
 private data.</p>
 
 
@@ -481,7 +481,7 @@ private data.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the details of the key frame at <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> inside <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
-<p>The <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> must already have key frames set, and <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> must be<br />
+<p>The <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> must already have key frames set, and <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> must be
 smaller than the number of key frames.</p>
 
 
@@ -546,7 +546,7 @@ smaller than the number of key frames.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GValue initialized with the type of<br />
+        <div class='inline'><p>a #GValue initialized with the type of
 the values</p>
 </div>
       
@@ -622,9 +622,9 @@ the values</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the key frames of the <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
-<p>This variadic arguments function is a convenience for C developers;<br />
-language bindings should use clutter_keyframe_transition_set_key_frames(),<br />
-clutter_keyframe_transition_set_modes(), and<br />
+<p>This variadic arguments function is a convenience for C developers;
+language bindings should use clutter_keyframe_transition_set_key_frames(),
+clutter_keyframe_transition_set_modes(), and
 clutter_keyframe_transition_set_values() instead.</p>
 
 
@@ -659,7 +659,7 @@ clutter_keyframe_transition_set_values() instead.</p>
       
       
         &mdash;
-        <div class='inline'><p>the number of key frames between the initial<br />
+        <div class='inline'><p>the number of key frames between the initial
 and final values</p>
 </div>
       
@@ -675,7 +675,7 @@ and final values</p>
       
       
         &mdash;
-        <div class='inline'><p>a list of tuples, containing the key frame index, the value<br />
+        <div class='inline'><p>a list of tuples, containing the key frame index, the value
 at the key frame, and the animation mode</p>
 </div>
       
@@ -712,7 +712,7 @@ at the key frame, and the animation mode</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the details of the key frame at <!-- raw HTML omitted -->index_<!-- raw HTML omitted --> inside <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
-<p>The <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> must already have a key frame at <!-- raw HTML omitted -->index_<!-- raw HTML omitted -->, and <!-- raw HTML omitted -->index_<!-- raw HTML omitted --><br />
+<p>The <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> must already have a key frame at <!-- raw HTML omitted -->index_<!-- raw HTML omitted -->, and <!-- raw HTML omitted -->index_<!-- raw HTML omitted -->
 must be smaller than the number of key frames inside <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
 
 
@@ -813,8 +813,8 @@ must be smaller than the number of key frames inside <!-- raw HTML omitted -->tr
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the keys for each key frame inside <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> does not hold any key frame, <!-- raw HTML omitted -->n_key_frames<!-- raw HTML omitted --> key frames<br />
-will be created; if <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> already has key frames, <!-- raw HTML omitted -->key_frames<!-- raw HTML omitted --> must<br />
+<p>If <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> does not hold any key frame, <!-- raw HTML omitted -->n_key_frames<!-- raw HTML omitted --> key frames
+will be created; if <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> already has key frames, <!-- raw HTML omitted -->key_frames<!-- raw HTML omitted --> must
 have at least as many elements as the number of key frames.</p>
 
 
@@ -849,7 +849,7 @@ have at least as many elements as the number of key frames.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of keys between 0.0<br />
+        <div class='inline'><p>an array of keys between 0.0
 and 1.0, one for each key frame</p>
 </div>
       
@@ -886,8 +886,8 @@ and 1.0, one for each key frame</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the easing modes for each key frame inside <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> does not hold any key frame, <!-- raw HTML omitted -->n_modes<!-- raw HTML omitted --> key frames will<br />
-be created; if <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> already has key frames, <!-- raw HTML omitted -->modes<!-- raw HTML omitted --> must have<br />
+<p>If <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> does not hold any key frame, <!-- raw HTML omitted -->n_modes<!-- raw HTML omitted --> key frames will
+be created; if <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> already has key frames, <!-- raw HTML omitted -->modes<!-- raw HTML omitted --> must have
 at least as many elements as the number of key frames.</p>
 
 
@@ -922,7 +922,7 @@ at least as many elements as the number of key frames.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of easing modes, one for<br />
+        <div class='inline'><p>an array of easing modes, one for
 each key frame</p>
 </div>
       
@@ -959,8 +959,8 @@ each key frame</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the values for each key frame inside <!-- raw HTML omitted -->transition<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> does not hold any key frame, <!-- raw HTML omitted -->n_values<!-- raw HTML omitted --> key frames will<br />
-be created; if <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> already has key frames, <!-- raw HTML omitted -->values<!-- raw HTML omitted --> must have<br />
+<p>If <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> does not hold any key frame, <!-- raw HTML omitted -->n_values<!-- raw HTML omitted --> key frames will
+be created; if <!-- raw HTML omitted -->transition<!-- raw HTML omitted --> already has key frames, <!-- raw HTML omitted -->values<!-- raw HTML omitted --> must have
 at least as many elements as the number of key frames.</p>
 
 
@@ -995,7 +995,7 @@ at least as many elements as the number of key frames.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of values, one for each<br />
+        <div class='inline'><p>an array of values, one for each
 key frame</p>
 </div>
       
@@ -1027,7 +1027,7 @@ key frame</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -2246,10 +2246,10 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new Poppler::Document reading the PDF contents from <!-- raw HTML omitted -->stream<!-- raw HTML omitted -->.<br />
-Note that the given GInput::Stream must be seekable or %G_IO_ERROR_NOT_SUPPORTED<br />
-will be returned.<br />
-Possible errors include those in the #POPPLER_ERROR, #G_FILE_ERROR<br />
+    <p>Creates a new Poppler::Document reading the PDF contents from <!-- raw HTML omitted -->stream<!-- raw HTML omitted -->.
+Note that the given GInput::Stream must be seekable or %G_IO_ERROR_NOT_SUPPORTED
+will be returned.
+Possible errors include those in the #POPPLER_ERROR, #G_FILE_ERROR
 and #G_IO_ERROR domains.</p>
 
 
@@ -2477,8 +2477,8 @@ and #G_IO_ERROR domains.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GList containing Poppler::Attachment<!-- raw HTML omitted -->s.  These attachments<br />
-are unowned, and must be unreffed, and the list must be freed with<br />
+    <p>Returns a #GList containing Poppler::Attachment<!-- raw HTML omitted -->s.  These attachments
+are unowned, and must be unreffed, and the list must be freed with
 g_list_free().</p>
 
 
@@ -2625,9 +2625,9 @@ g_list_free().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a balanced binary tree of all named destinations in <!-- raw HTML omitted -->document<!-- raw HTML omitted --></p>
-<p>The tree key is strings in the form returned by<br />
-poppler_named_dest_to_bytestring() which constains a destination name.<br />
-The tree value is the Poppler::Dest which contains a named destination.<br />
+<p>The tree key is strings in the form returned by
+poppler_named_dest_to_bytestring() which constains a destination name.
+The tree value is the Poppler::Dest which contains a named destination.
 The return value must be freed with g_tree_destroy().</p>
 
 
@@ -2812,7 +2812,7 @@ The return value must be freed with g_tree_destroy().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the document's creation date. If <!-- raw HTML omitted -->creation_datetime<!-- raw HTML omitted --> is nil,<br />
+    <p>Sets the document's creation date. If <!-- raw HTML omitted -->creation_datetime<!-- raw HTML omitted --> is nil,
 CreationDate entry is removed from the document's Info dictionary.</p>
 
 
@@ -3118,10 +3118,10 @@ CreationDate entry is removed from the document's Info dictionary.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a Poppler::Dest for the named destination <!-- raw HTML omitted -->link_name<!-- raw HTML omitted --> in <!-- raw HTML omitted -->document<!-- raw HTML omitted -->.</p>
-<p>Note that named destinations are bytestrings, not string. That means that<br />
-unless <!-- raw HTML omitted -->link_name<!-- raw HTML omitted --> was returned by a poppler function (e.g. is<br />
-Poppler::Dest.named_dest), it needs to be converted to string<br />
-using poppler_named_dest_from_bytestring() before being passed to this<br />
+<p>Note that named destinations are bytestrings, not string. That means that
+unless <!-- raw HTML omitted -->link_name<!-- raw HTML omitted --> was returned by a poppler function (e.g. is
+Poppler::Dest.named_dest), it needs to be converted to string
+using poppler_named_dest_from_bytestring() before being passed to this
 function.</p>
 <p>The returned value must be freed with poppler_dest_free().</p>
 
@@ -3160,7 +3160,7 @@ function.</p>
       
       
         &mdash;
-        <div class='inline'><p>a new Poppler::Dest destination, or nil if<br />
+        <div class='inline'><p>a new Poppler::Dest destination, or nil if
 <!-- raw HTML omitted -->link_name<!-- raw HTML omitted --> is not a destination.</p>
 </div>
       
@@ -3500,8 +3500,8 @@ function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the Poppler::FormField for the given <!-- raw HTML omitted -->id<!-- raw HTML omitted -->. It must be freed with<br />
-g_object_unref()<br />
+    <p>Returns the Poppler::FormField for the given <!-- raw HTML omitted -->id<!-- raw HTML omitted -->. It must be freed with
+g_object_unref()
 not found</p>
 
 
@@ -3560,12 +3560,12 @@ not found</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the PDF file identifier represented as two byte string arrays of size 32.<br />
-<!-- raw HTML omitted -->permanent_id<!-- raw HTML omitted --> is the permanent identifier that is built based on the file<br />
-contents at the time it was originally created, so that this identifer<br />
-never changes. <!-- raw HTML omitted -->update_id<!-- raw HTML omitted --> is the update identifier that is built based on<br />
+    <p>Returns the PDF file identifier represented as two byte string arrays of size 32.
+<!-- raw HTML omitted -->permanent_id<!-- raw HTML omitted --> is the permanent identifier that is built based on the file
+contents at the time it was originally created, so that this identifer
+never changes. <!-- raw HTML omitted -->update_id<!-- raw HTML omitted --> is the update identifier that is built based on
 the file contents at the time it was last updated.</p>
-<p>Note that returned strings are not null-terminated, they have a fixed<br />
+<p>Note that returned strings are not null-terminated, they have a fixed
 size of 32 bytes.</p>
 
 
@@ -3643,7 +3643,7 @@ size of 32 bytes.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the Poppler::Page indexed at <!-- raw HTML omitted -->index<!-- raw HTML omitted -->.  This object is owned by the<br />
+    <p>Returns the Poppler::Page indexed at <!-- raw HTML omitted -->index<!-- raw HTML omitted -->.  This object is owned by the
 caller.</p>
 
 
@@ -3702,8 +3702,8 @@ caller.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the Poppler::Page reference by <!-- raw HTML omitted -->label<!-- raw HTML omitted -->.  This object is owned by the<br />
-caller.  <!-- raw HTML omitted -->label<!-- raw HTML omitted --> is a human-readable string representation of the page number,<br />
+    <p>Returns the Poppler::Page reference by <!-- raw HTML omitted -->label<!-- raw HTML omitted -->.  This object is owned by the
+caller.  <!-- raw HTML omitted -->label<!-- raw HTML omitted --> is a human-readable string representation of the page number,
 and can be document specific.  Typically, it is a value such as &quot;iii&quot; or &quot;3&quot;.</p>
 <p>By default, &quot;1&quot; refers to the first page.</p>
 
@@ -3763,7 +3763,7 @@ and can be document specific.  Typically, it is a value such as &quot;iii&quot; 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Updates values referenced by <!-- raw HTML omitted -->major_version<!-- raw HTML omitted --> &amp; <!-- raw HTML omitted -->minor_version<!-- raw HTML omitted --> with the<br />
+    <p>Updates values referenced by <!-- raw HTML omitted -->major_version<!-- raw HTML omitted --> &amp; <!-- raw HTML omitted -->minor_version<!-- raw HTML omitted --> with the
 major and minor PDF versions of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->.</p>
 
 
@@ -3833,9 +3833,9 @@ major and minor PDF versions of <!-- raw HTML omitted -->document<!-- raw HTML o
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the suggested page ranges to print in the form of array<br />
-of Poppler::PageRange<!-- raw HTML omitted -->s and number of ranges.<br />
-nil pointer means that the document does not specify page ranges<br />
+    <p>Returns the suggested page ranges to print in the form of array
+of Poppler::PageRange<!-- raw HTML omitted -->s and number of ranges.
+nil pointer means that the document does not specify page ranges
 for printing.</p>
 
 
@@ -3873,8 +3873,8 @@ for printing.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array<br />
-of Poppler::PageRange<!-- raw HTML omitted -->s or nil. Free the array when<br />
+        <div class='inline'><p>an array
+of Poppler::PageRange<!-- raw HTML omitted -->s or nil. Free the array when
 it is no longer needed.</p>
 </div>
       
@@ -4000,10 +4000,10 @@ it is no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new Poppler::Document reading the PDF contents from <!-- raw HTML omitted -->stream<!-- raw HTML omitted -->.<br />
-Note that the given GInput::Stream must be seekable or %G_IO_ERROR_NOT_SUPPORTED<br />
-will be returned.<br />
-Possible errors include those in the #POPPLER_ERROR, #G_FILE_ERROR<br />
+    <p>Creates a new Poppler::Document reading the PDF contents from <!-- raw HTML omitted -->stream<!-- raw HTML omitted -->.
+Note that the given GInput::Stream must be seekable or %G_IO_ERROR_NOT_SUPPORTED
+will be returned.
+Possible errors include those in the #POPPLER_ERROR, #G_FILE_ERROR
 and #G_IO_ERROR domains.</p>
 
 
@@ -4121,7 +4121,7 @@ and #G_IO_ERROR domains.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether <!-- raw HTML omitted -->document<!-- raw HTML omitted --> is linearized or not. Linearization of PDF<br />
+    <p>Returns whether <!-- raw HTML omitted -->document<!-- raw HTML omitted --> is linearized or not. Linearization of PDF
 enables efficient incremental access of the PDF file in a network environment.</p>
 
 
@@ -4730,7 +4730,7 @@ enables efficient incremental access of the PDF file in a network environment.</
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the document's modification date. If <!-- raw HTML omitted -->modification_date<!-- raw HTML omitted --> is -1, ModDate<br />
+    <p>Sets the document's modification date. If <!-- raw HTML omitted -->modification_date<!-- raw HTML omitted --> is -1, ModDate
 entry is removed from the document's Info dictionary.</p>
 
 
@@ -4824,7 +4824,7 @@ entry is removed from the document's Info dictionary.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the document's modification date. If <!-- raw HTML omitted -->modification_datetime<!-- raw HTML omitted --> is nil,<br />
+    <p>Sets the document's modification date. If <!-- raw HTML omitted -->modification_datetime<!-- raw HTML omitted --> is nil,
 ModDate entry is removed from the document's Info dictionary.</p>
 
 
@@ -4879,7 +4879,7 @@ ModDate entry is removed from the document's Info dictionary.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the number of attachments in a loaded document.<br />
+    <p>Returns the number of attachments in a loaded document.
 See also poppler_document_get_attachments()</p>
 
 
@@ -4962,8 +4962,8 @@ See also poppler_document_get_attachments()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns how many digital signatures <!-- raw HTML omitted -->document<!-- raw HTML omitted --> contains.<br />
-PDF digital signatures ensure that the content hash not been altered since last edit and<br />
+    <p>Returns how many digital signatures <!-- raw HTML omitted -->document<!-- raw HTML omitted --> contains.
+PDF digital signatures ensure that the content hash not been altered since last edit and
 that it was produced by someone the user can trust</p>
 
 
@@ -5254,7 +5254,7 @@ that it was produced by someone the user can trust</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the part of the conforming standard that the <!-- raw HTML omitted -->document<!-- raw HTML omitted --> adheres to<br />
+    <p>Returns the part of the conforming standard that the <!-- raw HTML omitted -->document<!-- raw HTML omitted --> adheres to
 as a Poppler::PDFSubtype.</p>
 
 
@@ -5333,7 +5333,7 @@ as a Poppler::PDFSubtype.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the PDF subtype version of <!-- raw HTML omitted -->document<!-- raw HTML omitted --> as a string.<br />
+    <p>Returns the PDF subtype version of <!-- raw HTML omitted -->document<!-- raw HTML omitted --> as a string.
 the PDF subtype version of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or nil</p>
 
 
@@ -5391,7 +5391,7 @@ the PDF subtype version of <!-- raw HTML omitted -->document<!-- raw HTML omitte
       
       
         &mdash;
-        <div class='inline'><p>a new allocated string containing the PDF version<br />
+        <div class='inline'><p>a new allocated string containing the PDF version
 of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or nil</p>
 </div>
       
@@ -5941,9 +5941,9 @@ of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Resets the form fields specified by fields if exclude_fields is FALSE.<br />
-Resets all others if exclude_fields is TRUE.<br />
-All form fields are reset regardless of the exclude_fields flag<br />
+    <p>Resets the form fields specified by fields if exclude_fields is FALSE.
+Resets all others if exclude_fields is TRUE.
+All form fields are reset regardless of the exclude_fields flag
 if fields is empty.</p>
 
 
@@ -6013,10 +6013,10 @@ if fields is empty.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Saves <!-- raw HTML omitted -->document<!-- raw HTML omitted -->. Any change made in the document such as<br />
-form fields filled, annotations added or modified<br />
-will be saved.<br />
-If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors<br />
+    <p>Saves <!-- raw HTML omitted -->document<!-- raw HTML omitted -->. Any change made in the document such as
+form fields filled, annotations added or modified
+will be saved.
+If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors
 include those in the #G_FILE_ERROR domain.</p>
 
 
@@ -6093,10 +6093,10 @@ include those in the #G_FILE_ERROR domain.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Saves a copy of the original <!-- raw HTML omitted -->document<!-- raw HTML omitted -->.<br />
-Any change made in the document such as<br />
-form fields filled by the user will not be saved.<br />
-If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors<br />
+    <p>Saves a copy of the original <!-- raw HTML omitted -->document<!-- raw HTML omitted -->.
+Any change made in the document such as
+form fields filled by the user will not be saved.
+If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors
 include those in the #G_FILE_ERROR domain.</p>
 
 
@@ -6173,10 +6173,10 @@ include those in the #G_FILE_ERROR domain.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Saves a copy of the original <!-- raw HTML omitted -->document<!-- raw HTML omitted -->.<br />
-Any change made in the document such as<br />
-form fields filled by the user will not be saved.<br />
-If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors<br />
+    <p>Saves a copy of the original <!-- raw HTML omitted -->document<!-- raw HTML omitted -->.
+Any change made in the document such as
+form fields filled by the user will not be saved.
+If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors
 include those in the #G_FILE_ERROR domain.</p>
 
 
@@ -6249,10 +6249,10 @@ include those in the #G_FILE_ERROR domain.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Saves <!-- raw HTML omitted -->document<!-- raw HTML omitted -->. Any change made in the document such as<br />
-form fields filled, annotations added or modified<br />
-will be saved.<br />
-If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors<br />
+    <p>Saves <!-- raw HTML omitted -->document<!-- raw HTML omitted -->. Any change made in the document such as
+form fields filled, annotations added or modified
+will be saved.
+If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors
 include those in the #G_FILE_ERROR domain.</p>
 
 
@@ -6325,13 +6325,13 @@ include those in the #G_FILE_ERROR domain.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Saves <!-- raw HTML omitted -->document<!-- raw HTML omitted -->. Any change made in the document such as<br />
-form fields filled, annotations added or modified<br />
-will be saved if <!-- raw HTML omitted -->include_changes<!-- raw HTML omitted --> is true, or discarded i<br />
+    <p>Saves <!-- raw HTML omitted -->document<!-- raw HTML omitted -->. Any change made in the document such as
+form fields filled, annotations added or modified
+will be saved if <!-- raw HTML omitted -->include_changes<!-- raw HTML omitted --> is true, or discarded i
 <!-- raw HTML omitted -->include_changes<!-- raw HTML omitted --> is false.</p>
-<p>Note that this function takes ownership of <!-- raw HTML omitted -->fd<!-- raw HTML omitted -->; you must not operate on it<br />
+<p>Note that this function takes ownership of <!-- raw HTML omitted -->fd<!-- raw HTML omitted -->; you must not operate on it
 again, nor close it.</p>
-<p>If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors<br />
+<p>If <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set, false will be returned. Possible errors
 include those in the #G_FILE_ERROR domain.</p>
 
 
@@ -7338,7 +7338,7 @@ include those in the #G_FILE_ERROR domain.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

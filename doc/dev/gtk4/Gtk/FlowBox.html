@@ -110,25 +110,25 @@
   <div class="discussion">
     <p>Puts child widgets in a reflowing grid.</p>
 <!-- raw HTML omitted -->
-<p>For instance, with the horizontal orientation, the widgets will be<br />
-arranged from left to right, starting a new row under the previous<br />
-row when necessary. Reducing the width in this case will require more<br />
+<p>For instance, with the horizontal orientation, the widgets will be
+arranged from left to right, starting a new row under the previous
+row when necessary. Reducing the width in this case will require more
 rows, so a larger height will be requested.</p>
-<p>Likewise, with the vertical orientation, the widgets will be arranged<br />
-from top to bottom, starting a new column to the right when necessary.<br />
-Reducing the height will require more columns, so a larger width will<br />
+<p>Likewise, with the vertical orientation, the widgets will be arranged
+from top to bottom, starting a new column to the right when necessary.
+Reducing the height will require more columns, so a larger width will
 be requested.</p>
-<p>The size request of a <code>GtkFlowBox</code> alone may not be what you expect;<br />
-if you need to be able to shrink it along both axes and dynamically<br />
-reflow its children, you may have to wrap it in a <code>GtkScrolledWindow</code><br />
+<p>The size request of a <code>GtkFlowBox</code> alone may not be what you expect;
+if you need to be able to shrink it along both axes and dynamically
+reflow its children, you may have to wrap it in a <code>GtkScrolledWindow</code>
 to enable that.</p>
 <p>The children of a <code>GtkFlowBox</code> can be dynamically sorted and filtered.</p>
-<p>Although a <code>GtkFlowBox</code> must have only <code>GtkFlowBoxChild</code> children, you<br />
-can add any kind of widget to it via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.insert], and a<br />
-<code>GtkFlowBoxChild</code> widget will automatically be inserted between the box<br />
+<p>Although a <code>GtkFlowBox</code> must have only <code>GtkFlowBoxChild</code> children, you
+can add any kind of widget to it via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.insert], and a
+<code>GtkFlowBoxChild</code> widget will automatically be inserted between the box
 and the widget.</p>
 <p>Also see [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ListBox].</p>
-<h1 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h1>
+<h1>Shortcuts and Gestures</h1>
 <p>The following signals have default keybindings:</p>
 <ul>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox::move-cursor]</li>
@@ -136,7 +136,7 @@ and the widget.</p>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox::toggle-cursor-child]</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox::unselect-all]</li>
 </ul>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby">flowbox
 ├── flowboxchild
 │   ╰── &lt;child&gt;
@@ -145,11 +145,11 @@ and the widget.</p>
 ┊
 ╰── [rubberband]
 </code></pre>
-<p><code>GtkFlowBox</code> uses a single CSS node with name flowbox. <code>GtkFlowBoxChild</code><br />
-uses a single CSS node with name flowboxchild. For rubberband selection,<br />
+<p><code>GtkFlowBox</code> uses a single CSS node with name flowbox. <code>GtkFlowBoxChild</code>
+uses a single CSS node with name flowboxchild. For rubberband selection,
 a subnode with name rubberband is used.</p>
-<h1 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h1>
-<p><code>GtkFlowBox</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.grid] role, and <code>GtkFlowBoxChild</code><br />
+<h1>Accessibility</h1>
+<p><code>GtkFlowBox</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.grid] role, and <code>GtkFlowBoxChild</code>
 uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.grid_cell] role.</p>
 
 
@@ -1257,7 +1257,7 @@ uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRo
       
       
         &mdash;
-        <div class='inline'><p>true if children are activated on single click,<br />
+        <div class='inline'><p>true if children are activated on single click,
 false otherwise</p>
 </div>
       
@@ -1279,7 +1279,7 @@ false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether children can be activated with a single<br />
+    <p>Determines whether children can be activated with a single
 click, or require a double-click.</p>
 
 
@@ -1347,7 +1347,7 @@ click, or require a double-click.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether children can be activated with a single<br />
+    <p>Determines whether children can be activated with a single
 click, or require a double-click.</p>
 
 
@@ -1388,7 +1388,7 @@ click, or require a double-click.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds <!-- raw HTML omitted -->child<!-- raw HTML omitted --> to the end of <!-- raw HTML omitted -->self<!-- raw HTML omitted -->.</p>
-<p>If a sort function is set, the widget will<br />
+<p>If a sort function is set, the widget will
 actually be inserted at the calculated position.</p>
 <p>See also: [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.insert].</p>
 
@@ -1445,15 +1445,15 @@ actually be inserted at the calculated position.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Binds <!-- raw HTML omitted -->model<!-- raw HTML omitted --> to <!-- raw HTML omitted -->box<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->box<!-- raw HTML omitted --> was already bound to a model, that previous binding is<br />
+<p>If <!-- raw HTML omitted -->box<!-- raw HTML omitted --> was already bound to a model, that previous binding is
 destroyed.</p>
-<p>The contents of <!-- raw HTML omitted -->box<!-- raw HTML omitted --> are cleared and then filled with widgets that<br />
-represent items from <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is updated whenever <!-- raw HTML omitted -->model<!-- raw HTML omitted --> changes.<br />
+<p>The contents of <!-- raw HTML omitted -->box<!-- raw HTML omitted --> are cleared and then filled with widgets that
+represent items from <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is updated whenever <!-- raw HTML omitted -->model<!-- raw HTML omitted --> changes.
 If <!-- raw HTML omitted -->model<!-- raw HTML omitted --> is nil, <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is left empty.</p>
-<p>It is undefined to add or remove widgets directly (for example, with<br />
+<p>It is undefined to add or remove widgets directly (for example, with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.insert]) while <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is bound to a model.</p>
-<p>Note that using a model is incompatible with the filtering and sorting<br />
-functionality in <code>GtkFlowBox</code>. When using a model, filtering and sorting<br />
+<p>Note that using a model is incompatible with the filtering and sorting
+functionality in <code>GtkFlowBox</code>. When using a model, filtering and sorting
 should be implemented by the model.</p>
 
 
@@ -1488,7 +1488,7 @@ should be implemented by the model.</p>
       
       
         &mdash;
-        <div class='inline'><p>a function<br />
+        <div class='inline'><p>a function
 that creates widgets for items</p>
 </div>
       
@@ -1697,8 +1697,8 @@ that creates widgets for items</p>
       
       
         &mdash;
-        <div class='inline'><p>the child widget, which will<br />
-always be a <code>GtkFlowBoxChild</code> or nil in case no child widget<br />
+        <div class='inline'><p>the child widget, which will
+always be a <code>GtkFlowBoxChild</code> or nil in case no child widget
 with the given index exists.</p>
 </div>
       
@@ -1773,8 +1773,8 @@ with the given index exists.</p>
       
       
         &mdash;
-        <div class='inline'><p>the child widget, which will<br />
-always be a <code>GtkFlowBoxChild</code> or nil in case no child widget<br />
+        <div class='inline'><p>the child widget, which will
+always be a <code>GtkFlowBoxChild</code> or nil in case no child widget
 exists for the given x and y coordinates.</p>
 </div>
       
@@ -1797,13 +1797,13 @@ exists for the given x and y coordinates.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Hooks up an adjustment to focus handling in <!-- raw HTML omitted -->box<!-- raw HTML omitted -->.</p>
-<p>The adjustment is also used for autoscrolling during<br />
-rubberband selection. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ScrolledWindow.get_hadjustment]<br />
-for a typical way of obtaining the adjustment, and<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.set_vadjustment] for setting the vertical<br />
+<p>The adjustment is also used for autoscrolling during
+rubberband selection. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ScrolledWindow.get_hadjustment]
+for a typical way of obtaining the adjustment, and
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.set_vadjustment] for setting the vertical
 adjustment.</p>
-<p>The adjustments have to be in pixel units and in the same<br />
-coordinate system as the allocation for immediate children<br />
+<p>The adjustments have to be in pixel units and in the same
+coordinate system as the allocation for immediate children
 of the box.</p>
 
 
@@ -1823,7 +1823,7 @@ of the box.</p>
       
       
         &mdash;
-        <div class='inline'><p>an adjustment which should be adjusted<br />
+        <div class='inline'><p>an adjustment which should be adjusted
 when the focus is moved among the descendents of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
 </div>
       
@@ -1898,7 +1898,7 @@ when the focus is moved among the descendents of <!-- raw HTML omitted -->contai
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether all children should be allocated the<br />
+    <p>Determines whether all children should be allocated the
 same size.</p>
 
 
@@ -1966,7 +1966,7 @@ same size.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether all children should be allocated the<br />
+    <p>Determines whether all children should be allocated the
 same size.</p>
 
 
@@ -2007,9 +2007,9 @@ same size.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Inserts the <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> into <!-- raw HTML omitted -->box<!-- raw HTML omitted --> at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>If a sort function is set, the widget will actually be inserted<br />
+<p>If a sort function is set, the widget will actually be inserted
 at the calculated position.</p>
-<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the total number of children<br />
+<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the total number of children
 in the <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, then the <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> will be appended to the end.</p>
 
 
@@ -2080,10 +2080,10 @@ in the <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, then the <!-- raw 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Updates the filtering for all children.</p>
-<p>Call this function when the result of the filter<br />
-function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due to an external<br />
-factor. For instance, this would be used if the<br />
-filter function just looked for a specific search<br />
+<p>Call this function when the result of the filter
+function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due to an external
+factor. For instance, this would be used if the
+filter function just looked for a specific search
 term, and the entry with the string has changed.</p>
 
 
@@ -2120,7 +2120,7 @@ term, and the entry with the string has changed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Updates the sorting for all children.</p>
-<p>Call this when the result of the sort function on<br />
+<p>Call this when the result of the sort function on
 <!-- raw HTML omitted -->box<!-- raw HTML omitted --> is changed due to an external factor.</p>
 
 
@@ -2156,7 +2156,7 @@ term, and the entry with the string has changed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum amount of children to request space for consecutively<br />
+    <p>The maximum amount of children to request space for consecutively
 in the given orientation.</p>
 
 
@@ -2196,7 +2196,7 @@ in the given orientation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum amount of children to request space for consecutively<br />
+    <p>The maximum amount of children to request space for consecutively
 in the given orientation.</p>
 
 
@@ -2264,10 +2264,10 @@ in the given orientation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The minimum number of children to allocate consecutively<br />
+    <p>The minimum number of children to allocate consecutively
 in the given orientation.</p>
-<p>Setting the minimum children per line ensures<br />
-that a reasonably small height will be requested<br />
+<p>Setting the minimum children per line ensures
+that a reasonably small height will be requested
 for the overall minimum width of the box.</p>
 
 
@@ -2307,10 +2307,10 @@ for the overall minimum width of the box.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The minimum number of children to allocate consecutively<br />
+    <p>The minimum number of children to allocate consecutively
 in the given orientation.</p>
-<p>Setting the minimum children per line ensures<br />
-that a reasonably small height will be requested<br />
+<p>Setting the minimum children per line ensures
+that a reasonably small height will be requested
 for the overall minimum width of the box.</p>
 
 
@@ -2379,7 +2379,7 @@ for the overall minimum width of the box.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds <!-- raw HTML omitted -->child<!-- raw HTML omitted --> to the start of <!-- raw HTML omitted -->self<!-- raw HTML omitted -->.</p>
-<p>If a sort function is set, the widget will<br />
+<p>If a sort function is set, the widget will
 actually be inserted at the calculated position.</p>
 <p>See also: [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.insert].</p>
 
@@ -2631,7 +2631,7 @@ actually be inserted at the calculated position.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Select all children of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection<br />
+    <p>Select all children of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection
 mode allows it.</p>
 
 
@@ -2667,7 +2667,7 @@ mode allows it.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Selects a single child of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection<br />
+    <p>Selects a single child of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection
 mode allows it.</p>
 
 
@@ -2740,7 +2740,7 @@ mode allows it.</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>GList</code> containing the <code>GtkWidget</code> for each selected child.<br />
+        <div class='inline'><p>A <code>GList</code> containing the <code>GtkWidget</code> for each selected child.
 Free with g_list_free() when done.</p>
 </div>
       
@@ -2763,7 +2763,7 @@ Free with g_list_free() when done.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Calls a function for each selected child.</p>
-<p>Note that the selection cannot be modified from within<br />
+<p>Note that the selection cannot be modified from within
 this function.</p>
 
 
@@ -2939,15 +2939,15 @@ this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>By setting a filter function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can decide dynamically<br />
+    <p>By setting a filter function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted --> one can decide dynamically
 which of the children to show.</p>
-<p>For instance, to implement a search function that only shows the<br />
+<p>For instance, to implement a search function that only shows the
 children matching the search terms.</p>
-<p>The <!-- raw HTML omitted -->filter_func<!-- raw HTML omitted --> will be called for each child after the call, and<br />
-it will continue to be called each time a child changes (via<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBoxChild.changed]) or when<br />
+<p>The <!-- raw HTML omitted -->filter_func<!-- raw HTML omitted --> will be called for each child after the call, and
+it will continue to be called each time a child changes (via
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBoxChild.changed]) or when
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.invalidate_filter] is called.</p>
-<p>Note that using a filter function is incompatible with using a model<br />
+<p>Note that using a filter function is incompatible with using a model
 (see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.bind_model]).</p>
 
 
@@ -2967,7 +2967,7 @@ it will continue to be called each time a child changes (via<br />
       
       
         &mdash;
-        <div class='inline'><p>callback<br />
+        <div class='inline'><p>callback
 that lets you filter which children to show</p>
 </div>
       
@@ -3033,14 +3033,14 @@ that lets you filter which children to show</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>By setting a sort function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, one can dynamically<br />
-reorder the children of the box, based on the contents of<br />
+    <p>By setting a sort function on the <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, one can dynamically
+reorder the children of the box, based on the contents of
 the children.</p>
-<p>The <!-- raw HTML omitted -->sort_func<!-- raw HTML omitted --> will be called for each child after the call,<br />
-and will continue to be called each time a child changes (via<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBoxChild.changed]) and when<br />
+<p>The <!-- raw HTML omitted -->sort_func<!-- raw HTML omitted --> will be called for each child after the call,
+and will continue to be called each time a child changes (via
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBoxChild.changed]) and when
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.invalidate_sort] is called.</p>
-<p>Note that using a sort function is incompatible with using a model<br />
+<p>Note that using a sort function is incompatible with using a model
 (see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.bind_model]).</p>
 
 
@@ -3125,7 +3125,7 @@ and will continue to be called each time a child changes (via<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Unselect all children of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection<br />
+    <p>Unselect all children of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection
 mode allows it.</p>
 
 
@@ -3161,7 +3161,7 @@ mode allows it.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Unselects a single child of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection<br />
+    <p>Unselects a single child of <!-- raw HTML omitted -->box<!-- raw HTML omitted -->, if the selection
 mode allows it.</p>
 
 
@@ -3217,13 +3217,13 @@ mode allows it.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Hooks up an adjustment to focus handling in <!-- raw HTML omitted -->box<!-- raw HTML omitted -->.</p>
-<p>The adjustment is also used for autoscrolling during<br />
-rubberband selection. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ScrolledWindow.get_vadjustment]<br />
-for a typical way of obtaining the adjustment, and<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.set_hadjustment] for setting the horizontal<br />
+<p>The adjustment is also used for autoscrolling during
+rubberband selection. See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ScrolledWindow.get_vadjustment]
+for a typical way of obtaining the adjustment, and
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FlowBox.set_hadjustment] for setting the horizontal
 adjustment.</p>
-<p>The adjustments have to be in pixel units and in the same<br />
-coordinate system as the allocation for immediate children<br />
+<p>The adjustments have to be in pixel units and in the same
+coordinate system as the allocation for immediate children
 of the box.</p>
 
 
@@ -3243,7 +3243,7 @@ of the box.</p>
       
       
         &mdash;
-        <div class='inline'><p>an adjustment which should be adjusted<br />
+        <div class='inline'><p>an adjustment which should be adjusted
 when the focus is moved among the descendents of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
 </div>
       
@@ -3275,7 +3275,7 @@ when the focus is moved among the descendents of <!-- raw HTML omitted -->contai
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

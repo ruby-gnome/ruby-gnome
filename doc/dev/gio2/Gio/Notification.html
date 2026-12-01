@@ -104,17 +104,17 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p><code>GNotification</code> is a mechanism for creating a notification to be shown<br />
-to the user — typically as a pop-up notification presented by the<br />
+    <p><code>GNotification</code> is a mechanism for creating a notification to be shown
+to the user — typically as a pop-up notification presented by the
 desktop environment shell.</p>
-<p>The key difference between <code>GNotification</code> and other similar APIs is<br />
-that, if supported by the desktop environment, notifications sent<br />
-with <code>GNotification</code> will persist after the application has exited,<br />
+<p>The key difference between <code>GNotification</code> and other similar APIs is
+that, if supported by the desktop environment, notifications sent
+with <code>GNotification</code> will persist after the application has exited,
 and even across system reboots.</p>
-<p>Since the user may click on a notification while the application is<br />
-not running, applications using <code>GNotification</code> should be able to be<br />
+<p>Since the user may click on a notification while the application is
+not running, applications using <code>GNotification</code> should be able to be
 started as a D-Bus service, using [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Application].</p>
-<p>In order for <code>GNotification</code> to work, the application must have installed<br />
+<p>In order for <code>GNotification</code> to work, the application must have installed
 a <code>.desktop</code> file. For example:</p>
 <pre class="code ruby"><code class="ruby">[Desktop Entry]
 Name=Test Application
@@ -128,20 +128,20 @@ StartupNotify=true
 DBusActivatable=true
 X-GNOME-UsesNotifications=true
 </code></pre>
-<p>The <code>X-GNOME-UsesNotifications</code> key indicates to GNOME Control Center<br />
-that this application uses notifications, so it can be listed in the<br />
+<p>The <code>X-GNOME-UsesNotifications</code> key indicates to GNOME Control Center
+that this application uses notifications, so it can be listed in the
 Control Center’s ‘Notifications’ panel.</p>
-<p>The <code>.desktop</code> file must be named as <code>org.gnome.TestApplication.desktop</code>,<br />
-where <code>org.gnome.TestApplication</code> is the ID passed to<br />
+<p>The <code>.desktop</code> file must be named as <code>org.gnome.TestApplication.desktop</code>,
+where <code>org.gnome.TestApplication</code> is the ID passed to
 [ctor<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Application.new].</p>
-<p>User interaction with a notification (either the default action, or<br />
-buttons) must be associated with actions on the application (ie:<br />
-<code>app.</code> actions).  It is not possible to route user interaction<br />
-through the notification itself, because the object will not exist if<br />
-the application is autostarted as a result of a notification being<br />
+<p>User interaction with a notification (either the default action, or
+buttons) must be associated with actions on the application (ie:
+<code>app.</code> actions).  It is not possible to route user interaction
+through the notification itself, because the object will not exist if
+the application is autostarted as a result of a notification being
 clicked.</p>
 <p>A notification can be sent with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Application.send_notification].</p>
-<p>In Windows, notification actions are unsupported, when sending the notification<br />
+<p>In Windows, notification actions are unsupported, when sending the notification
 a warning will be printed if a default action or action buttons were added.</p>
 
 
@@ -485,9 +485,9 @@ a warning will be printed if a default action or action buttons were added.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new #GNotification with <!-- raw HTML omitted -->title<!-- raw HTML omitted --> as its title.</p>
-<p>After populating <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> with more details, it can be sent to<br />
-the desktop shell with g_application_send_notification(). Changing<br />
-any properties after this call will not have any effect until<br />
+<p>After populating <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> with more details, it can be sent to
+the desktop shell with g_application_send_notification(). Changing
+any properties after this call will not have any effect until
 resending <!-- raw HTML omitted -->notification<!-- raw HTML omitted -->.</p>
 
 
@@ -536,12 +536,12 @@ resending <!-- raw HTML omitted -->notification<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds a button to <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> that activates the action in<br />
-<!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --> when clicked. That action must be an<br />
-application-wide action (starting with &quot;app.&quot;). If <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --><br />
-contains a target, the action will be activated with that target as<br />
+    <p>Adds a button to <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> that activates the action in
+<!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --> when clicked. That action must be an
+application-wide action (starting with &quot;app.&quot;). If <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted -->
+contains a target, the action will be activated with that target as
 its parameter.</p>
-<p>See g_action_parse_detailed_name() for a description of the format<br />
+<p>See g_action_parse_detailed_name() for a description of the format
 for <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted -->.</p>
 
 
@@ -611,11 +611,11 @@ for <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds a button to <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> that activates <!-- raw HTML omitted -->action<!-- raw HTML omitted --> when clicked.<br />
+    <p>Adds a button to <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> that activates <!-- raw HTML omitted -->action<!-- raw HTML omitted --> when clicked.
 <!-- raw HTML omitted -->action<!-- raw HTML omitted --> must be an application-wide action (it must start with &quot;app.&quot;).</p>
-<p>If <!-- raw HTML omitted -->target_format<!-- raw HTML omitted --> is given, it is used to collect remaining<br />
-positional parameters into a #GVariant instance, similar to<br />
-g_variant_new(). <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with that #GVariant as its<br />
+<p>If <!-- raw HTML omitted -->target_format<!-- raw HTML omitted --> is given, it is used to collect remaining
+positional parameters into a #GVariant instance, similar to
+g_variant_new(). <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with that #GVariant as its
 parameter.</p>
 
 
@@ -715,9 +715,9 @@ parameter.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds a button to <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> that activates <!-- raw HTML omitted -->action<!-- raw HTML omitted --> when clicked.<br />
+    <p>Adds a button to <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> that activates <!-- raw HTML omitted -->action<!-- raw HTML omitted --> when clicked.
 <!-- raw HTML omitted -->action<!-- raw HTML omitted --> must be an application-wide action (it must start with &quot;app.&quot;).</p>
-<p>If <!-- raw HTML omitted -->target<!-- raw HTML omitted --> is non-nil, <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with <!-- raw HTML omitted -->target<!-- raw HTML omitted --> as<br />
+<p>If <!-- raw HTML omitted -->target<!-- raw HTML omitted --> is non-nil, <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with <!-- raw HTML omitted -->target<!-- raw HTML omitted --> as
 its parameter.</p>
 
 
@@ -856,9 +856,9 @@ its parameter.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the type of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->category<!-- raw HTML omitted -->. Categories have a main<br />
-type like <code>email</code>, <code>im</code> or <code>device</code> and can have a detail separated<br />
-by a <code>.</code>, e.g. <code>im.received</code> or <code>email.arrived</code>. Setting the category<br />
+    <p>Sets the type of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->category<!-- raw HTML omitted -->. Categories have a main
+type like <code>email</code>, <code>im</code> or <code>device</code> and can have a detail separated
+by a <code>.</code>, e.g. <code>im.received</code> or <code>email.arrived</code>. Setting the category
 helps the notification server to select proper feedback to the user.</p>
 <p>Standard categories are <a href="https://specifications.freedesktop.org/notification-spec/latest/ar01s06.html">listed in the specification</a>.</p>
 
@@ -914,14 +914,14 @@ helps the notification server to select proper feedback to the user.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the default action of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted -->. This<br />
+    <p>Sets the default action of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted -->. This
 action is activated when the notification is clicked on.</p>
-<p>The action in <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --> must be an application-wide action (it<br />
-must start with &quot;app.&quot;). If <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --> contains a target, the<br />
-given action will be activated with that target as its parameter.<br />
-See g_action_parse_detailed_name() for a description of the format<br />
+<p>The action in <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --> must be an application-wide action (it
+must start with &quot;app.&quot;). If <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted --> contains a target, the
+given action will be activated with that target as its parameter.
+See g_action_parse_detailed_name() for a description of the format
 for <!-- raw HTML omitted -->detailed_action<!-- raw HTML omitted -->.</p>
-<p>When no default action is set, the application that the notification<br />
+<p>When no default action is set, the application that the notification
 was sent on is activated.</p>
 
 
@@ -1030,7 +1030,7 @@ was sent on is activated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the priority of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->priority<!-- raw HTML omitted -->. See<br />
+    <p>Sets the priority of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->priority<!-- raw HTML omitted -->. See
 GNotification::Priority for possible values.</p>
 
 
@@ -1085,14 +1085,14 @@ GNotification::Priority for possible values.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the default action of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->action<!-- raw HTML omitted -->. This action is<br />
-activated when the notification is clicked on. It must be an<br />
+    <p>Sets the default action of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->action<!-- raw HTML omitted -->. This action is
+activated when the notification is clicked on. It must be an
 application-wide action (it must start with &quot;app.&quot;).</p>
-<p>If <!-- raw HTML omitted -->target_format<!-- raw HTML omitted --> is given, it is used to collect remaining<br />
-positional parameters into a #GVariant instance, similar to<br />
-g_variant_new(). <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with that #GVariant as its<br />
+<p>If <!-- raw HTML omitted -->target_format<!-- raw HTML omitted --> is given, it is used to collect remaining
+positional parameters into a #GVariant instance, similar to
+g_variant_new(). <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with that #GVariant as its
 parameter.</p>
-<p>When no default action is set, the application that the notification<br />
+<p>When no default action is set, the application that the notification
 was sent on is activated.</p>
 
 
@@ -1177,12 +1177,12 @@ was sent on is activated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the default action of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->action<!-- raw HTML omitted -->. This action is<br />
-activated when the notification is clicked on. It must be an<br />
+    <p>Sets the default action of <!-- raw HTML omitted -->notification<!-- raw HTML omitted --> to <!-- raw HTML omitted -->action<!-- raw HTML omitted -->. This action is
+activated when the notification is clicked on. It must be an
 application-wide action (start with &quot;app.&quot;).</p>
-<p>If <!-- raw HTML omitted -->target<!-- raw HTML omitted --> is non-nil, <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with <!-- raw HTML omitted -->target<!-- raw HTML omitted --> as<br />
+<p>If <!-- raw HTML omitted -->target<!-- raw HTML omitted --> is non-nil, <!-- raw HTML omitted -->action<!-- raw HTML omitted --> will be activated with <!-- raw HTML omitted -->target<!-- raw HTML omitted --> as
 its parameter. If <!-- raw HTML omitted -->target<!-- raw HTML omitted --> is floating, it will be consumed.</p>
-<p>When no default action is set, the application that the notification<br />
+<p>When no default action is set, the application that the notification
 was sent on is activated.</p>
 
 
@@ -1356,7 +1356,7 @@ was sent on is activated.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -401,13 +401,13 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a content provider that represents all the given <!-- raw HTML omitted -->providers<!-- raw HTML omitted -->.</p>
-<p>Whenever data needs to be written, the union provider will try the given<br />
-<!-- raw HTML omitted -->providers<!-- raw HTML omitted --> in the given order and the first one supporting a format will<br />
+<p>Whenever data needs to be written, the union provider will try the given
+<!-- raw HTML omitted -->providers<!-- raw HTML omitted --> in the given order and the first one supporting a format will
 be chosen to provide it.</p>
-<p>This allows an easy way to support providing data in different formats.<br />
-For example, an image may be provided by its file and by the image<br />
+<p>This allows an easy way to support providing data in different formats.
+For example, an image may be provided by its file and by the image
 contents with a call such as</p>
-<pre class="code c"><code class="c">gdk_content_provider_new_union ((GdkContentProvider *[2]) {
+<pre class="code language-c"><code class="language-c">gdk_content_provider_new_union ((GdkContentProvider *[2]) {
                                   gdk_content_provider_new_typed (G_TYPE_FILE, file),
                                   gdk_content_provider_new_typed (GDK_TYPE_TEXTURE, texture)
                                 }, 2);
@@ -616,10 +616,10 @@ contents with a call such as</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the contents of <!-- raw HTML omitted -->provider<!-- raw HTML omitted --> stored in <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>The <!-- raw HTML omitted -->value<!-- raw HTML omitted --> will have been initialized to the <code>GType</code> the value should be<br />
-provided in. This given <code>GType</code> does not need to be listed in the formats<br />
-returned by [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentProvider.ref_formats]. However, if the<br />
-given <code>GType</code> is not supported, this operation can fail and<br />
+<p>The <!-- raw HTML omitted -->value<!-- raw HTML omitted --> will have been initialized to the <code>GType</code> the value should be
+provided in. This given <code>GType</code> does not need to be listed in the formats
+returned by [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentProvider.ref_formats]. However, if the
+given <code>GType</code> is not supported, this operation can fail and
 <code>G_IO_ERROR_NOT_SUPPORTED</code> will be reported.</p>
 
 
@@ -657,7 +657,7 @@ given <code>GType</code> is not supported, this operation can fail and<br />
       
       
         &mdash;
-        <div class='inline'><p>true if the value was set successfully. Otherwise<br />
+        <div class='inline'><p>true if the value was set successfully. Otherwise
 <!-- raw HTML omitted -->error<!-- raw HTML omitted --> will be set to describe the failure.</p>
 </div>
       
@@ -718,7 +718,7 @@ given <code>GType</code> is not supported, this operation can fail and<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the formats that the provider suggests other applications to store<br />
+    <p>Gets the formats that the provider suggests other applications to store
 the data in.</p>
 <p>An example of such an application would be a clipboard manager.</p>
 <p>This can be assumed to be a subset of [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentProvider.ref_formats].</p>
@@ -866,10 +866,10 @@ the data in.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously writes the contents of <!-- raw HTML omitted -->provider<!-- raw HTML omitted --> to <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> in the given<br />
+    <p>Asynchronously writes the contents of <!-- raw HTML omitted -->provider<!-- raw HTML omitted --> to <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> in the given
 <!-- raw HTML omitted -->mime_type<!-- raw HTML omitted -->.</p>
-<p>The given mime type does not need to be listed in the formats returned by<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentProvider.ref_formats]. However, if the given <code>GType</code> is<br />
+<p>The given mime type does not need to be listed in the formats returned by
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentProvider.ref_formats]. However, if the given <code>GType</code> is
 not supported, <code>G_IO_ERROR_NOT_SUPPORTED</code> will be reported.</p>
 <p>The given <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> will not be closed.</p>
 
@@ -1038,7 +1038,7 @@ not supported, <code>G_IO_ERROR_NOT_SUPPORTED</code> will be reported.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the operation was completed successfully. Otherwise<br />
+        <div class='inline'><p>true if the operation was completed successfully. Otherwise
 <!-- raw HTML omitted -->error<!-- raw HTML omitted --> will be set to describe the failure.</p>
 </div>
       
@@ -1056,7 +1056,7 @@ not supported, <code>G_IO_ERROR_NOT_SUPPORTED</code> will be reported.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

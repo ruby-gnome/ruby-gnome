@@ -88,10 +88,10 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p><code>GtkFontChooser</code> is an interface that can be implemented by widgets<br />
+    <p><code>GtkFontChooser</code> is an interface that can be implemented by widgets
 for choosing fonts.</p>
-<p>In GTK, the main objects that implement this interface are<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooserWidget], [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooserDialog] and<br />
+<p>In GTK, the main objects that implement this interface are
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooserWidget], [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooserDialog] and
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontButton].</p>
 
 
@@ -709,12 +709,12 @@ for choosing fonts.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the currently-selected font name.</p>
-<p>Note that this can be a different string than what you set with<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooser.set_font], as the font chooser widget may<br />
-normalize font names and thus return a string with a different<br />
-structure. For example, “Helvetica Italic Bold 12” could be<br />
+<p>Note that this can be a different string than what you set with
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooser.set_font], as the font chooser widget may
+normalize font names and thus return a string with a different
+structure. For example, “Helvetica Italic Bold 12” could be
 normalized to “Helvetica Bold Italic 12”.</p>
-<p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.equal] if you want to compare two<br />
+<p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.equal] if you want to compare two
 font descriptions.</p>
 
 
@@ -733,7 +733,7 @@ font descriptions.</p>
       
       
         &mdash;
-        <div class='inline'><p>A string with the name<br />
+        <div class='inline'><p>A string with the name
 of the current font</p>
 </div>
       
@@ -870,12 +870,12 @@ of the current font</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the currently-selected font.</p>
-<p>Note that this can be a different string than what you set with<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooser.set_font], as the font chooser widget may<br />
-normalize font names and thus return a string with a different<br />
-structure. For example, “Helvetica Italic Bold 12” could be<br />
+<p>Note that this can be a different string than what you set with
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontChooser.set_font], as the font chooser widget may
+normalize font names and thus return a string with a different
+structure. For example, “Helvetica Italic Bold 12” could be
 normalized to “Helvetica Bold Italic 12”.</p>
-<p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.equal] if you want to compare two<br />
+<p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.equal] if you want to compare two
 font descriptions.</p>
 
 
@@ -894,7 +894,7 @@ font descriptions.</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>PangoFontDescription</code> for the<br />
+        <div class='inline'><p>A <code>PangoFontDescription</code> for the
 current font</p>
 </div>
       
@@ -970,7 +970,7 @@ current font</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the <code>PangoFontFace</code> representing the selected font group<br />
+    <p>Gets the <code>PangoFontFace</code> representing the selected font group
 details (i.e. family, slant, weight, width, etc).</p>
 <p>If the selected font is not installed, returns nil.</p>
 
@@ -990,7 +990,7 @@ details (i.e. family, slant, weight, width, etc).</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>PangoFontFace</code> representing the<br />
+        <div class='inline'><p>A <code>PangoFontFace</code> representing the
 selected font group details</p>
 </div>
       
@@ -1032,7 +1032,7 @@ selected font group details</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>PangoFontFamily</code> representing the<br />
+        <div class='inline'><p>A <code>PangoFontFamily</code> representing the
 selected font family</p>
 </div>
       
@@ -1055,8 +1055,8 @@ selected font family</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the currently-selected font features.</p>
-<p>The format of the returned string is compatible with the<br />
-<a href="https://www.w3.org/TR/css-fonts-4/#font-rend-desc">CSS font-feature-settings property</a>.<br />
+<p>The format of the returned string is compatible with the
+<a href="https://www.w3.org/TR/css-fonts-4/#font-rend-desc">CSS font-feature-settings property</a>.
 It can be passed to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrFontFeatures.new].</p>
 
 
@@ -1096,7 +1096,7 @@ It can be passed to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the custom font map of this font chooser widget,<br />
+    <p>Gets the custom font map of this font chooser widget,
 or nil if it does not have one.</p>
 
 
@@ -1137,9 +1137,9 @@ or nil if it does not have one.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a custom font map to use for this font chooser widget.</p>
-<p>A custom font map can be used to present application-specific<br />
+<p>A custom font map can be used to present application-specific
 fonts instead of or in addition to the normal system fonts.</p>
-<pre class="code c"><code class="c">FcConfig *config;
+<pre class="code language-c"><code class="language-c">FcConfig *config;
 PangoFontMap *fontmap;
 
 config = FcInitLoadConfigAndFonts ();
@@ -1150,9 +1150,9 @@ pango_fc_font_map_set_config (PANGO_FC_FONT_MAP (fontmap), config);
 
 gtk_font_chooser_set_font_map (font_chooser, fontmap);
 </code></pre>
-<p>Note that other GTK widgets will only be able to use the<br />
+<p>Note that other GTK widgets will only be able to use the
 application-specific font if it is present in the font map they use:</p>
-<pre class="code c"><code class="c">context = gtk_widget_get_pango_context (label);
+<pre class="code language-c"><code class="language-c">context = gtk_widget_get_pango_context (label);
 pango_context_set_font_map (context, fontmap);
 </code></pre>
 
@@ -1226,7 +1226,7 @@ pango_context_set_font_map (context, fontmap);
       
       
         &mdash;
-        <div class='inline'><p>A n integer representing the selected font size,<br />
+        <div class='inline'><p>A n integer representing the selected font size,
 or -1 if no font size is selected.</p>
 </div>
       
@@ -1248,7 +1248,7 @@ or -1 if no font size is selected.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns A <code>PangoFontFace</code> representing the<br />
+    <p>Returns A <code>PangoFontFace</code> representing the
 selected font group details.</p>
 
 
@@ -1286,7 +1286,7 @@ selected font group details.</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>PangoFontFace</code> representing the<br />
+        <div class='inline'><p>A <code>PangoFontFace</code> representing the
 selected font group details</p>
 </div>
       
@@ -1308,7 +1308,7 @@ selected font group details</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns A <code>PangoFontFamily</code> representing the<br />
+    <p>Returns A <code>PangoFontFamily</code> representing the
 selected font family.</p>
 
 
@@ -1346,7 +1346,7 @@ selected font family.</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>PangoFontFamily</code> representing the<br />
+        <div class='inline'><p>A <code>PangoFontFamily</code> representing the
 selected font family</p>
 </div>
       
@@ -1426,7 +1426,7 @@ selected font family</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns A n integer representing the selected font size,<br />
+    <p>Returns A n integer representing the selected font size,
 or -1 if no font size is selected.</p>
 
 
@@ -1464,7 +1464,7 @@ or -1 if no font size is selected.</p>
       
       
         &mdash;
-        <div class='inline'><p>A n integer representing the selected font size,<br />
+        <div class='inline'><p>A n integer representing the selected font size,
 or -1 if no font size is selected.</p>
 </div>
       
@@ -2021,7 +2021,7 @@ or -1 if no font size is selected.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

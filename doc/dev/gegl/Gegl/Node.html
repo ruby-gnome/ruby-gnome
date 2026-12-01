@@ -1526,9 +1526,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The Gegl::Node returned contains the graph described by the tree of stacks<br />
-in the XML document. The tree is connected to the &quot;output&quot; pad of the<br />
-returned node and thus can be used directly for processing.<br />
+    <p>The Gegl::Node returned contains the graph described by the tree of stacks
+in the XML document. The tree is connected to the &quot;output&quot; pad of the
+returned node and thus can be used directly for processing.
 resolved in relation to.</p>
 
 
@@ -1684,7 +1684,7 @@ resolved in relation to.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Make the GeglNode <!-- raw HTML omitted -->graph<!-- raw HTML omitted -->, take a reference on child. This reference<br />
+    <p>Make the GeglNode <!-- raw HTML omitted -->graph<!-- raw HTML omitted -->, take a reference on child. This reference
 will be dropped when the reference count on the graph reaches zero.</p>
 
 
@@ -1743,14 +1743,14 @@ will be dropped when the reference count on the graph reaches zero.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Render a rectangular region from a node.<br />
-width/height of the sampled region.<br />
-coordinates after scale has been applied.<br />
-left as NULL when forcing a rendering of a region.<br />
-rowstride based on the width and bytes per pixel for the specified format.<br />
-GEGL_BLIT_DIRTY. if cache is enabled, a cache will be set up for subsequent<br />
-requests of image data from this node. By passing in GEGL_BLIT_DIRTY the<br />
-function will return with the latest rendered results in the cache without<br />
+    <p>Render a rectangular region from a node.
+width/height of the sampled region.
+coordinates after scale has been applied.
+left as NULL when forcing a rendering of a region.
+rowstride based on the width and bytes per pixel for the specified format.
+GEGL_BLIT_DIRTY. if cache is enabled, a cache will be set up for subsequent
+requests of image data from this node. By passing in GEGL_BLIT_DIRTY the
+function will return with the latest rendered results in the cache without
 regard to wheter the regions has been rendered or not.</p>
 
 
@@ -1975,7 +1975,7 @@ regard to wheter the regions has been rendered or not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the position and dimensions of a rectangle spanning the area<br />
+    <p>Returns the position and dimensions of a rectangle spanning the area
 defined by a node.</p>
 
 
@@ -2116,7 +2116,7 @@ defined by a node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>of the nodes contained within a GeglNode that is a subgraph.<br />
+    <p>of the nodes contained within a GeglNode that is a subgraph.
 Use g_list_free () on the list when done.</p>
 
 
@@ -2156,7 +2156,7 @@ Use g_list_free () on the list when done.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes a connection between the pads of two nodes, one pad should<br />
+    <p>Makes a connection between the pads of two nodes, one pad should
 be a source pad the other a sink pad, order does not matter.</p>
 <p>Returns TRUE if the connection was successfully made.</p>
 
@@ -2412,14 +2412,14 @@ be a source pad the other a sink pad, order does not matter.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new processing node that performs the specified operation.<br />
-All properties of the operation will have their default values. This<br />
-is included as an addition to #gegl_node_new_child in the public API to have<br />
-a non varargs entry point for bindings as well as sometimes simpler more<br />
-readable code.<br />
-Calling g_object_unref on a node will cause the node to be dropped by the<br />
-parent. (You may also add additional references using<br />
-g_object_ref/g_object_unref, but in general relying on the parents reference<br />
+    <p>Creates a new processing node that performs the specified operation.
+All properties of the operation will have their default values. This
+is included as an addition to #gegl_node_new_child in the public API to have
+a non varargs entry point for bindings as well as sometimes simpler more
+readable code.
+Calling g_object_unref on a node will cause the node to be dropped by the
+parent. (You may also add additional references using
+g_object_ref/g_object_unref, but in general relying on the parents reference
 counting is easiest.)</p>
 
 
@@ -2478,9 +2478,9 @@ counting is easiest.)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Performs hit detection by returning the node providing data at a given<br />
-coordinate pair. Currently operates only on bounding boxes and not<br />
-pixel data.<br />
+    <p>Performs hit detection by returning the node providing data at a given
+coordinate pair. Currently operates only on bounding boxes and not
+pixel data.
 data ending up at <!-- raw HTML omitted -->x<!-- raw HTML omitted -->,<!-- raw HTML omitted -->y<!-- raw HTML omitted --> in the output of <!-- raw HTML omitted -->node<!-- raw HTML omitted -->.</p>
 
 
@@ -2877,11 +2877,11 @@ data ending up at <!-- raw HTML omitted -->x<!-- raw HTML omitted -->,<!-- raw H
   
 </h3><div class="docstring">
   <div class="discussion">
-    <h2 id="gets-properties-of-a-geglnode">Gets properties of a Gegl::Node.<a href="#gets-properties-of-a-geglnode" aria-label="Link to heading 'Gets properties of a Gegl::Node.'" data-heading-content="Gets properties of a Gegl::Node." class="anchor"></a></h2>
-<p>double level;<br />
+    <h2>Gets properties of a Gegl::Node.</h2>
+<p>double level;
 char  *path;</p>
-<p>gegl_node_get (png_save, &quot;path&quot;, &amp;path, NULL);<br />
-gegl_node_get (threshold, &quot;level&quot;, &amp;level, NULL);<br />
+<p>gegl_node_get (png_save, &quot;path&quot;, &amp;path, NULL);
+gegl_node_get (threshold, &quot;level&quot;, &amp;level, NULL);
 name/value pairs, followed by NULL.</p>
 
 
@@ -2951,9 +2951,9 @@ name/value pairs, followed by NULL.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieve which pads on which nodes are connected to a named output_pad,<br />
-and the number of connections. Both the location for the generated<br />
-nodes array and pads array can be left as NULL. If they are non NULL<br />
+    <p>Retrieve which pads on which nodes are connected to a named output_pad,
+and the number of connections. Both the location for the generated
+nodes array and pads array can be left as NULL. If they are non NULL
 both should be freed with g_free. The arrays are NULL terminated.</p>
 <p>Returns the number of consumers connected to this output_pad.</p>
 
@@ -3039,8 +3039,8 @@ both should be freed with g_free. The arrays are NULL terminated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Proxies are used to route between nodes of a subgraph contained within<br />
-a node.<br />
+    <p>Proxies are used to route between nodes of a subgraph contained within
+a node.
 If no input proxy exists with this name a new one will be created.</p>
 
 
@@ -3099,8 +3099,8 @@ If no input proxy exists with this name a new one will be created.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Proxies are used to route between nodes of a subgraph contained within<br />
-a node.<br />
+    <p>Proxies are used to route between nodes of a subgraph contained within
+a node.
 If no output proxy exists with this name a new one will be created.</p>
 
 
@@ -3309,7 +3309,7 @@ If no output proxy exists with this name a new one will be created.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional pointer to a location where we can store a<br />
+        <div class='inline'><p>optional pointer to a location where we can store a
 freshly allocated string with the name of the output pad.</p>
 </div>
       
@@ -3349,7 +3349,7 @@ freshly allocated string with the name of the output pad.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This is mainly included for language bindings. Using #gegl_node_get is<br />
+    <p>This is mainly included for language bindings. Using #gegl_node_get is
 more convenient when programming in C.</p>
 
 
@@ -3419,7 +3419,7 @@ more convenient when programming in C.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>valist version of #gegl_node_get<br />
+    <p>valist version of #gegl_node_get
 name/value pairs, followed by NULL.</p>
 
 
@@ -3543,7 +3543,7 @@ name/value pairs, followed by NULL.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the position and dimensions of a rectangle spanning the area<br />
+    <p>Returns the position and dimensions of a rectangle spanning the area
 defined by a node.</p>
 
 
@@ -3729,7 +3729,7 @@ defined by a node.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Synthetic sugar for linking a chain of nodes with &quot;output&quot;-&gt;&quot;input&quot;. The<br />
+    <p>Synthetic sugar for linking a chain of nodes with &quot;output&quot;-&gt;&quot;input&quot;. The
 list is NULL terminated.</p>
 
 
@@ -3799,8 +3799,8 @@ list is NULL terminated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the node has any input pads this function returns a null terminated<br />
-array of pad names, otherwise it returns NULL. The return value can be<br />
+    <p>If the node has any input pads this function returns a null terminated
+array of pad names, otherwise it returns NULL. The return value can be
 freed with g_strfreev().</p>
 
 
@@ -3836,8 +3836,8 @@ freed with g_strfreev().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the node has any output pads this function returns a null terminated<br />
-array of pad names, otherwise it returns NULL. The return value can be<br />
+    <p>If the node has any output pads this function returns a null terminated
+array of pad names, otherwise it returns NULL. The return value can be
 freed with g_strfreev().</p>
 
 
@@ -3978,17 +3978,17 @@ freed with g_strfreev().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new processing node that performs the specified operation with<br />
-a NULL terminated list of key/value pairs for initial parameter values<br />
-configuring the operation. Usually the first pair should be &quot;operation&quot;<br />
-and the type of operation to be associated. If no operation is provided<br />
-the node doesn't have an initial operation and can be used to construct<br />
-a subgraph with special middle-man routing nodes created with<br />
-#gegl_node_get_output_proxy and #gegl_node_get_input_proxy.<br />
-terminated with NULL.<br />
-Calling g_object_unref on a node will cause the node to be dropped by the<br />
-parent. (You may also add additional references using<br />
-g_object_ref/g_object_unref, but in general relying on the parents reference<br />
+    <p>Creates a new processing node that performs the specified operation with
+a NULL terminated list of key/value pairs for initial parameter values
+configuring the operation. Usually the first pair should be &quot;operation&quot;
+and the type of operation to be associated. If no operation is provided
+the node doesn't have an initial operation and can be used to construct
+a subgraph with special middle-man routing nodes created with
+#gegl_node_get_output_proxy and #gegl_node_get_input_proxy.
+terminated with NULL.
+Calling g_object_unref on a node will cause the node to be dropped by the
+parent. (You may also add additional references using
+g_object_ref/g_object_unref, but in general relying on the parents reference
 counting is easiest.)</p>
 
 
@@ -4403,33 +4403,33 @@ counting is easiest.)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Render a composition. This can be used for instance on a node with a &quot;png-save&quot;<br />
-operation to render all necessary data, and make it be written to file. This<br />
-function wraps the usage of a GeglProcessor in a single blocking function<br />
-call. If you need a non-blocking operation, then make a direct use of<br />
+    <p>Render a composition. This can be used for instance on a node with a &quot;png-save&quot;
+operation to render all necessary data, and make it be written to file. This
+function wraps the usage of a GeglProcessor in a single blocking function
+call. If you need a non-blocking operation, then make a direct use of
 #gegl_processor_work. See Gegl::Processor.</p>
 <hr />
-<p>GeglNode      *gegl;<br />
-GeglRectangle  roi;<br />
-GeglNode      *png_save;<br />
+<p>GeglNode      *gegl;
+GeglRectangle  roi;
+GeglNode      *png_save;
 unsigned char *buffer;</p>
-<p>gegl = gegl_parse_xml (xml_data);<br />
+<p>gegl = gegl_parse_xml (xml_data);
 roi      = gegl_node_get_bounding_box (gegl);</p>
-<h1 id="create-png_save-from-the-graph-the-parentchild-relationship">create png_save from the graph, the parent/child relationship<a href="#create-png_save-from-the-graph-the-parentchild-relationship" aria-label="Link to heading 'create png_save from the graph, the parent/child relationship'" data-heading-content="create png_save from the graph, the parent/child relationship" class="anchor"></a></h1>
-<h1 id="only-mean-anything-when-it-comes-to-memory-management">only mean anything when it comes to memory management.<a href="#only-mean-anything-when-it-comes-to-memory-management" aria-label="Link to heading 'only mean anything when it comes to memory management.'" data-heading-content="only mean anything when it comes to memory management." class="anchor"></a></h1>
-<p>png_save = gegl_node_new_child (gegl,<br />
-&quot;operation&quot;, &quot;gegl:png-save&quot;,<br />
-&quot;path&quot;,      &quot;output.png&quot;,<br />
+<h1>create png_save from the graph, the parent/child relationship</h1>
+<h1>only mean anything when it comes to memory management.</h1>
+<p>png_save = gegl_node_new_child (gegl,
+&quot;operation&quot;, &quot;gegl:png-save&quot;,
+&quot;path&quot;,      &quot;output.png&quot;,
 NULL);</p>
-<p>gegl_node_link (gegl, png_save);<br />
+<p>gegl_node_link (gegl, png_save);
 gegl_node_process (png_save);</p>
-<p>buffer = malloc (roi.w<em>roi.h</em>4);<br />
-gegl_node_blit (gegl,<br />
-1.0,<br />
-&amp;roi,<br />
-babl_format(&quot;R'G'B'A u8&quot;),<br />
-buffer,<br />
-GEGL_AUTO_ROWSTRIDE,<br />
+<p>buffer = malloc (roi.w<em>roi.h</em>4);
+gegl_node_blit (gegl,
+1.0,
+&amp;roi,
+babl_format(&quot;R'G'B'A u8&quot;),
+buffer,
+GEGL_AUTO_ROWSTRIDE,
 GEGL_BLIT_DEFAULT);</p>
 
 
@@ -4525,8 +4525,8 @@ GEGL_BLIT_DEFAULT);</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes a child from a GeglNode. The reference previously held will be<br />
-dropped so increase the reference count before removing when reparenting<br />
+    <p>Removes a child from a GeglNode. The reference previously held will be
+dropped so increase the reference count before removing when reparenting
 a child between two graphs.</p>
 
 
@@ -4585,14 +4585,14 @@ a child between two graphs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <h2 id="set-properties-on-a-node-possible-properties-to-be-set-are-the-properties-of-the-currently-set-operations-as-well-as-name-and-operation-operation-changes-the-current-operations-set-for-the-node-name-doesnt-have-any-role-internally-in-gegl">Set properties on a node, possible properties to be set are the properties<br />
-of the currently set operations as well as <!-- raw HTML omitted -->&quot;name&quot;<!-- raw HTML omitted --> and<br />
-<!-- raw HTML omitted -->&quot;operation&quot;<!-- raw HTML omitted -->. <!-- raw HTML omitted -->&quot;operation&quot;<!-- raw HTML omitted --> changes the current operations<br />
-set for the node, <!-- raw HTML omitted -->&quot;name&quot;<!-- raw HTML omitted --> doesn't have any role internally in<br />
-GEGL.<a href="#set-properties-on-a-node-possible-properties-to-be-set-are-the-properties-of-the-currently-set-operations-as-well-as-name-and-operation-operation-changes-the-current-operations-set-for-the-node-name-doesnt-have-any-role-internally-in-gegl" aria-label="Link to heading 'Set properties on a node, possible properties to be set are the properties of the currently set operations as well as &quot;name&quot; and &quot;operation&quot;. &quot;operation&quot; changes the current operations set for the node, &quot;name&quot; doesn't have any role internally in GEGL.'" data-heading-content="Set properties on a node, possible properties to be set are the properties of the currently set operations as well as &quot;name&quot; and &quot;operation&quot;. &quot;operation&quot; changes the current operations set for the node, &quot;name&quot; doesn't have any role internally in GEGL." class="anchor"></a></h2>
-<p>gegl_node_set (node, &quot;brightness&quot;, -0.2,<br />
-&quot;contrast&quot;,   2.0,<br />
-NULL);<br />
+    <h2>Set properties on a node, possible properties to be set are the properties
+of the currently set operations as well as <!-- raw HTML omitted -->&quot;name&quot;<!-- raw HTML omitted --> and
+<!-- raw HTML omitted -->&quot;operation&quot;<!-- raw HTML omitted -->. <!-- raw HTML omitted -->&quot;operation&quot;<!-- raw HTML omitted --> changes the current operations
+set for the node, <!-- raw HTML omitted -->&quot;name&quot;<!-- raw HTML omitted --> doesn't have any role internally in
+GEGL.</h2>
+<p>gegl_node_set (node, &quot;brightness&quot;, -0.2,
+&quot;contrast&quot;,   2.0,
+NULL);
 pairs, followed by NULL.</p>
 
 
@@ -4722,7 +4722,7 @@ pairs, followed by NULL.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This is mainly included for language bindings. Using #gegl_node_set is<br />
+    <p>This is mainly included for language bindings. Using #gegl_node_set is
 more convenient when programming in C.</p>
 
 
@@ -4792,7 +4792,7 @@ more convenient when programming in C.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>valist version of #gegl_node_set<br />
+    <p>valist version of #gegl_node_set
 pairs, followed by NULL.</p>
 
 
@@ -4862,7 +4862,7 @@ pairs, followed by NULL.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the right value in animated properties of this node and all its<br />
+    <p>Sets the right value in animated properties of this node and all its
 dependendcies to be the specified time position.</p>
 
 
@@ -4917,11 +4917,11 @@ dependendcies to be the specified time position.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a freshly allocated \0 terminated string containing a XML<br />
-serialization of the composition produced by a node (and thus also<br />
-the nodes contributing data to the specified node). To export a<br />
-gegl graph, connect the internal output node to an output proxy (see<br />
-#gegl_node_get_output_proxy.) and use the proxy node as the basis<br />
+    <p>Returns a freshly allocated \0 terminated string containing a XML
+serialization of the composition produced by a node (and thus also
+the nodes contributing data to the specified node). To export a
+gegl graph, connect the internal output node to an output proxy (see
+#gegl_node_get_output_proxy.) and use the proxy node as the basis
 for the serialization.</p>
 
 
@@ -4976,8 +4976,8 @@ for the serialization.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a freshly allocated \0 terminated string containing a XML<br />
-serialization of a segment of a graph from <!-- raw HTML omitted -->head<!-- raw HTML omitted --> to <!-- raw HTML omitted -->tail<!-- raw HTML omitted --> nodes.<br />
+    <p>Returns a freshly allocated \0 terminated string containing a XML
+serialization of a segment of a graph from <!-- raw HTML omitted -->head<!-- raw HTML omitted --> to <!-- raw HTML omitted -->tail<!-- raw HTML omitted --> nodes.
 If <!-- raw HTML omitted -->tail<!-- raw HTML omitted --> is nil then this behaves just like #gegl_node_to_xml.</p>
 
 
@@ -5152,7 +5152,7 @@ If <!-- raw HTML omitted -->tail<!-- raw HTML omitted --> is nil then this behav
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

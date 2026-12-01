@@ -1414,8 +1414,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Acronyms and abbreviations contained in elements of type<br />
-#POPPLER_STRUCTURE_ELEMENT_SPAN may have an associated expanded<br />
+    <p>Acronyms and abbreviations contained in elements of type
+#POPPLER_STRUCTURE_ELEMENT_SPAN may have an associated expanded
 text form, which can be retrieved using this function.</p>
 
 
@@ -1434,7 +1434,7 @@ text form, which can be retrieved using this function.</p>
       
       
         &mdash;
-        <div class='inline'><p>Text of the expanded abbreviation if the<br />
+        <div class='inline'><p>Text of the expanded abbreviation if the
 element text is an abbreviation or acrony, nil if not.</p>
 </div>
       
@@ -1456,12 +1456,12 @@ element text is an abbreviation or acrony, nil if not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the actual text enclosed by the element (and its child elements).<br />
-The actual text is mostly used for non-text elements like images and<br />
-figures which <!-- raw HTML omitted -->do<!-- raw HTML omitted --> have the graphical appearance of text, like<br />
-a logo. For those the actual text is the equivalent text to those<br />
+    <p>Obtains the actual text enclosed by the element (and its child elements).
+The actual text is mostly used for non-text elements like images and
+figures which <!-- raw HTML omitted -->do<!-- raw HTML omitted --> have the graphical appearance of text, like
+a logo. For those the actual text is the equivalent text to those
 graphical elements which look like text when rendered.</p>
-<p>Note that for elements containing proper text, the function<br />
+<p>Note that for elements containing proper text, the function
 poppler_structure_element_get_text() must be used instead.</p>
 
 
@@ -1480,7 +1480,7 @@ poppler_structure_element_get_text() must be used instead.</p>
       
       
         &mdash;
-        <div class='inline'><p>The actual text for the element, or nil<br />
+        <div class='inline'><p>The actual text for the element, or nil
 if not defined.</p>
 </div>
       
@@ -1502,10 +1502,10 @@ if not defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the “alternate” text representation of the element (and its child<br />
-elements). This is mostly used for non-text elements like images and<br />
+    <p>Obtains the “alternate” text representation of the element (and its child
+elements). This is mostly used for non-text elements like images and
 figures, to specify a textual description of the element.</p>
-<p>Note that for elements containing proper text, the function<br />
+<p>Note that for elements containing proper text, the function
 poppler_structure_element_get_text() must be used instead.</p>
 
 
@@ -1524,7 +1524,7 @@ poppler_structure_element_get_text() must be used instead.</p>
       
       
         &mdash;
-        <div class='inline'><p>The alternate text representation for the<br />
+        <div class='inline'><p>The alternate text representation for the
 element, or nil if not defined.</p>
 </div>
       
@@ -1546,7 +1546,7 @@ element, or nil if not defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains how much the text contained in the inline-level structure element should be shifted,<br />
+    <p>Obtains how much the text contained in the inline-level structure element should be shifted,
 measuring from the baseline of the glyphs.</p>
 
 
@@ -1625,7 +1625,7 @@ measuring from the baseline of the glyphs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the number of columns used to lay out the content contained<br />
+    <p>Obtains the number of columns used to lay out the content contained
 in the grouping element.</p>
 
 
@@ -1704,12 +1704,12 @@ in the grouping element.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the textual description of the form element. Note that the<br />
-description is for informative purposes, and it is not intended<br />
-to be rendered. For example, assistive technologies may use the<br />
-description field to provide an alternate way of presenting an<br />
+    <p>Obtains the textual description of the form element. Note that the
+description is for informative purposes, and it is not intended
+to be rendered. For example, assistive technologies may use the
+description field to provide an alternate way of presenting an
 element to the user.</p>
-<p>The returned string is allocated by the function. When it is<br />
+<p>The returned string is allocated by the function. When it is
 not needed anymore, be sure to call g_free() on it.</p>
 
 
@@ -1728,7 +1728,7 @@ not needed anymore, be sure to call g_free() on it.</p>
       
       
         &mdash;
-        <div class='inline'><p>A string, or nil if the attribute<br />
+        <div class='inline'><p>A string, or nil if the attribute
 is not defined.</p>
 </div>
       
@@ -1750,8 +1750,8 @@ is not defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the role of a form structure element that is part of a form, or is<br />
-a form field. This hints how the control for the element is intended<br />
+    <p>Obtains the role of a form structure element that is part of a form, or is
+a form field. This hints how the control for the element is intended
 to be rendered.</p>
 
 
@@ -1791,7 +1791,7 @@ to be rendered.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>For a structure element that is a form field, obtains in which state<br />
+    <p>For a structure element that is a form field, obtains in which state
 the associated control is expected to be rendered.</p>
 
 
@@ -1831,7 +1831,7 @@ the associated control is expected to be rendered.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the background color of the element. If this attribute is<br />
+    <p>Obtains the background color of the element. If this attribute is
 not specified, the element shall be treated as if it were transparent.</p>
 
 
@@ -1869,7 +1869,7 @@ not specified, the element shall be treated as if it were transparent.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if a color is defined for the element,<br />
+        <div class='inline'><p>true if a color is defined for the element,
 false otherwise.</p>
 </div>
       
@@ -1891,11 +1891,11 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the color of border around the element. The result values<br />
-are in before-after-start-end ordering (for the typical Western<br />
-left-to-right writing, that is top-bottom-left-right).<br />
-If this attribute is not specified, the border color for this element shall<br />
-be the current text fill color in effect at the start of its associated<br />
+    <p>Obtains the color of border around the element. The result values
+are in before-after-start-end ordering (for the typical Western
+left-to-right writing, that is top-bottom-left-right).
+If this attribute is not specified, the border color for this element shall
+be the current text fill color in effect at the start of its associated
 content.</p>
 
 
@@ -1915,7 +1915,7 @@ content.</p>
       
       
         &mdash;
-        <div class='inline'><p>An array<br />
+        <div class='inline'><p>An array
 of four Poppler::Color.</p>
 </div>
       
@@ -1934,7 +1934,7 @@ of four Poppler::Color.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if a color is defined for the element,<br />
+        <div class='inline'><p>true if a color is defined for the element,
 false otherwise.</p>
 </div>
       
@@ -1956,8 +1956,8 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the border style of a structure element. The result values<br />
-are in before-after-start-end ordering. For example, using Western<br />
+    <p>Obtains the border style of a structure element. The result values
+are in before-after-start-end ordering. For example, using Western
 left-to-right writing, that is top-bottom-left-right.</p>
 
 
@@ -2012,9 +2012,9 @@ left-to-right writing, that is top-bottom-left-right.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the thickness of the border of an element. The result values<br />
-are in before-after-start-end ordering (for the typical Western<br />
-left-to-right writing, that is top-bottom-left-right).<br />
+    <p>Obtains the thickness of the border of an element. The result values
+are in before-after-start-end ordering (for the typical Western
+left-to-right writing, that is top-bottom-left-right).
 A value of 0 indicates that the border shall not be drawn.</p>
 
 
@@ -2052,7 +2052,7 @@ A value of 0 indicates that the border shall not be drawn.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the border thickness attribute is defined for<br />
+        <div class='inline'><p>true if the border thickness attribute is defined for
 the element, false otherwise.</p>
 </div>
       
@@ -2111,7 +2111,7 @@ the element, false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if a bounding box is defined for the element,<br />
+        <div class='inline'><p>true if a bounding box is defined for the element,
 false otherwise.</p>
 </div>
       
@@ -2133,8 +2133,8 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the color of the content contained in the element.<br />
-If this attribute is not specified, the color for this element shall<br />
+    <p>Obtains the color of the content contained in the element.
+If this attribute is not specified, the color for this element shall
 be the current text fill color in effect at the start of its associated content.</p>
 
 
@@ -2172,7 +2172,7 @@ be the current text fill color in effect at the start of its associated content.
       
       
         &mdash;
-        <div class='inline'><p>true if a color is defined for the element,<br />
+        <div class='inline'><p>true if a color is defined for the element,
 false otherwise.</p>
 </div>
       
@@ -2194,14 +2194,14 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the size of the gaps in between adjacent columns. Returns an<br />
-array of elements: the first one is the size of the gap in between<br />
+    <p>Obtains the size of the gaps in between adjacent columns. Returns an
+array of elements: the first one is the size of the gap in between
 columns 1 and 2, second is the size between columns 2 and 3, and so on.</p>
-<p>For elements which use a single column, nil is returned and <!-- raw HTML omitted -->n_values<!-- raw HTML omitted --><br />
+<p>For elements which use a single column, nil is returned and <!-- raw HTML omitted -->n_values<!-- raw HTML omitted -->
 is set to zero.</p>
-<p>If the attribute is undefined, nil is returned and <!-- raw HTML omitted -->n_values<!-- raw HTML omitted --> is set<br />
+<p>If the attribute is undefined, nil is returned and <!-- raw HTML omitted -->n_values<!-- raw HTML omitted --> is set
 to a non-zero value.</p>
-<p>The array with the results is allocated by the function. When it is<br />
+<p>The array with the results is allocated by the function. When it is
 not needed anymore, be sure to call g_free() on it.</p>
 
 
@@ -2239,7 +2239,7 @@ not needed anymore, be sure to call g_free() on it.</p>
       
       
         &mdash;
-        <div class='inline'><p>Array containing the values for the column gaps, or nil if the<br />
+        <div class='inline'><p>Array containing the values for the column gaps, or nil if the
 array is empty or the attribute is not defined.</p>
 </div>
       
@@ -2262,7 +2262,7 @@ array is empty or the attribute is not defined.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Obtains an array with the widths of the columns.</p>
-<p>The array with the results is allocated by the function. When it is<br />
+<p>The array with the results is allocated by the function. When it is
 not needed anymore, be sure to call g_free() on it.</p>
 
 
@@ -2300,7 +2300,7 @@ not needed anymore, be sure to call g_free() on it.</p>
       
       
         &mdash;
-        <div class='inline'><p>Array containing widths of the columns, or nil if the attribute<br />
+        <div class='inline'><p>Array containing widths of the columns, or nil if the attribute
 is not defined.</p>
 </div>
       
@@ -2322,8 +2322,8 @@ is not defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the padding of an element (space around it). The result<br />
-values are in before-after-start-end ordering. For example using<br />
+    <p>Obtains the padding of an element (space around it). The result
+values are in before-after-start-end ordering. For example using
 Western left-to-right writing, that is top-bottom-left-right.</p>
 
 
@@ -2378,8 +2378,8 @@ Western left-to-right writing, that is top-bottom-left-right.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the table cell border style of a block-level structure element. The result values<br />
-are in before-after-start-end ordering. For example, using Western<br />
+    <p>Obtains the table cell border style of a block-level structure element. The result values
+are in before-after-start-end ordering. For example, using Western
 left-to-right writing, that is top-bottom-left-right.</p>
 
 
@@ -2434,9 +2434,9 @@ left-to-right writing, that is top-bottom-left-right.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the padding between the table cell’s content rectangle and the<br />
-surrounding border of a block-level structure element. The result<br />
-values are in before-after-start-end ordering (for the typical<br />
+    <p>Obtains the padding between the table cell’s content rectangle and the
+surrounding border of a block-level structure element. The result
+values are in before-after-start-end ordering (for the typical
 Western left-to-right writing, that is top-bottom-left-right).</p>
 
 
@@ -2491,7 +2491,7 @@ Western left-to-right writing, that is top-bottom-left-right).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the text enclosed by an element, or the text enclosed by the<br />
+    <p>Obtains the text enclosed by an element, or the text enclosed by the
 elements in the subtree (including the element itself).</p>
 
 
@@ -2511,7 +2511,7 @@ elements in the subtree (including the element itself).</p>
       
       
         &mdash;
-        <div class='inline'><p>A Poppler::StructureGetTextFlags value, or<br />
+        <div class='inline'><p>A Poppler::StructureGetTextFlags value, or
 %POPPLER_STRUCTURE_GET_TEXT_NONE to disable all the flags.</p>
 </div>
       
@@ -2551,9 +2551,9 @@ elements in the subtree (including the element itself).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the color of the text decoration for the text contained<br />
-in the inline-level structure element.<br />
-If this attribute is not specified, the color for this element shall be the current fill<br />
+    <p>Obtains the color of the text decoration for the text contained
+in the inline-level structure element.
+If this attribute is not specified, the color for this element shall be the current fill
 color in effect at the start of its associated content.</p>
 
 
@@ -2591,7 +2591,7 @@ color in effect at the start of its associated content.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if a color is defined for the element,<br />
+        <div class='inline'><p>true if a color is defined for the element,
 false otherwise.</p>
 </div>
       
@@ -2613,18 +2613,18 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the text enclosed by an element, as an array of Poppler::TextSpan<br />
-structures. Each item in the list is a piece of text which share the same<br />
-attributes, plus its attributes. The following example shows how to<br />
+    <p>Obtains the text enclosed by an element, as an array of Poppler::TextSpan
+structures. Each item in the list is a piece of text which share the same
+attributes, plus its attributes. The following example shows how to
 obtain and free the text spans of an element:</p>
-<p><!-- raw HTML omitted --><!-- raw HTML omitted --><br />
-guint i, n_spans;<br />
-PopplerTextSpan *<em>text_spans =<br />
-poppler_structure_element_get_text_spans (element, &amp;n_spans);<br />
-/<!-- raw HTML omitted --></em> Use the text spans *<!-- raw HTML omitted -->/<br />
-for (i = 0; i &lt; n_spans; i++)<br />
-poppler_text_span_free (text_spans[i]);<br />
-g_free (text_spans);<br />
+<p><!-- raw HTML omitted --><!-- raw HTML omitted -->
+guint i, n_spans;
+PopplerTextSpan *<em>text_spans =
+poppler_structure_element_get_text_spans (element, &amp;n_spans);
+/<!-- raw HTML omitted --></em> Use the text spans *<!-- raw HTML omitted -->/
+for (i = 0; i &lt; n_spans; i++)
+poppler_text_span_free (text_spans[i]);
+g_free (text_spans);
 <!-- raw HTML omitted --><!-- raw HTML omitted --></p>
 
 
@@ -2644,7 +2644,7 @@ g_free (text_spans);<br />
       
       
         &mdash;
-        <div class='inline'><p>A pointer to the location where the number of elements in<br />
+        <div class='inline'><p>A pointer to the location where the number of elements in
 the returned array will be stored.</p>
 </div>
       
@@ -2684,7 +2684,7 @@ the returned array will be stored.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the glyph orientation for the text contained in a<br />
+    <p>Obtains the glyph orientation for the text contained in a
 inline-level structure element.</p>
 
 
@@ -2724,7 +2724,7 @@ inline-level structure element.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the height of the block-level structure element. Note that for elements which do<br />
+    <p>Obtains the height of the block-level structure element. Note that for elements which do
 not specify a height, it has to be calculated, and in this case -1 is returned.</p>
 
 
@@ -2743,7 +2743,7 @@ not specify a height, it has to be calculated, and in this case -1 is returned.<
       
       
         &mdash;
-        <div class='inline'><p>A positive value if a width is defined, or -1<br />
+        <div class='inline'><p>A positive value if a width is defined, or -1
 if the height is to be calculated automatically.</p>
 </div>
       
@@ -2783,7 +2783,7 @@ if the height is to be calculated automatically.</p>
       
       
         &mdash;
-        <div class='inline'><p>The identifier of the element (if<br />
+        <div class='inline'><p>The identifier of the element (if
 defined), or nil.</p>
 </div>
       
@@ -2940,7 +2940,7 @@ defined), or nil.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the element is a grouping element, false<br />
+        <div class='inline'><p>true if the element is a grouping element, false
 otherwise.</p>
 </div>
       
@@ -3040,8 +3040,8 @@ otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the language and country code for the content in an element,<br />
-in two-letter ISO format, e.g. <!-- raw HTML omitted -->en_ES<!-- raw HTML omitted -->, or nil if not<br />
+    <p>Obtains the language and country code for the content in an element,
+in two-letter ISO format, e.g. <!-- raw HTML omitted -->en_ES<!-- raw HTML omitted -->, or nil if not
 defined.</p>
 
 
@@ -3081,8 +3081,8 @@ defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the line height for the text contained in the inline-level structure element.<br />
-Note that for elements which do not specify a line height, it has to be calculated,<br />
+    <p>Obtains the line height for the text contained in the inline-level structure element.
+Note that for elements which do not specify a line height, it has to be calculated,
 and in this case -1 is returned.</p>
 
 
@@ -3101,7 +3101,7 @@ and in this case -1 is returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>A positive value if a line height is defined, or -1<br />
+        <div class='inline'><p>A positive value if a line height is defined, or -1
 if the height is to be calculated automatically.</p>
 </div>
       
@@ -3180,7 +3180,7 @@ if the height is to be calculated automatically.</p>
       
       
         &mdash;
-        <div class='inline'><p>Number of the page that contains the element, of<br />
+        <div class='inline'><p>Number of the page that contains the element, of
 <!-- raw HTML omitted -->-1<!-- raw HTML omitted --> if not defined.</p>
 </div>
       
@@ -3241,7 +3241,7 @@ if the height is to be calculated automatically.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the alignment for the ruby text contained in a<br />
+    <p>Obtains the alignment for the ruby text contained in a
 inline-level structure element.</p>
 
 
@@ -3281,7 +3281,7 @@ inline-level structure element.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the position for the ruby text contained in a<br />
+    <p>Obtains the position for the ruby text contained in a
 inline-level structure element.</p>
 
 
@@ -3477,10 +3477,10 @@ inline-level structure element.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains an array with the names of the table column headers. This is only<br />
+    <p>Obtains an array with the names of the table column headers. This is only
 useful for table header row elements.</p>
-<p>The array with the results is allocated by the function. The number<br />
-of items in the returned array can be obtained with g_strv_length().<br />
+<p>The array with the results is allocated by the function. The number
+of items in the returned array can be obtained with g_strv_length().
 The returned value must be freed using g_strfreev().</p>
 
 
@@ -3499,7 +3499,7 @@ The returned value must be freed using g_strfreev().</p>
       
       
         &mdash;
-        <div class='inline'><p>Zero-terminated array of strings with the table header names,<br />
+        <div class='inline'><p>Zero-terminated array of strings with the table header names,
 or nil if the attribute is not defined.</p>
 </div>
       
@@ -3599,13 +3599,13 @@ or nil if the attribute is not defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the textual summary of the contents of the table element. Note that<br />
-the summary is meant for informative purposes, and it is not intended<br />
-to be rendered. For example, assistive technologies may use the<br />
-description field to provide an alternate way of presenting an element<br />
-to the user, or a document indexer may want to scan it for additional<br />
+    <p>Obtains the textual summary of the contents of the table element. Note that
+the summary is meant for informative purposes, and it is not intended
+to be rendered. For example, assistive technologies may use the
+description field to provide an alternate way of presenting an element
+to the user, or a document indexer may want to scan it for additional
 keywords.</p>
-<p>The returned string is allocated by the function. When it is<br />
+<p>The returned string is allocated by the function. When it is
 not needed anymore, be sure to call g_free() on it.</p>
 
 
@@ -3624,7 +3624,7 @@ not needed anymore, be sure to call g_free() on it.</p>
       
       
         &mdash;
-        <div class='inline'><p>A string, or nil if the attribute<br />
+        <div class='inline'><p>A string, or nil if the attribute
 is not defined.</p>
 </div>
       
@@ -3646,7 +3646,7 @@ is not defined.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the text alignment mode of the text contained into a<br />
+    <p>Obtains the text alignment mode of the text contained into a
 block-level structure element.</p>
 
 
@@ -3686,9 +3686,9 @@ block-level structure element.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the thickness of the text decoration for the text contained<br />
-in the inline-level structure element.<br />
-If this attribute is not specified, it shall be derived from the current<br />
+    <p>Obtains the thickness of the text decoration for the text contained
+in the inline-level structure element.
+If this attribute is not specified, it shall be derived from the current
 stroke thickness in effect at the start of the element’s associated content.</p>
 
 
@@ -3728,7 +3728,7 @@ stroke thickness in effect at the start of the element’s associated content.</
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the text decoration type of the text contained in the<br />
+    <p>Obtains the text decoration type of the text contained in the
 inline-level structure element.</p>
 
 
@@ -3846,7 +3846,7 @@ inline-level structure element.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the width of the block-level structure element. Note that for elements which do<br />
+    <p>Obtains the width of the block-level structure element. Note that for elements which do
 not specify a width, it has to be calculated, and in this case -1 is returned.</p>
 
 
@@ -3865,7 +3865,7 @@ not specify a width, it has to be calculated, and in this case -1 is returned.</
       
       
         &mdash;
-        <div class='inline'><p>A positive value if a width is defined, or -1<br />
+        <div class='inline'><p>A positive value if a width is defined, or -1
 if the width is to be calculated automatically.</p>
 </div>
       
@@ -3887,7 +3887,7 @@ if the width is to be calculated automatically.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the writing mode (writing direction) of the content associated<br />
+    <p>Obtains the writing mode (writing direction) of the content associated
 with a structure element.</p>
 
 
@@ -3923,7 +3923,7 @@ with a structure element.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

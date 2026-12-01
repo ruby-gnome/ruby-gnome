@@ -106,12 +106,12 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>The aggregator base class will handle in a thread-safe way all manners of<br />
-concurrent flushes, seeks, pad additions and removals, leaving to the<br />
-subclass the responsibility of clipping buffers, and aggregating buffers in<br />
+    <p>The aggregator base class will handle in a thread-safe way all manners of
+concurrent flushes, seeks, pad additions and removals, leaving to the
+subclass the responsibility of clipping buffers, and aggregating buffers in
 the way the implementor sees fit.</p>
 <p>It will also take care of event ordering (stream-start, segment, eos).</p>
-<p>Basically, a simple implementation will override <!-- raw HTML omitted -->aggregate<!-- raw HTML omitted -->, and call<br />
+<p>Basically, a simple implementation will override <!-- raw HTML omitted -->aggregate<!-- raw HTML omitted -->, and call
 _finish_buffer from inside that function.</p>
 
 
@@ -908,8 +908,8 @@ _finish_buffer from inside that function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This method will push the provided output buffer downstream. If needed,<br />
-mandatory events such as stream-start, caps, and segment events will be<br />
+    <p>This method will push the provided output buffer downstream. If needed,
+mandatory events such as stream-start, caps, and segment events will be
 sent before pushing the buffer.</p>
 
 
@@ -964,8 +964,8 @@ sent before pushing the buffer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This method will push the provided output buffer list downstream. If needed,<br />
-mandatory events such as stream-start, caps, and segment events will be<br />
+    <p>This method will push the provided output buffer list downstream. If needed,
+mandatory events such as stream-start, caps, and segment events will be
 sent before pushing the buffer.</p>
 
 
@@ -1020,7 +1020,7 @@ sent before pushing the buffer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclasses may use the return value to inform whether they should return<br />
+    <p>Subclasses may use the return value to inform whether they should return
 %GST_FLOW_EOS from their aggregate implementation.</p>
 
 
@@ -1060,7 +1060,7 @@ sent before pushing the buffer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclasses should call this at construction time in order for <!-- raw HTML omitted -->self<!-- raw HTML omitted --> to<br />
+    <p>Subclasses should call this at construction time in order for <!-- raw HTML omitted -->self<!-- raw HTML omitted --> to
 aggregate on a timeout even when no live source is connected.</p>
 
 
@@ -1111,10 +1111,10 @@ aggregate on a timeout even when no live source is connected.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Lets Gst::Aggregator sub-classes get the memory <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --><br />
+    <p>Lets Gst::Aggregator sub-classes get the memory <!-- raw HTML omitted -->allocator<!-- raw HTML omitted -->
 acquired by the base class and its <!-- raw HTML omitted -->params<!-- raw HTML omitted -->.</p>
-<p>Unref the <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --> after use it.<br />
-used<br />
+<p>Unref the <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --> after use it.
+used
 Gst::AllocationParams of <!-- raw HTML omitted -->allocator<!-- raw HTML omitted --></p>
 
 
@@ -1223,10 +1223,10 @@ Gst::AllocationParams of <!-- raw HTML omitted -->allocator<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclasses should call this when they don't want to time out<br />
-waiting for a pad that hasn't yet received any buffers in live<br />
+    <p>Subclasses should call this when they don't want to time out
+waiting for a pad that hasn't yet received any buffers in live
 mode.</p>
-<p>Gst::Aggregator will still wait once on each newly-added pad, making<br />
+<p>Gst::Aggregator will still wait once on each newly-added pad, making
 sure upstream has had a fair chance to start up.</p>
 
 
@@ -1386,10 +1386,10 @@ sure upstream has had a fair chance to start up.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Force minimum upstream latency (in nanoseconds). When sources with a<br />
-higher latency are expected to be plugged in dynamically after the<br />
-aggregator has started playing, this allows overriding the minimum<br />
-latency reported by the initial source(s). This is only taken into<br />
+    <p>Force minimum upstream latency (in nanoseconds). When sources with a
+higher latency are expected to be plugged in dynamically after the
+aggregator has started playing, this allows overriding the minimum
+latency reported by the initial source(s). This is only taken into
 account when larger than the actually reported minimum latency.</p>
 
 
@@ -1429,10 +1429,10 @@ account when larger than the actually reported minimum latency.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Force minimum upstream latency (in nanoseconds). When sources with a<br />
-higher latency are expected to be plugged in dynamically after the<br />
-aggregator has started playing, this allows overriding the minimum<br />
-latency reported by the initial source(s). This is only taken into<br />
+    <p>Force minimum upstream latency (in nanoseconds). When sources with a
+higher latency are expected to be plugged in dynamically after the
+aggregator has started playing, this allows overriding the minimum
+latency reported by the initial source(s). This is only taken into
 account when larger than the actually reported minimum latency.</p>
 
 
@@ -1500,8 +1500,8 @@ account when larger than the actually reported minimum latency.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Negotiates src pad caps with downstream elements.<br />
-Unmarks GST_PAD_FLAG_NEED_RECONFIGURE in any case. But marks it again<br />
+    <p>Negotiates src pad caps with downstream elements.
+Unmarks GST_PAD_FLAG_NEED_RECONFIGURE in any case. But marks it again
 if Gst::AggregatorClass::negotiate fails.</p>
 
 
@@ -1541,9 +1541,9 @@ if Gst::AggregatorClass::negotiate fails.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Use this function to determine what input buffers will be aggregated<br />
-to produce the next output buffer. This should only be called from<br />
-a Gst::Aggregator::samples-selected handler, and can be used to precisely<br />
+    <p>Use this function to determine what input buffers will be aggregated
+to produce the next output buffer. This should only be called from
+a Gst::Aggregator::samples-selected handler, and can be used to precisely
 control aggregating parameters for a given set of input samples.</p>
 
 
@@ -1577,9 +1577,9 @@ control aggregating parameters for a given set of input samples.</p>
       
       
         &mdash;
-        <div class='inline'><p>The sample that is about to be aggregated. It may hold a Gst::Buffer<br />
-or a Gst::BufferList. The contents of its info structure is subclass-dependent,<br />
-and documented on a subclass basis. The buffers held by the sample are<br />
+        <div class='inline'><p>The sample that is about to be aggregated. It may hold a Gst::Buffer
+or a Gst::BufferList. The contents of its info structure is subclass-dependent,
+and documented on a subclass basis. The buffers held by the sample are
 not writable.</p>
 </div>
       
@@ -1601,10 +1601,10 @@ not writable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This method will push the provided event downstream. If needed, mandatory<br />
-events such as stream-start, caps, and segment events will be sent before<br />
+    <p>This method will push the provided event downstream. If needed, mandatory
+events such as stream-start, caps, and segment events will be sent before
 pushing the event.</p>
-<p>This API does not allow pushing stream-start, caps, segment and EOS events.<br />
+<p>This API does not allow pushing stream-start, caps, segment and EOS events.
 Specific API like gst_aggregator_set_src_caps() should be used for these.</p>
 
 
@@ -1659,14 +1659,14 @@ Specific API like gst_aggregator_set_src_caps() should be used for these.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclasses should call this when they have prepared the<br />
-buffers they will aggregate for each of their sink pads, but<br />
-before using any of the properties of the pads that govern<br />
-<em>how</em> aggregation should be performed, for example z-index<br />
+    <p>Subclasses should call this when they have prepared the
+buffers they will aggregate for each of their sink pads, but
+before using any of the properties of the pads that govern
+<em>how</em> aggregation should be performed, for example z-index
 for video aggregators.</p>
-<p>If gst_aggregator_update_segment() is used by the subclass,<br />
+<p>If gst_aggregator_update_segment() is used by the subclass,
 it MUST be called before gst_aggregator_selected_samples().</p>
-<p>This function MUST only be called from the Gst::AggregatorClass::aggregate()<br />
+<p>This function MUST only be called from the Gst::AggregatorClass::aggregate()
 function.</p>
 
 
@@ -1766,8 +1766,8 @@ function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Lets Gst::Aggregator sub-classes tell the baseclass what their internal<br />
-latency is. Will also post a LATENCY message on the bus so the pipeline<br />
+    <p>Lets Gst::Aggregator sub-classes tell the baseclass what their internal
+latency is. Will also post a LATENCY message on the bus so the pipeline
 can reconfigure its global latency if the values changed.</p>
 
 
@@ -1837,10 +1837,10 @@ can reconfigure its global latency if the values changed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This is a simple Gst::AggregatorClass::get_next_time implementation that<br />
-just looks at the Gst::Segment on the srcpad of the aggregator and bases<br />
+    <p>This is a simple Gst::AggregatorClass::get_next_time implementation that
+just looks at the Gst::Segment on the srcpad of the aggregator and bases
 the next time on the running time there.</p>
-<p>This is the desired behaviour in most cases where you have a live source<br />
+<p>This is the desired behaviour in most cases where you have a live source
 and you have a dead line based aggregator subclass.</p>
 
 
@@ -2144,10 +2144,10 @@ and you have a dead line based aggregator subclass.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Subclasses should use this to update the segment on their<br />
-source pad, instead of directly pushing new segment events<br />
+    <p>Subclasses should use this to update the segment on their
+source pad, instead of directly pushing new segment events
 downstream.</p>
-<p>Subclasses MUST call this before gst_aggregator_selected_samples(),<br />
+<p>Subclasses MUST call this before gst_aggregator_selected_samples(),
 if it is used at all.</p>
 
 
@@ -2194,7 +2194,7 @@ if it is used at all.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

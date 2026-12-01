@@ -89,16 +89,16 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Interface for single-line text editing widgets.</p>
-<p>Typical examples of editable widgets are [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry] and<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton]. It contains functions for generically manipulating<br />
-an editable widget, a large number of action signals used for key bindings,<br />
-and several signals that an application can connect to modify the behavior<br />
+<p>Typical examples of editable widgets are [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Entry] and
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton]. It contains functions for generically manipulating
+an editable widget, a large number of action signals used for key bindings,
+and several signals that an application can connect to modify the behavior
 of a widget.</p>
-<p>As an example of the latter usage, by connecting the following handler to<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::insert-text], an application can convert all entry<br />
+<p>As an example of the latter usage, by connecting the following handler to
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::insert-text], an application can convert all entry
 into a widget into uppercase.</p>
-<h2 id="forcing-entry-to-uppercase">Forcing entry to uppercase.<a href="#forcing-entry-to-uppercase" aria-label="Link to heading 'Forcing entry to uppercase.'" data-heading-content="Forcing entry to uppercase." class="anchor"></a></h2>
-<pre class="code c"><code class="c">#include &lt;ctype.h&gt;
+<h2>Forcing entry to uppercase.</h2>
+<pre class="code language-c"><code class="language-c">#include &lt;ctype.h&gt;
 
 void
 insert_text_handler (GtkEditable *editable,
@@ -120,14 +120,14 @@ insert_text_handler (GtkEditable *editable,
   g_free (result);
 }
 </code></pre>
-<h2 id="implementing-gtkeditable">Implementing GtkEditable<a href="#implementing-gtkeditable" aria-label="Link to heading 'Implementing GtkEditable'" data-heading-content="Implementing GtkEditable" class="anchor"></a></h2>
-<p>The most likely scenario for implementing <code>GtkEditable</code> on your own widget<br />
-is that you will embed a <code>GtkText</code> inside a complex widget, and want to<br />
-delegate the editable functionality to that text widget. <code>GtkEditable</code><br />
+<h2>Implementing GtkEditable</h2>
+<p>The most likely scenario for implementing <code>GtkEditable</code> on your own widget
+is that you will embed a <code>GtkText</code> inside a complex widget, and want to
+delegate the editable functionality to that text widget. <code>GtkEditable</code>
 provides some utility functions to make this easy.</p>
-<p>In your class_init function, call [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.install_properties],<br />
+<p>In your class_init function, call [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.install_properties],
 passing the first available property ID:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 my_class_init (MyClass *class)
 {
   ...
@@ -136,9 +136,9 @@ my_class_init (MyClass *class)
   ...
 }
 </code></pre>
-<p>In your interface_init function for the <code>GtkEditable</code> interface, provide<br />
+<p>In your interface_init function for the <code>GtkEditable</code> interface, provide
 an implementation for the get_delegate vfunc that returns your text widget:</p>
-<pre class="code c"><code class="c">GtkEditable *
+<pre class="code language-c"><code class="language-c">GtkEditable *
 get_editable_delegate (GtkEditable *editable)
 {
   return GTK_EDITABLE (MY_WIDGET (editable)-&gt;text_widget);
@@ -150,12 +150,12 @@ my_editable_init (GtkEditableInterface *iface)
   iface-&gt;get_delegate = get_editable_delegate;
 }
 </code></pre>
-<p>You don't need to provide any other vfuncs. The default implementations<br />
-work by forwarding to the delegate that the GtkEditableInterface.get_delegate()<br />
+<p>You don't need to provide any other vfuncs. The default implementations
+work by forwarding to the delegate that the GtkEditableInterface.get_delegate()
 vfunc returns.</p>
-<p>In your instance_init function, create your text widget, and then call<br />
+<p>In your instance_init function, create your text widget, and then call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.init_delegate]:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 my_widget_init (MyWidget *self)
 {
   ...
@@ -164,9 +164,9 @@ my_widget_init (MyWidget *self)
   ...
 }
 </code></pre>
-<p>In your dispose function, call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.finish_delegate] before<br />
+<p>In your dispose function, call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.finish_delegate] before
 destroying your text widget:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 my_widget_dispose (GObject *object)
 {
   ...
@@ -175,22 +175,22 @@ my_widget_dispose (GObject *object)
   ...
 }
 </code></pre>
-<p>Finally, use [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.delegate_set_property] in your <code>set_property</code><br />
+<p>Finally, use [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.delegate_set_property] in your <code>set_property</code>
 function (and similar for <code>get_property</code>), to set the editable properties:</p>
-<pre class="code c"><code class="c">  ...
+<pre class="code language-c"><code class="language-c">  ...
   if (gtk_editable_delegate_set_property (object, prop_id, value, pspec))
     return;
 
   switch (prop_id)
   ...
 </code></pre>
-<p>It is important to note that if you create a <code>GtkEditable</code> that uses<br />
-a delegate, the low level [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::insert-text] and<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::delete-text] signals will be propagated from the<br />
-&quot;wrapper&quot; editable to the delegate, but they will not be propagated from<br />
-the delegate to the &quot;wrapper&quot; editable, as they would cause an infinite<br />
-recursion. If you wish to connect to the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::insert-text]<br />
-and [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::delete-text] signals, you will need to connect<br />
+<p>It is important to note that if you create a <code>GtkEditable</code> that uses
+a delegate, the low level [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::insert-text] and
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::delete-text] signals will be propagated from the
+&quot;wrapper&quot; editable to the delegate, but they will not be propagated from
+the delegate to the &quot;wrapper&quot; editable, as they would cause an infinite
+recursion. If you wish to connect to the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::insert-text]
+and [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::delete-text] signals, you will need to connect
 to them on the delegate obtained via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.get_delegate].</p>
 
 
@@ -918,7 +918,7 @@ to them on the delegate obtained via [method<!-- raw HTML omitted -->Gtk<!-- raw
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the alignment for the contents of the editable.</p>
-<p>This controls the horizontal positioning of the contents when<br />
+<p>This controls the horizontal positioning of the contents when
 the displayed text is shorter than the width of the editable.</p>
 
 
@@ -938,7 +938,7 @@ the displayed text is shorter than the width of the editable.</p>
       
       
         &mdash;
-        <div class='inline'><p>The horizontal alignment, from 0 (left) to 1 (right).<br />
+        <div class='inline'><p>The horizontal alignment, from 0 (left) to 1 (right).
 Reversed for RTL layouts</p>
 </div>
       
@@ -1008,7 +1008,7 @@ Reversed for RTL layouts</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the <code>GtkEditable</code> that <!-- raw HTML omitted -->editable<!-- raw HTML omitted --> is delegating its<br />
+    <p>Gets the <code>GtkEditable</code> that <!-- raw HTML omitted -->editable<!-- raw HTML omitted --> is delegating its
 implementation to.</p>
 <p>Typically, the delegate is a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text] widget.</p>
 
@@ -1050,12 +1050,12 @@ implementation to.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the accessible platform state from the editable delegate.</p>
-<p>This is an helper function to retrieve the accessible state for<br />
+<p>This is an helper function to retrieve the accessible state for
 <code>GtkEditable</code> interface implementations using a delegate pattern.</p>
-<p>You should call this function in your editable widget implementation<br />
-of the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Accessible.get_platform_state] virtual function, for<br />
+<p>You should call this function in your editable widget implementation
+of the [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Accessible.get_platform_state] virtual function, for
 instance:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 accessible_interface_init (GtkAccessibleInterface *iface)
 {
   iface-&gt;get_platform_state = your_editable_get_accessible_platform_state;
@@ -1068,12 +1068,12 @@ your_editable_get_accessible_platform_state (GtkAccessible *accessible,
   return gtk_editable_delegate_get_accessible_platform_state (GTK_EDITABLE (accessible), state);
 }
 </code></pre>
-<p>Note that the widget which is the delegate <em>must</em> be a direct child of<br />
-this widget, otherwise your implementation of [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Accessible.get_platform_state]<br />
-might not even be called, as the platform change will originate from<br />
+<p>Note that the widget which is the delegate <em>must</em> be a direct child of
+this widget, otherwise your implementation of [vfunc<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Accessible.get_platform_state]
+might not even be called, as the platform change will originate from
 the parent of the delegate, and, as a result, will not work properly.</p>
-<p>So, if you can't ensure the direct child condition, you should give the<br />
-delegate the %GTK_ACCESSIBLE_ROLE_TEXT_BOX role, or you can<br />
+<p>So, if you can't ensure the direct child condition, you should give the
+delegate the %GTK_ACCESSIBLE_ROLE_TEXT_BOX role, or you can
 change your tree to allow this function to work.</p>
 
 
@@ -1169,9 +1169,9 @@ change your tree to allow this function to work.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Deletes a sequence of characters.</p>
-<p>The characters that are deleted are those characters at positions<br />
-from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is<br />
-negative, then the characters deleted are those from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to<br />
+<p>The characters that are deleted are those characters at positions
+from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is
+negative, then the characters deleted are those from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to
 the end of the text.</p>
 <p>Note that the positions are specified in characters, not bytes.</p>
 
@@ -1243,9 +1243,9 @@ the end of the text.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Deletes a sequence of characters.</p>
-<p>The characters that are deleted are those characters at positions<br />
-from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is<br />
-negative, then the characters deleted are those from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to<br />
+<p>The characters that are deleted are those characters at positions
+from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is
+negative, then the characters deleted are those from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to
 the end of the text.</p>
 <p>Note that the positions are specified in characters, not bytes.</p>
 
@@ -1316,10 +1316,10 @@ the end of the text.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into the contents of the<br />
+    <p>Inserts <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into the contents of the
 widget, at position <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>Note that the position is in characters, not in bytes.<br />
-The function updates <!-- raw HTML omitted -->position<!-- raw HTML omitted --> to point after the newly<br />
+<p>Note that the position is in characters, not in bytes.
+The function updates <!-- raw HTML omitted -->position<!-- raw HTML omitted --> to point after the newly
 inserted text.</p>
 
 
@@ -1462,7 +1462,7 @@ inserted text.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the user is allowed to edit the text<br />
+        <div class='inline'><p>true if the user is allowed to edit the text
 in the widget</p>
 </div>
       
@@ -1537,10 +1537,10 @@ in the widget</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If enabled, changes to <!-- raw HTML omitted -->editable<!-- raw HTML omitted --> will be saved for undo/redo<br />
+    <p>If enabled, changes to <!-- raw HTML omitted -->editable<!-- raw HTML omitted --> will be saved for undo/redo
 actions.</p>
-<p>This results in an additional copy of text changes and are not<br />
-stored in secure memory. As such, undo is forcefully disabled<br />
+<p>This results in an additional copy of text changes and are not
+stored in secure memory. As such, undo is forcefully disabled
 when [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text:visibility] is set to false.</p>
 
 
@@ -1596,7 +1596,7 @@ when [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Text:visibil
 </h3><div class="docstring">
   <div class="discussion">
     <p>Undoes the setup done by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable.init_delegate].</p>
-<p>This is a helper function that should be called from dispose,<br />
+<p>This is a helper function that should be called from dispose,
 before removing the delegate object.</p>
 
 
@@ -1633,9 +1633,9 @@ before removing the delegate object.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves a sequence of characters.</p>
-<p>The characters that are retrieved are those characters at positions<br />
-from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is negative,<br />
-then the characters retrieved are those characters from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to<br />
+<p>The characters that are retrieved are those characters at positions
+from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is negative,
+then the characters retrieved are those characters from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to
 the end of the text.</p>
 <p>Note that positions are specified in characters, not bytes.</p>
 
@@ -1689,8 +1689,8 @@ the end of the text.</p>
       
       
         &mdash;
-        <div class='inline'><p>a pointer to the contents of the widget as a<br />
-string. This string is allocated by the <code>GtkEditable</code> implementation<br />
+        <div class='inline'><p>a pointer to the contents of the widget as a
+string. This string is allocated by the <code>GtkEditable</code> implementation
 and should be freed by the caller.</p>
 </div>
       
@@ -1713,8 +1713,8 @@ and should be freed by the caller.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the selection bound of the editable.</p>
-<p><!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> will be filled with the start of the selection and<br />
-<!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> with end. If no text was selected both will be identical<br />
+<p><!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> will be filled with the start of the selection and
+<!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> with end. If no text was selected both will be identical
 and false will be returned.</p>
 <p>Note that positions are specified in characters, not bytes.</p>
 
@@ -1790,9 +1790,9 @@ and false will be returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets up a delegate for <code>GtkEditable</code>.</p>
-<p>This is assuming that the get_delegate vfunc in the <code>GtkEditable</code><br />
+<p>This is assuming that the get_delegate vfunc in the <code>GtkEditable</code>
 interface has been set up for the <!-- raw HTML omitted -->editable<!-- raw HTML omitted -->'s type.</p>
-<p>This is a helper function that should be called in instance init,<br />
+<p>This is a helper function that should be called in instance init,
 after creating the delegate object.</p>
 
 
@@ -1828,10 +1828,10 @@ after creating the delegate object.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into the contents of the<br />
+    <p>Inserts <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into the contents of the
 widget, at position <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>Note that the position is in characters, not in bytes.<br />
-The function updates <!-- raw HTML omitted -->position<!-- raw HTML omitted --> to point after the newly<br />
+<p>Note that the position is in characters, not in bytes.
+The function updates <!-- raw HTML omitted -->position<!-- raw HTML omitted --> to point after the newly
 inserted text.</p>
 
 
@@ -2009,7 +2009,7 @@ inserted text.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the current position of the cursor relative<br />
+    <p>Retrieves the current position of the cursor relative
 to the start of the content of the editable.</p>
 <p>Note that this position is in characters, not in bytes.</p>
 
@@ -2051,10 +2051,10 @@ to the start of the content of the editable.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the cursor position in the editable to the given value.</p>
-<p>The cursor is displayed before the character with the given (base 0)<br />
-index in the contents of the editable. The value must be less than<br />
-or equal to the number of characters in the editable. A value of -1<br />
-indicates that the position should be set after the last character<br />
+<p>The cursor is displayed before the character with the given (base 0)
+index in the contents of the editable. The value must be less than
+or equal to the number of characters in the editable. A value of -1
+indicates that the position should be set after the last character
 of the editable. Note that <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is in characters, not in bytes.</p>
 
 
@@ -2110,9 +2110,9 @@ of the editable. Note that <!-- raw HTML omitted -->position<!-- raw HTML omitte
 </h3><div class="docstring">
   <div class="discussion">
     <p>Selects a region of text.</p>
-<p>The characters that are selected are those characters at positions<br />
-from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is<br />
-negative, then the characters selected are those characters from<br />
+<p>The characters that are selected are those characters at positions
+from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is
+negative, then the characters selected are those characters from
 <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to  the end of the text.</p>
 <p>Note that positions are specified in characters, not bytes.</p>
 
@@ -2184,9 +2184,9 @@ negative, then the characters selected are those characters from<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Selects a region of text.</p>
-<p>The characters that are selected are those characters at positions<br />
-from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is<br />
-negative, then the characters selected are those characters from<br />
+<p>The characters that are selected are those characters at positions
+from <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> up to, but not including <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->end_pos<!-- raw HTML omitted --> is
+negative, then the characters selected are those characters from
 <!-- raw HTML omitted -->start_pos<!-- raw HTML omitted --> to  the end of the text.</p>
 <p>Note that positions are specified in characters, not bytes.</p>
 
@@ -2352,7 +2352,7 @@ negative, then the characters selected are those characters from<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the number of characters of space reserved<br />
+    <p>Gets the number of characters of space reserved
 for the contents of the editable.</p>
 
 
@@ -2392,10 +2392,10 @@ for the contents of the editable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Changes the size request of the editable to be about the<br />
+    <p>Changes the size request of the editable to be about the
 right size for <!-- raw HTML omitted -->n_chars<!-- raw HTML omitted --> characters.</p>
-<p>Note that it changes the size request, the size can still<br />
-be affected by how you pack the widget into containers.<br />
+<p>Note that it changes the size request, the size can still
+be affected by how you pack the widget into containers.
 If <!-- raw HTML omitted -->n_chars<!-- raw HTML omitted --> is -1, the size reverts to the default size.</p>
 
 
@@ -2446,7 +2446,7 @@ If <!-- raw HTML omitted -->n_chars<!-- raw HTML omitted --> is -1, the size rev
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

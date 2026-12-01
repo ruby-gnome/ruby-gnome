@@ -915,8 +915,8 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new source buffer using the highlighting patterns in <code>language</code>.</p>
-<p>This is equivalent to creating a new source buffer with<br />
-a new tag table and then calling [method<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->.set_language].<br />
+<p>This is equivalent to creating a new source buffer with
+a new tag table and then calling [method<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->.set_language].
 according to the highlighting patterns in <code>language</code>.</p>
 
 
@@ -965,9 +965,9 @@ according to the highlighting patterns in <code>language</code>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Moves <code>iter</code> to the position of the previous [class<!-- raw HTML omitted -->Mark<!-- raw HTML omitted -->] of the given<br />
+    <p>Moves <code>iter</code> to the position of the previous [class<!-- raw HTML omitted -->Mark<!-- raw HTML omitted -->] of the given
 category.</p>
-<p>Returns true if <code>iter</code> was moved. If <code>category</code> is NULL, the<br />
+<p>Returns true if <code>iter</code> was moved. If <code>category</code> is NULL, the
 previous source mark can be of any category.</p>
 
 
@@ -1042,7 +1042,7 @@ previous source mark can be of any category.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Changes the case of the text between the specified iterators.</p>
-<p>Since 5.4, this function will update the position of <code>start</code> and<br />
+<p>Since 5.4, this function will update the position of <code>start</code> and
 <code>end</code> to surround the modified text.</p>
 
 
@@ -1128,15 +1128,15 @@ previous source mark can be of any category.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a source mark in the <code>buffer</code> of category <code>category</code>.</p>
-<p>A source mark is a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextMark] but organized into categories.<br />
-Depending on the category a pixbuf can be specified that will be displayed<br />
+<p>A source mark is a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextMark] but organized into categories.
+Depending on the category a pixbuf can be specified that will be displayed
 along the line of the mark.</p>
-<p>Like a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextMark], a [class<!-- raw HTML omitted -->Mark<!-- raw HTML omitted -->] can be anonymous if the<br />
-passed <code>name</code> is nil.  Also, the buffer owns the marks so you<br />
+<p>Like a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextMark], a [class<!-- raw HTML omitted -->Mark<!-- raw HTML omitted -->] can be anonymous if the
+passed <code>name</code> is nil.  Also, the buffer owns the marks so you
 shouldn't unreference it.</p>
-<p>Marks always have left gravity and are moved to the beginning of<br />
+<p>Marks always have left gravity and are moved to the beginning of
 the line when the user deletes the line they were in.</p>
-<p>Typical uses for a source mark are bookmarks, breakpoints, current<br />
+<p>Typical uses for a source mark are bookmarks, breakpoints, current
 executing instruction indication in a source file, etc..</p>
 
 
@@ -1225,16 +1225,16 @@ executing instruction indication in a source file, etc..</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>In short, this is the same function as [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextBuffer.create_tag] but<br />
+    <p>In short, this is the same function as [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextBuffer.create_tag] but
 instead of creating a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextTag], this function creates a [class<!-- raw HTML omitted -->Tag<!-- raw HTML omitted -->].</p>
-<p>This function creates a [class<!-- raw HTML omitted -->Tag<!-- raw HTML omitted -->] and adds it to the tag table for<br />
-<code>buffer</code>.  Equivalent to calling [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextTag.new] and then adding the tag to<br />
-the buffer’s tag table. The returned tag is owned by the buffer’s tag table,<br />
+<p>This function creates a [class<!-- raw HTML omitted -->Tag<!-- raw HTML omitted -->] and adds it to the tag table for
+<code>buffer</code>.  Equivalent to calling [ctor<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.TextTag.new] and then adding the tag to
+the buffer’s tag table. The returned tag is owned by the buffer’s tag table,
 so the ref count will be equal to one.</p>
 <p>If <code>tag_name</code> is nil, the tag is anonymous.</p>
-<p>If <code>tag_name</code> is non-nil, a tag called <code>tag_name</code> must not already<br />
+<p>If <code>tag_name</code> is non-nil, a tag called <code>tag_name</code> must not already
 exist in the tag table for this buffer.</p>
-<p>The <code>first_property_name</code> argument and subsequent arguments are a list<br />
+<p>The <code>first_property_name</code> argument and subsequent arguments are a list
 of properties to set on the tag, as with [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.set].</p>
 
 
@@ -1325,8 +1325,8 @@ of properties to set on the tag, as with [method<!-- raw HTML omitted -->GObject
   <div class="discussion">
     <p>Forces buffer to analyze and highlight the given area synchronously.</p>
 <p><strong>Note</strong>:</p>
-<p>This is a potentially slow operation and should be used only<br />
-when you need to make sure that some text not currently<br />
+<p>This is a potentially slow operation and should be used only
+when you need to make sure that some text not currently
 visible is highlighted, for instance before printing.</p>
 
 
@@ -1396,9 +1396,9 @@ visible is highlighted, for instance before printing.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Moves <code>iter</code> to the position of the next [class<!-- raw HTML omitted -->Mark<!-- raw HTML omitted -->] of the given<br />
+    <p>Moves <code>iter</code> to the position of the next [class<!-- raw HTML omitted -->Mark<!-- raw HTML omitted -->] of the given
 <code>category</code>.</p>
-<p>Returns true if <code>iter</code> was moved. If <code>category</code> is NULL, the<br />
+<p>Returns true if <code>iter</code> was moved. If <code>category</code> is NULL, the
 next source mark can be of any category.</p>
 
 
@@ -1473,8 +1473,8 @@ next source mark can be of any category.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Get all defined context classes at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.</p>
-<p>See the [class<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->] description for the list of default context classes.<br />
-terminated array of context class names.<br />
+<p>See the [class<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->] description for the list of default context classes.
+terminated array of context class names.
 Use g_strfreev() to free the array if it is no longer needed.</p>
 
 
@@ -1533,11 +1533,11 @@ Use g_strfreev() to free the array if it is no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the text in the specified range converting any text formatting<br />
-to equivalent Pango markup tags.<br />
-This allows the styled text to be displayed in other widgets that support<br />
+    <p>Returns the text in the specified range converting any text formatting
+to equivalent Pango markup tags.
+This allows the styled text to be displayed in other widgets that support
 Pango markup, such as Gtk::Label.</p>
-<p>For very long ranges this function can take long enough that you could<br />
+<p>For very long ranges this function can take long enough that you could
 potentially miss frame renderings.</p>
 
 
@@ -1590,7 +1590,7 @@ potentially miss frame renderings.</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly-allocated string containing the text<br />
+        <div class='inline'><p>a newly-allocated string containing the text
 with Pango markup, or nil if <!-- raw HTML omitted -->start<!-- raw HTML omitted --> and <!-- raw HTML omitted -->end<!-- raw HTML omitted --> are invalid.</p>
 </div>
       
@@ -1613,7 +1613,7 @@ with Pango markup, or nil if <!-- raw HTML omitted -->start<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the list of marks of the given category at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->category<!-- raw HTML omitted --> is nil it returns all marks at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.<br />
+<p>If <!-- raw HTML omitted -->category<!-- raw HTML omitted --> is nil it returns all marks at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.
 a newly allocated #GSList.</p>
 
 
@@ -1684,7 +1684,7 @@ a newly allocated #GSList.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the list of marks of the given category at <!-- raw HTML omitted -->line<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->category<!-- raw HTML omitted --> is nil, all marks at <!-- raw HTML omitted -->line<!-- raw HTML omitted --> are returned.<br />
+<p>If <!-- raw HTML omitted -->category<!-- raw HTML omitted --> is nil, all marks at <!-- raw HTML omitted -->line<!-- raw HTML omitted --> are returned.
 a newly allocated #GSList.</p>
 
 
@@ -1754,8 +1754,8 @@ a newly allocated #GSList.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether bracket match highlighting is activated for the<br />
-source buffer.<br />
+    <p>Determines whether bracket match highlighting is activated for the
+source buffer.
 brackets.</p>
 
 
@@ -1901,7 +1901,7 @@ brackets.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether syntax highlighting is activated in the source<br />
+    <p>Determines whether syntax highlighting is activated in the source
 buffer.</p>
 
 
@@ -2086,7 +2086,7 @@ buffer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the buffer has an implicit trailing newline. See<br />
+    <p>Whether the buffer has an implicit trailing newline. See
 [method<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->.set_implicit_trailing_newline].</p>
 
 
@@ -2154,7 +2154,7 @@ buffer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the buffer has an implicit trailing newline. See<br />
+    <p>Whether the buffer has an implicit trailing newline. See
 [method<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->.set_implicit_trailing_newline].</p>
 
 
@@ -2195,9 +2195,9 @@ buffer.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Moves backward to the next toggle (on or off) of the context class.</p>
-<p>If no matching context class toggles are found, returns false, otherwise true.<br />
-Does not return toggles located at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->, only toggles after <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->. Sets<br />
-<!-- raw HTML omitted -->iter<!-- raw HTML omitted --> to the location of the toggle, or to the end of the buffer if no<br />
+<p>If no matching context class toggles are found, returns false, otherwise true.
+Does not return toggles located at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->, only toggles after <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->. Sets
+<!-- raw HTML omitted -->iter<!-- raw HTML omitted --> to the location of the toggle, or to the end of the buffer if no
 toggle is found.</p>
 <p>See the [class<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->] description for the list of default context classes.</p>
 
@@ -2273,9 +2273,9 @@ toggle is found.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Moves forward to the next toggle (on or off) of the context class.</p>
-<p>If no matching context class toggles are found, returns false, otherwise true.<br />
-Does not return toggles located at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->, only toggles after <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->. Sets<br />
-<!-- raw HTML omitted -->iter<!-- raw HTML omitted --> to the location of the toggle, or to the end of the buffer if no<br />
+<p>If no matching context class toggles are found, returns false, otherwise true.
+Does not return toggles located at <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->, only toggles after <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->. Sets
+<!-- raw HTML omitted -->iter<!-- raw HTML omitted --> to the location of the toggle, or to the end of the buffer if no
 toggle is found.</p>
 <p>See the [class<!-- raw HTML omitted -->Buffer<!-- raw HTML omitted -->] description for the list of default context classes.</p>
 
@@ -2632,9 +2632,9 @@ toggle is found.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The &quot;loading&quot; property denotes that a <code>GtkSourceFileLoader</code> is<br />
+    <p>The &quot;loading&quot; property denotes that a <code>GtkSourceFileLoader</code> is
 currently loading the buffer.</p>
-<p>Applications may want to use this setting to avoid doing work<br />
+<p>Applications may want to use this setting to avoid doing work
 while the buffer is loading such as spellchecking.</p>
 
 
@@ -2702,9 +2702,9 @@ while the buffer is loading such as spellchecking.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The &quot;loading&quot; property denotes that a <code>GtkSourceFileLoader</code> is<br />
+    <p>The &quot;loading&quot; property denotes that a <code>GtkSourceFileLoader</code> is
 currently loading the buffer.</p>
-<p>Applications may want to use this setting to avoid doing work<br />
+<p>Applications may want to use this setting to avoid doing work
 while the buffer is loading such as spellchecking.</p>
 
 
@@ -2928,8 +2928,8 @@ while the buffer is loading such as spellchecking.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Style scheme. It contains styles for syntax highlighting, optionally<br />
-foreground, background, cursor color, current line color, and matching<br />
+    <p>Style scheme. It contains styles for syntax highlighting, optionally
+foreground, background, cursor color, current line color, and matching
 brackets style.</p>
 
 
@@ -2969,8 +2969,8 @@ brackets style.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Style scheme. It contains styles for syntax highlighting, optionally<br />
-foreground, background, cursor color, current line color, and matching<br />
+    <p>Style scheme. It contains styles for syntax highlighting, optionally
+foreground, background, cursor color, current line color, and matching
 brackets style.</p>
 
 
@@ -3034,7 +3034,7 @@ brackets style.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

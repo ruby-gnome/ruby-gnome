@@ -88,27 +88,27 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p><code>GDrive</code> represents a piece of hardware connected to the machine.<br />
-It’s generally only created for removable hardware or hardware with<br />
+    <p><code>GDrive</code> represents a piece of hardware connected to the machine.
+It’s generally only created for removable hardware or hardware with
 removable media. For example, an optical disc drive, or a USB flash drive.</p>
-<p><code>GDrive</code> is a container class for [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Volume] objects that stem from<br />
-the same piece of media. As such, <code>GDrive</code> abstracts a drive with<br />
-(or without) removable media and provides operations for querying<br />
-whether media is available, determining whether media change is<br />
+<p><code>GDrive</code> is a container class for [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Volume] objects that stem from
+the same piece of media. As such, <code>GDrive</code> abstracts a drive with
+(or without) removable media and provides operations for querying
+whether media is available, determining whether media change is
 automatically detected and ejecting the media.</p>
-<p>If the <code>GDrive</code> reports that media isn’t automatically detected, one<br />
-can poll for media; typically one should not do this periodically<br />
-as a poll for media operation is potentially expensive and may<br />
+<p>If the <code>GDrive</code> reports that media isn’t automatically detected, one
+can poll for media; typically one should not do this periodically
+as a poll for media operation is potentially expensive and may
 spin up the drive creating noise.</p>
-<p><code>GDrive</code> supports starting and stopping drives with authentication<br />
-support for the former. This can be used to support a diverse set<br />
-of use cases including connecting/disconnecting iSCSI devices,<br />
-powering down external disk enclosures and starting/stopping<br />
-multi-disk devices such as RAID devices. Note that the actual<br />
-semantics and side-effects of starting/stopping a <code>GDrive</code> may vary<br />
-according to implementation. To choose the correct verbs in e.g. a<br />
+<p><code>GDrive</code> supports starting and stopping drives with authentication
+support for the former. This can be used to support a diverse set
+of use cases including connecting/disconnecting iSCSI devices,
+powering down external disk enclosures and starting/stopping
+multi-disk devices such as RAID devices. Note that the actual
+semantics and side-effects of starting/stopping a <code>GDrive</code> may vary
+according to implementation. To choose the correct verbs in e.g. a
 file manager, use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Drive.get_start_stop_type].</p>
-<p>For <a href="migrating-gnome-vfs.html">porting from GnomeVFS</a> note that there is no<br />
+<p>For <a href="migrating-gnome-vfs.html">porting from GnomeVFS</a> note that there is no
 equivalent of <code>GDrive</code> in that API.</p>
 
 
@@ -1076,7 +1076,7 @@ equivalent of <code>GDrive</code> in that API.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> can be polled for media changes,<br />
+    <p>Returns true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> can be polled for media changes,
 false otherwise.</p>
 
 
@@ -1114,7 +1114,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> can be polled for media changes,<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> can be polled for media changes,
 false otherwise.</p>
 </div>
       
@@ -1570,7 +1570,7 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the drive has been ejected successfully,<br />
+    <p>Returns true if the drive has been ejected successfully,
 false otherwise.</p>
 
 
@@ -1623,7 +1623,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the drive has been ejected successfully,<br />
+        <div class='inline'><p>true if the drive has been ejected successfully,
 false otherwise.</p>
 </div>
       
@@ -1693,7 +1693,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation or nil to avoid<br />
+        <div class='inline'><p>a GMount::Operation or nil to avoid
 user interaction.</p>
 </div>
       
@@ -1847,8 +1847,8 @@ user interaction.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a nil-terminated<br />
-array of strings containing kinds of identifiers. Use g_strfreev()<br />
+    <p>Returns a nil-terminated
+array of strings containing kinds of identifiers. Use g_strfreev()
 to free.</p>
 
 
@@ -1886,8 +1886,8 @@ to free.</p>
       
       
         &mdash;
-        <div class='inline'><p>a nil-terminated<br />
-array of strings containing kinds of identifiers. Use g_strfreev()<br />
+        <div class='inline'><p>a nil-terminated
+array of strings containing kinds of identifiers. Use g_strfreev()
 to free.</p>
 </div>
       
@@ -1909,7 +1909,7 @@ to free.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.<br />
+    <p>Returns #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 
 
@@ -1947,7 +1947,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>#GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>#GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -1969,8 +1969,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a newly allocated string containing the<br />
-requested identifier, or nil if the #GDrive<br />
+    <p>Returns a newly allocated string containing the
+requested identifier, or nil if the #GDrive
 doesn't have this kind of identifier.</p>
 
 
@@ -2023,8 +2023,8 @@ doesn't have this kind of identifier.</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly allocated string containing the<br />
-requested identifier, or nil if the #GDrive<br />
+        <div class='inline'><p>a newly allocated string containing the
+requested identifier, or nil if the #GDrive
 doesn't have this kind of identifier.</p>
 </div>
       
@@ -2046,7 +2046,7 @@ doesn't have this kind of identifier.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a string containing <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->'s name. The returned<br />
+    <p>Returns a string containing <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->'s name. The returned
 string should be freed when no longer needed.</p>
 
 
@@ -2084,7 +2084,7 @@ string should be freed when no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->'s name. The returned<br />
+        <div class='inline'><p>a string containing <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->'s name. The returned
 string should be freed when no longer needed.</p>
 </div>
       
@@ -2222,7 +2222,7 @@ string should be freed when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns symbolic #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.<br />
+    <p>Returns symbolic #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 
 
@@ -2260,7 +2260,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>symbolic #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>symbolic #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -2474,7 +2474,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>#GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>#GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -2496,7 +2496,7 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> is capable of automatically detecting<br />
+    <p>Returns true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> is capable of automatically detecting
 media changes, false otherwise.</p>
 
 
@@ -2534,7 +2534,7 @@ media changes, false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> is capable of automatically detecting<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->drive<!-- raw HTML omitted --> is capable of automatically detecting
 media changes, false otherwise.</p>
 </div>
       
@@ -2690,7 +2690,7 @@ media changes, false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->'s name. The returned<br />
+        <div class='inline'><p>a string containing <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->'s name. The returned
 string should be freed when no longer needed.</p>
 </div>
       
@@ -2810,7 +2810,7 @@ string should be freed when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the drive has been poll_for_mediaed successfully,<br />
+    <p>Returns true if the drive has been poll_for_mediaed successfully,
 false otherwise.</p>
 
 
@@ -2863,7 +2863,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the drive has been poll_for_mediaed successfully,<br />
+        <div class='inline'><p>true if the drive has been poll_for_mediaed successfully,
 false otherwise.</p>
 </div>
       
@@ -2972,7 +2972,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation or nil to avoid<br />
+        <div class='inline'><p>a GMount::Operation or nil to avoid
 user interaction.</p>
 </div>
       
@@ -3053,7 +3053,7 @@ user interaction.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the drive has been started successfully,<br />
+    <p>Returns true if the drive has been started successfully,
 false otherwise.</p>
 
 
@@ -3106,7 +3106,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the drive has been started successfully,<br />
+        <div class='inline'><p>true if the drive has been started successfully,
 false otherwise.</p>
 </div>
       
@@ -3215,7 +3215,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation or nil to avoid<br />
+        <div class='inline'><p>a GMount::Operation or nil to avoid
 user interaction.</p>
 </div>
       
@@ -3345,7 +3345,7 @@ user interaction.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the drive has been stopped successfully,<br />
+    <p>Returns true if the drive has been stopped successfully,
 false otherwise.</p>
 
 
@@ -3398,7 +3398,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the drive has been stopped successfully,<br />
+        <div class='inline'><p>true if the drive has been stopped successfully,
 false otherwise.</p>
 </div>
       
@@ -3438,7 +3438,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>symbolic #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>symbolic #GIcon for the <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -3461,7 +3461,7 @@ Free the returned object with g_object_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Get a list of mountable volumes for <!-- raw HTML omitted -->drive<!-- raw HTML omitted -->.</p>
-<p>The returned list should be freed with g_list_free(), after<br />
+<p>The returned list should be freed with g_list_free(), after
 its elements have been unreffed with g_object_unref().</p>
 
 
@@ -3497,7 +3497,7 @@ its elements have been unreffed with g_object_unref().</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -110,44 +110,44 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>A <code>GtkShortcutsWindow</code> shows information about the keyboard shortcuts<br />
+    <p>A <code>GtkShortcutsWindow</code> shows information about the keyboard shortcuts
 and gestures of an application.</p>
-<p>The shortcuts can be grouped, and you can have multiple sections in this<br />
+<p>The shortcuts can be grouped, and you can have multiple sections in this
 window, corresponding to the major modes of your application.</p>
-<p>Additionally, the shortcuts can be filtered by the current view, to avoid<br />
+<p>Additionally, the shortcuts can be filtered by the current view, to avoid
 showing information that is not relevant in the current application context.</p>
-<p>The recommended way to construct a <code>GtkShortcutsWindow</code> is with<br />
-[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder], by using the <code>&lt;child&gt;</code> tag to populate a<br />
-<code>GtkShortcutsWindow</code> with one or more [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsSection] objects,<br />
-which contain one or more [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup] instances, which, in turn,<br />
+<p>The recommended way to construct a <code>GtkShortcutsWindow</code> is with
+[class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder], by using the <code>&lt;child&gt;</code> tag to populate a
+<code>GtkShortcutsWindow</code> with one or more [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsSection] objects,
+which contain one or more [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup] instances, which, in turn,
 contain [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsShortcut] instances.</p>
-<p>If you need to add a section programmatically, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsWindow.add_section]<br />
-instead of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_child], as the shortcuts window manages<br />
+<p>If you need to add a section programmatically, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsWindow.add_section]
+instead of [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_child], as the shortcuts window manages
 its children directly.</p>
-<h1 id="a-simple-example">A simple example:<a href="#a-simple-example" aria-label="Link to heading 'A simple example:'" data-heading-content="A simple example:" class="anchor"></a></h1>
+<h1>A simple example:</h1>
 <!-- raw HTML omitted -->
-<p>This example has as single section. As you can see, the shortcut groups<br />
-are arranged in columns, and spread across several pages if there are too<br />
+<p>This example has as single section. As you can see, the shortcut groups
+are arranged in columns, and spread across several pages if there are too
 many to find on a single page.</p>
 <p>The .ui file for this example can be found <a href="https://gitlab.gnome.org/GNOME/gtk/tree/main/demos/gtk-demo/shortcuts-gedit.ui">here</a>.</p>
-<h1 id="an-example-with-multiple-views">An example with multiple views:<a href="#an-example-with-multiple-views" aria-label="Link to heading 'An example with multiple views:'" data-heading-content="An example with multiple views:" class="anchor"></a></h1>
+<h1>An example with multiple views:</h1>
 <!-- raw HTML omitted -->
-<p>This example shows a <code>GtkShortcutsWindow</code> that has been configured to show only<br />
+<p>This example shows a <code>GtkShortcutsWindow</code> that has been configured to show only
 the shortcuts relevant to the “Stopwatch” view.</p>
 <p>The .ui file for this example can be found <a href="https://gitlab.gnome.org/GNOME/gtk/tree/main/demos/gtk-demo/shortcuts-clocks.ui">here</a>.</p>
-<h1 id="an-example-with-multiple-sections">An example with multiple sections:<a href="#an-example-with-multiple-sections" aria-label="Link to heading 'An example with multiple sections:'" data-heading-content="An example with multiple sections:" class="anchor"></a></h1>
+<h1>An example with multiple sections:</h1>
 <!-- raw HTML omitted -->
-<p>This example shows a <code>GtkShortcutsWindow</code> with two sections, “Editor Shortcuts”<br />
+<p>This example shows a <code>GtkShortcutsWindow</code> with two sections, “Editor Shortcuts”
 and “Terminal Shortcuts”.</p>
 <p>The .ui file for this example can be found <a href="https://gitlab.gnome.org/GNOME/gtk/tree/main/demos/gtk-demo/shortcuts-builder.ui">here</a>.</p>
-<h1 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h1>
+<h1>Shortcuts and Gestures</h1>
 <p>The following signals have default keybindings:</p>
 <ul>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsWindow::close]</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsWindow::search]</li>
 </ul>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
-<p><code>GtkShortcutsWindow</code> has a single CSS node with the name <code>window</code> and style<br />
+<h1>CSS nodes</h1>
+<p><code>GtkShortcutsWindow</code> has a single CSS node with the name <code>window</code> and style
 class <code>.shortcuts</code>.</p>
 
 
@@ -341,9 +341,9 @@ class <code>.shortcuts</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a section to the shortcuts window.</p>
-<p>This is the programmatic equivalent to using [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder] and a<br />
+<p>This is the programmatic equivalent to using [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Builder] and a
 <code>&lt;child&gt;</code> tag to add the child.</p>
-<p>Using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_child] is not appropriate as the shortcuts<br />
+<p>Using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_child] is not appropriate as the shortcuts
 window manages its children internally.</p>
 
 
@@ -399,7 +399,7 @@ window manages its children internally.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The name of the section to show.</p>
-<p>This should be the section-name of one of the <code>GtkShortcutsSection</code><br />
+<p>This should be the section-name of one of the <code>GtkShortcutsSection</code>
 objects that are in this shortcuts window.</p>
 
 
@@ -440,7 +440,7 @@ objects that are in this shortcuts window.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The name of the section to show.</p>
-<p>This should be the section-name of one of the <code>GtkShortcutsSection</code><br />
+<p>This should be the section-name of one of the <code>GtkShortcutsSection</code>
 objects that are in this shortcuts window.</p>
 
 
@@ -509,8 +509,8 @@ objects that are in this shortcuts window.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The view name by which to filter the contents.</p>
-<p>This should correspond to the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup:view]<br />
-property of some of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup] objects that<br />
+<p>This should correspond to the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup:view]
+property of some of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup] objects that
 are inside this shortcuts window.</p>
 <p>Set this to nil to show all groups.</p>
 
@@ -552,8 +552,8 @@ are inside this shortcuts window.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The view name by which to filter the contents.</p>
-<p>This should correspond to the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup:view]<br />
-property of some of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup] objects that<br />
+<p>This should correspond to the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup:view]
+property of some of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ShortcutsGroup] objects that
 are inside this shortcuts window.</p>
 <p>Set this to nil to show all groups.</p>
 
@@ -618,7 +618,7 @@ are inside this shortcuts window.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

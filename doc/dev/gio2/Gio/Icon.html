@@ -88,29 +88,29 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p><code>GIcon</code> is a very minimal interface for icons. It provides functions<br />
-for checking the equality of two icons, hashing of icons and<br />
+    <p><code>GIcon</code> is a very minimal interface for icons. It provides functions
+for checking the equality of two icons, hashing of icons and
 serializing an icon to and from strings.</p>
-<p><code>GIcon</code> does not provide the actual pixmap for the icon as this is out<br />
-of GIO's scope, however implementations of <code>GIcon</code> may contain the name<br />
-of an icon (see [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ThemedIcon]), or the path to an icon<br />
+<p><code>GIcon</code> does not provide the actual pixmap for the icon as this is out
+of GIO's scope, however implementations of <code>GIcon</code> may contain the name
+of an icon (see [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ThemedIcon]), or the path to an icon
 (see [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.LoadableIcon]).</p>
 <p>To obtain a hash of a <code>GIcon</code>, see [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.hash].</p>
 <p>To check if two <code>GIcon</code>s are equal, see [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.equal].</p>
-<p>For serializing a <code>GIcon</code>, use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.serialize] and<br />
+<p>For serializing a <code>GIcon</code>, use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.serialize] and
 [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.deserialize].</p>
-<p>If you want to consume <code>GIcon</code> (for example, in a toolkit) you must<br />
-be prepared to handle at least the three following cases:<br />
-[iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.LoadableIcon], [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ThemedIcon] and [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.EmblemedIcon].<br />
-It may also make sense to have fast-paths for other cases (like handling<br />
-<a href="https://docs.gtk.org/gdk-pixbuf/class.Pixbuf.html"><code>GdkPixbuf</code></a> directly,<br />
-for example) but all compliant <code>GIcon</code> implementations outside of GIO must<br />
+<p>If you want to consume <code>GIcon</code> (for example, in a toolkit) you must
+be prepared to handle at least the three following cases:
+[iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.LoadableIcon], [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ThemedIcon] and [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.EmblemedIcon].
+It may also make sense to have fast-paths for other cases (like handling
+<a href="https://docs.gtk.org/gdk-pixbuf/class.Pixbuf.html"><code>GdkPixbuf</code></a> directly,
+for example) but all compliant <code>GIcon</code> implementations outside of GIO must
 implement [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.LoadableIcon].</p>
-<p>If your application or library provides one or more <code>GIcon</code><br />
-implementations you need to ensure that your new implementation also<br />
-implements [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.LoadableIcon].  Additionally, you must provide an<br />
-implementation of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.serialize] that gives a result that is<br />
-understood by [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.deserialize], yielding one of the built-in<br />
+<p>If your application or library provides one or more <code>GIcon</code>
+implementations you need to ensure that your new implementation also
+implements [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.LoadableIcon].  Additionally, you must provide an
+implementation of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.serialize] that gives a result that is
+understood by [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Icon.deserialize], yielding one of the built-in
 icon types.</p>
 
 
@@ -512,7 +512,7 @@ icon types.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #guint containing a hash for the <!-- raw HTML omitted -->icon<!-- raw HTML omitted -->, suitable for<br />
+    <p>Returns a #guint containing a hash for the <!-- raw HTML omitted -->icon<!-- raw HTML omitted -->, suitable for
 use in a GHash::Table or similar data structure.</p>
 
 
@@ -550,7 +550,7 @@ use in a GHash::Table or similar data structure.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #guint containing a hash for the <!-- raw HTML omitted -->icon<!-- raw HTML omitted -->, suitable for<br />
+        <div class='inline'><p>a #guint containing a hash for the <!-- raw HTML omitted -->icon<!-- raw HTML omitted -->, suitable for
 use in a GHash::Table or similar data structure.</p>
 </div>
       
@@ -630,23 +630,23 @@ use in a GHash::Table or similar data structure.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Generates a textual representation of <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> that can be used for<br />
-serialization such as when passing <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> to a different process or<br />
-saving it to persistent storage. Use g_icon_new_for_string() to<br />
+    <p>Generates a textual representation of <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> that can be used for
+serialization such as when passing <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> to a different process or
+saving it to persistent storage. Use g_icon_new_for_string() to
 get <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> back from the returned string.</p>
-<p>The encoding of the returned string is proprietary to #GIcon except<br />
+<p>The encoding of the returned string is proprietary to #GIcon except
 in the following two cases</p>
 <ul>
 <li>
-<p>If <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> is a GFile::Icon, the returned string is a native path<br />
-(such as <code>/path/to/my icon.png</code>) without escaping<br />
-if the #GFile for <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> is a native file.  If the file is not<br />
-native, the returned string is the result of g_file_get_uri()<br />
+<p>If <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> is a GFile::Icon, the returned string is a native path
+(such as <code>/path/to/my icon.png</code>) without escaping
+if the #GFile for <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> is a native file.  If the file is not
+native, the returned string is the result of g_file_get_uri()
 (such as <code>sftp://path/to/my%20icon.png</code>).</p>
 </li>
 <li>
-<p>If <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> is a GThemed::Icon with exactly one name and no fallbacks,<br />
-the encoding is simply the name (such as <code>network-server</code>).<br />
+<p>If <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> is a GThemed::Icon with exactly one name and no fallbacks,
+the encoding is simply the name (such as <code>network-server</code>).
 nil if <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> can't be serialized. Use g_free() to free.</p>
 </li>
 </ul>
@@ -772,7 +772,7 @@ nil if <!-- raw HTML omitted -->icon<!-- raw HTML omitted --> can't be serialize
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

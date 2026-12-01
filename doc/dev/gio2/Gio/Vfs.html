@@ -373,7 +373,7 @@
       
       
         &mdash;
-        <div class='inline'><p>a #GVfs, which will be the local<br />
+        <div class='inline'><p>a #GVfs, which will be the local
 file system #GVfs if no other implementation is available.</p>
 </div>
       
@@ -477,7 +477,7 @@ file system #GVfs if no other implementation is available.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile.<br />
+        <div class='inline'><p>a #GFile.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -500,8 +500,8 @@ Free the returned object with g_object_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets a #GFile for <!-- raw HTML omitted -->uri<!-- raw HTML omitted -->.</p>
-<p>This operation never fails, but the returned object<br />
-might not support any I/O operation if the URI<br />
+<p>This operation never fails, but the returned object
+might not support any I/O operation if the URI
 is malformed or if the URI scheme is not supported.</p>
 
 
@@ -539,7 +539,7 @@ is malformed or if the URI scheme is not supported.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile.<br />
+        <div class='inline'><p>a #GFile.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -579,7 +579,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>true if construction of the <!-- raw HTML omitted -->vfs<!-- raw HTML omitted --> was successful<br />
+        <div class='inline'><p>true if construction of the <!-- raw HTML omitted -->vfs<!-- raw HTML omitted --> was successful
 and it is now active.</p>
 </div>
       
@@ -601,8 +601,8 @@ and it is now active.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This operation never fails, but the returned object might<br />
-not support any I/O operations if the <!-- raw HTML omitted -->parse_name<!-- raw HTML omitted --> cannot<br />
+    <p>This operation never fails, but the returned object might
+not support any I/O operations if the <!-- raw HTML omitted -->parse_name<!-- raw HTML omitted --> cannot
 be parsed by the #GVfs module.</p>
 
 
@@ -640,7 +640,7 @@ be parsed by the #GVfs module.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile for the given <!-- raw HTML omitted -->parse_name<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>a #GFile for the given <!-- raw HTML omitted -->parse_name<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -662,22 +662,22 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Registers <!-- raw HTML omitted -->uri_func<!-- raw HTML omitted --> and <!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> as the #GFile URI and parse name<br />
-lookup functions for URIs with a scheme matching <!-- raw HTML omitted -->scheme<!-- raw HTML omitted -->.<br />
-Note that <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> is registered only within the running application, as<br />
+    <p>Registers <!-- raw HTML omitted -->uri_func<!-- raw HTML omitted --> and <!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> as the #GFile URI and parse name
+lookup functions for URIs with a scheme matching <!-- raw HTML omitted -->scheme<!-- raw HTML omitted -->.
+Note that <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> is registered only within the running application, as
 opposed to desktop-wide as it happens with GVfs backends.</p>
-<p>When a #GFile is requested with an URI containing <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> (e.g. through<br />
-g_file_new_for_uri()), <!-- raw HTML omitted -->uri_func<!-- raw HTML omitted --> will be called to allow a custom<br />
-constructor. The implementation of <!-- raw HTML omitted -->uri_func<!-- raw HTML omitted --> should not be blocking, and<br />
+<p>When a #GFile is requested with an URI containing <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> (e.g. through
+g_file_new_for_uri()), <!-- raw HTML omitted -->uri_func<!-- raw HTML omitted --> will be called to allow a custom
+constructor. The implementation of <!-- raw HTML omitted -->uri_func<!-- raw HTML omitted --> should not be blocking, and
 must not call g_vfs_register_uri_scheme() or g_vfs_unregister_uri_scheme().</p>
-<p>When g_file_parse_name() is called with a parse name obtained from such file,<br />
-<!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> will be called to allow the #GFile to be created again. In<br />
-that case, it's responsibility of <!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> to make sure the parse<br />
-name matches what the custom #GFile implementation returned when<br />
-g_file_get_parse_name() was previously called. The implementation of<br />
-<!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> should not be blocking, and must not call<br />
+<p>When g_file_parse_name() is called with a parse name obtained from such file,
+<!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> will be called to allow the #GFile to be created again. In
+that case, it's responsibility of <!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> to make sure the parse
+name matches what the custom #GFile implementation returned when
+g_file_get_parse_name() was previously called. The implementation of
+<!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted --> should not be blocking, and must not call
 g_vfs_register_uri_scheme() or g_vfs_unregister_uri_scheme().</p>
-<p>It's an error to call this function twice with the same scheme. To unregister<br />
+<p>It's an error to call this function twice with the same scheme. To unregister
 a custom URI scheme, use g_vfs_unregister_uri_scheme().</p>
 
 
@@ -742,8 +742,8 @@ a custom URI scheme, use g_vfs_unregister_uri_scheme().</p>
       
       
         &mdash;
-        <div class='inline'><p>function to be called when unregistering the<br />
-URI scheme, or when <!-- raw HTML omitted -->vfs<!-- raw HTML omitted --> is disposed, to free the resources used<br />
+        <div class='inline'><p>function to be called when unregistering the
+URI scheme, or when <!-- raw HTML omitted -->vfs<!-- raw HTML omitted --> is disposed, to free the resources used
 by the URI lookup function</p>
 </div>
       
@@ -774,7 +774,7 @@ by the URI lookup function</p>
       
       
         &mdash;
-        <div class='inline'><p>custom data passed to be passed to<br />
+        <div class='inline'><p>custom data passed to be passed to
 <!-- raw HTML omitted -->parse_name_func<!-- raw HTML omitted -->, or nil</p>
 </div>
       
@@ -790,8 +790,8 @@ by the URI lookup function</p>
       
       
         &mdash;
-        <div class='inline'><p>function to be called when unregistering the<br />
-URI scheme, or when <!-- raw HTML omitted -->vfs<!-- raw HTML omitted --> is disposed, to free the resources used<br />
+        <div class='inline'><p>function to be called when unregistering the
+URI scheme, or when <!-- raw HTML omitted -->vfs<!-- raw HTML omitted --> is disposed, to free the resources used
 by the parse name lookup function</p>
 </div>
       
@@ -810,7 +810,7 @@ by the parse name lookup function</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> was successfully registered, or false if a handler<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> was successfully registered, or false if a handler
 for <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> already exists.</p>
 </div>
       
@@ -850,8 +850,8 @@ for <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> already exists.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of strings.<br />
-The returned array belongs to GIO and must<br />
+        <div class='inline'><p>an array of strings.
+The returned array belongs to GIO and must
 not be freed or modified.</p>
 </div>
       
@@ -873,7 +873,7 @@ not be freed or modified.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Unregisters the URI handler for <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> previously registered with<br />
+    <p>Unregisters the URI handler for <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> previously registered with
 g_vfs_register_uri_scheme().</p>
 
 
@@ -911,7 +911,7 @@ g_vfs_register_uri_scheme().</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> was successfully unregistered, or false if a<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> was successfully unregistered, or false if a
 handler for <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> does not exist.</p>
 </div>
       
@@ -929,7 +929,7 @@ handler for <!-- raw HTML omitted -->scheme<!-- raw HTML omitted --> does not ex
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

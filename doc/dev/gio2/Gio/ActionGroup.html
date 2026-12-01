@@ -89,40 +89,40 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p><code>GActionGroup</code> represents a group of actions.</p>
-<p>Actions can be used to expose functionality in a structured way, either<br />
-from one part of a program to another, or to the outside world. Action<br />
-groups are often used together with a [type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuModel] that provides additional<br />
+<p>Actions can be used to expose functionality in a structured way, either
+from one part of a program to another, or to the outside world. Action
+groups are often used together with a [type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuModel] that provides additional
 representation data for displaying the actions to the user, e.g. in a menu.</p>
-<p>The main way to interact with the actions in a <code>GActionGroup</code> is to<br />
-activate them with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.activate_action]. Activating an<br />
-action may require a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] parameter. The required type of the<br />
-parameter can be inquired with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_parameter_type].<br />
-Actions may be disabled, see [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_enabled].<br />
+<p>The main way to interact with the actions in a <code>GActionGroup</code> is to
+activate them with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.activate_action]. Activating an
+action may require a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] parameter. The required type of the
+parameter can be inquired with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_parameter_type].
+Actions may be disabled, see [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_enabled].
 Activating a disabled action has no effect.</p>
-<p>Actions may optionally have a state in the form of a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant]. The current<br />
-state of an action can be inquired with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state].<br />
-Activating a stateful action may change its state, but it is also possible to<br />
+<p>Actions may optionally have a state in the form of a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant]. The current
+state of an action can be inquired with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state].
+Activating a stateful action may change its state, but it is also possible to
 set the state by calling [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.change_action_state].</p>
-<p>As typical example, consider a text editing application which has an<br />
-option to change the current font to ‘bold’. A good way to represent<br />
-this would be a stateful action, with a boolean state. Activating the<br />
+<p>As typical example, consider a text editing application which has an
+option to change the current font to ‘bold’. A good way to represent
+this would be a stateful action, with a boolean state. Activating the
 action would toggle the state.</p>
-<p>Each action in the group has a unique name (which is a string).  All<br />
-method calls, except [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.list_actions] take the name of<br />
+<p>Each action in the group has a unique name (which is a string).  All
+method calls, except [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.list_actions] take the name of
 an action as an argument.</p>
-<p>The <code>GActionGroup</code> API is meant to be the ‘public’ API to the action<br />
-group. The calls here are exactly the interaction that ‘external<br />
-forces’ (eg: UI, incoming D-Bus messages, etc.) are supposed to have<br />
-with actions. ‘Internal’ APIs (ie: ones meant only to be accessed by<br />
-the action group implementation) are found on subclasses. This is<br />
-why you will find – for example – [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_enabled]<br />
+<p>The <code>GActionGroup</code> API is meant to be the ‘public’ API to the action
+group. The calls here are exactly the interaction that ‘external
+forces’ (eg: UI, incoming D-Bus messages, etc.) are supposed to have
+with actions. ‘Internal’ APIs (ie: ones meant only to be accessed by
+the action group implementation) are found on subclasses. This is
+why you will find – for example – [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_enabled]
 but not an equivalent <code>set_action_enabled()</code> method.</p>
-<p>Signals are emitted on the action group in response to state changes<br />
+<p>Signals are emitted on the action group in response to state changes
 on individual actions.</p>
-<p>Implementations of <code>GActionGroup</code> should provide implementations for<br />
-the virtual functions [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.list_actions] and<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.query_action]. The other virtual functions should<br />
-not be implemented — their ‘wrappers’ are actually implemented with<br />
+<p>Implementations of <code>GActionGroup</code> should provide implementations for
+the virtual functions [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.list_actions] and
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.query_action]. The other virtual functions should
+not be implemented — their ‘wrappers’ are actually implemented with
 calls to [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.query_action].</p>
 
 
@@ -740,24 +740,24 @@ calls to [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGrou
 </h3><div class="docstring">
   <div class="discussion">
     <p>Activate the named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>If the action is expecting a parameter, then the correct type of<br />
-parameter must be given as <!-- raw HTML omitted -->parameter<!-- raw HTML omitted -->.  If the action is expecting no<br />
-parameters then <!-- raw HTML omitted -->parameter<!-- raw HTML omitted --> must be <code>NULL</code>.  See<br />
+<p>If the action is expecting a parameter, then the correct type of
+parameter must be given as <!-- raw HTML omitted -->parameter<!-- raw HTML omitted -->.  If the action is expecting no
+parameters then <!-- raw HTML omitted -->parameter<!-- raw HTML omitted --> must be <code>NULL</code>.  See
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_parameter_type].</p>
-<p>If the [type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup] implementation supports asynchronous remote<br />
-activation over D-Bus, this call may return before the relevant<br />
-D-Bus traffic has been sent, or any replies have been received. In<br />
-order to block on such asynchronous activation calls,<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.flush] should be called prior to the code, which<br />
-depends on the result of the action activation. Without flushing<br />
-the D-Bus connection, there is no guarantee that the action would<br />
+<p>If the [type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup] implementation supports asynchronous remote
+activation over D-Bus, this call may return before the relevant
+D-Bus traffic has been sent, or any replies have been received. In
+order to block on such asynchronous activation calls,
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.flush] should be called prior to the code, which
+depends on the result of the action activation. Without flushing
+the D-Bus connection, there is no guarantee that the action would
 have been activated.</p>
-<p>The following code which runs in a remote app instance, shows an<br />
-example of a ‘quit’ action being activated on the primary app<br />
-instance over D-Bus. Here [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.flush] is called<br />
-before <code>exit()</code>. Without <code>g_dbus_connection_flush()</code>, the ‘quit’ action<br />
+<p>The following code which runs in a remote app instance, shows an
+example of a ‘quit’ action being activated on the primary app
+instance over D-Bus. Here [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.DBusConnection.flush] is called
+before <code>exit()</code>. Without <code>g_dbus_connection_flush()</code>, the ‘quit’ action
 may fail to be activated on the primary instance.</p>
-<pre class="code c"><code class="c">// call ‘quit’ action on primary instance
+<pre class="code language-c"><code class="language-c">// call ‘quit’ action on primary instance
 g_action_group_activate_action (G_ACTION_GROUP (app), &quot;quit&quot;, NULL);
 
 // make sure the action is activated now
@@ -835,12 +835,12 @@ exit (0);
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Request for the state of the named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted --> to be<br />
+    <p>Request for the state of the named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted --> to be
 changed to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>The action must be stateful and <!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be of the correct type.<br />
+<p>The action must be stateful and <!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be of the correct type.
 See [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_type].</p>
-<p>This call merely requests a change.  The action may refuse to change<br />
-its state or may change its state to something other than <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
+<p>This call merely requests a change.  The action may refuse to change
+its state or may change its state to something other than <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
 See [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_hint].</p>
 <p>If the <!-- raw HTML omitted -->value<!-- raw HTML omitted --> GVariant is floating, it is consumed.</p>
 
@@ -912,7 +912,7 @@ See [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if the named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted --> is currently enabled.</p>
-<p>An action must be enabled in order to be activated or in order to<br />
+<p>An action must be enabled in order to be activated or in order to
 have its state changed from outside callers.</p>
 
 
@@ -971,15 +971,15 @@ have its state changed from outside callers.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queries the type of the parameter that must be given when activating<br />
+    <p>Queries the type of the parameter that must be given when activating
 the named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>When activating the action using [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.activate_action],<br />
-the [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] given to that function must be of the type returned<br />
+<p>When activating the action using [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.activate_action],
+the [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] given to that function must be of the type returned
 by this function.</p>
-<p>In the case that this function returns <code>NULL</code>, you must not give any<br />
+<p>In the case that this function returns <code>NULL</code>, you must not give any
 [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant], but <code>NULL</code> instead.</p>
-<p>The parameter type of a particular action will never change but it is<br />
-possible for an action to be removed and for a new action to be added<br />
+<p>The parameter type of a particular action will never change but it is
+possible for an action to be removed and for a new action to be added
 with the same name but a different parameter type.</p>
 
 
@@ -1039,10 +1039,10 @@ with the same name but a different parameter type.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Queries the current state of the named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>If the action is not stateful then <code>NULL</code> will be returned.  If the<br />
-action is stateful then the type of the return value is the type<br />
+<p>If the action is not stateful then <code>NULL</code> will be returned.  If the
+action is stateful then the type of the return value is the type
 given by [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_type].</p>
-<p>The return value (if non-<code>NULL</code>) should be freed with<br />
+<p>The return value (if non-<code>NULL</code>) should be freed with
 [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.unref] when it is no longer required.</p>
 
 
@@ -1101,19 +1101,19 @@ given by [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGrou
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Requests a hint about the valid range of values for the state of the<br />
+    <p>Requests a hint about the valid range of values for the state of the
 named action within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>If <code>NULL</code> is returned it either means that the action is not stateful<br />
-or that there is no hint about the valid range of values for the<br />
+<p>If <code>NULL</code> is returned it either means that the action is not stateful
+or that there is no hint about the valid range of values for the
 state of the action.</p>
-<p>If a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] array is returned then each item in the array is a<br />
-possible value for the state.  If a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] pair (ie: two-tuple) is<br />
-returned then the tuple specifies the inclusive lower and upper bound<br />
+<p>If a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] array is returned then each item in the array is a
+possible value for the state.  If a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] pair (ie: two-tuple) is
+returned then the tuple specifies the inclusive lower and upper bound
 of valid values for the state.</p>
-<p>In any case, the information is merely a hint.  It may be possible to<br />
-have a state value outside of the hinted range and setting a value<br />
+<p>In any case, the information is merely a hint.  It may be possible to
+have a state value outside of the hinted range and setting a value
 within the range may fail.</p>
-<p>The return value (if non-<code>NULL</code>) should be freed with<br />
+<p>The return value (if non-<code>NULL</code>) should be freed with
 [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.unref] when it is no longer required.</p>
 
 
@@ -1172,18 +1172,18 @@ within the range may fail.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queries the type of the state of the named action within<br />
+    <p>Queries the type of the state of the named action within
 <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>If the action is stateful then this function returns the<br />
-[type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType] of the state.  All calls to<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.change_action_state] must give a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] of this<br />
-type and [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state] will return a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant]<br />
+<p>If the action is stateful then this function returns the
+[type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType] of the state.  All calls to
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.change_action_state] must give a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant] of this
+type and [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state] will return a [type<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant]
 of the same type.</p>
-<p>If the action is not stateful then this function will return <code>NULL</code>.<br />
-In that case, [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state] will return <code>NULL</code><br />
+<p>If the action is not stateful then this function will return <code>NULL</code>.
+In that case, [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state] will return <code>NULL</code>
 and you must not call [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.change_action_state].</p>
-<p>The state type of a particular action will never change but it is<br />
-possible for an action to be removed and for a new action to be added<br />
+<p>The state type of a particular action will never change but it is
+possible for an action to be removed and for a new action to be added
 with the same name but a different state type.</p>
 
 
@@ -1301,7 +1301,7 @@ with the same name but a different state type.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Lists the actions contained within <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>The caller is responsible for freeing the list with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.strfreev] when<br />
+<p>The caller is responsible for freeing the list with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.strfreev] when
 it is no longer required.</p>
 
 
@@ -1320,7 +1320,7 @@ it is no longer required.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>NULL</code>-terminated array<br />
+        <div class='inline'><p>a <code>NULL</code>-terminated array
 of the names of the actions in the group</p>
 </div>
       
@@ -1343,26 +1343,26 @@ of the names of the actions in the group</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Queries all aspects of the named action within an <!-- raw HTML omitted -->action_group<!-- raw HTML omitted -->.</p>
-<p>This function acquires the information available from<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.has_action], [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_enabled],<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_parameter_type],<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_type],<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_hint] and<br />
+<p>This function acquires the information available from
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.has_action], [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_enabled],
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_parameter_type],
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_type],
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state_hint] and
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup.get_action_state] with a single function call.</p>
 <p>This provides two main benefits.</p>
-<p>The first is the improvement in efficiency that comes with not having<br />
-to perform repeated lookups of the action in order to discover<br />
-different things about it.  The second is that implementing<br />
-[type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup] can now be done by only overriding this one virtual<br />
+<p>The first is the improvement in efficiency that comes with not having
+to perform repeated lookups of the action in order to discover
+different things about it.  The second is that implementing
+[type<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ActionGroup] can now be done by only overriding this one virtual
 function.</p>
-<p>The interface provides a default implementation of this function that<br />
-calls the individual functions, as required, to fetch the<br />
-information.  The interface also provides default implementations of<br />
-those functions that call this function.  All implementations,<br />
+<p>The interface provides a default implementation of this function that
+calls the individual functions, as required, to fetch the
+information.  The interface also provides default implementations of
+those functions that call this function.  All implementations,
 therefore, must override either this function or all of the others.</p>
-<p>If the action exists, <code>TRUE</code> is returned and any of the requested<br />
-fields (as indicated by having a non-<code>NULL</code> reference passed in) are<br />
-filled.  If the action doesn’t exist, <code>FALSE</code> is returned and the<br />
+<p>If the action exists, <code>TRUE</code> is returned and any of the requested
+fields (as indicated by having a non-<code>NULL</code> reference passed in) are
+filled.  If the action doesn’t exist, <code>FALSE</code> is returned and the
 fields may or may not have been modified.</p>
 
 
@@ -1492,7 +1492,7 @@ fields may or may not have been modified.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

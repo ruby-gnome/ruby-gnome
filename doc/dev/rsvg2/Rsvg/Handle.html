@@ -1376,8 +1376,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle] with flags <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->.  After calling this function,<br />
-you can feed the resulting handle with SVG data by using<br />
+    <p>Creates a new [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle] with flags <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->.  After calling this function,
+you can feed the resulting handle with SVG data by using
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.read_stream_sync].</p>
 
 
@@ -1563,7 +1563,7 @@ you can feed the resulting handle with SVG data by using<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Set the base URI for <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> from <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.</p>
-<p>Note: This function may only be called before [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.write] or<br />
+<p>Note: This function may only be called before [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.write] or
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.read_stream_sync] have been called.</p>
 
 
@@ -1618,7 +1618,7 @@ you can feed the resulting handle with SVG data by using<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Base URI, to be used to resolve relative references for resources.  See the section<br />
+    <p>Base URI, to be used to resolve relative references for resources.  See the section
 &quot;Security and locations of referenced files&quot; for details.</p>
 
 
@@ -1658,7 +1658,7 @@ you can feed the resulting handle with SVG data by using<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Base URI, to be used to resolve relative references for resources.  See the section<br />
+    <p>Base URI, to be used to resolve relative references for resources.  See the section
 &quot;Security and locations of referenced files&quot; for details.</p>
 
 
@@ -1726,14 +1726,14 @@ you can feed the resulting handle with SVG data by using<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets a cancellable object that can be used to interrupt rendering<br />
-while the handle is being rendered in another thread.  For example,<br />
-you can set a cancellable from your main thread, spawn a thread to<br />
-do the rendering, and interrupt the rendering from the main thread<br />
+    <p>Sets a cancellable object that can be used to interrupt rendering
+while the handle is being rendered in another thread.  For example,
+you can set a cancellable from your main thread, spawn a thread to
+do the rendering, and interrupt the rendering from the main thread
 by calling g_cancellable_cancel().</p>
-<p>If rendering is interrupted, the corresponding call to<br />
-rsvg_handle_render_document() (or any of the other rendering<br />
-functions) will return an error with domain <code>G_IO_ERROR</code>, and code<br />
+<p>If rendering is interrupted, the corresponding call to
+rsvg_handle_render_document() (or any of the other rendering
+functions) will return an error with domain <code>G_IO_ERROR</code>, and code
 <code>G_IO_ERROR_CANCELLED</code>.</p>
 
 
@@ -1788,13 +1788,13 @@ functions) will return an error with domain <code>G_IO_ERROR</code>, and code<br
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This is used after calling [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.write] to indicate that there is no more data<br />
-to consume, and to start the actual parsing of the SVG document.  The only reason to<br />
-call this function is if you use use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.write] to feed data into the <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->;<br />
-if you use the other methods like [ctor<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.new_from_file] or<br />
+    <p>This is used after calling [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.write] to indicate that there is no more data
+to consume, and to start the actual parsing of the SVG document.  The only reason to
+call this function is if you use use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.write] to feed data into the <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->;
+if you use the other methods like [ctor<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.new_from_file] or
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.read_stream_sync], then you do not need to call this function.</p>
-<p>This will return <code>TRUE</code> if the loader closed successfully and the<br />
-SVG data was parsed correctly.  Note that <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> isn't freed until<br />
+<p>This will return <code>TRUE</code> if the loader closed successfully and the
+SVG data was parsed correctly.  Note that <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> isn't freed until
 [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.unref] is called.</p>
 
 
@@ -1940,10 +1940,10 @@ SVG data was parsed correctly.  Note that <!-- raw HTML omitted -->handle<!-- ra
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the DPI at which the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> will be rendered. Common values are<br />
+    <p>Sets the DPI at which the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> will be rendered. Common values are
 75, 90, and 300 DPI.</p>
-<p>Passing a number &lt;= 0 to <!-- raw HTML omitted -->dpi<!-- raw HTML omitted --> will reset the DPI to whatever the default<br />
-value happens to be, but since [id<!-- raw HTML omitted -->rsvg_set_default_dpi<!-- raw HTML omitted -->] is deprecated, please<br />
+<p>Passing a number &lt;= 0 to <!-- raw HTML omitted -->dpi<!-- raw HTML omitted --> will reset the DPI to whatever the default
+value happens to be, but since [id<!-- raw HTML omitted -->rsvg_set_default_dpi<!-- raw HTML omitted -->] is deprecated, please
 do not pass values &lt;= 0 to this function.</p>
 
 
@@ -1999,7 +1999,7 @@ do not pass values &lt;= 0 to this function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Horizontal resolution in dots per inch.</p>
-<p>The default is 90.  Note that current CSS assumes a default of 96,<br />
+<p>The default is 90.  Note that current CSS assumes a default of 96,
 so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 
 
@@ -2040,7 +2040,7 @@ so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Horizontal resolution in dots per inch.</p>
-<p>The default is 90.  Note that current CSS assumes a default of 96,<br />
+<p>The default is 90.  Note that current CSS assumes a default of 96,
 so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 
 
@@ -2109,7 +2109,7 @@ so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Horizontal resolution in dots per inch.</p>
-<p>The default is 90.  Note that current CSS assumes a default of 96,<br />
+<p>The default is 90.  Note that current CSS assumes a default of 96,
 so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 
 
@@ -2150,7 +2150,7 @@ so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Horizontal resolution in dots per inch.</p>
-<p>The default is 90.  Note that current CSS assumes a default of 96,<br />
+<p>The default is 90.  Note that current CSS assumes a default of 96,
 so you may want to set it to <code>96.0</code> before rendering the handle.</p>
 
 
@@ -2218,7 +2218,7 @@ so you may want to set it to <code>96.0</code> before rendering the handle.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Exact width, in pixels, of the rendered SVG before calling the size callback<br />
+    <p>Exact width, in pixels, of the rendered SVG before calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -2258,7 +2258,7 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Exact width, in pixels, of the rendered SVG before calling the size callback<br />
+    <p>Exact width, in pixels, of the rendered SVG before calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -2326,7 +2326,7 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Exact height, in pixels, of the rendered SVG before calling the size callback<br />
+    <p>Exact height, in pixels, of the rendered SVG before calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -2366,7 +2366,7 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Exact height, in pixels, of the rendered SVG before calling the size callback<br />
+    <p>Exact height, in pixels, of the rendered SVG before calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -2575,9 +2575,9 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Get the SVG's size. Do not call from within the size_func callback, because<br />
+    <p>Get the SVG's size. Do not call from within the size_func callback, because
 an infinite loop will occur.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in
 pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi] beforehand.</p>
 
 
@@ -2632,14 +2632,14 @@ pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omi
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Get the size of a subelement of the SVG file. Do not call from within the<br />
+    <p>Get the size of a subelement of the SVG file. Do not call from within the
 size_func callback, because an infinite loop will occur.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in
 pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi] beforehand.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
-has an <code>id=&quot;foo&quot;</code> attribute.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
+has an <code>id=&quot;foo&quot;</code> attribute.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
 URL's fragment ID.  Alternatively, pass <code>NULL</code> to use the whole SVG.</p>
 
 
@@ -2714,30 +2714,30 @@ URL's fragment ID.  Alternatively, pass <code>NULL</code> to use the whole SVG.<
 </h3><div class="docstring">
   <div class="discussion">
     <p>Computes the ink rectangle and logical rectangle of a single SVG element.</p>
-<p>While <code>rsvg_handle_get_geometry_for_layer</code> computes the geometry of an SVG element subtree with<br />
-its transformation matrix, this other function will compute the element's geometry<br />
-as if it were being rendered under an identity transformation by itself.  That is,<br />
+<p>While <code>rsvg_handle_get_geometry_for_layer</code> computes the geometry of an SVG element subtree with
+its transformation matrix, this other function will compute the element's geometry
+as if it were being rendered under an identity transformation by itself.  That is,
 the resulting geometry is as if the element got extracted by itself from the SVG.</p>
 <p>This function is the counterpart to <code>rsvg_handle_render_element</code>.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
 has an <code>id=&quot;foo&quot;</code> attribute.</p>
-<p>The &quot;ink rectangle&quot; is the bounding box that would be painted<br />
+<p>The &quot;ink rectangle&quot; is the bounding box that would be painted
 for fully- stroked and filled elements.</p>
-<p>The &quot;logical rectangle&quot; just takes into account the unstroked<br />
+<p>The &quot;logical rectangle&quot; just takes into account the unstroked
 paths and text outlines.</p>
-<p>Note that these bounds are not minimum bounds; for example,<br />
+<p>Note that these bounds are not minimum bounds; for example,
 clipping paths are not taken into account.</p>
-<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to measure all<br />
-the elements in the SVG, i.e. to measure everything from the<br />
+<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to measure all
+the elements in the SVG, i.e. to measure everything from the
 root element.</p>
-<p>This operation is not constant-time, as it involves going through all<br />
-the child elements.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
-URL's fragment ID.  Alternatively, pass <code>NULL</code> to compute the geometry for the<br />
-whole SVG.<br />
+<p>This operation is not constant-time, as it involves going through all
+the child elements.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
+URL's fragment ID.  Alternatively, pass <code>NULL</code> to compute the geometry for the
+whole SVG.
 are returned in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
 <p>Panics: this function will panic if the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> is not fully-loaded.</p>
 
@@ -2827,27 +2827,27 @@ the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Computes the ink rectangle and logical rectangle of an SVG element, or the<br />
+    <p>Computes the ink rectangle and logical rectangle of an SVG element, or the
 whole SVG, as if the whole SVG were rendered to a specific viewport.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
 has an <code>id=&quot;foo&quot;</code> attribute.</p>
-<p>The &quot;ink rectangle&quot; is the bounding box that would be painted<br />
+<p>The &quot;ink rectangle&quot; is the bounding box that would be painted
 for fully-stroked and filled elements.</p>
-<p>The &quot;logical rectangle&quot; just takes into account the unstroked<br />
+<p>The &quot;logical rectangle&quot; just takes into account the unstroked
 paths and text outlines.</p>
-<p>Note that these bounds are not minimum bounds; for example,<br />
+<p>Note that these bounds are not minimum bounds; for example,
 clipping paths are not taken into account.</p>
-<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to measure all<br />
-the elements in the SVG, i.e. to measure everything from the<br />
+<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to measure all
+the elements in the SVG, i.e. to measure everything from the
 root element.</p>
-<p>This operation is not constant-time, as it involves going through all<br />
-the child elements.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
-URL's fragment ID.  Alternatively, pass <code>NULL</code> to compute the geometry for the<br />
-whole SVG.<br />
+<p>This operation is not constant-time, as it involves going through all
+the child elements.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
+URL's fragment ID.  Alternatively, pass <code>NULL</code> to compute the geometry for the
+whole SVG.
 are returned in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
 <p>Panics: this function will panic if the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> is not fully-loaded.</p>
 
@@ -2953,34 +2953,34 @@ the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot
 </h3><div class="docstring">
   <div class="discussion">
     <p>In simple terms, queries the <code>width</code>, <code>height</code>, and <code>viewBox</code> attributes in an SVG document.</p>
-<p>If you are calling this function to compute a scaling factor to render the SVG,<br />
-consider simply using [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document] instead; it will do the<br />
+<p>If you are calling this function to compute a scaling factor to render the SVG,
+consider simply using [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document] instead; it will do the
 scaling computations automatically.</p>
-<p>Before librsvg 2.54.0, the <code>out_has_width</code> and <code>out_has_height</code> arguments would be set to true or false<br />
+<p>Before librsvg 2.54.0, the <code>out_has_width</code> and <code>out_has_height</code> arguments would be set to true or false
 depending on whether the SVG document actually had <code>width</code> and <code>height</code> attributes, respectively.</p>
-<p>However, since librsvg 2.54.0, <code>width</code> and <code>height</code> are now <a href="https://www.w3.org/TR/SVG2/geometry.html">geometry<br />
-properties</a> per the SVG2 specification; they<br />
-are not plain attributes.  SVG2 made it so that the initial value of those properties<br />
-is <code>auto</code>, which is equivalent to specifing a value of <code>100%</code>.  In this sense, even SVG<br />
-documents which lack <code>width</code> or <code>height</code> attributes semantically have to make them<br />
-default to <code>100%</code>.  This is why since librsvg 2.54.0, <code>out_has_width</code> and<br />
-<code>out_has_heigth</code> are always returned as <code>TRUE</code>, since with SVG2 all documents <em>have</em> a<br />
+<p>However, since librsvg 2.54.0, <code>width</code> and <code>height</code> are now <a href="https://www.w3.org/TR/SVG2/geometry.html">geometry
+properties</a> per the SVG2 specification; they
+are not plain attributes.  SVG2 made it so that the initial value of those properties
+is <code>auto</code>, which is equivalent to specifing a value of <code>100%</code>.  In this sense, even SVG
+documents which lack <code>width</code> or <code>height</code> attributes semantically have to make them
+default to <code>100%</code>.  This is why since librsvg 2.54.0, <code>out_has_width</code> and
+<code>out_has_heigth</code> are always returned as <code>TRUE</code>, since with SVG2 all documents <em>have</em> a
 default width and height of <code>100%</code>.</p>
-<p>As an example, the following SVG element has a <code>width</code> of 100 pixels and a <code>height</code> of 400 pixels, but no <code>viewBox</code>.  This<br />
+<p>As an example, the following SVG element has a <code>width</code> of 100 pixels and a <code>height</code> of 400 pixels, but no <code>viewBox</code>.  This
 function will return those sizes in <code>out_width</code> and <code>out_height</code>, and set <code>out_has_viewbox</code> to <code>FALSE</code>.</p>
 <pre class="code ruby"><code class="ruby">&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;100&quot; height=&quot;400&quot;&gt;
 </code></pre>
-<p>Conversely, the following element has a <code>viewBox</code>, but no <code>width</code> or <code>height</code>.  This function will<br />
-set <code>out_has_viewbox</code> to <code>TRUE</code>, and it will also set <code>out_has_width</code> and <code>out_has_height</code> to <code>TRUE</code> but<br />
+<p>Conversely, the following element has a <code>viewBox</code>, but no <code>width</code> or <code>height</code>.  This function will
+set <code>out_has_viewbox</code> to <code>TRUE</code>, and it will also set <code>out_has_width</code> and <code>out_has_height</code> to <code>TRUE</code> but
 return both length values as <code>100%</code>.</p>
 <pre class="code ruby"><code class="ruby">&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 400&quot;&gt;
 </code></pre>
-<p>Note that the <code>RsvgLength</code> return values have <code>RsvgUnits</code> in them; you should<br />
-not assume that they are always in pixels.  For example, the following SVG element<br />
+<p>Note that the <code>RsvgLength</code> return values have <code>RsvgUnits</code> in them; you should
+not assume that they are always in pixels.  For example, the following SVG element
 will return width and height values whose <code>units</code> fields are <code>RSVG_UNIT_MM</code>.</p>
 <pre class="code ruby"><code class="ruby">&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;210mm&quot; height=&quot;297mm&quot;&gt;
 </code></pre>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
 <p>Panics: this function will panic if the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> is not fully-loaded.</p>
 
@@ -3112,30 +3112,30 @@ the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot
 </h3><div class="docstring">
   <div class="discussion">
     <p>Converts an SVG document's intrinsic dimensions to pixels, and returns the result.</p>
-<p>This function is able to extract the size in pixels from an SVG document if the<br />
-document has both <code>width</code> and <code>height</code> attributes<br />
-with physical units (px, in, cm, mm, pt, pc) or font-based units (em, ex).  For<br />
-physical units, the dimensions are normalized to pixels using the dots-per-inch (DPI)<br />
-value set previously with [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].  For font-based units, this function<br />
-uses the computed value of the <code>font-size</code> property for the toplevel<br />
+<p>This function is able to extract the size in pixels from an SVG document if the
+document has both <code>width</code> and <code>height</code> attributes
+with physical units (px, in, cm, mm, pt, pc) or font-based units (em, ex).  For
+physical units, the dimensions are normalized to pixels using the dots-per-inch (DPI)
+value set previously with [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].  For font-based units, this function
+uses the computed value of the <code>font-size</code> property for the toplevel
 <code>&lt;svg&gt;</code> element.  In those cases, this function returns <code>TRUE</code>.</p>
-<p>For historical reasons, the default DPI is 90.  Current CSS assumes a default DPI of 96, so<br />
-you may want to set the DPI of a [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle] immediately after creating it with<br />
+<p>For historical reasons, the default DPI is 90.  Current CSS assumes a default DPI of 96, so
+you may want to set the DPI of a [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle] immediately after creating it with
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].</p>
-<p>This function is not able to extract the size in pixels directly from the intrinsic<br />
-dimensions of the SVG document if the <code>width</code> or<br />
-<code>height</code> are in percentage units (or if they do not exist, in which<br />
-case the SVG spec mandates that they default to 100%), as these require a<br />
-<!-- raw HTML omitted -->viewport<!-- raw HTML omitted --> to be resolved to a final size.  In this case, the<br />
+<p>This function is not able to extract the size in pixels directly from the intrinsic
+dimensions of the SVG document if the <code>width</code> or
+<code>height</code> are in percentage units (or if they do not exist, in which
+case the SVG spec mandates that they default to 100%), as these require a
+<!-- raw HTML omitted -->viewport<!-- raw HTML omitted --> to be resolved to a final size.  In this case, the
 function returns <code>FALSE</code>.</p>
-<p>For example, the following document fragment has intrinsic dimensions that will resolve<br />
+<p>For example, the following document fragment has intrinsic dimensions that will resolve
 to 20x30 pixels.</p>
 <pre class="code ruby"><code class="ruby">&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;20&quot; height=&quot;30&quot;/&gt;
 </code></pre>
 <p>Similarly, if the DPI is set to 96, this document will resolve to 192×288 pixels (i.e. 96×2 × 96×3).</p>
 <pre class="code ruby"><code class="ruby">&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;2in&quot; height=&quot;3in&quot;/&gt;
 </code></pre>
-<p>The dimensions of the following documents cannot be resolved to pixels directly, and<br />
+<p>The dimensions of the following documents cannot be resolved to pixels directly, and
 this function would return <code>FALSE</code> for them:</p>
 <pre class="code ruby"><code class="ruby">&lt;!-- Needs a viewport against which to compute the percentages. --&gt;
 &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;100%&quot; height=&quot;100%&quot;/&gt;
@@ -3144,14 +3144,14 @@ this function would return <code>FALSE</code> for them:</p>
      needs to be fitted within a viewport. --&gt;
 &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 200&quot;/&gt;
 </code></pre>
-<p>Instead of querying an SVG document's size, applications are encouraged to render SVG<br />
-documents to a size chosen by the application, by passing a suitably-sized viewport to<br />
-[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document].<br />
-<!-- raw HTML omitted -->out_width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->out_height<!-- raw HTML omitted --> will be set accordingly.  Note that the dimensions are<br />
-floating-point numbers, so your application can know the exact size of an SVG document.<br />
-To get integer dimensions, you should use <code>ceil()</code> to round up to the nearest integer<br />
-(just using <code>round()</code>, may may chop off pixels with fractional coverage).  If the<br />
-dimensions cannot be converted to pixels, returns <code>FALSE</code> and puts 0.0 in both<br />
+<p>Instead of querying an SVG document's size, applications are encouraged to render SVG
+documents to a size chosen by the application, by passing a suitably-sized viewport to
+[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document].
+<!-- raw HTML omitted -->out_width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->out_height<!-- raw HTML omitted --> will be set accordingly.  Note that the dimensions are
+floating-point numbers, so your application can know the exact size of an SVG document.
+To get integer dimensions, you should use <code>ceil()</code> to round up to the nearest integer
+(just using <code>round()</code>, may may chop off pixels with fractional coverage).  If the
+dimensions cannot be converted to pixels, returns <code>FALSE</code> and puts 0.0 in both
 <!-- raw HTML omitted -->out_width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->out_height<!-- raw HTML omitted -->.</p>
 
 
@@ -3225,22 +3225,22 @@ dimensions cannot be converted to pixels, returns <code>FALSE</code> and puts 0.
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a <code>GdkPixbuf</code> the same size as the entire SVG loaded into <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->, but<br />
-only renders the sub-element that has the specified <!-- raw HTML omitted -->id<!-- raw HTML omitted --> (and all its<br />
-sub-sub-elements recursively).  If <!-- raw HTML omitted -->id<!-- raw HTML omitted --> is <code>NULL</code>, this function renders the<br />
+    <p>Creates a <code>GdkPixbuf</code> the same size as the entire SVG loaded into <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->, but
+only renders the sub-element that has the specified <!-- raw HTML omitted -->id<!-- raw HTML omitted --> (and all its
+sub-sub-elements recursively).  If <!-- raw HTML omitted -->id<!-- raw HTML omitted --> is <code>NULL</code>, this function renders the
 whole SVG.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s dots-per-inch value (DPI) to compute the<br />
-&quot;natural size&quot; of the document in pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi]<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s dots-per-inch value (DPI) to compute the
+&quot;natural size&quot; of the document in pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi]
 beforehand.</p>
-<p>If you need to render an image which is only big enough to fit a particular<br />
+<p>If you need to render an image which is only big enough to fit a particular
 sub-element of the SVG, consider using [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_element].</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
 has an <code>id=&quot;foo&quot;</code> attribute.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
-the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
-URL's fragment ID.  Alternatively, pass <code>NULL</code> to use the whole SVG.<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
+the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
+URL's fragment ID.  Alternatively, pass <code>NULL</code> to use the whole SVG.
 during rendering.</p>
 
 
@@ -3299,14 +3299,14 @@ during rendering.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Get the position of a subelement of the SVG file. Do not call from within<br />
+    <p>Get the position of a subelement of the SVG file. Do not call from within
 the size_func callback, because an infinite loop will occur.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in
 pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi] beforehand.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
-has an <code>id=&quot;foo&quot;</code> attribute.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
+has an <code>id=&quot;foo&quot;</code> attribute.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
 URL's fragment ID.  Alternatively, pass nil to use the whole SVG.</p>
 
 
@@ -3381,10 +3381,10 @@ URL's fragment ID.  Alternatively, pass nil to use the whole SVG.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks whether the element <!-- raw HTML omitted -->id<!-- raw HTML omitted --> exists in the SVG document.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
-has an <code>id=&quot;foo&quot;</code> attribute.<br />
-character), for example, <code>#layer1</code>.  This notation corresponds to a URL's<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
+has an <code>id=&quot;foo&quot;</code> attribute.
+character), for example, <code>#layer1</code>.  This notation corresponds to a URL's
 fragment ID.</p>
 
 
@@ -3443,7 +3443,7 @@ fragment ID.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Height, in pixels, of the rendered SVG after calling the size callback<br />
+    <p>Height, in pixels, of the rendered SVG after calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -3483,7 +3483,7 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Height, in pixels, of the rendered SVG after calling the size callback<br />
+    <p>Height, in pixels, of the rendered SVG after calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -3551,8 +3551,8 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle] with flags <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->.  After calling this function,<br />
-you can feed the resulting handle with SVG data by using<br />
+    <p>Creates a new [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle] with flags <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->.  After calling this function,
+you can feed the resulting handle with SVG data by using
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.read_stream_sync].</p>
 
 
@@ -3625,7 +3625,7 @@ you can feed the resulting handle with SVG data by using<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Do not call this function.  This is intended for librsvg's internal<br />
+    <p>Do not call this function.  This is intended for librsvg's internal
 test suite only.</p>
 
 
@@ -3786,13 +3786,13 @@ test suite only.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the pixbuf loaded by <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  The pixbuf returned will be reffed, so<br />
+    <p>Returns the pixbuf loaded by <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  The pixbuf returned will be reffed, so
 the caller of this function must assume that ref.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s dots-per-inch value (DPI) to compute the<br />
-&quot;natural size&quot; of the document in pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi]<br />
-beforehand.<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s dots-per-inch value (DPI) to compute the
+&quot;natural size&quot; of the document in pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi]
+beforehand.
 during rendering.</p>
 
 
@@ -3832,13 +3832,13 @@ during rendering.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the pixbuf loaded by <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  The pixbuf returned will be reffed, so<br />
+    <p>Returns the pixbuf loaded by <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  The pixbuf returned will be reffed, so
 the caller of this function must assume that ref.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s dots-per-inch value (DPI) to compute the<br />
-&quot;natural size&quot; of the document in pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi]<br />
-beforehand.<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s dots-per-inch value (DPI) to compute the
+&quot;natural size&quot; of the document in pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi]
+beforehand.
 during rendering.</p>
 
 
@@ -3879,14 +3879,14 @@ during rendering.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Reads <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> and writes the data from it to <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.</p>
-<p>Before calling this function, you may need to call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_uri]<br />
-or [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_gfile] to set the &quot;base file&quot; for resolving<br />
-references to external resources.  SVG elements like<br />
-<code>&lt;image&gt;</code> which reference external resources will be<br />
+<p>Before calling this function, you may need to call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_uri]
+or [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_gfile] to set the &quot;base file&quot; for resolving
+references to external resources.  SVG elements like
+<code>&lt;image&gt;</code> which reference external resources will be
 resolved relative to the location you specify with those functions.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not <code>NULL</code>, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the<br />
-operation was cancelled, the error <code>G_IO_ERROR_CANCELLED</code> will be<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not <code>NULL</code>, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the
+operation was cancelled, the error <code>G_IO_ERROR_CANCELLED</code> will be
 returned.</p>
 
 
@@ -3939,7 +3939,7 @@ returned.</p>
       
       
         &mdash;
-        <div class='inline'><p><code>TRUE</code> if reading <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> succeeded, or <code>FALSE</code> otherwise<br />
+        <div class='inline'><p><code>TRUE</code> if reading <!-- raw HTML omitted -->stream<!-- raw HTML omitted --> succeeded, or <code>FALSE</code> otherwise
 with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> filled in</p>
 </div>
       
@@ -3961,47 +3961,47 @@ with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> filled in</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Draws a loaded SVG handle to a Cairo context.  Please try to use<br />
-[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document] instead, which allows you to pick the size<br />
+    <p>Draws a loaded SVG handle to a Cairo context.  Please try to use
+[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document] instead, which allows you to pick the size
 at which the document will be rendered.</p>
 <p>Historically this function has picked a size by itself, based on the following rules:</p>
 <ul>
 <li>
-<p>If the SVG document has both <code>width</code> and <code>height</code><br />
-attributes with physical units (px, in, cm, mm, pt, pc) or font-based units (em,<br />
-ex), the function computes the size directly based on the dots-per-inch (DPI) you<br />
-have configured with [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].  This is the same approach as<br />
+<p>If the SVG document has both <code>width</code> and <code>height</code>
+attributes with physical units (px, in, cm, mm, pt, pc) or font-based units (em,
+ex), the function computes the size directly based on the dots-per-inch (DPI) you
+have configured with [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].  This is the same approach as
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.get_intrinsic_size_in_pixels].</p>
 </li>
 <li>
-<p>Otherwise, if there is a <code>viewBox</code> attribute and both<br />
-<code>width</code> and <code>height</code> are set to<br />
-<code>100%</code> (or if they don't exist at all and thus default to 100%),<br />
-the function uses the width and height of the <code>viewBox</code> as a pixel size.  This<br />
+<p>Otherwise, if there is a <code>viewBox</code> attribute and both
+<code>width</code> and <code>height</code> are set to
+<code>100%</code> (or if they don't exist at all and thus default to 100%),
+the function uses the width and height of the <code>viewBox</code> as a pixel size.  This
 produces a rendered document with the correct aspect ratio.</p>
 </li>
 <li>
-<p>Otherwise, this function computes the extents of every graphical object in the SVG<br />
-document to find the total extents.  This is moderately expensive, but no more expensive<br />
+<p>Otherwise, this function computes the extents of every graphical object in the SVG
+document to find the total extents.  This is moderately expensive, but no more expensive
 than rendering the whole document, for example.</p>
 </li>
 <li>
-<p>This function cannot deal with percentage-based units for <code>width</code><br />
-and <code>height</code> because there is no viewport against which they could<br />
-be resolved; that is why it will compute the extents of objects in that case.  This<br />
-is why we recommend that you use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document] instead, which takes<br />
+<p>This function cannot deal with percentage-based units for <code>width</code>
+and <code>height</code> because there is no viewport against which they could
+be resolved; that is why it will compute the extents of objects in that case.  This
+is why we recommend that you use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document] instead, which takes
 in a viewport and follows the sizing policy from the web platform.</p>
 </li>
 </ul>
-<p>Drawing will occur with respect to the <!-- raw HTML omitted -->cr<!-- raw HTML omitted -->'s current transformation: for example, if<br />
-the <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> has a rotated current transformation matrix, the whole SVG will be rotated in<br />
+<p>Drawing will occur with respect to the <!-- raw HTML omitted -->cr<!-- raw HTML omitted -->'s current transformation: for example, if
+the <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> has a rotated current transformation matrix, the whole SVG will be rotated in
 the rendered version.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in
 pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi] beforehand.</p>
-<p>Note that <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> must be a Cairo context that is not in an error state, that is,<br />
-<code>cairo_status()</code> must return <code>CAIRO_STATUS_SUCCESS</code> for it.  Cairo can set a<br />
-context to be in an error state in various situations, for example, if it was<br />
-passed an invalid matrix or if it was created for an invalid surface.<br />
+<p>Note that <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> must be a Cairo context that is not in an error state, that is,
+<code>cairo_status()</code> must return <code>CAIRO_STATUS_SUCCESS</code> for it.  Cairo can set a
+context to be in an error state in various situations, for example, if it was
+passed an invalid matrix or if it was created for an invalid surface.
 if a rendering error occurs.</p>
 
 
@@ -4060,55 +4060,55 @@ if a rendering error occurs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Renders a single SVG element in the same place as for a whole SVG document (a &quot;subset&quot;<br />
-of the document).  Please try to use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_layer] instead, which allows<br />
+    <p>Renders a single SVG element in the same place as for a whole SVG document (a &quot;subset&quot;
+of the document).  Please try to use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_layer] instead, which allows
 you to pick the size at which the document with the layer will be rendered.</p>
-<p>This is equivalent to [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_cairo], but it renders only a single<br />
+<p>This is equivalent to [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_cairo], but it renders only a single
 element and its children, as if they composed an individual layer in the SVG.</p>
-<p>Historically this function has picked a size for the whole document by itself, based<br />
+<p>Historically this function has picked a size for the whole document by itself, based
 on the following rules:</p>
 <ul>
 <li>
-<p>If the SVG document has both <code>width</code> and <code>height</code><br />
-attributes with physical units (px, in, cm, mm, pt, pc) or font-based units (em,<br />
-ex), the function computes the size directly based on the dots-per-inch (DPI) you<br />
-have configured with [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].  This is the same approach as<br />
+<p>If the SVG document has both <code>width</code> and <code>height</code>
+attributes with physical units (px, in, cm, mm, pt, pc) or font-based units (em,
+ex), the function computes the size directly based on the dots-per-inch (DPI) you
+have configured with [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi].  This is the same approach as
 [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.get_intrinsic_size_in_pixels].</p>
 </li>
 <li>
-<p>Otherwise, if there is a <code>viewBox</code> attribute and both<br />
-<code>width</code> and <code>height</code> are set to<br />
-<code>100%</code> (or if they don't exist at all and thus default to 100%),<br />
-the function uses the width and height of the <code>viewBox</code> as a pixel size.  This<br />
+<p>Otherwise, if there is a <code>viewBox</code> attribute and both
+<code>width</code> and <code>height</code> are set to
+<code>100%</code> (or if they don't exist at all and thus default to 100%),
+the function uses the width and height of the <code>viewBox</code> as a pixel size.  This
 produces a rendered document with the correct aspect ratio.</p>
 </li>
 <li>
-<p>Otherwise, this function computes the extents of every graphical object in the SVG<br />
-document to find the total extents.  This is moderately expensive, but no more expensive<br />
+<p>Otherwise, this function computes the extents of every graphical object in the SVG
+document to find the total extents.  This is moderately expensive, but no more expensive
 than rendering the whole document, for example.</p>
 </li>
 <li>
-<p>This function cannot deal with percentage-based units for <code>width</code><br />
-and <code>height</code> because there is no viewport against which they could<br />
-be resolved; that is why it will compute the extents of objects in that case.  This<br />
-is why we recommend that you use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_layer] instead, which takes<br />
+<p>This function cannot deal with percentage-based units for <code>width</code>
+and <code>height</code> because there is no viewport against which they could
+be resolved; that is why it will compute the extents of objects in that case.  This
+is why we recommend that you use [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_layer] instead, which takes
 in a viewport and follows the sizing policy from the web platform.</p>
 </li>
 </ul>
-<p>Drawing will occur with respect to the <!-- raw HTML omitted -->cr<!-- raw HTML omitted -->'s current transformation: for example, if<br />
-the <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> has a rotated current transformation matrix, the whole SVG will be rotated in<br />
+<p>Drawing will occur with respect to the <!-- raw HTML omitted -->cr<!-- raw HTML omitted -->'s current transformation: for example, if
+the <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> has a rotated current transformation matrix, the whole SVG will be rotated in
 the rendered version.</p>
-<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in<br />
+<p>This function depends on the [class<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle]'s DPI to compute dimensions in
 pixels, so you should call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_dpi] beforehand.</p>
-<p>Note that <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> must be a Cairo context that is not in an error state, that is,<br />
-<code>cairo_status()</code> must return <code>CAIRO_STATUS_SUCCESS</code> for it.  Cairo can set a<br />
-context to be in an error state in various situations, for example, if it was<br />
+<p>Note that <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> must be a Cairo context that is not in an error state, that is,
+<code>cairo_status()</code> must return <code>CAIRO_STATUS_SUCCESS</code> for it.  Cairo can set a
+context to be in an error state in various situations, for example, if it was
 passed an invalid matrix or if it was created for an invalid surface.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
-has an <code>id=&quot;foo&quot;</code> attribute.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
-URL's fragment ID.  Alternatively, pass <code>NULL</code> to render the whole SVG.<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
+has an <code>id=&quot;foo&quot;</code> attribute.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
+URL's fragment ID.  Alternatively, pass <code>NULL</code> to render the whole SVG.
 if a rendering error occurs.</p>
 
 
@@ -4183,12 +4183,12 @@ if a rendering error occurs.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Renders the whole SVG document fitted to a viewport.</p>
-<p>The <!-- raw HTML omitted -->viewport<!-- raw HTML omitted --> gives the position and size at which the whole SVG document will be<br />
+<p>The <!-- raw HTML omitted -->viewport<!-- raw HTML omitted --> gives the position and size at which the whole SVG document will be
 rendered.  The document is scaled proportionally to fit into this viewport.</p>
-<p>The <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> must be in a <code>CAIRO_STATUS_SUCCESS</code> state, or this function will not<br />
-render anything, and instead will return an error.<br />
+<p>The <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> must be in a <code>CAIRO_STATUS_SUCCESS</code> state, or this function will not
+render anything, and instead will return an error.
 in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
 <p>Panics: this function will panic if the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> is not fully-loaded.</p>
 
@@ -4264,22 +4264,22 @@ the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot
 </h3><div class="docstring">
   <div class="discussion">
     <p>Renders a single SVG element to a given viewport.</p>
-<p>This function can be used to extract individual element subtrees and render them,<br />
-scaled to a given <!-- raw HTML omitted -->element_viewport<!-- raw HTML omitted -->.  This is useful for applications which have<br />
-reusable objects in an SVG and want to render them individually; for example, an<br />
+<p>This function can be used to extract individual element subtrees and render them,
+scaled to a given <!-- raw HTML omitted -->element_viewport<!-- raw HTML omitted -->.  This is useful for applications which have
+reusable objects in an SVG and want to render them individually; for example, an
 SVG full of icons that are meant to be be rendered independently of each other.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
 has an <code>id=&quot;foo&quot;</code> attribute.</p>
-<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to render all<br />
-the elements in the SVG, i.e. to render everything from the<br />
+<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to render all
+the elements in the SVG, i.e. to render everything from the
 root element.</p>
-<p>The <code>element_viewport</code> gives the position and size at which the named element will<br />
-be rendered.  FIXME: mention proportional scaling.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
-URL's fragment ID.  Alternatively, pass <code>NULL</code> to render the whole SVG document tree.<br />
+<p>The <code>element_viewport</code> gives the position and size at which the named element will
+be rendered.  FIXME: mention proportional scaling.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
+URL's fragment ID.  Alternatively, pass <code>NULL</code> to render the whole SVG document tree.
 in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
 <p>Panics: this function will panic if the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> is not fully-loaded.</p>
 
@@ -4370,25 +4370,25 @@ the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot
 </h3><div class="docstring">
   <div class="discussion">
     <p>Renders a single SVG element in the same place as for a whole SVG document.</p>
-<p>The <!-- raw HTML omitted -->viewport<!-- raw HTML omitted --> gives the position and size at which the whole SVG document would be<br />
-rendered.  The document is scaled proportionally to fit into this viewport; hence the<br />
+<p>The <!-- raw HTML omitted -->viewport<!-- raw HTML omitted --> gives the position and size at which the whole SVG document would be
+rendered.  The document is scaled proportionally to fit into this viewport; hence the
 individual layer may be smaller than this.</p>
-<p>This is equivalent to [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document], but it renders only a<br />
-single element and its children, as if they composed an individual layer in<br />
-the SVG.  The element is rendered with the same transformation matrix as it<br />
-has within the whole SVG document.  Applications can use this to re-render a<br />
-single element and repaint it on top of a previously-rendered document, for<br />
+<p>This is equivalent to [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_document], but it renders only a
+single element and its children, as if they composed an individual layer in
+the SVG.  The element is rendered with the same transformation matrix as it
+has within the whole SVG document.  Applications can use this to re-render a
+single element and repaint it on top of a previously-rendered document, for
 example.</p>
-<p>Element IDs should look like an URL fragment identifier; for example, pass<br />
-<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that<br />
+<p>Element IDs should look like an URL fragment identifier; for example, pass
+<code>#foo</code> (hash <code>foo</code>) to get the geometry of the element that
 has an <code>id=&quot;foo&quot;</code> attribute.</p>
-<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to render all<br />
-the elements in the SVG, i.e. to render everything from the<br />
-root element.<br />
-hash character), for example, <code>#layer1</code>.  This notation corresponds to a<br />
-URL's fragment ID.  Alternatively, pass <code>NULL</code> to render the whole SVG document tree.<br />
+<p>You can pass <code>NULL</code> for the <!-- raw HTML omitted -->id<!-- raw HTML omitted --> if you want to render all
+the elements in the SVG, i.e. to render everything from the
+root element.
+hash character), for example, <code>#layer1</code>.  This notation corresponds to a
+URL's fragment ID.  Alternatively, pass <code>NULL</code> to render the whole SVG document tree.
 in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
-<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See<br />
+<p>API ordering: This function must be called on a fully-loaded <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->.  See
 the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot; for details.</p>
 <p>Panics: this function will panic if the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> is not fully-loaded.</p>
 
@@ -4478,10 +4478,10 @@ the section &quot;<a href="class.Handle.html#api-ordering">API ordering</a>&quot
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the DPI at which the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> will be rendered. Common values are<br />
+    <p>Sets the DPI at which the <!-- raw HTML omitted -->handle<!-- raw HTML omitted --> will be rendered. Common values are
 75, 90, and 300 DPI.</p>
-<p>Passing a number &lt;= 0 to <!-- raw HTML omitted -->dpi<!-- raw HTML omitted --> will reset the DPI to whatever the default<br />
-value happens to be, but since [id<!-- raw HTML omitted -->rsvg_set_default_dpi_x_y<!-- raw HTML omitted -->] is deprecated,<br />
+<p>Passing a number &lt;= 0 to <!-- raw HTML omitted -->dpi<!-- raw HTML omitted --> will reset the DPI to whatever the default
+value happens to be, but since [id<!-- raw HTML omitted -->rsvg_set_default_dpi_x_y<!-- raw HTML omitted -->] is deprecated,
 please do not pass values &lt;= 0 to this function.</p>
 
 
@@ -4551,8 +4551,8 @@ please do not pass values &lt;= 0 to this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the sizing function for the <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->, which can be used to override the<br />
-size that librsvg computes for SVG images.  The <!-- raw HTML omitted -->size_func<!-- raw HTML omitted --> is called from the<br />
+    <p>Sets the sizing function for the <!-- raw HTML omitted -->handle<!-- raw HTML omitted -->, which can be used to override the
+size that librsvg computes for SVG images.  The <!-- raw HTML omitted -->size_func<!-- raw HTML omitted --> is called from the
 following functions:</p>
 <ul>
 <li>[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.get_dimensions]</li>
@@ -4561,8 +4561,8 @@ following functions:</p>
 <li>[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_cairo]</li>
 <li>[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.render_cairo_sub]</li>
 </ul>
-<p>Librsvg computes the size of the SVG being rendered, and passes it to the<br />
-<!-- raw HTML omitted -->size_func<!-- raw HTML omitted -->, which may then modify these values to set the final size of the<br />
+<p>Librsvg computes the size of the SVG being rendered, and passes it to the
+<!-- raw HTML omitted -->size_func<!-- raw HTML omitted -->, which may then modify these values to set the final size of the
 generated image.</p>
 
 
@@ -4612,7 +4612,7 @@ generated image.</p>
       
       
         &mdash;
-        <div class='inline'><p>Function to be called to destroy the data passed in <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>Function to be called to destroy the data passed in <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -->,
 or <code>NULL</code>.</p>
 </div>
       
@@ -4649,12 +4649,12 @@ or <code>NULL</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a CSS stylesheet to use for an SVG document.</p>
-<p>The <!-- raw HTML omitted -->css_len<!-- raw HTML omitted --> argument is mandatory; this function will not compute the length<br />
-of the <!-- raw HTML omitted -->css<!-- raw HTML omitted --> string.  This is because a provided stylesheet, which the calling<br />
+<p>The <!-- raw HTML omitted -->css_len<!-- raw HTML omitted --> argument is mandatory; this function will not compute the length
+of the <!-- raw HTML omitted -->css<!-- raw HTML omitted --> string.  This is because a provided stylesheet, which the calling
 program could read from a file, can have nul characters in it.</p>
-<p>During the CSS cascade, the specified stylesheet will be used with a &quot;User&quot;<br />
+<p>During the CSS cascade, the specified stylesheet will be used with a &quot;User&quot;
 <a href="https://drafts.csswg.org/css-cascade-3/#cascading-origins">origin</a>.</p>
-<p>Note that <code>&lt;b&gt;import&lt;/b&gt;</code> rules will not be resolved, except for <code>data:</code> URLs.<br />
+<p>Note that <code>&lt;b&gt;import&lt;/b&gt;</code> rules will not be resolved, except for <code>data:</code> URLs.
 in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
 
 
@@ -4834,7 +4834,7 @@ in the <!-- raw HTML omitted -->error<!-- raw HTML omitted --> argument.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Width, in pixels, of the rendered SVG after calling the size callback<br />
+    <p>Width, in pixels, of the rendered SVG after calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -4874,7 +4874,7 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Width, in pixels, of the rendered SVG after calling the size callback<br />
+    <p>Width, in pixels, of the rendered SVG after calling the size callback
 as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_size_callback].</p>
 
 
@@ -4942,13 +4942,13 @@ as specified by [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Ha
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Loads the next <!-- raw HTML omitted -->count<!-- raw HTML omitted --> bytes of the image.  You can call this function multiple<br />
-times until the whole document is consumed; then you must call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.close]<br />
+    <p>Loads the next <!-- raw HTML omitted -->count<!-- raw HTML omitted --> bytes of the image.  You can call this function multiple
+times until the whole document is consumed; then you must call [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.close]
 to actually parse the document.</p>
-<p>Before calling this function for the first time, you may need to call<br />
-[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_uri] or [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_gfile] to set the &quot;base<br />
-file&quot; for resolving references to external resources.  SVG elements like<br />
-<code>&lt;image&gt;</code> which reference external resources will be<br />
+<p>Before calling this function for the first time, you may need to call
+[method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_uri] or [method<!-- raw HTML omitted -->Rsvg<!-- raw HTML omitted -->.Handle.set_base_gfile] to set the &quot;base
+file&quot; for resolving references to external resources.  SVG elements like
+<code>&lt;image&gt;</code> which reference external resources will be
 resolved relative to the location you specify with those functions.</p>
 
 
@@ -5018,7 +5018,7 @@ resolved relative to the location you specify with those functions.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

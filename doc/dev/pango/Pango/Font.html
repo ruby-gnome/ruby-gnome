@@ -493,7 +493,7 @@
       
       
         &mdash;
-        <div class='inline'><p>a pointer<br />
+        <div class='inline'><p>a pointer
 to an array of <code>PangoFontDescription</code>, may be nil</p>
 </div>
       
@@ -546,8 +546,8 @@ to an array of <code>PangoFontDescription</code>, may be nil</p>
   <div class="discussion">
     <p>Loads data previously created via [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Font.serialize].</p>
 <p>For a discussion of the supported format, see that function.</p>
-<p>Note: to verify that the returned font is identical to<br />
-the one that was serialized, you can compare <!-- raw HTML omitted -->bytes<!-- raw HTML omitted --> to the<br />
+<p>Note: to verify that the returned font is identical to
+the one that was serialized, you can compare <!-- raw HTML omitted -->bytes<!-- raw HTML omitted --> to the
 result of serializing the font again.</p>
 
 
@@ -628,7 +628,7 @@ result of serializing the font again.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns a description of the font, with font size set in points.</p>
-<p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Font.describe_with_absolute_size] if you want<br />
+<p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Font.describe_with_absolute_size] if you want
 the font size in device units.</p>
 
 
@@ -668,7 +668,7 @@ the font size in device units.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a description of the font, with absolute font size set<br />
+    <p>Returns a description of the font, with absolute font size set
 in device units.</p>
 <p>Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Font.describe] if you want the font size in points.</p>
 
@@ -710,7 +710,7 @@ in device units.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the <code>PangoFontFace</code> to which <!-- raw HTML omitted -->font<!-- raw HTML omitted --> belongs.</p>
-<p>Note that this function can return <code>NULL</code> in cases<br />
+<p>Note that this function can return <code>NULL</code> in cases
 where the font outlives its font map.</p>
 
 
@@ -751,13 +751,13 @@ where the font outlives its font map.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the font map for which the font was created.</p>
-<p>Note that the font maintains a <em>weak</em> reference to<br />
-the font map, so if all references to font map are<br />
-dropped, the font map will be finalized even if there<br />
-are fonts created with the font map that are still alive.<br />
+<p>Note that the font maintains a <em>weak</em> reference to
+the font map, so if all references to font map are
+dropped, the font map will be finalized even if there
+are fonts created with the font map that are still alive.
 In that case this function will return nil.</p>
-<p>It is the responsibility of the user to ensure that the<br />
-font map is kept alive. In most uses this is not an issue<br />
+<p>It is the responsibility of the user to ensure that the
+font map is kept alive. In most uses this is not an issue
 as a <code>PangoContext</code> holds a reference to the font map.</p>
 
 
@@ -776,7 +776,7 @@ as a <code>PangoContext</code> holds a reference to the font map.</p>
       
       
         &mdash;
-        <div class='inline'><p>the <code>PangoFontMap</code><br />
+        <div class='inline'><p>the <code>PangoFontMap</code>
 for the font</p>
 </div>
       
@@ -835,7 +835,7 @@ for the font</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly-allocated <code>PangoCoverage</code><br />
+        <div class='inline'><p>a newly-allocated <code>PangoCoverage</code>
 object.</p>
 </div>
       
@@ -858,9 +858,9 @@ object.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Obtain the OpenType features that are provided by the font.</p>
-<p>These are passed to the rendering system, together with features<br />
+<p>These are passed to the rendering system, together with features
 that have been explicitly set via attributes.</p>
-<p>Note that this does not include OpenType features which the<br />
+<p>Note that this does not include OpenType features which the
 rendering system enables by default.</p>
 
 
@@ -946,13 +946,13 @@ rendering system enables by default.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the logical and ink extents of a glyph within a font.</p>
-<p>The coordinate system for each rectangle has its origin at the<br />
-base line and horizontal origin of the character with increasing<br />
-coordinates extending to the right and down. The macros PANGO_ASCENT(),<br />
-PANGO_DESCENT(), PANGO_LBEARING(), and PANGO_RBEARING() can be used to convert<br />
-from the extents rectangle to more traditional font metrics. The units<br />
+<p>The coordinate system for each rectangle has its origin at the
+base line and horizontal origin of the character with increasing
+coordinates extending to the right and down. The macros PANGO_ASCENT(),
+PANGO_DESCENT(), PANGO_LBEARING(), and PANGO_RBEARING() can be used to convert
+from the extents rectangle to more traditional font metrics. The units
 of the rectangles are in 1/PANGO_SCALE of a device unit.</p>
-<p>If <!-- raw HTML omitted -->font<!-- raw HTML omitted --> is nil, this function gracefully sets some sane values in the<br />
+<p>If <!-- raw HTML omitted -->font<!-- raw HTML omitted --> is nil, this function gracefully sets some sane values in the
 output variables and returns.</p>
 
 
@@ -1038,10 +1038,10 @@ output variables and returns.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets overall metric information for a font.</p>
-<p>Since the metrics may be substantially different for different scripts,<br />
-a language tag can be provided to indicate that the metrics should be<br />
+<p>Since the metrics may be substantially different for different scripts,
+a language tag can be provided to indicate that the metrics should be
 retrieved that correspond to the script(s) used by that language.</p>
-<p>If <!-- raw HTML omitted -->font<!-- raw HTML omitted --> is nil, this function gracefully sets some sane values in the<br />
+<p>If <!-- raw HTML omitted -->font<!-- raw HTML omitted --> is nil, this function gracefully sets some sane values in the
 output variables and returns.</p>
 
 
@@ -1061,8 +1061,8 @@ output variables and returns.</p>
       
       
         &mdash;
-        <div class='inline'><p>language tag used to determine which script<br />
-to get the metrics for, or nil to indicate to get the metrics for<br />
+        <div class='inline'><p>language tag used to determine which script
+to get the metrics for, or nil to indicate to get the metrics for
 the entire font.</p>
 </div>
       
@@ -1081,7 +1081,7 @@ the entire font.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>PangoFontMetrics</code> object. The caller must call<br />
+        <div class='inline'><p>a <code>PangoFontMetrics</code> object. The caller must call
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontMetrics.unref] when finished using the object.</p>
 </div>
       
@@ -1162,8 +1162,8 @@ the entire font.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Get a <code>hb_font_t</code> object backing this font.</p>
-<p>Note that the objects returned by this function are cached<br />
-and immutable. If you need to make changes to the <code>hb_font_t</code>,<br />
+<p>Note that the objects returned by this function are cached
+and immutable. If you need to make changes to the <code>hb_font_t</code>,
 use <a href="https://harfbuzz.github.io/harfbuzz-hb-font.html#hb-font-create-sub-font">hb_font_create_sub_font()</a>.</p>
 
 
@@ -1182,7 +1182,7 @@ use <a href="https://harfbuzz.github.io/harfbuzz-hb-font.html#hb-font-create-sub
       
       
         &mdash;
-        <div class='inline'><p>the <code>hb_font_t</code> object<br />
+        <div class='inline'><p>the <code>hb_font_t</code> object
 backing the font</p>
 </div>
       
@@ -1205,10 +1205,10 @@ backing the font</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the languages that are supported by <!-- raw HTML omitted -->font<!-- raw HTML omitted -->.</p>
-<p>If the font backend does not provide this information,<br />
-nil is returned. For the fontconfig backend, this<br />
+<p>If the font backend does not provide this information,
+nil is returned. For the fontconfig backend, this
 corresponds to the FC_LANG member of the FcPattern.</p>
-<p>The returned array is only valid as long as the font<br />
+<p>The returned array is only valid as long as the font
 and its fontmap are valid.</p>
 
 
@@ -1249,9 +1249,9 @@ and its fontmap are valid.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Serializes the <!-- raw HTML omitted -->font<!-- raw HTML omitted --> in a way that can be uniquely identified.</p>
-<p>There are no guarantees about the format of the output across different<br />
+<p>There are no guarantees about the format of the output across different
 versions of Pango.</p>
-<p>The intended use of this function is testing, benchmarking and debugging.<br />
+<p>The intended use of this function is testing, benchmarking and debugging.
 The format is not meant as a permanent storage format.</p>
 <p>To recreate a font from its serialized form, use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Font.deserialize].</p>
 
@@ -1288,7 +1288,7 @@ The format is not meant as a permanent storage format.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

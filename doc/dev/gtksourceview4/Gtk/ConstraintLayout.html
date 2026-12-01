@@ -411,16 +411,16 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a constraint to the layout manager.</p>
-<p>The [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Constraint:source] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Constraint:target]<br />
+<p>The [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Constraint:source] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Constraint:target]
 properties of <code>constraint</code> can be:</p>
 <ul>
-<li>set to <code>NULL</code> to indicate that the constraint refers to the<br />
+<li>set to <code>NULL</code> to indicate that the constraint refers to the
 widget using <code>layout</code></li>
 <li>set to the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget] using <code>layout</code></li>
 <li>set to a child of the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget] using <code>layout</code></li>
 <li>set to a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstraintGuide] that is part of <code>layout</code></li>
 </ul>
-<p>The <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> acquires the ownership of <!-- raw HTML omitted -->constraint<!-- raw HTML omitted --> after calling<br />
+<p>The <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> acquires the ownership of <!-- raw HTML omitted -->constraint<!-- raw HTML omitted --> after calling
 this function.</p>
 
 
@@ -476,8 +476,8 @@ this function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a list of constraints from a VFL description.</p>
-<p>This function is a convenience wrapper around<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstraintLayout.add_constraints_from_descriptionv], using<br />
+<p>This function is a convenience wrapper around
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstraintLayout.add_constraints_from_descriptionv], using
 variadic arguments to populate the view/target map.</p>
 
 
@@ -497,7 +497,7 @@ variadic arguments to populate the view/target map.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of Visual Format Language lines<br />
+        <div class='inline'><p>an array of Visual Format Language lines
 defining a set of constraints</p>
 </div>
       
@@ -573,7 +573,7 @@ defining a set of constraints</p>
       
       
         &mdash;
-        <div class='inline'><p>the name of a view in the VFL description, followed by the<br />
+        <div class='inline'><p>the name of a view in the VFL description, followed by the
 [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstraintTarget] to which it maps</p>
 </div>
       
@@ -607,7 +607,7 @@ defining a set of constraints</p>
       
       
         &mdash;
-        <div class='inline'><p>the list of<br />
+        <div class='inline'><p>the list of
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Constraint]s that were added to the layout</p>
 </div>
       
@@ -631,7 +631,7 @@ defining a set of constraints</p>
   <div class="discussion">
     <p>Creates a list of constraints from a VFL description.</p>
 <p>The Visual Format Language, VFL, is based on Apple's AutoLayout <a href="https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/AutolayoutPG/VisualFormatLanguage.html">VFL</a>.</p>
-<p>The <code>views</code> dictionary is used to match [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstraintTarget]<br />
+<p>The <code>views</code> dictionary is used to match [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ConstraintTarget]
 instances to the symbolic view name inside the VFL.</p>
 <p>The VFL grammar is:</p>
 <pre class="code ruby"><code class="ruby">       &lt;visualFormatString&gt; = (&lt;orientation&gt;)?
@@ -659,9 +659,9 @@ instances to the symbolic view name inside the VFL.</p>
            &lt;positiveNumber&gt; // A positive real number parseable by g_ascii_strtod()
                    &lt;number&gt; // A real number parseable by g_ascii_strtod()
 </code></pre>
-<p><strong>Note</strong>: The VFL grammar used by GTK is slightly different than the one<br />
-defined by Apple, as it can use symbolic values for the constraint's<br />
-strength instead of numeric values; additionally, GTK allows adding<br />
+<p><strong>Note</strong>: The VFL grammar used by GTK is slightly different than the one
+defined by Apple, as it can use symbolic values for the constraint's
+strength instead of numeric values; additionally, GTK allows adding
 simple arithmetic operations inside predicates.</p>
 <p>Examples of VFL descriptions are:</p>
 <pre class="code ruby"><code class="ruby">  // Default spacing
@@ -715,7 +715,7 @@ simple arithmetic operations inside predicates.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of Visual Format Language lines<br />
+        <div class='inline'><p>an array of Visual Format Language lines
 defining a set of constraints</p>
 </div>
       
@@ -776,9 +776,9 @@ defining a set of constraints</p>
       
       
         &mdash;
-        <div class='inline'><p>a dictionary of <code>[ name, target ]</code><br />
-pairs; the <code>name</code> keys map to the view names in the VFL lines, while<br />
-the <code>target</code> values map to children of the widget using a <code>GtkConstraintLayout</code>,<br />
+        <div class='inline'><p>a dictionary of <code>[ name, target ]</code>
+pairs; the <code>name</code> keys map to the view names in the VFL lines, while
+the <code>target</code> values map to children of the widget using a <code>GtkConstraintLayout</code>,
 or guides</p>
 </div>
       
@@ -797,7 +797,7 @@ or guides</p>
       
       
         &mdash;
-        <div class='inline'><p>the list of<br />
+        <div class='inline'><p>the list of
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Constraint] instances that were added to the layout</p>
 </div>
       
@@ -820,9 +820,9 @@ or guides</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a guide to <code>layout</code>.</p>
-<p>A guide can be used as the source or target of constraints,<br />
+<p>A guide can be used as the source or target of constraints,
 like a widget, but it is not visible.</p>
-<p>The <code>layout</code> acquires the ownership of <code>guide</code> after calling<br />
+<p>The <code>layout</code> acquires the ownership of <code>guide</code> after calling
 this function.</p>
 
 
@@ -877,12 +877,12 @@ this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a <code>GListModel</code> to track the constraints that are<br />
+    <p>Returns a <code>GListModel</code> to track the constraints that are
 part of the layout.</p>
-<p>Calling this function will enable extra internal bookkeeping<br />
-to track constraints and emit signals on the returned listmodel.<br />
+<p>Calling this function will enable extra internal bookkeeping
+to track constraints and emit signals on the returned listmodel.
 It may slow down operations a lot.</p>
-<p>Applications should try hard to avoid calling this function<br />
+<p>Applications should try hard to avoid calling this function
 because of the slowdowns.</p>
 
 
@@ -901,7 +901,7 @@ because of the slowdowns.</p>
       
       
         &mdash;
-        <div class='inline'><p>a<br />
+        <div class='inline'><p>a
 <code>GListModel</code> tracking the layout's constraints</p>
 </div>
       
@@ -923,12 +923,12 @@ because of the slowdowns.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a <code>GListModel</code> to track the guides that are<br />
+    <p>Returns a <code>GListModel</code> to track the guides that are
 part of the layout.</p>
-<p>Calling this function will enable extra internal bookkeeping<br />
-to track guides and emit signals on the returned listmodel.<br />
+<p>Calling this function will enable extra internal bookkeeping
+to track guides and emit signals on the returned listmodel.
 It may slow down operations a lot.</p>
-<p>Applications should try hard to avoid calling this function<br />
+<p>Applications should try hard to avoid calling this function
 because of the slowdowns.</p>
 
 
@@ -947,7 +947,7 @@ because of the slowdowns.</p>
       
       
         &mdash;
-        <div class='inline'><p>a<br />
+        <div class='inline'><p>a
 <code>GListModel</code> tracking the layout's guides</p>
 </div>
       
@@ -1004,7 +1004,7 @@ because of the slowdowns.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes <code>constraint</code> from the layout manager,<br />
+    <p>Removes <code>constraint</code> from the layout manager,
 so that it no longer influences the layout.</p>
 
 
@@ -1059,7 +1059,7 @@ so that it no longer influences the layout.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes <code>guide</code> from the layout manager,<br />
+    <p>Removes <code>guide</code> from the layout manager,
 so that it no longer influences the layout.</p>
 
 
@@ -1110,7 +1110,7 @@ so that it no longer influences the layout.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

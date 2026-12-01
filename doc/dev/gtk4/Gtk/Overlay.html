@@ -110,26 +110,26 @@
   <div class="discussion">
     <p>Places “overlay” widgets on top of a single main child.</p>
 <!-- raw HTML omitted -->
-<p>The position of each overlay widget is determined by its<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:halign] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:valign]<br />
-properties. E.g. a widget with both alignments set to %GTK_ALIGN_START<br />
-will be placed at the top left corner of the <code>GtkOverlay</code> container,<br />
-whereas an overlay with halign set to %GTK_ALIGN_CENTER and valign set<br />
-to %GTK_ALIGN_END will be placed a the bottom edge of the <code>GtkOverlay</code>,<br />
-horizontally centered. The position can be adjusted by setting the margin<br />
+<p>The position of each overlay widget is determined by its
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:halign] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:valign]
+properties. E.g. a widget with both alignments set to %GTK_ALIGN_START
+will be placed at the top left corner of the <code>GtkOverlay</code> container,
+whereas an overlay with halign set to %GTK_ALIGN_CENTER and valign set
+to %GTK_ALIGN_END will be placed a the bottom edge of the <code>GtkOverlay</code>,
+horizontally centered. The position can be adjusted by setting the margin
 properties of the child to non-zero values.</p>
-<p>More complicated placement of overlays is possible by connecting<br />
+<p>More complicated placement of overlays is possible by connecting
 to the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Overlay::get-child-position] signal.</p>
-<p>An overlay’s minimum and natural sizes are those of its main child.<br />
-The sizes of overlay children are not considered when measuring these<br />
+<p>An overlay’s minimum and natural sizes are those of its main child.
+The sizes of overlay children are not considered when measuring these
 preferred sizes.</p>
-<h1 id="gtkoverlay-as-gtkbuildable">GtkOverlay as GtkBuildable<a href="#gtkoverlay-as-gtkbuildable" aria-label="Link to heading 'GtkOverlay as GtkBuildable'" data-heading-content="GtkOverlay as GtkBuildable" class="anchor"></a></h1>
-<p>The <code>GtkOverlay</code> implementation of the <code>GtkBuildable</code> interface<br />
-supports placing a child as an overlay by specifying “overlay” as<br />
+<h1>GtkOverlay as GtkBuildable</h1>
+<p>The <code>GtkOverlay</code> implementation of the <code>GtkBuildable</code> interface
+supports placing a child as an overlay by specifying “overlay” as
 the “type” attribute of a <code>&lt;child&gt;</code> element.</p>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
-<p><code>GtkOverlay</code> has a single CSS node with the name “overlay”. Overlay children<br />
-whose alignments cause them to be positioned at an edge get the style classes<br />
+<h1>CSS nodes</h1>
+<p><code>GtkOverlay</code> has a single CSS node with the name “overlay”. Overlay children
+whose alignments cause them to be positioned at an edge get the style classes
 “.left”, “.right”, “.top”, and/or “.bottom” according to their position.</p>
 
 
@@ -424,10 +424,10 @@ whose alignments cause them to be positioned at an edge get the style classes<br
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> to <!-- raw HTML omitted -->overlay<!-- raw HTML omitted -->.</p>
-<p>The widget will be stacked on top of the main widget<br />
+<p>The widget will be stacked on top of the main widget
 added with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Overlay.set_child].</p>
-<p>The position at which <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is placed is determined<br />
-from its [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:halign] and<br />
+<p>The position at which <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is placed is determined
+from its [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:halign] and
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:valign] properties.</p>
 
 
@@ -646,7 +646,7 @@ from its [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:h
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s size is included in the measurement of<br />
+    <p>Gets whether <!-- raw HTML omitted -->widget<!-- raw HTML omitted -->'s size is included in the measurement of
 <!-- raw HTML omitted -->overlay<!-- raw HTML omitted -->.</p>
 
 
@@ -829,8 +829,8 @@ from its [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget:h
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets whether <!-- raw HTML omitted -->widget<!-- raw HTML omitted --> is included in the measured size of <!-- raw HTML omitted -->overlay<!-- raw HTML omitted -->.</p>
-<p>The overlay will request the size of the largest child that has<br />
-this property set to true. Children who are not included may<br />
+<p>The overlay will request the size of the largest child that has
+this property set to true. Children who are not included may
 be drawn outside of <!-- raw HTML omitted -->overlay<!-- raw HTML omitted -->'s allocation if they are too large.</p>
 
 
@@ -896,7 +896,7 @@ be drawn outside of <!-- raw HTML omitted -->overlay<!-- raw HTML omitted -->'s 
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

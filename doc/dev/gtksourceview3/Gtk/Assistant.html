@@ -112,29 +112,29 @@
   <div class="discussion">
     <p><code>GtkAssistant</code> is used to represent a complex as a series of steps.</p>
 <!-- raw HTML omitted -->
-<p>Each step consists of one or more pages. <code>GtkAssistant</code> guides the user<br />
-through the pages, and controls the page flow to collect the data needed<br />
+<p>Each step consists of one or more pages. <code>GtkAssistant</code> guides the user
+through the pages, and controls the page flow to collect the data needed
 for the operation.</p>
-<p><code>GtkAssistant</code> handles which buttons to show and to make sensitive based<br />
-on page sequence knowledge and the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AssistantPageType] of each<br />
-page in addition to state information like the <em>completed</em> and <em>committed</em><br />
+<p><code>GtkAssistant</code> handles which buttons to show and to make sensitive based
+on page sequence knowledge and the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AssistantPageType] of each
+page in addition to state information like the <em>completed</em> and <em>committed</em>
 page statuses.</p>
-<p>If you have a case that doesn’t quite fit in <code>GtkAssistant</code>s way of<br />
-handling buttons, you can use the %GTK_ASSISTANT_PAGE_CUSTOM page<br />
+<p>If you have a case that doesn’t quite fit in <code>GtkAssistant</code>s way of
+handling buttons, you can use the %GTK_ASSISTANT_PAGE_CUSTOM page
 type and handle buttons yourself.</p>
-<p><code>GtkAssistant</code> maintains a <code>GtkAssistantPage</code> object for each added<br />
-child, which holds additional per-child properties. You<br />
+<p><code>GtkAssistant</code> maintains a <code>GtkAssistantPage</code> object for each added
+child, which holds additional per-child properties. You
 obtain the <code>GtkAssistantPage</code> for a child with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Assistant.get_page].</p>
-<h1 id="gtkassistant-as-gtkbuildable">GtkAssistant as GtkBuildable<a href="#gtkassistant-as-gtkbuildable" aria-label="Link to heading 'GtkAssistant as GtkBuildable'" data-heading-content="GtkAssistant as GtkBuildable" class="anchor"></a></h1>
-<p>The <code>GtkAssistant</code> implementation of the <code>GtkBuildable</code> interface<br />
-exposes the <!-- raw HTML omitted -->action_area<!-- raw HTML omitted --> as internal children with the name<br />
+<h1>GtkAssistant as GtkBuildable</h1>
+<p>The <code>GtkAssistant</code> implementation of the <code>GtkBuildable</code> interface
+exposes the <!-- raw HTML omitted -->action_area<!-- raw HTML omitted --> as internal children with the name
 “action_area”.</p>
-<p>To add pages to an assistant in <code>GtkBuilder</code>, simply add it as a<br />
-child to the <code>GtkAssistant</code> object. If you need to set per-object<br />
-properties, create a <code>GtkAssistantPage</code> object explicitly, and<br />
+<p>To add pages to an assistant in <code>GtkBuilder</code>, simply add it as a
+child to the <code>GtkAssistant</code> object. If you need to set per-object
+properties, create a <code>GtkAssistantPage</code> object explicitly, and
 set the child widget as a property on it.</p>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
-<p><code>GtkAssistant</code> has a single CSS node with the name window and style<br />
+<h1>CSS nodes</h1>
+<p><code>GtkAssistant</code> has a single CSS node with the name window and style
 class .assistant.</p>
 
 
@@ -966,12 +966,12 @@ class .assistant.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Erases the visited page history.</p>
-<p>GTK will then hide the back button on the current page,<br />
+<p>GTK will then hide the back button on the current page,
 and removes the cancel button from subsequent pages.</p>
-<p>Use this when the information provided up to the current<br />
-page is hereafter deemed permanent and cannot be modified<br />
-or undone. For example, showing a progress page to track<br />
-a long-running, unreversible operation after the user has<br />
+<p>Use this when the information provided up to the current
+page is hereafter deemed permanent and cannot be modified
+or undone. For example, showing a progress page to track
+a long-running, unreversible operation after the user has
 clicked apply on a confirmation page.</p>
 
 
@@ -1025,8 +1025,8 @@ clicked apply on a confirmation page.</p>
       
       
         &mdash;
-        <div class='inline'><p>The index (starting from 0) of the current<br />
-page in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->, or -1 if the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> has no pages,<br />
+        <div class='inline'><p>The index (starting from 0) of the current
+page in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->, or -1 if the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> has no pages,
 or no current page</p>
 </div>
       
@@ -1049,8 +1049,8 @@ or no current page</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Switches the page to <!-- raw HTML omitted -->page_num<!-- raw HTML omitted -->.</p>
-<p>Note that this will only be necessary in custom buttons,<br />
-as the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> flow can be set with<br />
+<p>Note that this will only be necessary in custom buttons,
+as the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> flow can be set with
 gtk_assistant_set_forward_page_func().</p>
 
 
@@ -1070,9 +1070,9 @@ gtk_assistant_set_forward_page_func().</p>
       
       
         &mdash;
-        <div class='inline'><p>index of the page to switch to, starting from 0.<br />
-If negative, the last page will be used. If greater<br />
-than the number of pages in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->, nothing<br />
+        <div class='inline'><p>index of the page to switch to, starting from 0.
+If negative, the last page will be used. If greater
+than the number of pages in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->, nothing
 will be done.</p>
 </div>
       
@@ -1127,7 +1127,7 @@ will be done.</p>
       
       
         &mdash;
-        <div class='inline'><p>the index of a page in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>the index of a page in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->,
 or -1 to get the last page</p>
 </div>
       
@@ -1146,7 +1146,7 @@ or -1 to get the last page</p>
       
       
         &mdash;
-        <div class='inline'><p>the child widget, or nil<br />
+        <div class='inline'><p>the child widget, or nil
 if <!-- raw HTML omitted -->page_num<!-- raw HTML omitted --> is out of bounds</p>
 </div>
       
@@ -1434,7 +1434,7 @@ if <!-- raw HTML omitted -->page_num<!-- raw HTML omitted --> is out of bounds</
       
       
         &mdash;
-        <div class='inline'><p>the index (starting at 0) at which to insert the page,<br />
+        <div class='inline'><p>the index (starting at 0) at which to insert the page,
 or -1 to append the page to the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --></p>
 </div>
       
@@ -1514,9 +1514,9 @@ or -1 to append the page to the <!-- raw HTML omitted -->assistant<!-- raw HTML 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Navigate to the next page.</p>
-<p>It is a programming error to call this function when<br />
+<p>It is a programming error to call this function when
 there is no next page.</p>
-<p>This function is for use when creating pages of the<br />
+<p>This function is for use when creating pages of the
 %GTK_ASSISTANT_PAGE_CUSTOM type.</p>
 
 
@@ -1717,9 +1717,9 @@ there is no next page.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Navigate to the previous visited page.</p>
-<p>It is a programming error to call this function when<br />
+<p>It is a programming error to call this function when
 no previous page is available.</p>
-<p>This function is for use when creating pages of the<br />
+<p>This function is for use when creating pages of the
 %GTK_ASSISTANT_PAGE_CUSTOM type.</p>
 
 
@@ -1828,7 +1828,7 @@ no previous page is available.</p>
       
       
         &mdash;
-        <div class='inline'><p>the index of a page in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>the index of a page in the <!-- raw HTML omitted -->assistant<!-- raw HTML omitted -->,
 or -1 to remove the last page</p>
 </div>
       
@@ -1865,10 +1865,10 @@ or -1 to remove the last page</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the page forwarding function to be <!-- raw HTML omitted -->page_func<!-- raw HTML omitted -->.</p>
-<p>This function will be used to determine what will be<br />
-the next page when the user presses the forward button.<br />
-Setting <!-- raw HTML omitted -->page_func<!-- raw HTML omitted --> to nil will make the assistant to<br />
-use the default forward function, which just goes to the<br />
+<p>This function will be used to determine what will be
+the next page when the user presses the forward button.
+Setting <!-- raw HTML omitted -->page_func<!-- raw HTML omitted --> to nil will make the assistant to
+use the default forward function, which just goes to the
 next visible page.</p>
 
 
@@ -1888,7 +1888,7 @@ next visible page.</p>
       
       
         &mdash;
-        <div class='inline'><p>the <code>GtkAssistantPageFunc</code>, or nil<br />
+        <div class='inline'><p>the <code>GtkAssistantPageFunc</code>, or nil
 to use the default one</p>
 </div>
       
@@ -1955,7 +1955,7 @@ to use the default one</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets whether <!-- raw HTML omitted -->page<!-- raw HTML omitted --> contents are complete.</p>
-<p>This will make <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> update the buttons state<br />
+<p>This will make <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> update the buttons state
 to be able to continue the task.</p>
 
 
@@ -2026,7 +2026,7 @@ to be able to continue the task.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a title for <!-- raw HTML omitted -->page<!-- raw HTML omitted -->.</p>
-<p>The title is displayed in the header area of the assistant<br />
+<p>The title is displayed in the header area of the assistant
 when <!-- raw HTML omitted -->page<!-- raw HTML omitted --> is the current page.</p>
 
 
@@ -2167,11 +2167,11 @@ when <!-- raw HTML omitted -->page<!-- raw HTML omitted --> is the current page.
 </h3><div class="docstring">
   <div class="discussion">
     <p>Forces <!-- raw HTML omitted -->assistant<!-- raw HTML omitted --> to recompute the buttons state.</p>
-<p>GTK automatically takes care of this in most situations,<br />
-e.g. when the user goes to a different page, or when the<br />
+<p>GTK automatically takes care of this in most situations,
+e.g. when the user goes to a different page, or when the
 visibility or completeness of a page changes.</p>
-<p>One situation where it can be necessary to call this<br />
-function is when changing a value on the current page<br />
+<p>One situation where it can be necessary to call this
+function is when changing a value on the current page
 affects the future page flow of the assistant.</p>
 
 
@@ -2207,9 +2207,9 @@ affects the future page flow of the assistant.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if the assistant uses a <code>GtkHeaderBar</code> for action buttons<br />
+    <p>true if the assistant uses a <code>GtkHeaderBar</code> for action buttons
 instead of the action-area.</p>
-<p>For technical reasons, this property is declared as an integer<br />
+<p>For technical reasons, this property is declared as an integer
 property, but you should only set it to true or false.</p>
 
 
@@ -2249,9 +2249,9 @@ property, but you should only set it to true or false.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>true if the assistant uses a <code>GtkHeaderBar</code> for action buttons<br />
+    <p>true if the assistant uses a <code>GtkHeaderBar</code> for action buttons
 instead of the action-area.</p>
-<p>For technical reasons, this property is declared as an integer<br />
+<p>For technical reasons, this property is declared as an integer
 property, but you should only set it to true or false.</p>
 
 
@@ -2315,7 +2315,7 @@ property, but you should only set it to true or false.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

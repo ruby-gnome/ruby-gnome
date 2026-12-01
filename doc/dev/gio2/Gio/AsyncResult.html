@@ -89,33 +89,33 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p><code>GAsyncResult</code> provides a base class for implementing asynchronous function results.</p>
-<p>Asynchronous operations are broken up into two separate operations<br />
-which are chained together by a <code>GAsyncReadyCallback</code>. To begin<br />
-an asynchronous operation, provide a <code>GAsyncReadyCallback</code> to the<br />
-asynchronous function. This callback will be triggered when the<br />
-operation has completed, and must be run in a later iteration of<br />
-the thread-default main context (see<br />
-[method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default]) from where the operation was<br />
-initiated. It will be passed a <code>GAsyncResult</code> instance filled with the<br />
-details of the operation's success or failure, the object the asynchronous<br />
-function was started for and any error codes returned. The asynchronous<br />
-callback function is then expected to call the corresponding <code>_finish()</code><br />
-function, passing the object the function was called for, the<br />
-<code>GAsyncResult</code> instance, and (optionally) an <!-- raw HTML omitted -->error<!-- raw HTML omitted --> to grab any<br />
+<p>Asynchronous operations are broken up into two separate operations
+which are chained together by a <code>GAsyncReadyCallback</code>. To begin
+an asynchronous operation, provide a <code>GAsyncReadyCallback</code> to the
+asynchronous function. This callback will be triggered when the
+operation has completed, and must be run in a later iteration of
+the thread-default main context (see
+[method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default]) from where the operation was
+initiated. It will be passed a <code>GAsyncResult</code> instance filled with the
+details of the operation's success or failure, the object the asynchronous
+function was started for and any error codes returned. The asynchronous
+callback function is then expected to call the corresponding <code>_finish()</code>
+function, passing the object the function was called for, the
+<code>GAsyncResult</code> instance, and (optionally) an <!-- raw HTML omitted -->error<!-- raw HTML omitted --> to grab any
 error conditions that may have occurred.</p>
-<p>The <code>_finish()</code> function for an operation takes the generic result<br />
-(of type <code>GAsyncResult</code>) and returns the specific result that the<br />
-operation in question yields (e.g. a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileEnumerator] for a<br />
-&quot;enumerate children&quot; operation). If the result or error status of the<br />
-operation is not needed, there is no need to call the <code>_finish()</code><br />
-function; GIO will take care of cleaning up the result and error<br />
-information after the <code>GAsyncReadyCallback</code> returns. You can pass<br />
-<code>NULL</code> for the <code>GAsyncReadyCallback</code> if you don't need to take any<br />
-action at all after the operation completes. Applications may also<br />
-take a reference to the <code>GAsyncResult</code> and call <code>_finish()</code> later;<br />
+<p>The <code>_finish()</code> function for an operation takes the generic result
+(of type <code>GAsyncResult</code>) and returns the specific result that the
+operation in question yields (e.g. a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileEnumerator] for a
+&quot;enumerate children&quot; operation). If the result or error status of the
+operation is not needed, there is no need to call the <code>_finish()</code>
+function; GIO will take care of cleaning up the result and error
+information after the <code>GAsyncReadyCallback</code> returns. You can pass
+<code>NULL</code> for the <code>GAsyncReadyCallback</code> if you don't need to take any
+action at all after the operation completes. Applications may also
+take a reference to the <code>GAsyncResult</code> and call <code>_finish()</code> later;
 however, the <code>_finish()</code> function may be called at most once.</p>
 <p>Example of a typical asynchronous operation flow:</p>
-<pre class="code c"><code class="c">void _theoretical_frobnitz_async (Theoretical         *t,
+<pre class="code language-c"><code class="language-c">void _theoretical_frobnitz_async (Theoretical         *t,
                                   GCancellable        *c,
                                   GAsyncReadyCallback  cb,
                                   gpointer             u);
@@ -154,16 +154,16 @@ int main (int argc, void *argv[])
    ...
 }
 </code></pre>
-<p>The callback for an asynchronous operation is called only once, and is<br />
-always called, even in the case of a cancelled operation. On cancellation<br />
+<p>The callback for an asynchronous operation is called only once, and is
+always called, even in the case of a cancelled operation. On cancellation
 the result is a <code>G_IO_ERROR_CANCELLED</code> error.</p>
-<h2 id="io-priority">I/O Priority<a href="#io-priority" aria-label="Link to heading 'I/O Priority'" data-heading-content="I/O Priority" class="anchor"></a></h2>
-<p>Many I/O-related asynchronous operations have a priority parameter,<br />
-which is used in certain cases to determine the order in which<br />
-operations are executed. They are not used to determine system-wide<br />
-I/O scheduling. Priorities are integers, with lower numbers indicating<br />
-higher priority. It is recommended to choose priorities between<br />
-<code>G_PRIORITY_LOW</code> and <code>G_PRIORITY_HIGH</code>, with <code>G_PRIORITY_DEFAULT</code><br />
+<h2>I/O Priority</h2>
+<p>Many I/O-related asynchronous operations have a priority parameter,
+which is used in certain cases to determine the order in which
+operations are executed. They are not used to determine system-wide
+I/O scheduling. Priorities are integers, with lower numbers indicating
+higher priority. It is recommended to choose priorities between
+<code>G_PRIORITY_LOW</code> and <code>G_PRIORITY_HIGH</code>, with <code>G_PRIORITY_DEFAULT</code>
 as a default.</p>
 
 
@@ -346,7 +346,7 @@ as a default.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a new reference to the source<br />
+    <p>Returns a new reference to the source
 object for the <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, or <code>NULL</code> if there is none.</p>
 
 
@@ -384,7 +384,7 @@ object for the <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, or <code>N
       
       
         &mdash;
-        <div class='inline'><p>a new reference to the source<br />
+        <div class='inline'><p>a new reference to the source
 object for the <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, or <code>NULL</code> if there is none.</p>
 </div>
       
@@ -464,7 +464,7 @@ object for the <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, or <code>N
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns <code>TRUE</code> if <!-- raw HTML omitted -->res<!-- raw HTML omitted --> has the indicated <!-- raw HTML omitted -->source_tag<!-- raw HTML omitted -->, <code>FALSE</code> if<br />
+    <p>Returns <code>TRUE</code> if <!-- raw HTML omitted -->res<!-- raw HTML omitted --> has the indicated <!-- raw HTML omitted -->source_tag<!-- raw HTML omitted -->, <code>FALSE</code> if
 not.</p>
 
 
@@ -517,7 +517,7 @@ not.</p>
       
       
         &mdash;
-        <div class='inline'><p><code>TRUE</code> if <!-- raw HTML omitted -->res<!-- raw HTML omitted --> has the indicated <!-- raw HTML omitted -->source_tag<!-- raw HTML omitted -->, <code>FALSE</code> if<br />
+        <div class='inline'><p><code>TRUE</code> if <!-- raw HTML omitted -->res<!-- raw HTML omitted --> has the indicated <!-- raw HTML omitted -->source_tag<!-- raw HTML omitted -->, <code>FALSE</code> if
 not.</p>
 </div>
       
@@ -539,14 +539,14 @@ not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->res<!-- raw HTML omitted --> is a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SimpleAsyncResult], this is equivalent to<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SimpleAsyncResult.propagate_error]. Otherwise it returns<br />
+    <p>If <!-- raw HTML omitted -->res<!-- raw HTML omitted --> is a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SimpleAsyncResult], this is equivalent to
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SimpleAsyncResult.propagate_error]. Otherwise it returns
 <code>FALSE</code>.</p>
-<p>This can be used for legacy error handling in async <code>*_finish()</code><br />
-wrapper functions that traditionally handled [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SimpleAsyncResult]<br />
-error returns themselves rather than calling into the virtual method.<br />
-This should not be used in new code; [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncResult] errors that are<br />
-set by virtual methods should also be extracted by virtual methods,<br />
+<p>This can be used for legacy error handling in async <code>*_finish()</code>
+wrapper functions that traditionally handled [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SimpleAsyncResult]
+error returns themselves rather than calling into the virtual method.
+This should not be used in new code; [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncResult] errors that are
+set by virtual methods should also be extracted by virtual methods,
 to enable subclasses to chain up correctly.</p>
 
 
@@ -565,7 +565,7 @@ to enable subclasses to chain up correctly.</p>
       
       
         &mdash;
-        <div class='inline'><p><code>TRUE</code> if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is has been filled in with an error from<br />
+        <div class='inline'><p><code>TRUE</code> if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is has been filled in with an error from
 <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, <code>FALSE</code> if not.</p>
 </div>
       
@@ -605,7 +605,7 @@ to enable subclasses to chain up correctly.</p>
       
       
         &mdash;
-        <div class='inline'><p>a new reference to the source<br />
+        <div class='inline'><p>a new reference to the source
 object for the <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, or <code>NULL</code> if there is none.</p>
 </div>
       
@@ -662,7 +662,7 @@ object for the <!-- raw HTML omitted -->res<!-- raw HTML omitted -->, or <code>N
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

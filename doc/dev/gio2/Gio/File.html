@@ -95,88 +95,88 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p><code>GFile</code> is a high level abstraction for manipulating files on a<br />
-virtual file system. <code>GFile</code>s are lightweight, immutable objects<br />
-that do no I/O upon creation. It is necessary to understand that<br />
-<code>GFile</code> objects do not represent files, merely an identifier for a<br />
-file. All file content I/O is implemented as streaming operations<br />
+    <p><code>GFile</code> is a high level abstraction for manipulating files on a
+virtual file system. <code>GFile</code>s are lightweight, immutable objects
+that do no I/O upon creation. It is necessary to understand that
+<code>GFile</code> objects do not represent files, merely an identifier for a
+file. All file content I/O is implemented as streaming operations
 (see [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.InputStream] and [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.OutputStream]).</p>
 <p>To construct a <code>GFile</code>, you can use:</p>
 <ul>
 <li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_for_path] if you have a path.</li>
 <li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_for_uri] if you have a URI.</li>
-<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_for_commandline_arg] or<br />
-[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_for_commandline_arg_and_cwd] for a command line<br />
+<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_for_commandline_arg] or
+[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_for_commandline_arg_and_cwd] for a command line
 argument.</li>
 <li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_tmp] to create a temporary file from a template.</li>
 <li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_tmp_async] to asynchronously create a temporary file.</li>
-<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_tmp_dir_async] to asynchronously create a temporary<br />
+<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_tmp_dir_async] to asynchronously create a temporary
 directory.</li>
-<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.parse_name] from a UTF-8 string gotten from<br />
+<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.parse_name] from a UTF-8 string gotten from
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_parse_name].</li>
-<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_build_filename] or [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_build_filenamev]<br />
+<li>[func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_build_filename] or [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.new_build_filenamev]
 to create a file from path elements.</li>
 </ul>
-<p>One way to think of a <code>GFile</code> is as an abstraction of a pathname. For<br />
-normal files the system pathname is what is stored internally, but as<br />
-<code>GFile</code>s are extensible it could also be something else that corresponds<br />
+<p>One way to think of a <code>GFile</code> is as an abstraction of a pathname. For
+normal files the system pathname is what is stored internally, but as
+<code>GFile</code>s are extensible it could also be something else that corresponds
 to a pathname in a userspace implementation of a filesystem.</p>
-<p><code>GFile</code>s make up hierarchies of directories and files that correspond to<br />
-the files on a filesystem. You can move through the file system with<br />
-<code>GFile</code> using [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_parent] to get an identifier for the<br />
-parent directory, [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_child] to get a child within a<br />
-directory, and [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.resolve_relative_path] to resolve a relative<br />
-path between two <code>GFile</code>s. There can be multiple hierarchies, so you may not<br />
-end up at the same root if you repeatedly call [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_parent]<br />
+<p><code>GFile</code>s make up hierarchies of directories and files that correspond to
+the files on a filesystem. You can move through the file system with
+<code>GFile</code> using [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_parent] to get an identifier for the
+parent directory, [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_child] to get a child within a
+directory, and [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.resolve_relative_path] to resolve a relative
+path between two <code>GFile</code>s. There can be multiple hierarchies, so you may not
+end up at the same root if you repeatedly call [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_parent]
 on two different files.</p>
-<p>All <code>GFile</code>s have a basename (get with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_basename]). These<br />
-names are byte strings that are used to identify the file on the filesystem<br />
-(relative to its parent directory) and there is no guarantees that they<br />
-have any particular charset encoding or even make any sense at all. If<br />
-you want to use filenames in a user interface you should use the display<br />
-name that you can get by requesting the<br />
-<code>G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME</code> attribute with<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.query_info]. This is guaranteed to be in UTF-8 and can be<br />
-used in a user interface. But always store the real basename or the <code>GFile</code><br />
-to use to actually access the file, because there is no way to go from a<br />
+<p>All <code>GFile</code>s have a basename (get with [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.get_basename]). These
+names are byte strings that are used to identify the file on the filesystem
+(relative to its parent directory) and there is no guarantees that they
+have any particular charset encoding or even make any sense at all. If
+you want to use filenames in a user interface you should use the display
+name that you can get by requesting the
+<code>G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME</code> attribute with
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.query_info]. This is guaranteed to be in UTF-8 and can be
+used in a user interface. But always store the real basename or the <code>GFile</code>
+to use to actually access the file, because there is no way to go from a
 display name to the actual name.</p>
-<p>Using <code>GFile</code> as an identifier has the same weaknesses as using a path<br />
-in that there may be multiple aliases for the same file. For instance,<br />
-hard or soft links may cause two different <code>GFile</code>s to refer to the same<br />
-file. Other possible causes for aliases are: case insensitive filesystems,<br />
-short and long names on FAT/NTFS, or bind mounts in Linux. If you want to<br />
-check if two <code>GFile</code>s point to the same file you can query for the<br />
-<code>G_FILE_ATTRIBUTE_ID_FILE</code> attribute. Note that <code>GFile</code> does some trivial<br />
-canonicalization of pathnames passed in, so that trivial differences in<br />
-the path string used at creation (duplicated slashes, slash at end of<br />
+<p>Using <code>GFile</code> as an identifier has the same weaknesses as using a path
+in that there may be multiple aliases for the same file. For instance,
+hard or soft links may cause two different <code>GFile</code>s to refer to the same
+file. Other possible causes for aliases are: case insensitive filesystems,
+short and long names on FAT/NTFS, or bind mounts in Linux. If you want to
+check if two <code>GFile</code>s point to the same file you can query for the
+<code>G_FILE_ATTRIBUTE_ID_FILE</code> attribute. Note that <code>GFile</code> does some trivial
+canonicalization of pathnames passed in, so that trivial differences in
+the path string used at creation (duplicated slashes, slash at end of
 path, <code>.</code> or <code>..</code> path segments, etc) does not create different <code>GFile</code>s.</p>
-<p>Many <code>GFile</code> operations have both synchronous and asynchronous versions<br />
-to suit your application. Asynchronous versions of synchronous functions<br />
-simply have <code>_async()</code> appended to their function names. The asynchronous<br />
-I/O functions call a [callback<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncReadyCallback] which is then used to<br />
-finalize the operation, producing a [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncResult] which is then<br />
+<p>Many <code>GFile</code> operations have both synchronous and asynchronous versions
+to suit your application. Asynchronous versions of synchronous functions
+simply have <code>_async()</code> appended to their function names. The asynchronous
+I/O functions call a [callback<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncReadyCallback] which is then used to
+finalize the operation, producing a [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AsyncResult] which is then
 passed to the function’s matching <code>_finish()</code> operation.</p>
-<p>It is highly recommended to use asynchronous calls when running within a<br />
-shared main loop, such as in the main thread of an application. This avoids<br />
-I/O operations blocking other sources on the main loop from being dispatched.<br />
-Synchronous I/O operations should be performed from worker threads. See the<br />
-<a href="overview.html#asynchronous-programming">introduction to asynchronous programming section</a><br />
+<p>It is highly recommended to use asynchronous calls when running within a
+shared main loop, such as in the main thread of an application. This avoids
+I/O operations blocking other sources on the main loop from being dispatched.
+Synchronous I/O operations should be performed from worker threads. See the
+<a href="overview.html#asynchronous-programming">introduction to asynchronous programming section</a>
 for more.</p>
-<p>Some <code>GFile</code> operations almost always take a noticeable amount of time, and<br />
+<p>Some <code>GFile</code> operations almost always take a noticeable amount of time, and
 so do not have synchronous analogs. Notable cases include:</p>
 <ul>
 <li>[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.mount_mountable] to mount a mountable file.</li>
-<li>[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.unmount_mountable_with_operation] to unmount a mountable<br />
+<li>[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.unmount_mountable_with_operation] to unmount a mountable
 file.</li>
 <li>[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.eject_mountable_with_operation] to eject a mountable file.</li>
 </ul>
-<h2 id="entity-tags">Entity Tags<a href="#entity-tags" aria-label="Link to heading 'Entity Tags'" data-heading-content="Entity Tags" class="anchor"></a></h2>
-<p>One notable feature of <code>GFile</code>s are entity tags, or ‘etags’ for<br />
-short. Entity tags are somewhat like a more abstract version of the<br />
-traditional mtime, and can be used to quickly determine if the file<br />
-has been modified from the version on the file system. See the<br />
-description of HTTP ETags in<br />
-<a href="https://www.rfc-editor.org/rfc/rfc9110.html#name-etag">RFC9110</a>.<br />
+<h2>Entity Tags</h2>
+<p>One notable feature of <code>GFile</code>s are entity tags, or ‘etags’ for
+short. Entity tags are somewhat like a more abstract version of the
+traditional mtime, and can be used to quickly determine if the file
+has been modified from the version on the file system. See the
+description of HTTP ETags in
+<a href="https://www.rfc-editor.org/rfc/rfc9110.html#name-etag">RFC9110</a>.
 <code>GFile</code> Entity Tags are a very similar concept.</p>
 
 
@@ -3870,7 +3870,7 @@ description of HTTP ETags in<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::OutputStream, or nil on error.<br />
+    <p>Returns a GFile::OutputStream, or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -3920,7 +3920,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -3939,7 +3939,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::OutputStream, or nil on error.<br />
+        <div class='inline'><p>a GFile::OutputStream, or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -4024,7 +4024,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -4040,7 +4040,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -4091,8 +4091,8 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a valid GFile::OutputStream<br />
-or nil on error.<br />
+    <p>Returns a valid GFile::OutputStream
+or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -4145,8 +4145,8 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a valid GFile::OutputStream<br />
-or nil on error.<br />
+        <div class='inline'><p>a valid GFile::OutputStream
+or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -4169,13 +4169,13 @@ Free the returned object with g_object_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the base name (the last component of the path) for a given #GFile.</p>
-<p>If called for the top level of a system (such as the filesystem root<br />
-or a uri like sftp://host/) it will return a single directory separator<br />
+<p>If called for the top level of a system (such as the filesystem root
+or a uri like sftp://host/) it will return a single directory separator
 (and on Windows, possibly a drive letter).</p>
-<p>The base name is a byte string (not UTF-8). It has no defined encoding<br />
-or rules other than it may not contain zero bytes.  If you want to use<br />
-filenames in a user interface you should use the display name that you<br />
-can get by requesting the %G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME<br />
+<p>The base name is a byte string (not UTF-8). It has no defined encoding
+or rules other than it may not contain zero bytes.  If you want to use
+filenames in a user interface you should use the display name that you
+can get by requesting the %G_FILE_ATTRIBUTE_STANDARD_DISPLAY_NAME
 attribute with g_file_query_info().</p>
 <p>This call does no blocking I/O.</p>
 
@@ -4195,8 +4195,8 @@ attribute with g_file_query_info().</p>
       
       
         &mdash;
-        <div class='inline'><p>string containing the #GFile's<br />
-base name, or nil if given #GFile is invalid. The returned string<br />
+        <div class='inline'><p>string containing the #GFile's
+base name, or nil if given #GFile is invalid. The returned string
 should be freed with g_free() when no longer needed.</p>
 </div>
       
@@ -4219,12 +4219,12 @@ should be freed with g_free() when no longer needed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Prepares the file attribute query string for copying to <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.</p>
-<p>This function prepares an attribute query string to be<br />
-passed to g_file_query_info() to get a list of attributes<br />
-normally copied with the file (see g_file_copy_attributes()<br />
-for the detailed description). This function is used by the<br />
-implementation of g_file_copy_attributes() and is useful<br />
-when one needs to query and set the attributes in two<br />
+<p>This function prepares an attribute query string to be
+passed to g_file_query_info() to get a list of attributes
+normally copied with the file (see g_file_copy_attributes()
+for the detailed description). This function is used by the
+implementation of g_file_copy_attributes() and is useful
+when one needs to query and set the attributes in two
 stages (e.g., for recursive move of a directory).</p>
 
 
@@ -4259,7 +4259,7 @@ stages (e.g., for recursive move of a directory).</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -4278,7 +4278,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>an attribute query string for g_file_query_info(),<br />
+        <div class='inline'><p>an attribute query string for g_file_query_info(),
 or nil if an error occurs.</p>
 </div>
       
@@ -4364,7 +4364,7 @@ or nil if an error occurs.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -4380,7 +4380,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>function to callback with<br />
+        <div class='inline'><p>function to callback with
 progress information, or nil if progress information is not needed</p>
 </div>
       
@@ -4513,7 +4513,7 @@ progress information, or nil if progress information is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -4529,7 +4529,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>function to callback with progress information, or nil if<br />
+        <div class='inline'><p>function to callback with progress information, or nil if
 progress information is not needed</p>
 </div>
       
@@ -4560,7 +4560,7 @@ progress information is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -4611,7 +4611,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.copy_async] using closures instead of callbacks for<br />
+    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.copy_async] using closures instead of callbacks for
 easier binding in other languages.</p>
 
 
@@ -4676,7 +4676,7 @@ easier binding in other languages.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Cancellable] object,<br />
+        <div class='inline'><p>optional [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Cancellable] object,
 <code>NULL</code> to ignore</p>
 </div>
       
@@ -4692,7 +4692,7 @@ easier binding in other languages.</p>
       
       
         &mdash;
-        <div class='inline'><p>[type<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Closure] to invoke with progress<br />
+        <div class='inline'><p>[type<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Closure] to invoke with progress
 information, or <code>NULL</code> if progress information is not needed</p>
 </div>
       
@@ -4744,11 +4744,11 @@ information, or <code>NULL</code> if progress information is not needed</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Copies the file attributes from <!-- raw HTML omitted -->source<!-- raw HTML omitted --> to <!-- raw HTML omitted -->destination<!-- raw HTML omitted -->.</p>
-<p>Normally only a subset of the file attributes are copied,<br />
-those that are copies in a normal file copy operation<br />
-(which for instance does not include e.g. owner). However<br />
-if %G_FILE_COPY_ALL_METADATA is specified in <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->, then<br />
-all the metadata that is possible to copy is copied. This<br />
+<p>Normally only a subset of the file attributes are copied,
+those that are copies in a normal file copy operation
+(which for instance does not include e.g. owner). However
+if %G_FILE_COPY_ALL_METADATA is specified in <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->, then
+all the metadata that is possible to copy is copied. This
 is useful when implementing move by copy + delete source.</p>
 
 
@@ -4798,7 +4798,7 @@ is useful when implementing move by copy + delete source.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -4817,7 +4817,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the attributes were copied successfully,<br />
+        <div class='inline'><p>true if the attributes were copied successfully,
 false otherwise.</p>
 </div>
       
@@ -4912,8 +4912,8 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::OutputStream for the newly created<br />
-file, or nil on error.<br />
+    <p>Returns a GFile::OutputStream for the newly created
+file, or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -4963,7 +4963,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -4982,8 +4982,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::OutputStream for the newly created<br />
-file, or nil on error.<br />
+        <div class='inline'><p>a GFile::OutputStream for the newly created
+file, or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -5068,7 +5068,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5084,7 +5084,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -5135,7 +5135,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::OutputStream or nil on error.<br />
+    <p>Returns a GFile::OutputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -5188,7 +5188,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::OutputStream or nil on error.<br />
+        <div class='inline'><p>a GFile::OutputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -5210,8 +5210,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::IOStream for the newly created<br />
-file, or nil on error.<br />
+    <p>Returns a GFile::IOStream for the newly created
+file, or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -5261,7 +5261,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5280,8 +5280,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::IOStream for the newly created<br />
-file, or nil on error.<br />
+        <div class='inline'><p>a GFile::IOStream for the newly created
+file, or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -5366,7 +5366,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5382,7 +5382,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -5433,7 +5433,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::IOStream or nil on error.<br />
+    <p>Returns a GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -5486,7 +5486,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::IOStream or nil on error.<br />
+        <div class='inline'><p>a GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -5508,24 +5508,24 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Deletes a file. If the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a directory, it will only be<br />
+    <p>Deletes a file. If the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a directory, it will only be
 deleted if it is empty. This has the same semantics as g_unlink().</p>
-<p>If <!-- raw HTML omitted -->file<!-- raw HTML omitted --> doesn’t exist, %G_IO_ERROR_NOT_FOUND will be returned. This allows<br />
-for deletion to be implemented avoiding<br />
-<a href="https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use">time-of-check to time-of-use races</a>:<br />
-|[<br />
-g_autoptr(GError) local_error = NULL;<br />
-if (!g_file_delete (my_file, my_cancellable, &amp;local_error) &amp;&amp;<br />
-!g_error_matches (local_error, G_IO_ERROR, G_IO_ERROR_NOT_FOUND))<br />
-{<br />
-// deletion failed for some reason other than the file not existing:<br />
-// so report the error<br />
-g_warning (&quot;Failed to delete %s: %s&quot;,<br />
-g_file_peek_path (my_file), local_error-&gt;message);<br />
-}<br />
+<p>If <!-- raw HTML omitted -->file<!-- raw HTML omitted --> doesn’t exist, %G_IO_ERROR_NOT_FOUND will be returned. This allows
+for deletion to be implemented avoiding
+<a href="https://en.wikipedia.org/wiki/Time-of-check_to_time-of-use">time-of-check to time-of-use races</a>:
+|[
+g_autoptr(GError) local_error = NULL;
+if (!g_file_delete (my_file, my_cancellable, &amp;local_error) &amp;&amp;
+!g_error_matches (local_error, G_IO_ERROR, G_IO_ERROR_NOT_FOUND))
+{
+// deletion failed for some reason other than the file not existing:
+// so report the error
+g_warning (&quot;Failed to delete %s: %s&quot;,
+g_file_peek_path (my_file), local_error-&gt;message);
+}
 ]|</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -5545,7 +5545,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5585,8 +5585,8 @@ nil to ignore</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asynchronously delete a file. If the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a directory, it will<br />
-only be deleted if it is empty.  This has the same semantics as<br />
+    <p>Asynchronously delete a file. If the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a directory, it will
+only be deleted if it is empty.  This has the same semantics as
 g_unlink().</p>
 
 
@@ -5621,7 +5621,7 @@ g_unlink().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5637,7 +5637,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied</p>
 </div>
       
@@ -5722,7 +5722,7 @@ when the request is satisfied</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5810,7 +5810,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -5826,7 +5826,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied</p>
 </div>
       
@@ -6008,7 +6008,7 @@ when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes setting a display name started with<br />
+    <p>Finishes setting a display name started with
 g_file_set_display_name_async().</p>
 
 
@@ -6046,7 +6046,7 @@ g_file_set_display_name_async().</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile or nil on error.<br />
+        <div class='inline'><p>a #GFile or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -6068,7 +6068,7 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a new #GFile that is a duplicate<br />
+    <p>Returns a new #GFile that is a duplicate
 of the given #GFile.</p>
 
 
@@ -6106,7 +6106,7 @@ of the given #GFile.</p>
       
       
         &mdash;
-        <div class='inline'><p>a new #GFile that is a duplicate<br />
+        <div class='inline'><p>a new #GFile that is a duplicate
 of the given #GFile.</p>
 </div>
       
@@ -6176,7 +6176,7 @@ of the given #GFile.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -6192,7 +6192,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -6243,7 +6243,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.<br />
+    <p>Returns true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.
 false otherwise.</p>
 
 
@@ -6296,7 +6296,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.
 false otherwise.</p>
 </div>
       
@@ -6366,7 +6366,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation,<br />
+        <div class='inline'><p>a GMount::Operation,
 or nil to avoid user interaction</p>
 </div>
       
@@ -6382,7 +6382,7 @@ or nil to avoid user interaction</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -6398,7 +6398,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -6449,7 +6449,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.<br />
+    <p>Returns true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.
 false otherwise.</p>
 
 
@@ -6502,7 +6502,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was ejected successfully.
 false otherwise.</p>
 </div>
       
@@ -6524,7 +6524,7 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns A GFile::Enumerator if successful,<br />
+    <p>Returns A GFile::Enumerator if successful,
 nil on error. Free the returned object with [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.unref].</p>
 
 
@@ -6589,7 +6589,7 @@ nil on error. Free the returned object with [method<!-- raw HTML omitted -->GObj
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -6608,7 +6608,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>A GFile::Enumerator if successful,<br />
+        <div class='inline'><p>A GFile::Enumerator if successful,
 nil on error. Free the returned object with [method<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Object.unref].</p>
 </div>
       
@@ -6708,7 +6708,7 @@ nil on error. Free the returned object with [method<!-- raw HTML omitted -->GObj
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -6724,7 +6724,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -6775,8 +6775,8 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::Enumerator or nil<br />
-if an error occurred.<br />
+    <p>Returns a GFile::Enumerator or nil
+if an error occurred.
 Free the returned object with g_object_unref().</p>
 
 
@@ -6829,8 +6829,8 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::Enumerator or nil<br />
-if an error occurred.<br />
+        <div class='inline'><p>a GFile::Enumerator or nil
+if an error occurred.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -6925,8 +6925,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GMount where the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is located<br />
-or nil on error.<br />
+    <p>Returns a #GMount where the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is located
+or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -6961,7 +6961,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -6980,8 +6980,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GMount where the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is located<br />
-or nil on error.<br />
+        <div class='inline'><p>a #GMount where the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is located
+or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -7051,7 +7051,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -7067,7 +7067,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -7118,7 +7118,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns #GMount for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --> or nil on error.<br />
+    <p>Returns #GMount for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --> or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -7171,7 +7171,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>#GMount for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --> or nil on error.<br />
+        <div class='inline'><p>#GMount for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --> or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -7193,8 +7193,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns string containing the #GFile's<br />
-base name, or nil if given #GFile is invalid. The returned string<br />
+    <p>Returns string containing the #GFile's
+base name, or nil if given #GFile is invalid. The returned string
 should be freed with g_free() when no longer needed.</p>
 
 
@@ -7232,8 +7232,8 @@ should be freed with g_free() when no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>string containing the #GFile's<br />
-base name, or nil if given #GFile is invalid. The returned string<br />
+        <div class='inline'><p>string containing the #GFile's
+base name, or nil if given #GFile is invalid. The returned string
 should be freed with g_free() when no longer needed.</p>
 </div>
       
@@ -7256,8 +7256,8 @@ should be freed with g_free() when no longer needed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets a child of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> with basename equal to <!-- raw HTML omitted -->name<!-- raw HTML omitted -->.</p>
-<p>Note that the file with that specific name might not exist, but<br />
-you can still have a #GFile that points to it. You can use this<br />
+<p>Note that the file with that specific name might not exist, but
+you can still have a #GFile that points to it. You can use this
 for instance to create that file.</p>
 <p>This call does no blocking I/O.</p>
 
@@ -7296,7 +7296,7 @@ for instance to create that file.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile to a child specified by <!-- raw HTML omitted -->name<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>a #GFile to a child specified by <!-- raw HTML omitted -->name<!-- raw HTML omitted -->.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -7318,8 +7318,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GFile to the specified child, or<br />
-nil if the display name couldn't be converted.<br />
+    <p>Returns a #GFile to the specified child, or
+nil if the display name couldn't be converted.
 Free the returned object with g_object_unref().</p>
 
 
@@ -7372,8 +7372,8 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile to the specified child, or<br />
-nil if the display name couldn't be converted.<br />
+        <div class='inline'><p>a #GFile to the specified child, or
+nil if the display name couldn't be converted.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -7395,8 +7395,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GFile structure to the<br />
-parent of the given #GFile or nil if there is no parent. Free<br />
+    <p>Returns a #GFile structure to the
+parent of the given #GFile or nil if there is no parent. Free
 the returned object with g_object_unref().</p>
 
 
@@ -7434,8 +7434,8 @@ the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile structure to the<br />
-parent of the given #GFile or nil if there is no parent. Free<br />
+        <div class='inline'><p>a #GFile structure to the
+parent of the given #GFile or nil if there is no parent. Free
 the returned object with g_object_unref().</p>
 </div>
       
@@ -7457,8 +7457,8 @@ the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a string containing the #GFile's parse name.<br />
-The returned string should be freed with g_free()<br />
+    <p>Returns a string containing the #GFile's parse name.
+The returned string should be freed with g_free()
 when no longer needed.</p>
 
 
@@ -7496,8 +7496,8 @@ when no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing the #GFile's parse name.<br />
-The returned string should be freed with g_free()<br />
+        <div class='inline'><p>a string containing the #GFile's parse name.
+The returned string should be freed with g_free()
 when no longer needed.</p>
 </div>
       
@@ -7519,8 +7519,8 @@ when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns string containing the #GFile's path,<br />
-or nil if no such path exists. The returned string should be freed<br />
+    <p>Returns string containing the #GFile's path,
+or nil if no such path exists. The returned string should be freed
 with g_free() when no longer needed.</p>
 
 
@@ -7558,8 +7558,8 @@ with g_free() when no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>string containing the #GFile's path,<br />
-or nil if no such path exists. The returned string should be freed<br />
+        <div class='inline'><p>string containing the #GFile's path,
+or nil if no such path exists. The returned string should be freed
 with g_free() when no longer needed.</p>
 </div>
       
@@ -7581,9 +7581,9 @@ with g_free() when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns string with the relative path from<br />
-<!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> to <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, or nil if <!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> doesn't have <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> as<br />
-prefix. The returned string should be freed with g_free() when<br />
+    <p>Returns string with the relative path from
+<!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> to <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, or nil if <!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> doesn't have <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> as
+prefix. The returned string should be freed with g_free() when
 no longer needed.</p>
 
 
@@ -7636,9 +7636,9 @@ no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>string with the relative path from<br />
-<!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> to <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, or nil if <!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> doesn't have <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> as<br />
-prefix. The returned string should be freed with g_free() when<br />
+        <div class='inline'><p>string with the relative path from
+<!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> to <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, or nil if <!-- raw HTML omitted -->descendant<!-- raw HTML omitted --> doesn't have <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> as
+prefix. The returned string should be freed with g_free() when
 no longer needed.</p>
 </div>
       
@@ -7660,9 +7660,9 @@ no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a string containing the #GFile's URI. If the #GFile was constructed<br />
-with an invalid URI, an invalid URI is returned.<br />
-The returned string should be freed with g_free()<br />
+    <p>Returns a string containing the #GFile's URI. If the #GFile was constructed
+with an invalid URI, an invalid URI is returned.
+The returned string should be freed with g_free()
 when no longer needed.</p>
 
 
@@ -7700,9 +7700,9 @@ when no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing the #GFile's URI. If the #GFile was constructed<br />
-with an invalid URI, an invalid URI is returned.<br />
-The returned string should be freed with g_free()<br />
+        <div class='inline'><p>a string containing the #GFile's URI. If the #GFile was constructed
+with an invalid URI, an invalid URI is returned.
+The returned string should be freed with g_free()
 when no longer needed.</p>
 </div>
       
@@ -7724,8 +7724,8 @@ when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A string containing the URI scheme for the given<br />
-#GFile or nil if the #GFile was constructed with an invalid URI. The<br />
+    <p>A string containing the URI scheme for the given
+#GFile or nil if the #GFile was constructed with an invalid URI. The
 returned string should be freed with g_free() when no longer needed.</p>
 
 
@@ -7763,8 +7763,8 @@ returned string should be freed with g_free() when no longer needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing the URI scheme for the given<br />
-#GFile or nil if the #GFile was constructed with an invalid URI. The<br />
+        <div class='inline'><p>a string containing the URI scheme for the given
+#GFile or nil if the #GFile was constructed with an invalid URI. The
 returned string should be freed with g_free() when no longer needed.</p>
 </div>
       
@@ -7787,8 +7787,8 @@ returned string should be freed with g_free() when no longer needed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> has a parent, and optionally, if it is <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is nil then this function returns true if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> has any<br />
-parent at all.  If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is non-nil then true is only returned<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is nil then this function returns true if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> has any
+parent at all.  If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is non-nil then true is only returned
 if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is an immediate child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->.</p>
 
 
@@ -7826,7 +7826,7 @@ if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is an immediate child 
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is an immediate child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> (or any parent in<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is an immediate child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> (or any parent in
 the case that <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is nil).</p>
 </div>
       
@@ -7849,15 +7849,15 @@ the case that <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is nil).<
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks whether <!-- raw HTML omitted -->file<!-- raw HTML omitted --> has the prefix specified by <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->.</p>
-<p>In other words, if the names of initial elements of <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s<br />
-pathname match <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->. Only full pathname elements are matched,<br />
-so a path like /foo is not considered a prefix of /foobar, only<br />
+<p>In other words, if the names of initial elements of <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s
+pathname match <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->. Only full pathname elements are matched,
+so a path like /foo is not considered a prefix of /foobar, only
 of /foo/bar.</p>
-<p>A #GFile is not a prefix of itself. If you want to check for<br />
+<p>A #GFile is not a prefix of itself. If you want to check for
 equality, use g_file_equal().</p>
-<p>This call does no I/O, as it works purely on names. As such it can<br />
-sometimes return false even if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is inside a <!-- raw HTML omitted -->prefix<!-- raw HTML omitted --> (from a<br />
-filesystem point of view), because the prefix of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is an alias<br />
+<p>This call does no I/O, as it works purely on names. As such it can
+sometimes return false even if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is inside a <!-- raw HTML omitted -->prefix<!-- raw HTML omitted --> (from a
+filesystem point of view), because the prefix of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is an alias
 of <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->.</p>
 
 
@@ -7895,7 +7895,7 @@ of <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s parent, grandparent, etc is <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s parent, grandparent, etc is <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->,
 false otherwise.</p>
 </div>
       
@@ -7917,8 +7917,8 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if #GFile's backend supports the<br />
-given URI scheme, false if URI scheme is nil,<br />
+    <p>Returns true if #GFile's backend supports the
+given URI scheme, false if URI scheme is nil,
 not supported, or #GFile is invalid.</p>
 
 
@@ -7971,8 +7971,8 @@ not supported, or #GFile is invalid.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if #GFile's backend supports the<br />
-given URI scheme, false if URI scheme is nil,<br />
+        <div class='inline'><p>true if #GFile's backend supports the
+given URI scheme, false if URI scheme is nil,
 not supported, or #GFile is invalid.</p>
 </div>
       
@@ -7994,9 +7994,9 @@ not supported, or #GFile is invalid.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns 0 if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is not a valid #GFile, otherwise an<br />
-integer that can be used as hash value for the #GFile.<br />
-This function is intended for easily hashing a #GFile to<br />
+    <p>Returns 0 if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is not a valid #GFile, otherwise an
+integer that can be used as hash value for the #GFile.
+This function is intended for easily hashing a #GFile to
 add to a GHash::Table or similar data structure.</p>
 
 
@@ -8034,9 +8034,9 @@ add to a GHash::Table or similar data structure.</p>
       
       
         &mdash;
-        <div class='inline'><p>0 if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is not a valid #GFile, otherwise an<br />
-integer that can be used as hash value for the #GFile.<br />
-This function is intended for easily hashing a #GFile to<br />
+        <div class='inline'><p>0 if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is not a valid #GFile, otherwise an
+integer that can be used as hash value for the #GFile.
+This function is intended for easily hashing a #GFile to
 add to a GHash::Table or similar data structure.</p>
 </div>
       
@@ -8117,12 +8117,12 @@ add to a GHash::Table or similar data structure.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Loads the contents of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> and returns it as #GBytes.</p>
-<p>If <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a resource:// based URI, the resulting bytes will reference the<br />
-embedded resource instead of a copy. Otherwise, this is equivalent to calling<br />
+<p>If <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a resource:// based URI, the resulting bytes will reference the
+embedded resource instead of a copy. Otherwise, this is equivalent to calling
 g_file_load_contents() and g_bytes_new_take().</p>
 <p>For resources, <!-- raw HTML omitted -->etag_out<!-- raw HTML omitted --> will be set to nil.</p>
-<p>The data contained in the resulting #GBytes is always zero-terminated, but<br />
-this is not included in the #GBytes length. The resulting #GBytes should be<br />
+<p>The data contained in the resulting #GBytes is always zero-terminated, but
+this is not included in the #GBytes length. The resulting #GBytes should be
 freed with g_bytes_unref() when no longer in use.</p>
 
 
@@ -8157,7 +8157,7 @@ freed with g_bytes_unref() when no longer in use.</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the current<br />
+        <div class='inline'><p>a location to place the current
 entity tag for the file, or nil if the entity tag is not needed</p>
 </div>
       
@@ -8198,10 +8198,10 @@ entity tag for the file, or nil if the entity tag is not needed</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asynchronously loads the contents of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> as #GBytes.</p>
-<p>If <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a resource:// based URI, the resulting bytes will reference the<br />
-embedded resource instead of a copy. Otherwise, this is equivalent to calling<br />
+<p>If <!-- raw HTML omitted -->file<!-- raw HTML omitted --> is a resource:// based URI, the resulting bytes will reference the
+embedded resource instead of a copy. Otherwise, this is equivalent to calling
 g_file_load_contents_async() and g_bytes_new_take().</p>
-<p><!-- raw HTML omitted -->callback<!-- raw HTML omitted --> should call g_file_load_bytes_finish() to get the result of this<br />
+<p><!-- raw HTML omitted -->callback<!-- raw HTML omitted --> should call g_file_load_bytes_finish() to get the result of this
 asynchronous operation.</p>
 <p>See g_file_load_bytes() for more information.</p>
 
@@ -8237,7 +8237,7 @@ asynchronous operation.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -8290,8 +8290,8 @@ to call when the request is satisfied</p>
   <div class="discussion">
     <p>Completes an asynchronous request to g_file_load_bytes_async().</p>
 <p>For resources, <!-- raw HTML omitted -->etag_out<!-- raw HTML omitted --> will be set to nil.</p>
-<p>The data contained in the resulting #GBytes is always zero-terminated, but<br />
-this is not included in the #GBytes length. The resulting #GBytes should be<br />
+<p>The data contained in the resulting #GBytes is always zero-terminated, but
+this is not included in the #GBytes length. The resulting #GBytes should be
 freed with g_bytes_unref() when no longer in use.</p>
 <p>See g_file_load_bytes() for more information.</p>
 
@@ -8327,7 +8327,7 @@ freed with g_bytes_unref() when no longer in use.</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the current<br />
+        <div class='inline'><p>a location to place the current
 entity tag for the file, or nil if the entity tag is not needed</p>
 </div>
       
@@ -8367,12 +8367,12 @@ entity tag for the file, or nil if the entity tag is not needed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Loads the content of the file into memory. The data is always<br />
-zero-terminated, but this is not included in the resultant <!-- raw HTML omitted -->length<!-- raw HTML omitted -->.<br />
-The returned <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> should be freed with g_free() when no longer<br />
+    <p>Loads the content of the file into memory. The data is always
+zero-terminated, but this is not included in the resultant <!-- raw HTML omitted -->length<!-- raw HTML omitted -->.
+The returned <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> should be freed with g_free() when no longer
 needed.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -8422,7 +8422,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the length of the contents of the file,<br />
+        <div class='inline'><p>a location to place the length of the contents of the file,
 or nil if the length is not needed</p>
 </div>
       
@@ -8438,7 +8438,7 @@ or nil if the length is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the current entity tag for the file,<br />
+        <div class='inline'><p>a location to place the current entity tag for the file,
 or nil if the entity tag is not needed</p>
 </div>
       
@@ -8457,7 +8457,7 @@ or nil if the entity tag is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s contents were successfully loaded.<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s contents were successfully loaded.
 false if there were errors.</p>
 </div>
       
@@ -8480,14 +8480,14 @@ false if there were errors.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Starts an asynchronous load of the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s contents.</p>
-<p>For more details, see g_file_load_contents() which is<br />
+<p>For more details, see g_file_load_contents() which is
 the synchronous version of this call.</p>
-<p>When the load operation has completed, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called<br />
-with <!-- raw HTML omitted -->user<!-- raw HTML omitted --> data. To finish the operation, call<br />
-g_file_load_contents_finish() with the GAsync::Result returned by<br />
+<p>When the load operation has completed, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called
+with <!-- raw HTML omitted -->user<!-- raw HTML omitted --> data. To finish the operation, call
+g_file_load_contents_finish() with the GAsync::Result returned by
 the <!-- raw HTML omitted -->callback<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -8572,10 +8572,10 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an asynchronous load of the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s contents.<br />
-The contents are placed in <!-- raw HTML omitted -->contents<!-- raw HTML omitted -->, and <!-- raw HTML omitted -->length<!-- raw HTML omitted --> is set to the<br />
-size of the <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> string. The <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> should be freed with<br />
-g_free() when no longer needed. If <!-- raw HTML omitted -->etag_out<!-- raw HTML omitted --> is present, it will be<br />
+    <p>Finishes an asynchronous load of the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s contents.
+The contents are placed in <!-- raw HTML omitted -->contents<!-- raw HTML omitted -->, and <!-- raw HTML omitted -->length<!-- raw HTML omitted --> is set to the
+size of the <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> string. The <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> should be freed with
+g_free() when no longer needed. If <!-- raw HTML omitted -->etag_out<!-- raw HTML omitted --> is present, it will be
 set to the new entity tag for the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.</p>
 
 
@@ -8625,7 +8625,7 @@ set to the new entity tag for the <!-- raw HTML omitted -->file<!-- raw HTML omi
       
       
         &mdash;
-        <div class='inline'><p>a location to place the length of the contents of the file,<br />
+        <div class='inline'><p>a location to place the length of the contents of the file,
 or nil if the length is not needed</p>
 </div>
       
@@ -8641,7 +8641,7 @@ or nil if the length is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the current entity tag for the file,<br />
+        <div class='inline'><p>a location to place the current entity tag for the file,
 or nil if the entity tag is not needed</p>
 </div>
       
@@ -8660,7 +8660,7 @@ or nil if the entity tag is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the load was successful. If false and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is<br />
+        <div class='inline'><p>true if the load was successful. If false and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is
 present, it will be set appropriately.</p>
 </div>
       
@@ -8682,14 +8682,14 @@ present, it will be set appropriately.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reads the partial contents of a file. A GFile::ReadMoreCallback should<br />
-be used to stop reading from the file when appropriate, else this<br />
-function will behave exactly as g_file_load_contents_async(). This<br />
+    <p>Reads the partial contents of a file. A GFile::ReadMoreCallback should
+be used to stop reading from the file when appropriate, else this
+function will behave exactly as g_file_load_contents_async(). This
 operation can be finished by g_file_load_partial_contents_finish().</p>
-<p>Users of this function should be aware that <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> is passed to<br />
+<p>Users of this function should be aware that <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> is passed to
 both the <!-- raw HTML omitted -->read_more_callback<!-- raw HTML omitted --> and the <!-- raw HTML omitted -->callback<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -8724,8 +8724,8 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>a<br />
-GFile::ReadMoreCallback to receive partial data<br />
+        <div class='inline'><p>a
+GFile::ReadMoreCallback to receive partial data
 and to specify whether further data should be read</p>
 </div>
       
@@ -8741,7 +8741,7 @@ and to specify whether further data should be read</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied</p>
 </div>
       
@@ -8792,10 +8792,10 @@ when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an asynchronous partial load operation that was started<br />
-with g_file_load_partial_contents_async(). The data is always<br />
-zero-terminated, but this is not included in the resultant <!-- raw HTML omitted -->length<!-- raw HTML omitted -->.<br />
-The returned <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> should be freed with g_free() when no longer<br />
+    <p>Finishes an asynchronous partial load operation that was started
+with g_file_load_partial_contents_async(). The data is always
+zero-terminated, but this is not included in the resultant <!-- raw HTML omitted -->length<!-- raw HTML omitted -->.
+The returned <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> should be freed with g_free() when no longer
 needed.</p>
 
 
@@ -8845,7 +8845,7 @@ needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the length of the contents of the file,<br />
+        <div class='inline'><p>a location to place the length of the contents of the file,
 or nil if the length is not needed</p>
 </div>
       
@@ -8861,7 +8861,7 @@ or nil if the length is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to place the current entity tag for the file,<br />
+        <div class='inline'><p>a location to place the current entity tag for the file,
 or nil if the entity tag is not needed</p>
 </div>
       
@@ -8880,7 +8880,7 @@ or nil if the entity tag is not needed</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the load was successful. If false and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is<br />
+        <div class='inline'><p>true if the load was successful. If false and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is
 present, it will be set appropriately.</p>
 </div>
       
@@ -8936,7 +8936,7 @@ present, it will be set appropriately.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -9024,7 +9024,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -9040,7 +9040,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied</p>
 </div>
       
@@ -9164,17 +9164,17 @@ when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a directory and any parent directories that may not<br />
-exist similar to 'mkdir -p'. If the file system does not support<br />
-creating directories, this function will fail, setting <!-- raw HTML omitted -->error<!-- raw HTML omitted --> to<br />
-%G_IO_ERROR_NOT_SUPPORTED. If the directory itself already exists,<br />
-this function will fail setting <!-- raw HTML omitted -->error<!-- raw HTML omitted --> to %G_IO_ERROR_EXISTS, unlike<br />
+    <p>Creates a directory and any parent directories that may not
+exist similar to 'mkdir -p'. If the file system does not support
+creating directories, this function will fail, setting <!-- raw HTML omitted -->error<!-- raw HTML omitted --> to
+%G_IO_ERROR_NOT_SUPPORTED. If the directory itself already exists,
+this function will fail setting <!-- raw HTML omitted -->error<!-- raw HTML omitted --> to %G_IO_ERROR_EXISTS, unlike
 the similar g_mkdir_with_parents().</p>
-<p>For a local #GFile the newly created directories will have the default<br />
+<p>For a local #GFile the newly created directories will have the default
 (current) ownership and permissions of the current process.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
-was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
+was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.
 otherwise.</p>
 
 
@@ -9194,7 +9194,7 @@ otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -9268,7 +9268,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a string with the path for the target<br />
+        <div class='inline'><p>a string with the path for the target
 of the new symlink</p>
 </div>
       
@@ -9284,7 +9284,7 @@ of the new symlink</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -9357,7 +9357,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a string with the path for the target<br />
+        <div class='inline'><p>a string with the path for the target
 of the new symlink</p>
 </div>
       
@@ -9388,7 +9388,7 @@ of the new symlink</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -9404,7 +9404,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied</p>
 </div>
       
@@ -9528,7 +9528,7 @@ when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if successful, with the out parameters set.<br />
+    <p>Returns true if successful, with the out parameters set.
 false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set.</p>
 
 
@@ -9671,7 +9671,7 @@ false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> se
       
       
         &mdash;
-        <div class='inline'><p>true if successful, with the out parameters set.<br />
+        <div class='inline'><p>true if successful, with the out parameters set.
 false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set.</p>
 </div>
       
@@ -9851,7 +9851,7 @@ false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> se
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if successful, with the out parameters set.<br />
+    <p>Returns true if successful, with the out parameters set.
 false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set.</p>
 
 
@@ -9949,7 +9949,7 @@ false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> se
       
       
         &mdash;
-        <div class='inline'><p>true if successful, with the out parameters set.<br />
+        <div class='inline'><p>true if successful, with the out parameters set.
 false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set.</p>
 </div>
       
@@ -9971,10 +9971,10 @@ false otherwise, with <!-- raw HTML omitted -->error<!-- raw HTML omitted --> se
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains a file or directory monitor for the given file,<br />
+    <p>Obtains a file or directory monitor for the given file,
 depending on the type of the file.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -10009,7 +10009,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10028,8 +10028,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,<br />
-or nil on error.<br />
+        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,
+or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -10051,7 +10051,7 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,<br />
+    <p>Returns a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,
 or nil on error. Free the returned object with g_object_unref().</p>
 
 
@@ -10101,7 +10101,7 @@ or nil on error. Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10120,7 +10120,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,
 or nil on error. Free the returned object with g_object_unref().</p>
 </div>
       
@@ -10142,15 +10142,15 @@ or nil on error. Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains a directory monitor for the given file.<br />
+    <p>Obtains a directory monitor for the given file.
 This may fail if directory monitoring is not supported.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
-<p>It does not make sense for <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> to contain<br />
-%G_FILE_MONITOR_WATCH_HARD_LINKS, since hard links can not be made to<br />
-directories.  It is not possible to monitor all the files in a<br />
-directory for changes made via hard links; if you want to do this then<br />
+<p>It does not make sense for <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> to contain
+%G_FILE_MONITOR_WATCH_HARD_LINKS, since hard links can not be made to
+directories.  It is not possible to monitor all the files in a
+directory for changes made via hard links; if you want to do this then
 you must register individual watches with g_file_monitor().</p>
 
 
@@ -10185,7 +10185,7 @@ you must register individual watches with g_file_monitor().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10204,7 +10204,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,
 or nil on error. Free the returned object with g_object_unref().</p>
 </div>
       
@@ -10226,8 +10226,8 @@ or nil on error. Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,<br />
-or nil on error.<br />
+    <p>Returns a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,
+or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -10277,7 +10277,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10296,8 +10296,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,<br />
-or nil on error.<br />
+        <div class='inline'><p>a GFile::Monitor for the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->,
+or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -10367,7 +10367,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation<br />
+        <div class='inline'><p>a GMount::Operation
 or nil to avoid user interaction</p>
 </div>
       
@@ -10383,7 +10383,7 @@ or nil to avoid user interaction</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10399,7 +10399,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied, or nil</p>
 </div>
       
@@ -10450,8 +10450,8 @@ when the request is satisfied, or nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if successful. If an error has occurred,<br />
-this function will return false and set <!-- raw HTML omitted -->error<!-- raw HTML omitted --><br />
+    <p>Returns true if successful. If an error has occurred,
+this function will return false and set <!-- raw HTML omitted -->error<!-- raw HTML omitted -->
 appropriately if present.</p>
 
 
@@ -10504,8 +10504,8 @@ appropriately if present.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if successful. If an error has occurred,<br />
-this function will return false and set <!-- raw HTML omitted -->error<!-- raw HTML omitted --><br />
+        <div class='inline'><p>true if successful. If an error has occurred,
+this function will return false and set <!-- raw HTML omitted -->error<!-- raw HTML omitted -->
 appropriately if present.</p>
 </div>
       
@@ -10575,7 +10575,7 @@ appropriately if present.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation,<br />
+        <div class='inline'><p>a GMount::Operation,
 or nil to avoid user interaction</p>
 </div>
       
@@ -10591,7 +10591,7 @@ or nil to avoid user interaction</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10607,7 +10607,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -10658,7 +10658,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GFile or nil on error.<br />
+    <p>Returns a #GFile or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -10711,7 +10711,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile or nil on error.<br />
+        <div class='inline'><p>a #GFile or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -10797,7 +10797,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10813,7 +10813,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::ProgressCallback<br />
+        <div class='inline'><p>GFile::ProgressCallback
 function for updates</p>
 </div>
       
@@ -10829,7 +10829,7 @@ function for updates</p>
       
       
         &mdash;
-        <div class='inline'><p>gpointer to user data for<br />
+        <div class='inline'><p>gpointer to user data for
 the callback function</p>
 </div>
       
@@ -10947,7 +10947,7 @@ the callback function</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -10993,7 +10993,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -11044,7 +11044,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.move_async] using closures instead of callbacks for<br />
+    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.File.move_async] using closures instead of callbacks for
 easier binding in other languages.</p>
 
 
@@ -11109,7 +11109,7 @@ easier binding in other languages.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Cancellable] object,<br />
+        <div class='inline'><p>optional [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Cancellable] object,
 <code>NULL</code> to ignore</p>
 </div>
       
@@ -11125,7 +11125,7 @@ easier binding in other languages.</p>
       
       
         &mdash;
-        <div class='inline'><p>[type<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Closure] to invoke with progress<br />
+        <div class='inline'><p>[type<!-- raw HTML omitted -->GObject<!-- raw HTML omitted -->.Closure] to invoke with progress
 information, or <code>NULL</code> if progress information is not needed</p>
 </div>
       
@@ -11249,7 +11249,7 @@ information, or <code>NULL</code> if progress information is not needed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns GFile::IOStream or nil on error.<br />
+    <p>Returns GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -11302,7 +11302,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::IOStream or nil on error.<br />
+        <div class='inline'><p>GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -11372,7 +11372,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -11388,7 +11388,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -11439,7 +11439,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::IOStream or nil on error.<br />
+    <p>Returns a GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -11492,7 +11492,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::IOStream or nil on error.<br />
+        <div class='inline'><p>a GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -11514,8 +11514,8 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the parent directory for the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.<br />
-If the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> represents the root directory of the<br />
+    <p>Gets the parent directory for the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.
+If the <!-- raw HTML omitted -->file<!-- raw HTML omitted --> represents the root directory of the
 file system, then nil will be returned.</p>
 <p>This call does no blocking I/O.</p>
 
@@ -11535,8 +11535,8 @@ file system, then nil will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile structure to the<br />
-parent of the given #GFile or nil if there is no parent. Free<br />
+        <div class='inline'><p>a #GFile structure to the
+parent of the given #GFile or nil if there is no parent. Free
 the returned object with g_object_unref().</p>
 </div>
       
@@ -11558,15 +11558,15 @@ the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the parse name of the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.<br />
-A parse name is a UTF-8 string that describes the<br />
-file such that one can get the #GFile back using<br />
+    <p>Gets the parse name of the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.
+A parse name is a UTF-8 string that describes the
+file such that one can get the #GFile back using
 g_file_parse_name().</p>
-<p>This is generally used to show the #GFile as a nice<br />
-full-pathname kind of string in a user interface,<br />
+<p>This is generally used to show the #GFile as a nice
+full-pathname kind of string in a user interface,
 like in a location entry.</p>
-<p>For local files with names that can safely be converted<br />
-to UTF-8 the pathname is used, otherwise the IRI is used<br />
+<p>For local files with names that can safely be converted
+to UTF-8 the pathname is used, otherwise the IRI is used
 (a form of URI that allows UTF-8 characters unescaped).</p>
 <p>This call does no blocking I/O.</p>
 
@@ -11586,8 +11586,8 @@ to UTF-8 the pathname is used, otherwise the IRI is used<br />
       
       
         &mdash;
-        <div class='inline'><p>a string containing the #GFile's parse name.<br />
-The returned string should be freed with g_free()<br />
+        <div class='inline'><p>a string containing the #GFile's parse name.
+The returned string should be freed with g_free()
 when no longer needed.</p>
 </div>
       
@@ -11609,7 +11609,7 @@ when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the local pathname for #GFile, if one exists. If non-nil, this is<br />
+    <p>Gets the local pathname for #GFile, if one exists. If non-nil, this is
 guaranteed to be an absolute, canonical path. It might contain symlinks.</p>
 <p>This call does no blocking I/O.</p>
 
@@ -11629,8 +11629,8 @@ guaranteed to be an absolute, canonical path. It might contain symlinks.</p>
       
       
         &mdash;
-        <div class='inline'><p>string containing the #GFile's path,<br />
-or nil if no such path exists. The returned string should be freed<br />
+        <div class='inline'><p>string containing the #GFile's path,
+or nil if no such path exists. The returned string should be freed
 with g_free() when no longer needed.</p>
 </div>
       
@@ -11652,10 +11652,10 @@ with g_free() when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Exactly like g_file_get_path(), but caches the result via<br />
-g_object_set_qdata_full().  This is useful for example in C<br />
-applications which mix <code>g_file_*</code> APIs with native ones.  It<br />
-also avoids an extra duplicated string when possible, so will be<br />
+    <p>Exactly like g_file_get_path(), but caches the result via
+g_object_set_qdata_full().  This is useful for example in C
+applications which mix <code>g_file_*</code> APIs with native ones.  It
+also avoids an extra duplicated string when possible, so will be
 generally more efficient.</p>
 <p>This call does no blocking I/O.</p>
 
@@ -11675,7 +11675,7 @@ generally more efficient.</p>
       
       
         &mdash;
-        <div class='inline'><p>string containing the #GFile's path,<br />
+        <div class='inline'><p>string containing the #GFile's path,
 or nil if no such path exists. The returned string is owned by <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.</p>
 </div>
       
@@ -11745,7 +11745,7 @@ or nil if no such path exists. The returned string is owned by <!-- raw HTML omi
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied, or nil</p>
 </div>
       
@@ -11869,7 +11869,7 @@ when the request is satisfied, or nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s parent, grandparent, etc is <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->,<br />
+    <p>Returns true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s parent, grandparent, etc is <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->,
 false otherwise.</p>
 
 
@@ -11922,7 +11922,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s parent, grandparent, etc is <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->'s parent, grandparent, etc is <!-- raw HTML omitted -->prefix<!-- raw HTML omitted -->,
 false otherwise.</p>
 </div>
       
@@ -11944,10 +11944,10 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the GApp::Info that is registered as the default<br />
+    <p>Returns the GApp::Info that is registered as the default
 application to handle the file specified by <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -11985,8 +11985,8 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GApp::Info if the handle was found,<br />
-nil if there were errors.<br />
+        <div class='inline'><p>a GApp::Info if the handle was found,
+nil if there were errors.
 When you are done with it, release it with g_object_unref()</p>
 </div>
       
@@ -12144,8 +12144,8 @@ When you are done with it, release it with g_object_unref()</p>
       
       
         &mdash;
-        <div class='inline'><p>a GApp::Info if the handle was found,<br />
-nil if there were errors.<br />
+        <div class='inline'><p>a GApp::Info if the handle was found,
+nil if there were errors.
 When you are done with it, release it with g_object_unref()</p>
 </div>
       
@@ -12167,7 +12167,7 @@ When you are done with it, release it with g_object_unref()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the file exists (and can be detected without error),<br />
+    <p>Returns true if the file exists (and can be detected without error),
 false otherwise (or if cancelled).</p>
 
 
@@ -12202,7 +12202,7 @@ false otherwise (or if cancelled).</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -12221,7 +12221,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the file exists (and can be detected without error),<br />
+        <div class='inline'><p>true if the file exists (and can be detected without error),
 false otherwise (or if cancelled).</p>
 </div>
       
@@ -12243,9 +12243,9 @@ false otherwise (or if cancelled).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Utility function to inspect the GFile::Type of a file. This is<br />
+    <p>Utility function to inspect the GFile::Type of a file. This is
 implemented using g_file_query_info() and as such does blocking I/O.</p>
-<p>The primary use case of this method is to check if a file is<br />
+<p>The primary use case of this method is to check if a file is
 a regular file, directory, or symlink.</p>
 
 
@@ -12280,7 +12280,7 @@ a regular file, directory, or symlink.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -12299,7 +12299,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>The GFile::Type of the file and %G_FILE_TYPE_UNKNOWN<br />
+        <div class='inline'><p>The GFile::Type of the file and %G_FILE_TYPE_UNKNOWN
 if the file does not exist</p>
 </div>
       
@@ -12321,7 +12321,7 @@ if the file does not exist</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::Info or nil if there was an error.<br />
+    <p>Returns a GFile::Info or nil if there was an error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -12371,7 +12371,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -12390,7 +12390,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::Info or nil if there was an error.<br />
+        <div class='inline'><p>a GFile::Info or nil if there was an error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -12475,7 +12475,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -12491,7 +12491,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -12542,8 +12542,8 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --><br />
-or nil on error.<br />
+    <p>Returns GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->
+or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -12596,8 +12596,8 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --><br />
-or nil on error.<br />
+        <div class='inline'><p>GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->
+or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -12800,7 +12800,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -12816,7 +12816,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -12867,8 +12867,8 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --><br />
-or nil on error. Free the returned object with<br />
+    <p>Returns GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->
+or nil on error. Free the returned object with
 g_object_unref().</p>
 
 
@@ -12921,8 +12921,8 @@ g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted --><br />
-or nil on error. Free the returned object with<br />
+        <div class='inline'><p>GFile::Info for given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->
+or nil on error. Free the returned object with
 g_object_unref().</p>
 </div>
       
@@ -12944,8 +12944,8 @@ g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::AttributeInfoList describing the settable attributes.<br />
-When you are done with it, release it with<br />
+    <p>Returns a GFile::AttributeInfoList describing the settable attributes.
+When you are done with it, release it with
 g_file_attribute_info_list_unref().</p>
 
 
@@ -12980,7 +12980,7 @@ g_file_attribute_info_list_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -12999,8 +12999,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::AttributeInfoList describing the settable attributes.<br />
-When you are done with it, release it with<br />
+        <div class='inline'><p>a GFile::AttributeInfoList describing the settable attributes.
+When you are done with it, release it with
 g_file_attribute_info_list_unref()</p>
 </div>
       
@@ -13022,8 +13022,8 @@ g_file_attribute_info_list_unref()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::AttributeInfoList describing the writable namespaces.<br />
-When you are done with it, release it with<br />
+    <p>Returns a GFile::AttributeInfoList describing the writable namespaces.
+When you are done with it, release it with
 g_file_attribute_info_list_unref().</p>
 
 
@@ -13058,7 +13058,7 @@ g_file_attribute_info_list_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -13077,8 +13077,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::AttributeInfoList describing the writable namespaces.<br />
-When you are done with it, release it with<br />
+        <div class='inline'><p>a GFile::AttributeInfoList describing the writable namespaces.
+When you are done with it, release it with
 g_file_attribute_info_list_unref()</p>
 </div>
       
@@ -13100,14 +13100,14 @@ g_file_attribute_info_list_unref()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Opens a file for reading. The result is a GFile::InputStream that<br />
+    <p>Opens a file for reading. The result is a GFile::InputStream that
 can be used to read the contents of the file.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
-<p>If the file does not exist, the %G_IO_ERROR_NOT_FOUND error will be<br />
-returned. If the file is a directory, the %G_IO_ERROR_IS_DIRECTORY<br />
-error will be returned. Other errors are possible too, and depend<br />
+<p>If the file does not exist, the %G_IO_ERROR_NOT_FOUND error will be
+returned. If the file is a directory, the %G_IO_ERROR_IS_DIRECTORY
+error will be returned. Other errors are possible too, and depend
 on what kind of filesystem the file is on.</p>
 
 
@@ -13147,7 +13147,7 @@ on what kind of filesystem the file is on.</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::InputStream or nil on error.<br />
+        <div class='inline'><p>GFile::InputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -13249,7 +13249,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -13265,7 +13265,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -13316,7 +13316,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::InputStream or nil on error.<br />
+    <p>Returns a GFile::InputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -13369,7 +13369,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::InputStream or nil on error.<br />
+        <div class='inline'><p>a GFile::InputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -13391,7 +13391,7 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns GFile::InputStream or nil on error.<br />
+    <p>Returns GFile::InputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -13444,7 +13444,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::InputStream or nil on error.<br />
+        <div class='inline'><p>GFile::InputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -13466,14 +13466,14 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Opens a file for reading. The result is a GFile::InputStream that<br />
+    <p>Opens a file for reading. The result is a GFile::InputStream that
 can be used to read the contents of the file.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
-<p>If the file does not exist, the %G_IO_ERROR_NOT_FOUND error will be<br />
-returned. If the file is a directory, the %G_IO_ERROR_IS_DIRECTORY<br />
-error will be returned. Other errors are possible too, and depend<br />
+<p>If the file does not exist, the %G_IO_ERROR_NOT_FOUND error will be
+returned. If the file is a directory, the %G_IO_ERROR_IS_DIRECTORY
+error will be returned. Other errors are possible too, and depend
 on what kind of filesystem the file is on.</p>
 
 
@@ -13511,7 +13511,7 @@ on what kind of filesystem the file is on.</p>
       
       
         &mdash;
-        <div class='inline'><p>GFile::InputStream or nil on error.<br />
+        <div class='inline'><p>GFile::InputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -13547,7 +13547,7 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::OutputStream or nil on error.<br />
+    <p>Returns a GFile::OutputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -13582,7 +13582,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>an optional <a href="#entity-tags">entity tag</a><br />
+        <div class='inline'><p>an optional <a href="#entity-tags">entity tag</a>
 for the current #GFile, or #NULL to ignore</p>
 </div>
       
@@ -13628,7 +13628,7 @@ for the current #GFile, or #NULL to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -13647,7 +13647,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::OutputStream or nil on error.<br />
+        <div class='inline'><p>a GFile::OutputStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -13702,7 +13702,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>an <a href="#entity-tags">entity tag</a> for the current #GFile,<br />
+        <div class='inline'><p>an <a href="#entity-tags">entity tag</a> for the current #GFile,
 or nil to ignore</p>
 </div>
       
@@ -13763,7 +13763,7 @@ or nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -13779,7 +13779,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -13831,16 +13831,16 @@ to call when the request is satisfied</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Replaces the contents of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> with <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> of <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes.</p>
-<p>If <!-- raw HTML omitted -->etag<!-- raw HTML omitted --> is specified (not nil), any existing file must have that etag,<br />
+<p>If <!-- raw HTML omitted -->etag<!-- raw HTML omitted --> is specified (not nil), any existing file must have that etag,
 or the error %G_IO_ERROR_WRONG_ETAG will be returned.</p>
-<p>If <!-- raw HTML omitted -->make_backup<!-- raw HTML omitted --> is true, this function will attempt to make a backup<br />
-of <!-- raw HTML omitted -->file<!-- raw HTML omitted -->. Internally, it uses g_file_replace(), so will try to replace the<br />
-file contents in the safest way possible. For example, atomic renames are<br />
+<p>If <!-- raw HTML omitted -->make_backup<!-- raw HTML omitted --> is true, this function will attempt to make a backup
+of <!-- raw HTML omitted -->file<!-- raw HTML omitted -->. Internally, it uses g_file_replace(), so will try to replace the
+file contents in the safest way possible. For example, atomic renames are
 used when replacing local files’ contents.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
-<p>The returned <!-- raw HTML omitted -->new_etag<!-- raw HTML omitted --> can be used to verify that the file hasn't<br />
+<p>The returned <!-- raw HTML omitted -->new_etag<!-- raw HTML omitted --> can be used to verify that the file hasn't
 changed the next time it is saved over.</p>
 
 
@@ -13890,7 +13890,7 @@ changed the next time it is saved over.</p>
       
       
         &mdash;
-        <div class='inline'><p>the old <a href="#entity-tags">entity-tag</a> for the document,<br />
+        <div class='inline'><p>the old <a href="#entity-tags">entity-tag</a> for the document,
 or nil</p>
 </div>
       
@@ -13936,8 +13936,8 @@ or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>a location to a new <a href="#entity-tags">entity tag</a><br />
-for the document. This should be freed with g_free() when no longer<br />
+        <div class='inline'><p>a location to a new <a href="#entity-tags">entity tag</a>
+for the document. This should be freed with g_free() when no longer
 needed, or nil</p>
 </div>
       
@@ -13971,7 +13971,7 @@ needed, or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>true if successful. If an error has occurred, this function<br />
+        <div class='inline'><p>true if successful. If an error has occurred, this function
 will return false and set <!-- raw HTML omitted -->error<!-- raw HTML omitted --> appropriately if present.</p>
 </div>
       
@@ -13993,20 +13993,20 @@ will return false and set <!-- raw HTML omitted -->error<!-- raw HTML omitted --
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Starts an asynchronous replacement of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> with the given<br />
-<!-- raw HTML omitted -->contents<!-- raw HTML omitted --> of <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes. <!-- raw HTML omitted -->etag<!-- raw HTML omitted --> will replace the document's<br />
+    <p>Starts an asynchronous replacement of <!-- raw HTML omitted -->file<!-- raw HTML omitted --> with the given
+<!-- raw HTML omitted -->contents<!-- raw HTML omitted --> of <!-- raw HTML omitted -->length<!-- raw HTML omitted --> bytes. <!-- raw HTML omitted -->etag<!-- raw HTML omitted --> will replace the document's
 current entity tag.</p>
-<p>When this operation has completed, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called with<br />
-<!-- raw HTML omitted -->user_user<!-- raw HTML omitted --> data, and the operation can be finalized with<br />
+<p>When this operation has completed, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called with
+<!-- raw HTML omitted -->user_user<!-- raw HTML omitted --> data, and the operation can be finalized with
 g_file_replace_contents_finish().</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
-<p>If <!-- raw HTML omitted -->make_backup<!-- raw HTML omitted --> is true, this function will attempt to<br />
+<p>If <!-- raw HTML omitted -->make_backup<!-- raw HTML omitted --> is true, this function will attempt to
 make a backup of <!-- raw HTML omitted -->file<!-- raw HTML omitted -->.</p>
-<p>Note that no copy of <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> will be made, so it must stay valid<br />
-until <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is called. See g_file_replace_contents_bytes_async()<br />
-for a #GBytes version that will automatically hold a reference to the<br />
+<p>Note that no copy of <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> will be made, so it must stay valid
+until <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is called. See g_file_replace_contents_bytes_async()
+for a #GBytes version that will automatically hold a reference to the
 contents (without copying) for the duration of the call.</p>
 
 
@@ -14166,12 +14166,12 @@ contents (without copying) for the duration of the call.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Same as g_file_replace_contents_async() but takes a #GBytes input instead.<br />
-This function will keep a ref on <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> until the operation is done.<br />
-Unlike g_file_replace_contents_async() this allows forgetting about the<br />
+    <p>Same as g_file_replace_contents_async() but takes a #GBytes input instead.
+This function will keep a ref on <!-- raw HTML omitted -->contents<!-- raw HTML omitted --> until the operation is done.
+Unlike g_file_replace_contents_async() this allows forgetting about the
 content without waiting for the callback.</p>
-<p>When this operation has completed, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called with<br />
-<!-- raw HTML omitted -->user_user<!-- raw HTML omitted --> data, and the operation can be finalized with<br />
+<p>When this operation has completed, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called with
+<!-- raw HTML omitted -->user_user<!-- raw HTML omitted --> data, and the operation can be finalized with
 g_file_replace_contents_finish().</p>
 
 
@@ -14316,8 +14316,8 @@ g_file_replace_contents_finish().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an asynchronous replace of the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->. See<br />
-g_file_replace_contents_async(). Sets <!-- raw HTML omitted -->new_etag<!-- raw HTML omitted --> to the new entity<br />
+    <p>Finishes an asynchronous replace of the given <!-- raw HTML omitted -->file<!-- raw HTML omitted -->. See
+g_file_replace_contents_async(). Sets <!-- raw HTML omitted -->new_etag<!-- raw HTML omitted --> to the new entity
 tag for the document, if present.</p>
 
 
@@ -14352,8 +14352,8 @@ tag for the document, if present.</p>
       
       
         &mdash;
-        <div class='inline'><p>a location of a new <a href="#entity-tags">entity tag</a><br />
-for the document. This should be freed with g_free() when it is no<br />
+        <div class='inline'><p>a location of a new <a href="#entity-tags">entity tag</a>
+for the document. This should be freed with g_free() when it is no
 longer needed, or nil</p>
 </div>
       
@@ -14393,7 +14393,7 @@ longer needed, or nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::OutputStream, or nil on error.<br />
+    <p>Returns a GFile::OutputStream, or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -14446,7 +14446,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::OutputStream, or nil on error.<br />
+        <div class='inline'><p>a GFile::OutputStream, or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -14468,7 +14468,7 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::IOStream or nil on error.<br />
+    <p>Returns a GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -14503,7 +14503,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>an optional <a href="#entity-tags">entity tag</a><br />
+        <div class='inline'><p>an optional <a href="#entity-tags">entity tag</a>
 for the current #GFile, or #NULL to ignore</p>
 </div>
       
@@ -14549,7 +14549,7 @@ for the current #GFile, or #NULL to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -14568,7 +14568,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::IOStream or nil on error.<br />
+        <div class='inline'><p>a GFile::IOStream or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -14623,7 +14623,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>an <a href="#entity-tags">entity tag</a> for the current #GFile,<br />
+        <div class='inline'><p>an <a href="#entity-tags">entity tag</a> for the current #GFile,
 or nil to ignore</p>
 </div>
       
@@ -14684,7 +14684,7 @@ or nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -14700,7 +14700,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -14751,7 +14751,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a GFile::IOStream, or nil on error.<br />
+    <p>Returns a GFile::IOStream, or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -14804,7 +14804,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GFile::IOStream, or nil on error.<br />
+        <div class='inline'><p>a GFile::IOStream, or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -14963,7 +14963,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a pointer to the value (or the pointer<br />
+        <div class='inline'><p>a pointer to the value (or the pointer
 itself if the type is a pointer type)</p>
 </div>
       
@@ -14994,7 +14994,7 @@ itself if the type is a pointer type)</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15034,11 +15034,11 @@ nil to ignore</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_BYTE_STRING to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
-If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail,<br />
+    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_BYTE_STRING to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
+If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail,
 returning false.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -15103,7 +15103,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15122,7 +15122,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted --><br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->
 in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.</p>
 </div>
       
@@ -15144,10 +15144,10 @@ in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_INT32 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
+    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_INT32 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
 If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -15212,7 +15212,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15231,7 +15231,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted --><br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->
 in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.</p>
 </div>
       
@@ -15253,10 +15253,10 @@ in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_INT64 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
+    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_INT64 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
 If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -15321,7 +15321,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15361,10 +15361,10 @@ nil to ignore</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_STRING to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
+    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_STRING to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
 If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -15429,7 +15429,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15469,10 +15469,10 @@ nil to ignore</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_UINT32 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
+    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_UINT32 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
 If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -15537,7 +15537,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15556,7 +15556,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted --><br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->
 in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.</p>
 </div>
       
@@ -15578,10 +15578,10 @@ in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_UINT64 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.<br />
+    <p>Sets <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> of type %G_FILE_ATTRIBUTE_TYPE_UINT64 to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.
 If <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> is of a different type, this operation will fail.</p>
-<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by<br />
-triggering the cancellable object from another thread. If the operation<br />
+<p>If <!-- raw HTML omitted -->cancellable<!-- raw HTML omitted --> is not nil, then the operation can be cancelled by
+triggering the cancellable object from another thread. If the operation
 was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
 
 
@@ -15646,7 +15646,7 @@ was cancelled, the error %G_IO_ERROR_CANCELLED will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15665,7 +15665,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted --><br />
+        <div class='inline'><p>true if the <!-- raw HTML omitted -->attribute<!-- raw HTML omitted --> was successfully set to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->
 in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.</p>
 </div>
       
@@ -15765,7 +15765,7 @@ in the <!-- raw HTML omitted -->file<!-- raw HTML omitted -->, false otherwise.<
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -15781,7 +15781,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -15984,7 +15984,7 @@ to call when the request is satisfied</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -16024,8 +16024,8 @@ nil to ignore</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GFile specifying what <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was renamed to,<br />
-or nil if there was an error.<br />
+    <p>Returns a #GFile specifying what <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was renamed to,
+or nil if there was an error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -16075,7 +16075,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -16094,8 +16094,8 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile specifying what <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was renamed to,<br />
-or nil if there was an error.<br />
+        <div class='inline'><p>a #GFile specifying what <!-- raw HTML omitted -->file<!-- raw HTML omitted --> was renamed to,
+or nil if there was an error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -16180,7 +16180,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -16196,7 +16196,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -16247,7 +16247,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a #GFile or nil on error.<br />
+    <p>Returns a #GFile or nil on error.
 Free the returned object with g_object_unref().</p>
 
 
@@ -16300,7 +16300,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GFile or nil on error.<br />
+        <div class='inline'><p>a #GFile or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -16571,7 +16571,7 @@ Free the returned object with g_object_unref().</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation,<br />
+        <div class='inline'><p>a GMount::Operation,
 or nil to avoid user interaction.</p>
 </div>
       
@@ -16587,7 +16587,7 @@ or nil to avoid user interaction.</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -16603,7 +16603,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied, or nil</p>
 </div>
       
@@ -16654,7 +16654,7 @@ when the request is satisfied, or nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the operation finished successfully.<br />
+    <p>Returns true if the operation finished successfully.
 false otherwise.</p>
 
 
@@ -16707,7 +16707,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the operation finished successfully.<br />
+        <div class='inline'><p>true if the operation finished successfully.
 false otherwise.</p>
 </div>
       
@@ -16729,9 +16729,9 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> supports thread-default main contexts<br />
-(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])<br />
-If this returns false, you cannot perform asynchronous operations on<br />
+    <p>Checks if <!-- raw HTML omitted -->file<!-- raw HTML omitted --> supports thread-default main contexts
+(see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MainContext.push_thread_default])
+If this returns false, you cannot perform asynchronous operations on
 <!-- raw HTML omitted -->file<!-- raw HTML omitted --> in a thread that has a thread-default context.</p>
 
 
@@ -16805,7 +16805,7 @@ If this returns false, you cannot perform asynchronous operations on<br />
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -16893,7 +16893,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -16909,7 +16909,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback to call<br />
+        <div class='inline'><p>a GAsync::ReadyCallback to call
 when the request is satisfied</p>
 </div>
       
@@ -17081,7 +17081,7 @@ when the request is satisfied</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -17097,7 +17097,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -17148,7 +17148,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the operation finished successfully.<br />
+    <p>Returns true if the operation finished successfully.
 false otherwise.</p>
 
 
@@ -17201,7 +17201,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the operation finished successfully.<br />
+        <div class='inline'><p>true if the operation finished successfully.
 false otherwise.</p>
 </div>
       
@@ -17271,7 +17271,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GMount::Operation,<br />
+        <div class='inline'><p>a GMount::Operation,
 or nil to avoid user interaction</p>
 </div>
       
@@ -17287,7 +17287,7 @@ or nil to avoid user interaction</p>
       
       
         &mdash;
-        <div class='inline'><p>optional #GCancellable object,<br />
+        <div class='inline'><p>optional #GCancellable object,
 nil to ignore</p>
 </div>
       
@@ -17303,7 +17303,7 @@ nil to ignore</p>
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -17354,7 +17354,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if the operation finished successfully.<br />
+    <p>Returns true if the operation finished successfully.
 false otherwise.</p>
 
 
@@ -17407,7 +17407,7 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the operation finished successfully.<br />
+        <div class='inline'><p>true if the operation finished successfully.
 false otherwise.</p>
 </div>
       
@@ -17448,9 +17448,9 @@ false otherwise.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing the #GFile's URI. If the #GFile was constructed<br />
-with an invalid URI, an invalid URI is returned.<br />
-The returned string should be freed with g_free()<br />
+        <div class='inline'><p>a string containing the #GFile's URI. If the #GFile was constructed
+with an invalid URI, an invalid URI is returned.
+The returned string should be freed with g_free()
 when no longer needed.</p>
 </div>
       
@@ -17472,13 +17472,13 @@ when no longer needed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the URI scheme for a #GFile.<br />
-RFC 3986 decodes the scheme as:<br />
-|[<br />
-URI = scheme &quot;:&quot; hier-part [ &quot;?&quot; query ] [ &quot;#&quot; fragment ]<br />
-]|<br />
+    <p>Gets the URI scheme for a #GFile.
+RFC 3986 decodes the scheme as:
+|[
+URI = scheme &quot;:&quot; hier-part [ &quot;?&quot; query ] [ &quot;#&quot; fragment ]
+]|
 Common schemes include &quot;file&quot;, &quot;http&quot;, &quot;ftp&quot;, etc.</p>
-<p>The scheme can be different from the one used to construct the #GFile,<br />
+<p>The scheme can be different from the one used to construct the #GFile,
 in that it might be replaced with one that is logically equivalent to the #GFile.</p>
 <p>This call does no blocking I/O.</p>
 
@@ -17498,8 +17498,8 @@ in that it might be replaced with one that is logically equivalent to the #GFile
       
       
         &mdash;
-        <div class='inline'><p>a string containing the URI scheme for the given<br />
-#GFile or nil if the #GFile was constructed with an invalid URI. The<br />
+        <div class='inline'><p>a string containing the URI scheme for the given
+#GFile or nil if the #GFile was constructed with an invalid URI. The
 returned string should be freed with g_free() when no longer needed.</p>
 </div>
       
@@ -17517,7 +17517,7 @@ returned string should be freed with g_free() when no longer needed.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

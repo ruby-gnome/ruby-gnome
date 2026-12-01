@@ -106,7 +106,7 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>The Clutter::LayoutManagerClass structure contains only private<br />
+    <p>The Clutter::LayoutManagerClass structure contains only private
 data and should be accessed using the provided API</p>
 
 
@@ -536,7 +536,7 @@ data and should be accessed using the provided API</p>
       
       
         &mdash;
-        <div class='inline'><p>the Clutter::ActorBox containing the allocated area<br />
+        <div class='inline'><p>the Clutter::ActorBox containing the allocated area
 of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
 </div>
       
@@ -587,9 +587,9 @@ of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the progress of the animation, if one has been started by<br />
+    <p>Retrieves the progress of the animation, if one has been started by
 clutter_layout_manager_begin_animation()</p>
-<p>The returned value has the same semantics of the Clutter::Alpha:alpha<br />
+<p>The returned value has the same semantics of the Clutter::Alpha:alpha
 value</p>
 
 
@@ -629,9 +629,9 @@ value</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Begins an animation of <!-- raw HTML omitted -->duration<!-- raw HTML omitted --> milliseconds, using the provided<br />
+    <p>Begins an animation of <!-- raw HTML omitted -->duration<!-- raw HTML omitted --> milliseconds, using the provided
 easing <!-- raw HTML omitted -->mode<!-- raw HTML omitted --></p>
-<p>The easing mode can be specified either as a Clutter::AnimationMode<br />
+<p>The easing mode can be specified either as a Clutter::AnimationMode
 or as a logical id returned by clutter_alpha_register_func()</p>
 <p>The result of this function depends on the <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> implementation</p>
 
@@ -685,8 +685,8 @@ or as a logical id returned by clutter_alpha_register_func()</p>
       
       
         &mdash;
-        <div class='inline'><p>The Clutter::Alpha created by the<br />
-layout manager; the returned instance is owned by the layout<br />
+        <div class='inline'><p>The Clutter::Alpha created by the
+layout manager; the returned instance is owned by the layout
 manager and should not be unreferenced</p>
 </div>
       
@@ -708,8 +708,8 @@ manager and should not be unreferenced</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the values for a list of properties out of the<br />
-Clutter::LayoutMeta created by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> and attached to the<br />
+    <p>Retrieves the values for a list of properties out of the
+Clutter::LayoutMeta created by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> and attached to the
 child of a <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
 
 
@@ -809,10 +809,10 @@ child of a <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a property on the Clutter::LayoutMeta created by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> and<br />
+    <p>Gets a property on the Clutter::LayoutMeta created by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> and
 attached to a child of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
-<p>The #GValue must already be initialized to the type of the property<br />
-and has to be unset with g_value_unset() after extracting the real<br />
+<p>The #GValue must already be initialized to the type of the property
+and has to be unset with g_value_unset() after extracting the real
 value out of it</p>
 
 
@@ -912,9 +912,9 @@ value out of it</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets a list of properties and their values on the Clutter::LayoutMeta<br />
+    <p>Sets a list of properties and their values on the Clutter::LayoutMeta
 associated by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> to a child of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
-<p>Languages bindings should use clutter_layout_manager_child_set_property()<br />
+<p>Languages bindings should use clutter_layout_manager_child_set_property()
 instead</p>
 
 
@@ -1014,7 +1014,7 @@ instead</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets a property on the Clutter::LayoutMeta created by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> and<br />
+    <p>Sets a property on the Clutter::LayoutMeta created by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> and
 attached to a child of <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
 
 
@@ -1114,10 +1114,10 @@ attached to a child of <!-- raw HTML omitted -->container<!-- raw HTML omitted -
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the Clutter::LayoutManager sub-class allows it, allow<br />
-adding a weak reference of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --> using <!-- raw HTML omitted -->manager<!-- raw HTML omitted --><br />
+    <p>If the Clutter::LayoutManager sub-class allows it, allow
+adding a weak reference of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --> using <!-- raw HTML omitted -->manager<!-- raw HTML omitted -->
 from within the layout manager</p>
-<p>The layout manager should not increase the reference<br />
+<p>The layout manager should not increase the reference
 count of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
 
 
@@ -1208,7 +1208,7 @@ count of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the GParam::Spec for the layout property <!-- raw HTML omitted -->name<!-- raw HTML omitted --> inside<br />
+    <p>Retrieves the GParam::Spec for the layout property <!-- raw HTML omitted -->name<!-- raw HTML omitted --> inside
 the Clutter::LayoutMeta sub-class used by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --></p>
 
 
@@ -1246,9 +1246,9 @@ the Clutter::LayoutMeta sub-class used by <!-- raw HTML omitted -->manager<!-- r
       
       
         &mdash;
-        <div class='inline'><p>a GParam::Spec describing the property,<br />
-or nil if no property with that name exists. The returned<br />
-GParam::Spec is owned by the layout manager and should not be<br />
+        <div class='inline'><p>a GParam::Spec describing the property,
+or nil if no property with that name exists. The returned
+GParam::Spec is owned by the layout manager and should not be
 modified or freed</p>
 </div>
       
@@ -1270,8 +1270,8 @@ modified or freed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the Clutter::LayoutMeta that the layout <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> associated<br />
-to the <!-- raw HTML omitted -->actor<!-- raw HTML omitted --> child of <!-- raw HTML omitted -->container<!-- raw HTML omitted -->, eventually by creating one if the<br />
+    <p>Retrieves the Clutter::LayoutMeta that the layout <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> associated
+to the <!-- raw HTML omitted -->actor<!-- raw HTML omitted --> child of <!-- raw HTML omitted -->container<!-- raw HTML omitted -->, eventually by creating one if the
 Clutter::LayoutManager supports layout properties</p>
 
 
@@ -1324,9 +1324,9 @@ Clutter::LayoutManager supports layout properties</p>
       
       
         &mdash;
-        <div class='inline'><p>a Clutter::LayoutMeta, or nil if the<br />
-Clutter::LayoutManager does not have layout properties. The returned<br />
-layout meta instance is owned by the Clutter::LayoutManager and it<br />
+        <div class='inline'><p>a Clutter::LayoutMeta, or nil if the
+Clutter::LayoutManager does not have layout properties. The returned
+layout meta instance is owned by the Clutter::LayoutManager and it
 should not be unreferenced</p>
 </div>
       
@@ -1348,7 +1348,7 @@ should not be unreferenced</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Computes the minimum and natural heights of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --> according<br />
+    <p>Computes the minimum and natural heights of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --> according
 to <!-- raw HTML omitted -->manager<!-- raw HTML omitted -->.</p>
 <p>See also clutter_actor_get_preferred_height()</p>
 
@@ -1399,7 +1399,7 @@ to <!-- raw HTML omitted -->manager<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the minimum height<br />
+        <div class='inline'><p>return location for the minimum height
 of the layout, or nil</p>
 </div>
       
@@ -1415,7 +1415,7 @@ of the layout, or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the natural height<br />
+        <div class='inline'><p>return location for the natural height
 of the layout, or nil</p>
 </div>
       
@@ -1451,7 +1451,7 @@ of the layout, or nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Computes the minimum and natural widths of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --> according<br />
+    <p>Computes the minimum and natural widths of the <!-- raw HTML omitted -->container<!-- raw HTML omitted --> according
 to <!-- raw HTML omitted -->manager<!-- raw HTML omitted -->.</p>
 <p>See also clutter_actor_get_preferred_width()</p>
 
@@ -1502,7 +1502,7 @@ to <!-- raw HTML omitted -->manager<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the minimum width<br />
+        <div class='inline'><p>return location for the minimum width
 of the layout, or nil</p>
 </div>
       
@@ -1518,7 +1518,7 @@ of the layout, or nil</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for the natural width<br />
+        <div class='inline'><p>return location for the natural width
 of the layout, or nil</p>
 </div>
       
@@ -1555,7 +1555,7 @@ of the layout, or nil</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Emits the Clutter::LayoutManager::layout-changed signal on <!-- raw HTML omitted -->manager<!-- raw HTML omitted --></p>
-<p>This function should only be called by implementations of the<br />
+<p>This function should only be called by implementations of the
 Clutter::LayoutManager class</p>
 
 
@@ -1591,7 +1591,7 @@ Clutter::LayoutManager class</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves all the GParam::Spec<!-- raw HTML omitted -->s for the layout properties<br />
+    <p>Retrieves all the GParam::Spec<!-- raw HTML omitted -->s for the layout properties
 stored inside the Clutter::LayoutMeta sub-class used by <!-- raw HTML omitted -->manager<!-- raw HTML omitted --></p>
 
 
@@ -1611,7 +1611,7 @@ stored inside the Clutter::LayoutMeta sub-class used by <!-- raw HTML omitted --
       
       
         &mdash;
-        <div class='inline'><p>return location for the number of returned<br />
+        <div class='inline'><p>return location for the number of returned
 GParam::Spec<!-- raw HTML omitted -->s</p>
 </div>
       
@@ -1630,8 +1630,8 @@ GParam::Spec<!-- raw HTML omitted -->s</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly-allocated,<br />
-nil-terminated array of GParam::Spec<!-- raw HTML omitted -->s. Use g_free() to free the<br />
+        <div class='inline'><p>the newly-allocated,
+nil-terminated array of GParam::Spec<!-- raw HTML omitted -->s. Use g_free() to free the
 resources allocated for the array</p>
 </div>
       
@@ -1649,7 +1649,7 @@ resources allocated for the array</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -522,7 +522,7 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Compute the value for a managed property at a given progress.</p>
-<p>If the property is an ease-in property, the current value of the property<br />
+<p>If the property is an ease-in property, the current value of the property
 on the object will be used as the starting point for computation.</p>
 
 
@@ -605,8 +605,8 @@ on the object will be used as the starting point for computation.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the computation yields has a value, otherwise (when<br />
-an error occurs or the progress is before any of the keys) false is<br />
+        <div class='inline'><p>true if the computation yields has a value, otherwise (when
+an error occurs or the progress is before any of the keys) false is
 returned and the #GValue is left untouched</p>
 </div>
       
@@ -628,7 +628,7 @@ returned and the #GValue is left untouched</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The duration of the Clutter::Timeline used by the #ClutterAnimator<br />
+    <p>The duration of the Clutter::Timeline used by the #ClutterAnimator
 to drive the animation</p>
 
 
@@ -668,7 +668,7 @@ to drive the animation</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The duration of the Clutter::Timeline used by the #ClutterAnimator<br />
+    <p>The duration of the Clutter::Timeline used by the #ClutterAnimator
 to drive the animation</p>
 
 
@@ -736,7 +736,7 @@ to drive the animation</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a list of pointers to opaque structures with accessor functions<br />
+    <p>Returns a list of pointers to opaque structures with accessor functions
 that describe the keys added to an animator.</p>
 
 
@@ -771,7 +771,7 @@ that describe the keys added to an animator.</p>
       
       
         &mdash;
-        <div class='inline'><p>a specific property name to query for,<br />
+        <div class='inline'><p>a specific property name to query for,
 or nil for all properties</p>
 </div>
       
@@ -787,7 +787,7 @@ or nil for all properties</p>
       
       
         &mdash;
-        <div class='inline'><p>a specific progress to search for, or a negative value for all<br />
+        <div class='inline'><p>a specific progress to search for, or a negative value for all
 progresses</p>
 </div>
       
@@ -806,9 +806,9 @@ progresses</p>
       
       
         &mdash;
-        <div class='inline'><p>a<br />
-list of Clutter::AnimatorKey<!-- raw HTML omitted -->s; the contents of the list are owned<br />
-by the Clutter::Animator, but you should free the returned list when done,<br />
+        <div class='inline'><p>a
+list of Clutter::AnimatorKey<!-- raw HTML omitted -->s; the contents of the list are owned
+by the Clutter::Animator, but you should free the returned list when done,
 using g_list_free()</p>
 </div>
       
@@ -903,7 +903,7 @@ using g_list_free()</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Get the interpolation used by animator for a property on a particular<br />
+    <p>Get the interpolation used by animator for a property on a particular
 object.</p>
 
 
@@ -1061,9 +1061,9 @@ object.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set the interpolation method to use, %CLUTTER_INTERPOLATION_LINEAR causes<br />
-the values to linearly change between the values, and<br />
-%CLUTTER_INTERPOLATION_CUBIC causes the values to smoothly change between<br />
+    <p>Set the interpolation method to use, %CLUTTER_INTERPOLATION_LINEAR causes
+the values to linearly change between the values, and
+%CLUTTER_INTERPOLATION_CUBIC causes the values to smoothly change between
 the values.</p>
 
 
@@ -1182,7 +1182,7 @@ the values.</p>
       
       
         &mdash;
-        <div class='inline'><p>a specific property name to query for,<br />
+        <div class='inline'><p>a specific property name to query for,
 or nil for all</p>
 </div>
       
@@ -1198,7 +1198,7 @@ or nil for all</p>
       
       
         &mdash;
-        <div class='inline'><p>a specific progress to search for or a negative value<br />
+        <div class='inline'><p>a specific progress to search for or a negative value
 for all</p>
 </div>
       
@@ -1234,11 +1234,11 @@ for all</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adds multiple keys to a Clutter::Animator, specifying the value a given<br />
-property should have at a given progress of the animation. The mode<br />
-specified is the mode used when going to this key from the previous key of<br />
+    <p>Adds multiple keys to a Clutter::Animator, specifying the value a given
+property should have at a given progress of the animation. The mode
+specified is the mode used when going to this key from the previous key of
 the <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --></p>
-<p>If a given (object, property, progress) tuple already exist the mode and<br />
+<p>If a given (object, property, progress) tuple already exist the mode and
 value will be replaced with the new values.</p>
 
 
@@ -1303,7 +1303,7 @@ value will be replaced with the new values.</p>
       
       
         &mdash;
-        <div class='inline'><p>at which stage of the animation this value applies; the<br />
+        <div class='inline'><p>at which stage of the animation this value applies; the
 range is a normalized floating point value between 0 and 1</p>
 </div>
       
@@ -1319,8 +1319,8 @@ range is a normalized floating point value between 0 and 1</p>
       
       
         &mdash;
-        <div class='inline'><p>the value first_property_name should have for first_object<br />
-at first_progress, followed by more (object, property_name, mode,<br />
+        <div class='inline'><p>the value first_property_name should have for first_object
+at first_progress, followed by more (object, property_name, mode,
 progress, value) tuples, followed by nil</p>
 </div>
       
@@ -1356,7 +1356,7 @@ progress, value) tuples, followed by nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets a single key in the Clutter::Animator for the <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> of<br />
+    <p>Sets a single key in the Clutter::Animator for the <!-- raw HTML omitted -->property_name<!-- raw HTML omitted --> of
 <!-- raw HTML omitted -->object<!-- raw HTML omitted --> at <!-- raw HTML omitted -->progress<!-- raw HTML omitted -->.</p>
 <p>See also: clutter_animator_set()</p>
 
@@ -1422,7 +1422,7 @@ progress, value) tuples, followed by nil</p>
       
       
         &mdash;
-        <div class='inline'><p>the normalized range at which stage of the animation this<br />
+        <div class='inline'><p>the normalized range at which stage of the animation this
 value applies</p>
 </div>
       
@@ -1477,7 +1477,7 @@ value applies</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Start the ClutterAnimator, this is a thin wrapper that rewinds<br />
+    <p>Start the ClutterAnimator, this is a thin wrapper that rewinds
 and starts the animators current timeline.</p>
 
 
@@ -1496,8 +1496,8 @@ and starts the animators current timeline.</p>
       
       
         &mdash;
-        <div class='inline'><p>the Clutter::Timeline that drives<br />
-the animator. The returned timeline is owned by the Clutter::Animator<br />
+        <div class='inline'><p>the Clutter::Timeline that drives
+the animator. The returned timeline is owned by the Clutter::Animator
 and it should not be unreferenced</p>
 </div>
       
@@ -1519,7 +1519,7 @@ and it should not be unreferenced</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The Clutter::Timeline used by the #ClutterAnimator to drive the<br />
+    <p>The Clutter::Timeline used by the #ClutterAnimator to drive the
 animation</p>
 
 
@@ -1559,7 +1559,7 @@ animation</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The Clutter::Timeline used by the #ClutterAnimator to drive the<br />
+    <p>The Clutter::Timeline used by the #ClutterAnimator to drive the
 animation</p>
 
 
@@ -1623,7 +1623,7 @@ animation</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

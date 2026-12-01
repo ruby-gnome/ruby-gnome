@@ -105,26 +105,26 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Provides a mechanism to share global settings between applications.</p>
-<p>GTK relies on the platform-specific API for getting desktop-wide<br />
+<p>GTK relies on the platform-specific API for getting desktop-wide
 settings.</p>
-<p>On Wayland, the settings are obtained via a settings portal that<br />
+<p>On Wayland, the settings are obtained via a settings portal that
 is part of the Linux desktop APIs for application.</p>
-<p>On the X window system, this sharing is realized by an<br />
-<a href="http://www.freedesktop.org/wiki/Specifications/xsettings-spec">XSettings</a><br />
+<p>On the X window system, this sharing is realized by an
+<a href="http://www.freedesktop.org/wiki/Specifications/xsettings-spec">XSettings</a>
 manager.</p>
 <p>On macOS, the settings are obtained from <code>NSUserDefaults</code>.</p>
-<p>In the absence of these sharing mechanisms, GTK reads default values for<br />
-settings from <code>settings.ini</code> files in <code>/etc/gtk-4.0</code>, <code>$XDG_CONFIG_DIRS/gtk-4.0</code><br />
-and <code>$XDG_CONFIG_HOME/gtk-4.0</code>. These files must be valid key files (see<br />
-<code>GKeyFile</code>), and have a section called Settings. Themes can also provide<br />
-default values for settings by installing a <code>settings.ini</code> file<br />
+<p>In the absence of these sharing mechanisms, GTK reads default values for
+settings from <code>settings.ini</code> files in <code>/etc/gtk-4.0</code>, <code>$XDG_CONFIG_DIRS/gtk-4.0</code>
+and <code>$XDG_CONFIG_HOME/gtk-4.0</code>. These files must be valid key files (see
+<code>GKeyFile</code>), and have a section called Settings. Themes can also provide
+default values for settings by installing a <code>settings.ini</code> file
 next to their <code>gtk.css</code> file.</p>
-<p>Applications can override system-wide settings by setting the property<br />
-of the <code>GtkSettings</code> object with g_object_set(). This should be restricted<br />
-to special cases though; <code>GtkSettings</code> are not meant as an application<br />
+<p>Applications can override system-wide settings by setting the property
+of the <code>GtkSettings</code> object with g_object_set(). This should be restricted
+to special cases though; <code>GtkSettings</code> are not meant as an application
 configuration facility.</p>
-<p>There is one <code>GtkSettings</code> instance per display. It can be obtained with<br />
-[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings.get_for_display], but in many cases, it is more<br />
+<p>There is one <code>GtkSettings</code> instance per display. It can be obtained with
+[func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings.get_for_display], but in many cases, it is more
 convenient to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.get_settings].</p>
 
 
@@ -2778,7 +2778,7 @@ convenient to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.W
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the <code>GtkSettings</code> object for the default display, creating<br />
+    <p>Gets the <code>GtkSettings</code> object for the default display, creating
 it if necessary.</p>
 <p>See [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings.get_for_display].</p>
 
@@ -2798,7 +2798,7 @@ it if necessary.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>GtkSettings</code> object. If there is<br />
+        <div class='inline'><p>a <code>GtkSettings</code> object. If there is
 no default display, then returns nil.</p>
 </div>
       
@@ -2990,9 +2990,9 @@ no default display, then returns nil.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Controls the direction of the sort indicators in sorted list and tree<br />
+    <p>Controls the direction of the sort indicators in sorted list and tree
 views.</p>
-<p>By default an arrow pointing down means the column is sorted<br />
+<p>By default an arrow pointing down means the column is sorted
 in ascending order. When set to true, this order will be inverted.</p>
 
 
@@ -3060,9 +3060,9 @@ in ascending order. When set to true, this order will be inverted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Controls the direction of the sort indicators in sorted list and tree<br />
+    <p>Controls the direction of the sort indicators in sorted list and tree
 views.</p>
-<p>By default an arrow pointing down means the column is sorted<br />
+<p>By default an arrow pointing down means the column is sorted
 in ascending order. When set to true, this order will be inverted.</p>
 
 
@@ -3103,15 +3103,15 @@ in ascending order. When set to true, this order will be inverted.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the application prefers to use a dark theme.</p>
-<p>If a GTK theme includes a dark variant, it will be used<br />
+<p>If a GTK theme includes a dark variant, it will be used
 instead of the configured theme.</p>
-<p>Some applications benefit from minimizing the amount of light<br />
-pollution that interferes with the content. Good candidates for<br />
-dark themes are photo and video editors that make the actual<br />
-content get all the attention and minimize the distraction of<br />
+<p>Some applications benefit from minimizing the amount of light
+pollution that interferes with the content. Good candidates for
+dark themes are photo and video editors that make the actual
+content get all the attention and minimize the distraction of
 the chrome.</p>
-<p>Dark themes should not be used for documents, where large spaces<br />
-are white/light and the dark chrome creates too much contrast<br />
+<p>Dark themes should not be used for documents, where large spaces
+are white/light and the dark chrome creates too much contrast
 (web browser, text editor...).</p>
 
 
@@ -3180,15 +3180,15 @@ are white/light and the dark chrome creates too much contrast<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the application prefers to use a dark theme.</p>
-<p>If a GTK theme includes a dark variant, it will be used<br />
+<p>If a GTK theme includes a dark variant, it will be used
 instead of the configured theme.</p>
-<p>Some applications benefit from minimizing the amount of light<br />
-pollution that interferes with the content. Good candidates for<br />
-dark themes are photo and video editors that make the actual<br />
-content get all the attention and minimize the distraction of<br />
+<p>Some applications benefit from minimizing the amount of light
+pollution that interferes with the content. Good candidates for
+dark themes are photo and video editors that make the actual
+content get all the attention and minimize the distraction of
 the chrome.</p>
-<p>Dark themes should not be used for documents, where large spaces<br />
-are white/light and the dark chrome creates too much contrast<br />
+<p>Dark themes should not be used for documents, where large spaces
+are white/light and the dark chrome creates too much contrast
 (web browser, text editor...).</p>
 
 
@@ -3335,7 +3335,7 @@ are white/light and the dark chrome creates too much contrast<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the cursor should blink.</p>
-<p>Also see the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-cursor-blink-timeout] setting,<br />
+<p>Also see the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-cursor-blink-timeout] setting,
 which allows more flexible control over cursor blinking.</p>
 
 
@@ -3404,7 +3404,7 @@ which allows more flexible control over cursor blinking.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the cursor should blink.</p>
-<p>Also see the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-cursor-blink-timeout] setting,<br />
+<p>Also see the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-cursor-blink-timeout] setting,
 which allows more flexible control over cursor blinking.</p>
 
 
@@ -3552,7 +3552,7 @@ which allows more flexible control over cursor blinking.</p>
   <div class="discussion">
     <p>Time after which the cursor stops blinking, in seconds.</p>
 <p>The timer is reset after each user interaction.</p>
-<p>Setting this to zero has the same effect as setting<br />
+<p>Setting this to zero has the same effect as setting
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-cursor-blink] to false.</p>
 
 
@@ -3594,7 +3594,7 @@ which allows more flexible control over cursor blinking.</p>
   <div class="discussion">
     <p>Time after which the cursor stops blinking, in seconds.</p>
 <p>The timer is reset after each user interaction.</p>
-<p>Setting this to zero has the same effect as setting<br />
+<p>Setting this to zero has the same effect as setting
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-cursor-blink] to false.</p>
 
 
@@ -3878,21 +3878,21 @@ which allows more flexible control over cursor blinking.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines which buttons should be put in the<br />
-titlebar of client-side decorated windows, and whether they<br />
+    <p>Determines which buttons should be put in the
+titlebar of client-side decorated windows, and whether they
 should be placed on the left or right.</p>
-<p>The format of the string is button names, separated by commas.<br />
-A colon separates the buttons that should appear on the left<br />
-from those on the right. Recognized button names are minimize,<br />
-maximize, close, icon (the window icon) and menu (a menu button<br />
+<p>The format of the string is button names, separated by commas.
+A colon separates the buttons that should appear on the left
+from those on the right. Recognized button names are minimize,
+maximize, close, icon (the window icon) and menu (a menu button
 for the fallback app menu).</p>
-<p>For example, &quot;menu:minimize,maximize,close&quot; specifies a menu<br />
+<p>For example, &quot;menu:minimize,maximize,close&quot; specifies a menu
 on the left, and minimize, maximize and close buttons on the right.</p>
-<p>Note that buttons will only be shown when they are meaningful.<br />
-E.g. a menu button only appears when the desktop shell does not<br />
-show the app menu, and a close button only appears on a window<br />
+<p>Note that buttons will only be shown when they are meaningful.
+E.g. a menu button only appears when the desktop shell does not
+show the app menu, and a close button only appears on a window
 that can be closed.</p>
-<p>Also note that the setting can be overridden with the<br />
+<p>Also note that the setting can be overridden with the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.HeaderBar:decoration-layout] property.</p>
 
 
@@ -3932,21 +3932,21 @@ that can be closed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines which buttons should be put in the<br />
-titlebar of client-side decorated windows, and whether they<br />
+    <p>Determines which buttons should be put in the
+titlebar of client-side decorated windows, and whether they
 should be placed on the left or right.</p>
-<p>The format of the string is button names, separated by commas.<br />
-A colon separates the buttons that should appear on the left<br />
-from those on the right. Recognized button names are minimize,<br />
-maximize, close, icon (the window icon) and menu (a menu button<br />
+<p>The format of the string is button names, separated by commas.
+A colon separates the buttons that should appear on the left
+from those on the right. Recognized button names are minimize,
+maximize, close, icon (the window icon) and menu (a menu button
 for the fallback app menu).</p>
-<p>For example, &quot;menu:minimize,maximize,close&quot; specifies a menu<br />
+<p>For example, &quot;menu:minimize,maximize,close&quot; specifies a menu
 on the left, and minimize, maximize and close buttons on the right.</p>
-<p>Note that buttons will only be shown when they are meaningful.<br />
-E.g. a menu button only appears when the desktop shell does not<br />
-show the app menu, and a close button only appears on a window<br />
+<p>Note that buttons will only be shown when they are meaningful.
+E.g. a menu button only appears when the desktop shell does not
+show the app menu, and a close button only appears on a window
 that can be closed.</p>
-<p>Also note that the setting can be overridden with the<br />
+<p>Also note that the setting can be overridden with the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.HeaderBar:decoration-layout] property.</p>
 
 
@@ -4014,10 +4014,10 @@ that can be closed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether builtin GTK dialogs such as the file chooser, the<br />
-color chooser or the font chooser will use a header bar at<br />
+    <p>Whether builtin GTK dialogs such as the file chooser, the
+color chooser or the font chooser will use a header bar at
 the top to show action widgets, or an action area at the bottom.</p>
-<p>This setting does not affect custom dialogs using <code>GtkDialog</code><br />
+<p>This setting does not affect custom dialogs using <code>GtkDialog</code>
 directly, or message dialogs.</p>
 
 
@@ -4085,10 +4085,10 @@ directly, or message dialogs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether builtin GTK dialogs such as the file chooser, the<br />
-color chooser or the font chooser will use a header bar at<br />
+    <p>Whether builtin GTK dialogs such as the file chooser, the
+color chooser or the font chooser will use a header bar at
 the top to show action widgets, or an action area at the bottom.</p>
-<p>This setting does not affect custom dialogs using <code>GtkDialog</code><br />
+<p>This setting does not affect custom dialogs using <code>GtkDialog</code>
 directly, or message dialogs.</p>
 
 
@@ -4234,7 +4234,7 @@ directly, or message dialogs.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum distance allowed between two clicks for them to be considered<br />
+    <p>The maximum distance allowed between two clicks for them to be considered
 a double click, in pixels.</p>
 
 
@@ -4274,7 +4274,7 @@ a double click, in pixels.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum distance allowed between two clicks for them to be considered<br />
+    <p>The maximum distance allowed between two clicks for them to be considered
 a double click, in pixels.</p>
 
 
@@ -4342,7 +4342,7 @@ a double click, in pixels.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum time to allow between two clicks for them to be considered<br />
+    <p>The maximum time to allow between two clicks for them to be considered
 a double click, in milliseconds.</p>
 
 
@@ -4382,7 +4382,7 @@ a double click, in milliseconds.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum time to allow between two clicks for them to be considered<br />
+    <p>The maximum time to allow between two clicks for them to be considered
 a double click, in milliseconds.</p>
 
 
@@ -4450,7 +4450,7 @@ a double click, in milliseconds.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether menu items should have visible accelerators which can be<br />
+    <p>Whether menu items should have visible accelerators which can be
 activated.</p>
 
 
@@ -4518,7 +4518,7 @@ activated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether menu items should have visible accelerators which can be<br />
+    <p>Whether menu items should have visible accelerators which can be
 activated.</p>
 
 
@@ -4665,9 +4665,9 @@ activated.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to play any event sounds at all.</p>
-<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a><br />
+<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a>
 for more information on event sounds and sound themes.</p>
-<p>GTK itself does not support event sounds, you have to use a loadable<br />
+<p>GTK itself does not support event sounds, you have to use a loadable
 module like the one that comes with libcanberra.</p>
 
 
@@ -4736,9 +4736,9 @@ module like the one that comes with libcanberra.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to play any event sounds at all.</p>
-<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a><br />
+<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a>
 for more information on event sounds and sound themes.</p>
-<p>GTK itself does not support event sounds, you have to use a loadable<br />
+<p>GTK itself does not support event sounds, you have to use a loadable
 module like the one that comes with libcanberra.</p>
 
 
@@ -4779,9 +4779,9 @@ module like the one that comes with libcanberra.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to play event sounds as feedback to user input.</p>
-<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a><br />
+<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a>
 for more information on event sounds and sound themes.</p>
-<p>GTK itself does not support event sounds, you have to use a loadable<br />
+<p>GTK itself does not support event sounds, you have to use a loadable
 module like the one that comes with libcanberra.</p>
 
 
@@ -4850,9 +4850,9 @@ module like the one that comes with libcanberra.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to play event sounds as feedback to user input.</p>
-<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a><br />
+<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a>
 for more information on event sounds and sound themes.</p>
-<p>GTK itself does not support event sounds, you have to use a loadable<br />
+<p>GTK itself does not support event sounds, you have to use a loadable
 module like the one that comes with libcanberra.</p>
 
 
@@ -4892,7 +4892,7 @@ module like the one that comes with libcanberra.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether a middle click on a mouse should paste the<br />
+    <p>Whether a middle click on a mouse should paste the
 'PRIMARY' clipboard content at the cursor location.</p>
 
 
@@ -4960,7 +4960,7 @@ module like the one that comes with libcanberra.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether a middle click on a mouse should paste the<br />
+    <p>Whether a middle click on a mouse should paste the
 'PRIMARY' clipboard content at the cursor location.</p>
 
 
@@ -5000,9 +5000,9 @@ module like the one that comes with libcanberra.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>How long to show the last input character in hidden<br />
+    <p>How long to show the last input character in hidden
 entries.</p>
-<p>This value is in milliseconds. 0 disables showing the<br />
+<p>This value is in milliseconds. 0 disables showing the
 last char. 600 is a good value for enabling it.</p>
 
 
@@ -5042,9 +5042,9 @@ last char. 600 is a good value for enabling it.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>How long to show the last input character in hidden<br />
+    <p>How long to show the last input character in hidden
 entries.</p>
-<p>This value is in milliseconds. 0 disables showing the<br />
+<p>This value is in milliseconds. 0 disables showing the
 last char. 600 is a good value for enabling it.</p>
 
 
@@ -5218,10 +5218,10 @@ last char. 600 is a good value for enabling it.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>When true, keyboard navigation and other input-related errors<br />
+    <p>When true, keyboard navigation and other input-related errors
 will cause a beep.</p>
-<p>Since the error bell is implemented using gdk_surface_beep(), the<br />
-windowing system may offer ways to configure the error bell in many<br />
+<p>Since the error bell is implemented using gdk_surface_beep(), the
+windowing system may offer ways to configure the error bell in many
 ways, such as flashing the window or similar visual effects.</p>
 
 
@@ -5289,10 +5289,10 @@ ways, such as flashing the window or similar visual effects.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>When true, keyboard navigation and other input-related errors<br />
+    <p>When true, keyboard navigation and other input-related errors
 will cause a beep.</p>
-<p>Since the error bell is implemented using gdk_surface_beep(), the<br />
-windowing system may offer ways to configure the error bell in many<br />
+<p>Since the error bell is implemented using gdk_surface_beep(), the
+windowing system may offer ways to configure the error bell in many
 ways, such as flashing the window or similar visual effects.</p>
 
 
@@ -5441,12 +5441,12 @@ ways, such as flashing the window or similar visual effects.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>How GTK font rendering is set up.</p>
-<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.MANUAL], GTK respects the low-level<br />
-font-related settings ([property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-hint-font-metrics],<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-antialias], [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hinting],<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hintstyle] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-rgba])<br />
+<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.MANUAL], GTK respects the low-level
+font-related settings ([property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-hint-font-metrics],
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-antialias], [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hinting],
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hintstyle] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-rgba])
 as much as practical.</p>
-<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.AUTOMATIC], GTK will consider factors such<br />
+<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.AUTOMATIC], GTK will consider factors such
 as screen resolution and scale in deciding how to render fonts.</p>
 
 
@@ -5487,12 +5487,12 @@ as screen resolution and scale in deciding how to render fonts.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>How GTK font rendering is set up.</p>
-<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.MANUAL], GTK respects the low-level<br />
-font-related settings ([property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-hint-font-metrics],<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-antialias], [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hinting],<br />
-[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hintstyle] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-rgba])<br />
+<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.MANUAL], GTK respects the low-level
+font-related settings ([property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-hint-font-metrics],
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-antialias], [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hinting],
+[property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-hintstyle] and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Settings:gtk-xft-rgba])
 as much as practical.</p>
-<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.AUTOMATIC], GTK will consider factors such<br />
+<p>When set to [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.FontRendering.AUTOMATIC], GTK will consider factors such
 as screen resolution and scale in deciding how to render fonts.</p>
 
 
@@ -5667,7 +5667,7 @@ as screen resolution and scale in deciding how to render fonts.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether hinting should be applied to font metrics.</p>
-<p>Note that this also turns off subpixel positioning of glyphs,<br />
+<p>Note that this also turns off subpixel positioning of glyphs,
 since it conflicts with metrics hinting.</p>
 
 
@@ -5736,7 +5736,7 @@ since it conflicts with metrics hinting.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether hinting should be applied to font metrics.</p>
-<p>Note that this also turns off subpixel positioning of glyphs,<br />
+<p>Note that this also turns off subpixel positioning of glyphs,
 since it conflicts with metrics hinting.</p>
 
 
@@ -5777,7 +5777,7 @@ since it conflicts with metrics hinting.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Name of the icon theme to use.</p>
-<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IconTheme] for details about how<br />
+<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IconTheme] for details about how
 GTK handles icon themes.</p>
 
 
@@ -5818,7 +5818,7 @@ GTK handles icon themes.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Name of the icon theme to use.</p>
-<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IconTheme] for details about how<br />
+<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IconTheme] for details about how
 GTK handles icon themes.</p>
 
 
@@ -5887,9 +5887,9 @@ GTK handles icon themes.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Which IM (input method) module should be used by default.</p>
-<p>This is the input method that will be used if the user has not<br />
-explicitly chosen another input method from the IM context menu.<br />
-This also can be a colon-separated list of input methods, which GTK<br />
+<p>This is the input method that will be used if the user has not
+explicitly chosen another input method from the IM context menu.
+This also can be a colon-separated list of input methods, which GTK
 will try in turn until it finds one available on the system.</p>
 <p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IMContext].</p>
 
@@ -5931,9 +5931,9 @@ will try in turn until it finds one available on the system.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Which IM (input method) module should be used by default.</p>
-<p>This is the input method that will be used if the user has not<br />
-explicitly chosen another input method from the IM context menu.<br />
-This also can be a colon-separated list of input methods, which GTK<br />
+<p>This is the input method that will be used if the user has not
+explicitly chosen another input method from the IM context menu.
+This also can be a colon-separated list of input methods, which GTK
 will try in turn until it finds one available on the system.</p>
 <p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.IMContext].</p>
 
@@ -6003,9 +6003,9 @@ will try in turn until it finds one available on the system.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The color scheme used for rendering the user interface.</p>
-<p>This setting communicates the system-wide preference.<br />
-The color scheme that is actually used when applying CSS<br />
-styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-color-scheme]<br />
+<p>This setting communicates the system-wide preference.
+The color scheme that is actually used when applying CSS
+styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-color-scheme]
 property.</p>
 
 
@@ -6046,9 +6046,9 @@ property.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The color scheme used for rendering the user interface.</p>
-<p>This setting communicates the system-wide preference.<br />
-The color scheme that is actually used when applying CSS<br />
-styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-color-scheme]<br />
+<p>This setting communicates the system-wide preference.
+The color scheme that is actually used when applying CSS
+styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-color-scheme]
 property.</p>
 
 
@@ -6117,9 +6117,9 @@ property.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The level of contrast to use for the user interface.</p>
-<p>This setting communicates the system-wide preference.<br />
-The contrast level that is actually used when applying CSS<br />
-styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-contrast]<br />
+<p>This setting communicates the system-wide preference.
+The contrast level that is actually used when applying CSS
+styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-contrast]
 property.</p>
 
 
@@ -6160,9 +6160,9 @@ property.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The level of contrast to use for the user interface.</p>
-<p>This setting communicates the system-wide preference.<br />
-The contrast level that is actually used when applying CSS<br />
-styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-contrast]<br />
+<p>This setting communicates the system-wide preference.
+The contrast level that is actually used when applying CSS
+styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-contrast]
 property.</p>
 
 
@@ -6231,9 +6231,9 @@ property.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether animations should be reduced to essential motions.</p>
-<p>This setting communicates the system-wide preference.<br />
-The motion level that is actually used when applying CSS<br />
-styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-reduced-motion]<br />
+<p>This setting communicates the system-wide preference.
+The motion level that is actually used when applying CSS
+styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-reduced-motion]
 property.</p>
 
 
@@ -6274,9 +6274,9 @@ property.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether animations should be reduced to essential motions.</p>
-<p>This setting communicates the system-wide preference.<br />
-The motion level that is actually used when applying CSS<br />
-styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-reduced-motion]<br />
+<p>This setting communicates the system-wide preference.
+The motion level that is actually used when applying CSS
+styles can be set with the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider:prefers-reduced-motion]
 property.</p>
 
 
@@ -6344,7 +6344,7 @@ property.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether GTK should make sure that text can be navigated with<br />
+    <p>Whether GTK should make sure that text can be navigated with
 a caret, even if it is not editable.</p>
 <p>This is useful when using a screen reader.</p>
 
@@ -6413,7 +6413,7 @@ a caret, even if it is not editable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether GTK should make sure that text can be navigated with<br />
+    <p>Whether GTK should make sure that text can be navigated with
 a caret, even if it is not editable.</p>
 <p>This is useful when using a screen reader.</p>
 
@@ -6454,7 +6454,7 @@ a caret, even if it is not editable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether to select the contents of a selectable<br />
+    <p>Whether to select the contents of a selectable
 label when it is focused.</p>
 
 
@@ -6522,7 +6522,7 @@ label when it is focused.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether to select the contents of a selectable<br />
+    <p>Whether to select the contents of a selectable
 label when it is focused.</p>
 
 
@@ -6671,7 +6671,7 @@ label when it is focused.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether scrolled windows may use overlaid scrolling indicators.</p>
-<p>If this is set to false, scrolled windows will have permanent<br />
+<p>If this is set to false, scrolled windows will have permanent
 scrollbars.</p>
 
 
@@ -6740,7 +6740,7 @@ scrollbars.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether scrolled windows may use overlaid scrolling indicators.</p>
-<p>If this is set to false, scrolled windows will have permanent<br />
+<p>If this is set to false, scrolled windows will have permanent
 scrollbars.</p>
 
 
@@ -6780,13 +6780,13 @@ scrollbars.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the value of this setting is true, clicking the primary button in a<br />
-<code>GtkRange</code> trough will move the slider, and hence set the range’s value, to<br />
+    <p>If the value of this setting is true, clicking the primary button in a
+<code>GtkRange</code> trough will move the slider, and hence set the range’s value, to
 the point that you clicked.</p>
-<p>If it is false, a primary click will cause the slider/value to move<br />
+<p>If it is false, a primary click will cause the slider/value to move
 by the range’s page-size towards the point clicked.</p>
-<p>Whichever action you choose for the primary button, the other action will<br />
-be available by holding Shift and primary-clicking, or clicking the middle<br />
+<p>Whichever action you choose for the primary button, the other action will
+be available by holding Shift and primary-clicking, or clicking the middle
 mouse button.</p>
 
 
@@ -6854,13 +6854,13 @@ mouse button.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If the value of this setting is true, clicking the primary button in a<br />
-<code>GtkRange</code> trough will move the slider, and hence set the range’s value, to<br />
+    <p>If the value of this setting is true, clicking the primary button in a
+<code>GtkRange</code> trough will move the slider, and hence set the range’s value, to
 the point that you clicked.</p>
-<p>If it is false, a primary click will cause the slider/value to move<br />
+<p>If it is false, a primary click will cause the slider/value to move
 by the range’s page-size towards the point clicked.</p>
-<p>Whichever action you choose for the primary button, the other action will<br />
-be available by holding Shift and primary-clicking, or clicking the middle<br />
+<p>Whichever action you choose for the primary button, the other action will
+be available by holding Shift and primary-clicking, or clicking the middle
 mouse button.</p>
 
 
@@ -6900,9 +6900,9 @@ mouse button.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A comma-separated list of print backends to use in the print<br />
+    <p>A comma-separated list of print backends to use in the print
 dialog.</p>
-<p>Available print backends depend on the GTK installation,<br />
+<p>Available print backends depend on the GTK installation,
 and may include &quot;file&quot;, &quot;cups&quot;, &quot;lpr&quot; or &quot;papi&quot;.</p>
 
 
@@ -6942,9 +6942,9 @@ and may include &quot;file&quot;, &quot;cups&quot;, &quot;lpr&quot; or &quot;pap
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A comma-separated list of print backends to use in the print<br />
+    <p>A comma-separated list of print backends to use in the print
 dialog.</p>
-<p>Available print backends depend on the GTK installation,<br />
+<p>Available print backends depend on the GTK installation,
 and may include &quot;file&quot;, &quot;cups&quot;, &quot;lpr&quot; or &quot;papi&quot;.</p>
 
 
@@ -7013,12 +7013,12 @@ and may include &quot;file&quot;, &quot;cups&quot;, &quot;lpr&quot; or &quot;pap
 </h3><div class="docstring">
   <div class="discussion">
     <p>A command to run for displaying the print preview.</p>
-<p>The command should contain a <code>%f</code> placeholder, which will get<br />
-replaced by the path to the pdf file. The command may also<br />
-contain a <code>%s</code> placeholder, which will get replaced by the<br />
-path to a file containing the print settings in the format<br />
+<p>The command should contain a <code>%f</code> placeholder, which will get
+replaced by the path to the pdf file. The command may also
+contain a <code>%s</code> placeholder, which will get replaced by the
+path to a file containing the print settings in the format
 produced by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintSettings.to_file].</p>
-<p>The preview application is responsible for removing the pdf<br />
+<p>The preview application is responsible for removing the pdf
 file and the print settings file when it is done.</p>
 
 
@@ -7059,12 +7059,12 @@ file and the print settings file when it is done.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A command to run for displaying the print preview.</p>
-<p>The command should contain a <code>%f</code> placeholder, which will get<br />
-replaced by the path to the pdf file. The command may also<br />
-contain a <code>%s</code> placeholder, which will get replaced by the<br />
-path to a file containing the print settings in the format<br />
+<p>The command should contain a <code>%f</code> placeholder, which will get
+replaced by the path to the pdf file. The command may also
+contain a <code>%s</code> placeholder, which will get replaced by the
+path to a file containing the print settings in the format
 produced by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintSettings.to_file].</p>
-<p>The preview application is responsible for removing the pdf<br />
+<p>The preview application is responsible for removing the pdf
 file and the print settings file when it is done.</p>
 
 
@@ -7132,7 +7132,7 @@ file and the print settings file when it is done.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether GTK should keep track of items inside the recently used<br />
+    <p>Whether GTK should keep track of items inside the recently used
 resources list.</p>
 <p>If set to false, the list will always be empty.</p>
 
@@ -7201,7 +7201,7 @@ resources list.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether GTK should keep track of items inside the recently used<br />
+    <p>Whether GTK should keep track of items inside the recently used
 resources list.</p>
 <p>If set to false, the list will always be empty.</p>
 
@@ -7242,10 +7242,10 @@ resources list.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum age, in days, of the items inside the recently used<br />
+    <p>The maximum age, in days, of the items inside the recently used
 resources list.</p>
-<p>Items older than this setting will be excised from the list.<br />
-If set to 0, the list will always be empty; if set to -1, no<br />
+<p>Items older than this setting will be excised from the list.
+If set to 0, the list will always be empty; if set to -1, no
 item will be removed.</p>
 
 
@@ -7285,10 +7285,10 @@ item will be removed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The maximum age, in days, of the items inside the recently used<br />
+    <p>The maximum age, in days, of the items inside the recently used
 resources list.</p>
-<p>Items older than this setting will be excised from the list.<br />
-If set to 0, the list will always be empty; if set to -1, no<br />
+<p>Items older than this setting will be excised from the list.
+If set to 0, the list will always be empty; if set to -1, no
 item will be removed.</p>
 
 
@@ -7356,7 +7356,7 @@ item will be removed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set to true if the desktop environment is displaying<br />
+    <p>Set to true if the desktop environment is displaying
 the app menu, false if the app should display it itself.</p>
 
 
@@ -7424,7 +7424,7 @@ the app menu, false if the app should display it itself.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set to true if the desktop environment is displaying<br />
+    <p>Set to true if the desktop environment is displaying
 the app menu, false if the app should display it itself.</p>
 
 
@@ -7464,7 +7464,7 @@ the app menu, false if the app should display it itself.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set to true if the desktop environment is displaying<br />
+    <p>Set to true if the desktop environment is displaying
 the desktop folder, false if not.</p>
 
 
@@ -7532,7 +7532,7 @@ the desktop folder, false if not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set to true if the desktop environment is displaying<br />
+    <p>Set to true if the desktop environment is displaying
 the desktop folder, false if not.</p>
 
 
@@ -7572,7 +7572,7 @@ the desktop folder, false if not.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set to true if the desktop environment is displaying<br />
+    <p>Set to true if the desktop environment is displaying
 the menubar, false if the app should display it itself.</p>
 
 
@@ -7640,7 +7640,7 @@ the menubar, false if the app should display it itself.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Set to true if the desktop environment is displaying<br />
+    <p>Set to true if the desktop environment is displaying
 the menubar, false if the app should display it itself.</p>
 
 
@@ -7787,9 +7787,9 @@ the menubar, false if the app should display it itself.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The XDG sound theme to use for event sounds.</p>
-<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a><br />
+<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a>
 for more information on event sounds and sound themes.</p>
-<p>GTK itself does not support event sounds, you have to use<br />
+<p>GTK itself does not support event sounds, you have to use
 a loadable module like the one that comes with libcanberra.</p>
 
 
@@ -7830,9 +7830,9 @@ a loadable module like the one that comes with libcanberra.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The XDG sound theme to use for event sounds.</p>
-<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a><br />
+<p>See the <a href="http://www.freedesktop.org/wiki/Specifications/sound-theme-spec">Sound Theme Specifications</a>
 for more information on event sounds and sound themes.</p>
-<p>GTK itself does not support event sounds, you have to use<br />
+<p>GTK itself does not support event sounds, you have to use
 a loadable module like the one that comes with libcanberra.</p>
 
 
@@ -7900,7 +7900,7 @@ a loadable module like the one that comes with libcanberra.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether two cursors should be displayed for mixed left-to-right and<br />
+    <p>Whether two cursors should be displayed for mixed left-to-right and
 right-to-left text.</p>
 
 
@@ -7968,7 +7968,7 @@ right-to-left text.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether two cursors should be displayed for mixed left-to-right and<br />
+    <p>Whether two cursors should be displayed for mixed left-to-right and
 right-to-left text.</p>
 
 
@@ -8009,7 +8009,7 @@ right-to-left text.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Name of the theme to load.</p>
-<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider] for details about how<br />
+<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider] for details about how
 GTK finds the CSS stylesheet for a theme.</p>
 
 
@@ -8050,7 +8050,7 @@ GTK finds the CSS stylesheet for a theme.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Name of the theme to load.</p>
-<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider] for details about how<br />
+<p>See [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.CssProvider] for details about how
 GTK finds the CSS stylesheet for a theme.</p>
 
 
@@ -8118,9 +8118,9 @@ GTK finds the CSS stylesheet for a theme.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the action to take when a double-click<br />
+    <p>Determines the action to take when a double-click
 occurs on the titlebar of client-side decorated windows.</p>
-<p>Recognized actions are minimize, toggle-maximize, menu, lower<br />
+<p>Recognized actions are minimize, toggle-maximize, menu, lower
 or none.</p>
 
 
@@ -8160,9 +8160,9 @@ or none.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the action to take when a double-click<br />
+    <p>Determines the action to take when a double-click
 occurs on the titlebar of client-side decorated windows.</p>
-<p>Recognized actions are minimize, toggle-maximize, menu, lower<br />
+<p>Recognized actions are minimize, toggle-maximize, menu, lower
 or none.</p>
 
 
@@ -8230,9 +8230,9 @@ or none.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the action to take when a middle-click<br />
+    <p>Determines the action to take when a middle-click
 occurs on the titlebar of client-side decorated windows.</p>
-<p>Recognized actions are minimize, toggle-maximize, menu, lower<br />
+<p>Recognized actions are minimize, toggle-maximize, menu, lower
 or none.</p>
 
 
@@ -8272,9 +8272,9 @@ or none.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the action to take when a middle-click<br />
+    <p>Determines the action to take when a middle-click
 occurs on the titlebar of client-side decorated windows.</p>
-<p>Recognized actions are minimize, toggle-maximize, menu, lower<br />
+<p>Recognized actions are minimize, toggle-maximize, menu, lower
 or none.</p>
 
 
@@ -8342,9 +8342,9 @@ or none.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the action to take when a right-click<br />
+    <p>Determines the action to take when a right-click
 occurs on the titlebar of client-side decorated windows.</p>
-<p>Recognized actions are minimize, toggle-maximize, menu, lower<br />
+<p>Recognized actions are minimize, toggle-maximize, menu, lower
 or none.</p>
 
 
@@ -8384,9 +8384,9 @@ or none.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines the action to take when a right-click<br />
+    <p>Determines the action to take when a right-click
 occurs on the titlebar of client-side decorated windows.</p>
-<p>Recognized actions are minimize, toggle-maximize, menu, lower<br />
+<p>Recognized actions are minimize, toggle-maximize, menu, lower
 or none.</p>
 
 
@@ -8779,7 +8779,7 @@ or none.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>What degree of font hinting to use.</p>
-<p>The possible vaues are hintnone, hintslight,<br />
+<p>The possible vaues are hintnone, hintslight,
 hintmedium, hintfull.</p>
 
 
@@ -8820,7 +8820,7 @@ hintmedium, hintfull.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>What degree of font hinting to use.</p>
-<p>The possible vaues are hintnone, hintslight,<br />
+<p>The possible vaues are hintnone, hintslight,
 hintmedium, hintfull.</p>
 
 
@@ -8890,7 +8890,7 @@ hintmedium, hintfull.</p>
   <div class="discussion">
     <p>The type of subpixel antialiasing to use.</p>
 <p>The possible values are none, rgb, bgr, vrgb, vbgr.</p>
-<p>Note that GSK does not support subpixel antialiasing, and this<br />
+<p>Note that GSK does not support subpixel antialiasing, and this
 setting has no effect on font rendering in GTK.</p>
 
 
@@ -8932,7 +8932,7 @@ setting has no effect on font rendering in GTK.</p>
   <div class="discussion">
     <p>The type of subpixel antialiasing to use.</p>
 <p>The possible values are none, rgb, bgr, vrgb, vbgr.</p>
-<p>Note that GSK does not support subpixel antialiasing, and this<br />
+<p>Note that GSK does not support subpixel antialiasing, and this
 setting has no effect on font rendering in GTK.</p>
 
 
@@ -9000,9 +9000,9 @@ setting has no effect on font rendering in GTK.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Undoes the effect of calling g_object_set() to install an<br />
+    <p>Undoes the effect of calling g_object_set() to install an
 application-specific value for a setting.</p>
-<p>After this call, the setting will again follow the session-wide<br />
+<p>After this call, the setting will again follow the session-wide
 value for this setting.</p>
 
 
@@ -9053,7 +9053,7 @@ value for this setting.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

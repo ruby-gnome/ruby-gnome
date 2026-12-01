@@ -557,12 +557,12 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks synchronously the file on disk, to know whether the file is externally<br />
+    <p>Checks synchronously the file on disk, to know whether the file is externally
 modified, or has been deleted, and whether the file is read-only.</p>
-<p>Gtk::SourceFile doesn't create a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileMonitor] to track those properties, so<br />
-this function needs to be called instead. Creating lots of [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileMonitor]'s<br />
+<p>Gtk::SourceFile doesn't create a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileMonitor] to track those properties, so
+this function needs to be called instead. Creating lots of [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.FileMonitor]'s
 would take lots of resources.</p>
-<p>Since this function is synchronous, it is advised to call it only on local<br />
+<p>Since this function is synchronous, it is advised to call it only on local
 files. See [method<!-- raw HTML omitted -->File<!-- raw HTML omitted -->.is_local].</p>
 
 
@@ -704,7 +704,7 @@ files. See [method<!-- raw HTML omitted -->File<!-- raw HTML omitted -->.is_loca
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The character encoding, initially nil. After a successful file<br />
+    <p>The character encoding, initially nil. After a successful file
 loading or saving operation, the encoding is non-nil.</p>
 
 
@@ -744,7 +744,7 @@ loading or saving operation, the encoding is non-nil.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The character encoding, initially nil. After a successful file<br />
+    <p>The character encoding, initially nil. After a successful file
 loading or saving operation, the encoding is non-nil.</p>
 
 
@@ -812,9 +812,9 @@ loading or saving operation, the encoding is non-nil.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the file has been deleted. If the<br />
+    <p>Returns whether the file has been deleted. If the
 [property<!-- raw HTML omitted -->File<!-- raw HTML omitted -->:location] is nil, returns false.</p>
-<p>To have an up-to-date value, you must first call<br />
+<p>To have an up-to-date value, you must first call
 [method<!-- raw HTML omitted -->File<!-- raw HTML omitted -->.check_file_on_disk].</p>
 
 
@@ -854,9 +854,9 @@ loading or saving operation, the encoding is non-nil.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the file is externally modified. If the<br />
+    <p>Returns whether the file is externally modified. If the
 [property<!-- raw HTML omitted -->File<!-- raw HTML omitted -->:location] is nil, returns false.</p>
-<p>To have an up-to-date value, you must first call<br />
+<p>To have an up-to-date value, you must first call
 [method<!-- raw HTML omitted -->File<!-- raw HTML omitted -->.check_file_on_disk].</p>
 
 
@@ -896,7 +896,7 @@ loading or saving operation, the encoding is non-nil.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the file is local. If the [property<!-- raw HTML omitted -->File<!-- raw HTML omitted -->:location] is nil,<br />
+    <p>Returns whether the file is local. If the [property<!-- raw HTML omitted -->File<!-- raw HTML omitted -->:location] is nil,
 returns false.</p>
 
 
@@ -936,9 +936,9 @@ returns false.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the file is read-only. If the<br />
+    <p>Returns whether the file is read-only. If the
 [property<!-- raw HTML omitted -->File<!-- raw HTML omitted -->:location] is nil, returns false.</p>
-<p>To have an up-to-date value, you must first call<br />
+<p>To have an up-to-date value, you must first call
 [method<!-- raw HTML omitted -->File<!-- raw HTML omitted -->.check_file_on_disk].</p>
 
 
@@ -1190,7 +1190,7 @@ returns false.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the file is read-only or not. The value of this property is<br />
+    <p>Whether the file is read-only or not. The value of this property is
 not updated automatically (there is no file monitors).</p>
 
 
@@ -1258,7 +1258,7 @@ not updated automatically (there is no file monitors).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the file is read-only or not. The value of this property is<br />
+    <p>Whether the file is read-only or not. The value of this property is
 not updated automatically (there is no file monitors).</p>
 
 
@@ -1298,10 +1298,10 @@ not updated automatically (there is no file monitors).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets a [callback<!-- raw HTML omitted -->MountOperationFactory<!-- raw HTML omitted -->] function that will be called when a<br />
+    <p>Sets a [callback<!-- raw HTML omitted -->MountOperationFactory<!-- raw HTML omitted -->] function that will be called when a
 [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MountOperation] must be created.</p>
 <p>This is useful for creating a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.MountOperation] with the parent [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window].</p>
-<p>If a mount operation factory isn't set, [ctor<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MountOperation.new] will be<br />
+<p>If a mount operation factory isn't set, [ctor<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MountOperation.new] will be
 called.</p>
 
 
@@ -1321,7 +1321,7 @@ called.</p>
       
       
         &mdash;
-        <div class='inline'><p>a<br />
+        <div class='inline'><p>a
 Gtk::SourceMountOperationFactory to call when a #GMountOperation is needed.</p>
 </div>
       
@@ -1352,7 +1352,7 @@ Gtk::SourceMountOperationFactory to call when a #GMountOperation is needed.</p>
       
       
         &mdash;
-        <div class='inline'><p>function to call on <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> when the <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is no<br />
+        <div class='inline'><p>function to call on <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --> when the <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> is no
 longer needed, or nil.</p>
 </div>
       
@@ -1384,7 +1384,7 @@ longer needed, or nil.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

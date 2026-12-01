@@ -566,8 +566,8 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>GtkDropTarget</code> object.</p>
-<p>If the drop target should support more than 1 type, pass<br />
-%G_TYPE_INVALID for <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and then call<br />
+<p>If the drop target should support more than 1 type, pass
+%G_TYPE_INVALID for <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and then call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget.set_gtypes].</p>
 
 
@@ -1103,7 +1103,7 @@
       
       
         &mdash;
-        <div class='inline'><p>the number of <code>GType</code>s contained in the<br />
+        <div class='inline'><p>the number of <code>GType</code>s contained in the
 return value</p>
 </div>
       
@@ -1122,7 +1122,7 @@ return value</p>
       
       
         &mdash;
-        <div class='inline'><p>the <code>G_TYPE_INVALID</code>-terminated array of types included in<br />
+        <div class='inline'><p>the <code>G_TYPE_INVALID</code>-terminated array of types included in
 formats</p>
 </div>
       
@@ -1145,8 +1145,8 @@ formats</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>GtkDropTarget</code> object.</p>
-<p>If the drop target should support more than 1 type, pass<br />
-%G_TYPE_INVALID for <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and then call<br />
+<p>If the drop target should support more than 1 type, pass
+%G_TYPE_INVALID for <!-- raw HTML omitted -->type<!-- raw HTML omitted --> and then call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget.set_gtypes].</p>
 
 
@@ -1273,19 +1273,19 @@ formats</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the drop data should be preloaded when the pointer is only<br />
+    <p>Whether the drop data should be preloaded when the pointer is only
 hovering over the widget but has not been released.</p>
-<p>Setting this property allows finer grained reaction to an ongoing<br />
+<p>Setting this property allows finer grained reaction to an ongoing
 drop at the cost of loading more data.</p>
-<p>The default value for this property is false to avoid downloading<br />
+<p>The default value for this property is false to avoid downloading
 huge amounts of data by accident.</p>
-<p>For example, if somebody drags a full document of gigabytes of text<br />
-from a text editor across a widget with a preloading drop target,<br />
-this data will be downloaded, even if the data is ultimately dropped<br />
+<p>For example, if somebody drags a full document of gigabytes of text
+from a text editor across a widget with a preloading drop target,
+this data will be downloaded, even if the data is ultimately dropped
 elsewhere.</p>
-<p>For a lot of data formats, the amount of data is very small (like<br />
-%GDK_TYPE_RGBA), so enabling this property does not hurt at all.<br />
-And for local-only Drag-and-Drop operations, no data transfer is done,<br />
+<p>For a lot of data formats, the amount of data is very small (like
+%GDK_TYPE_RGBA), so enabling this property does not hurt at all.
+And for local-only Drag-and-Drop operations, no data transfer is done,
 so enabling it there is free.</p>
 
 
@@ -1353,19 +1353,19 @@ so enabling it there is free.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the drop data should be preloaded when the pointer is only<br />
+    <p>Whether the drop data should be preloaded when the pointer is only
 hovering over the widget but has not been released.</p>
-<p>Setting this property allows finer grained reaction to an ongoing<br />
+<p>Setting this property allows finer grained reaction to an ongoing
 drop at the cost of loading more data.</p>
-<p>The default value for this property is false to avoid downloading<br />
+<p>The default value for this property is false to avoid downloading
 huge amounts of data by accident.</p>
-<p>For example, if somebody drags a full document of gigabytes of text<br />
-from a text editor across a widget with a preloading drop target,<br />
-this data will be downloaded, even if the data is ultimately dropped<br />
+<p>For example, if somebody drags a full document of gigabytes of text
+from a text editor across a widget with a preloading drop target,
+this data will be downloaded, even if the data is ultimately dropped
 elsewhere.</p>
-<p>For a lot of data formats, the amount of data is very small (like<br />
-%GDK_TYPE_RGBA), so enabling this property does not hurt at all.<br />
-And for local-only Drag-and-Drop operations, no data transfer is done,<br />
+<p>For a lot of data formats, the amount of data is very small (like
+%GDK_TYPE_RGBA), so enabling this property does not hurt at all.
+And for local-only Drag-and-Drop operations, no data transfer is done,
 so enabling it there is free.</p>
 
 
@@ -1406,10 +1406,10 @@ so enabling it there is free.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Rejects the ongoing drop operation.</p>
-<p>If no drop operation is ongoing, i.e when [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget:current-drop]<br />
+<p>If no drop operation is ongoing, i.e when [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget:current-drop]
 is nil, this function does nothing.</p>
-<p>This function should be used when delaying the decision<br />
-on whether to accept a drag or not until after reading<br />
+<p>This function should be used when delaying the decision
+on whether to accept a drag or not until after reading
 the data.</p>
 
 
@@ -1464,7 +1464,7 @@ the data.</p>
       
       
         &mdash;
-        <div class='inline'><p>all supported <code>GType</code>s<br />
+        <div class='inline'><p>all supported <code>GType</code>s
 that can be dropped on the target</p>
 </div>
       
@@ -1516,11 +1516,11 @@ that can be dropped on the target</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The value for this drop operation.</p>
-<p>This is nil if the data has not been loaded yet or no drop<br />
+<p>This is nil if the data has not been loaded yet or no drop
 operation is going on.</p>
-<p>Data may be available before the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget::drop]<br />
-signal gets emitted - for example when the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget:preload]<br />
-property is set. You can use the ::notify signal to be notified<br />
+<p>Data may be available before the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget::drop]
+signal gets emitted - for example when the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget:preload]
+property is set. You can use the ::notify signal to be notified
 of available data.</p>
 
 
@@ -1561,11 +1561,11 @@ of available data.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The value for this drop operation.</p>
-<p>This is nil if the data has not been loaded yet or no drop<br />
+<p>This is nil if the data has not been loaded yet or no drop
 operation is going on.</p>
-<p>Data may be available before the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget::drop]<br />
-signal gets emitted - for example when the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget:preload]<br />
-property is set. You can use the ::notify signal to be notified<br />
+<p>Data may be available before the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget::drop]
+signal gets emitted - for example when the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.DropTarget:preload]
+property is set. You can use the ::notify signal to be notified
 of available data.</p>
 
 
@@ -1629,7 +1629,7 @@ of available data.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

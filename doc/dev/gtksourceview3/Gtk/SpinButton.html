@@ -110,20 +110,20 @@
   <div class="discussion">
     <p>Allows to enter or change numeric values.</p>
 <!-- raw HTML omitted -->
-<p>Rather than having to directly type a number into a <code>GtkEntry</code>,<br />
-<code>GtkSpinButton</code> allows the user to click on one of two arrows<br />
-to increment or decrement the displayed value. A value can still be<br />
-typed in, with the bonus that it can be checked to ensure it is in a<br />
+<p>Rather than having to directly type a number into a <code>GtkEntry</code>,
+<code>GtkSpinButton</code> allows the user to click on one of two arrows
+to increment or decrement the displayed value. A value can still be
+typed in, with the bonus that it can be checked to ensure it is in a
 given range.</p>
-<p>The main properties of a <code>GtkSpinButton</code> are through an adjustment.<br />
-See the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Adjustment] documentation for more details about<br />
+<p>The main properties of a <code>GtkSpinButton</code> are through an adjustment.
+See the [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Adjustment] documentation for more details about
 an adjustment's properties.</p>
-<p>Note that <code>GtkSpinButton</code> will by default make its entry large enough<br />
-to accommodate the lower and upper bounds of the adjustment. If this<br />
-is not desired, the automatic sizing can be turned off by explicitly<br />
+<p>Note that <code>GtkSpinButton</code> will by default make its entry large enough
+to accommodate the lower and upper bounds of the adjustment. If this
+is not desired, the automatic sizing can be turned off by explicitly
 setting [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable:width-chars] to a value != -1.</p>
-<h2 id="using-a-gtkspinbutton-to-get-an-integer">Using a GtkSpinButton to get an integer<a href="#using-a-gtkspinbutton-to-get-an-integer" aria-label="Link to heading 'Using a GtkSpinButton to get an integer'" data-heading-content="Using a GtkSpinButton to get an integer" class="anchor"></a></h2>
-<pre class="code c"><code class="c">// Provides a function to retrieve an integer value from a GtkSpinButton
+<h2>Using a GtkSpinButton to get an integer</h2>
+<pre class="code language-c"><code class="language-c">// Provides a function to retrieve an integer value from a GtkSpinButton
 // and creates a spin button to model percentage values.
 
 int
@@ -151,8 +151,8 @@ create_integer_spin_button (void)
   gtk_window_present (GTK_WINDOW (window));
 }
 </code></pre>
-<h2 id="using-a-gtkspinbutton-to-get-a-floating-point-value">Using a GtkSpinButton to get a floating point value<a href="#using-a-gtkspinbutton-to-get-a-floating-point-value" aria-label="Link to heading 'Using a GtkSpinButton to get a floating point value'" data-heading-content="Using a GtkSpinButton to get a floating point value" class="anchor"></a></h2>
-<pre class="code c"><code class="c">// Provides a function to retrieve a floating point value from a
+<h2>Using a GtkSpinButton to get a floating point value</h2>
+<pre class="code language-c"><code class="language-c">// Provides a function to retrieve a floating point value from a
 // GtkSpinButton, and creates a high precision spin button.
 
 float
@@ -179,12 +179,12 @@ create_floating_spin_button (void)
   gtk_window_present (GTK_WINDOW (window));
 }
 </code></pre>
-<h1 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h1>
+<h1>Shortcuts and Gestures</h1>
 <p>The following signals have default keybindings:</p>
 <ul>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton::change-value]</li>
 </ul>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby"><span class='id identifier rubyid_spinbutton'>spinbutton</span><span class='period'>.</span><span class='id identifier rubyid_horizontal'>horizontal</span>
 <span class='id identifier rubyid_├──'>├──</span> <span class='id identifier rubyid_text'>text</span>
 <span class='id identifier rubyid_│'>│</span>    <span class='id identifier rubyid_├──'>├──</span> <span class='id identifier rubyid_undershoot'>undershoot</span><span class='period'>.</span><span class='id identifier rubyid_left'>left</span>
@@ -199,12 +199,12 @@ create_floating_spin_button (void)
 <span class='id identifier rubyid_│'>│</span>    <span class='id identifier rubyid_╰──'>╰──</span> <span class='id identifier rubyid_undershoot'>undershoot</span><span class='period'>.</span><span class='id identifier rubyid_right'>right</span>
 <span class='id identifier rubyid_╰──'>╰──</span> <span class='id identifier rubyid_button'>button</span><span class='period'>.</span><span class='id identifier rubyid_down'>down</span>
 </code></pre>
-<p><code>GtkSpinButton</code>s main CSS node has the name spinbutton. It creates subnodes<br />
-for the entry and the two buttons, with these names. The button nodes have<br />
-the style classes .up and .down. The <code>GtkText</code> subnodes (if present) are put<br />
-below the text node. The orientation of the spin button is reflected in<br />
+<p><code>GtkSpinButton</code>s main CSS node has the name spinbutton. It creates subnodes
+for the entry and the two buttons, with these names. The button nodes have
+the style classes .up and .down. The <code>GtkText</code> subnodes (if present) are put
+below the text node. The orientation of the spin button is reflected in
 the .vertical or .horizontal style class on the main node.</p>
-<h1 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h1>
+<h1>Accessibility</h1>
 <p><code>GtkSpinButton</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.spin_button] role.</p>
 
 
@@ -975,15 +975,15 @@ the .vertical or .horizontal style class on the main node.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>GtkSpinButton</code> with the given properties.</p>
-<p>This is a convenience constructor that allows creation<br />
-of a numeric <code>GtkSpinButton</code> without manually creating<br />
-an adjustment. The value is initially set to the minimum<br />
-value and a page increment of 10 * <!-- raw HTML omitted -->step<!-- raw HTML omitted --> is the default.<br />
-The precision of the spin button is equivalent to the<br />
+<p>This is a convenience constructor that allows creation
+of a numeric <code>GtkSpinButton</code> without manually creating
+an adjustment. The value is initially set to the minimum
+value and a page increment of 10 * <!-- raw HTML omitted -->step<!-- raw HTML omitted --> is the default.
+The precision of the spin button is equivalent to the
 precision of <!-- raw HTML omitted -->step<!-- raw HTML omitted -->.</p>
-<p>Note that the way in which the precision is derived works<br />
-best if <!-- raw HTML omitted -->step<!-- raw HTML omitted --> is a power of ten. If the resulting precision<br />
-is not suitable for your needs, use<br />
+<p>Note that the way in which the precision is derived works
+best if <!-- raw HTML omitted -->step<!-- raw HTML omitted --> is a power of ten. If the resulting precision
+is not suitable for your needs, use
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton.set_digits] to correct it.</p>
 
 
@@ -1422,7 +1422,7 @@ is not suitable for your needs, use<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Changes the properties of an existing spin button.</p>
-<p>The adjustment, climb rate, and number of decimal places<br />
+<p>The adjustment, climb rate, and number of decimal places
 are updated accordingly.</p>
 
 
@@ -1442,7 +1442,7 @@ are updated accordingly.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>GtkAdjustment</code> to replace the spin button’s<br />
+        <div class='inline'><p>a <code>GtkAdjustment</code> to replace the spin button’s
 existing adjustment, or nil to leave its current adjustment unchanged</p>
 </div>
       
@@ -1614,7 +1614,7 @@ existing adjustment, or nil to leave its current adjustment unchanged</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the current step and page the increments<br />
+    <p>Gets the current step and page the increments
 used by <!-- raw HTML omitted -->spin_button<!-- raw HTML omitted -->.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SpinButton.set_increments].</p>
 
@@ -1901,7 +1901,7 @@ used by <!-- raw HTML omitted -->spin_button<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the step and page increments for spin_button.</p>
-<p>This affects how quickly the value changes when<br />
+<p>This affects how quickly the value changes when
 the spin button’s arrows are activated.</p>
 
 
@@ -1972,7 +1972,7 @@ the spin button’s arrows are activated.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the minimum and maximum allowable values for <!-- raw HTML omitted -->spin_button<!-- raw HTML omitted -->.</p>
-<p>If the current value is outside this range, it will be adjusted<br />
+<p>If the current value is outside this range, it will be adjusted
 to fit within the range, otherwise it will remain unchanged.</p>
 
 
@@ -2081,7 +2081,7 @@ to fit within the range, otherwise it will remain unchanged.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether erroneous values are automatically changed to the spin buttons<br />
+    <p>Whether erroneous values are automatically changed to the spin buttons
 nearest step increment.</p>
 
 
@@ -2149,7 +2149,7 @@ nearest step increment.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether erroneous values are automatically changed to the spin buttons<br />
+    <p>Whether erroneous values are automatically changed to the spin buttons
 nearest step increment.</p>
 
 
@@ -2189,7 +2189,7 @@ nearest step increment.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Increment or decrement a spin button’s value in a specified<br />
+    <p>Increment or decrement a spin button’s value in a specified
 direction by a specified amount.</p>
 
 
@@ -2294,7 +2294,7 @@ direction by a specified amount.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the spin button should update always, or only when the value<br />
+    <p>Whether the spin button should update always, or only when the value
 is acceptable.</p>
 
 
@@ -2334,7 +2334,7 @@ is acceptable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the spin button should update always, or only when the value<br />
+    <p>Whether the spin button should update always, or only when the value
 is acceptable.</p>
 
 
@@ -2547,8 +2547,8 @@ is acceptable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the spin button’s value wraps around to the<br />
-opposite limit when the upper or lower limit of the range is<br />
+    <p>Returns whether the spin button’s value wraps around to the
+opposite limit when the upper or lower limit of the range is
 exceeded.</p>
 
 
@@ -2690,7 +2690,7 @@ exceeded.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

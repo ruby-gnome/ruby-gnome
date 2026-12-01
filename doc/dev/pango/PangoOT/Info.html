@@ -346,7 +346,7 @@
       
       
         &mdash;
-        <div class='inline'><p>the <code>PangoOTInfo</code> for <!-- raw HTML omitted -->face<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>the <code>PangoOTInfo</code> for <!-- raw HTML omitted -->face<!-- raw HTML omitted -->.
 This object will have the same lifetime as <!-- raw HTML omitted -->face<!-- raw HTML omitted -->.</p>
 </div>
       
@@ -375,13 +375,13 @@ This object will have the same lifetime as <!-- raw HTML omitted -->face<!-- raw
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finds the index of a feature.</p>
-<p>If the feature is not found, sets <!-- raw HTML omitted -->feature_index<!-- raw HTML omitted --> to PANGO_OT_NO_FEATURE,<br />
-which is safe to pass to [method<!-- raw HTML omitted -->PangoOT<!-- raw HTML omitted -->.Ruleset.add_feature] and similar<br />
+<p>If the feature is not found, sets <!-- raw HTML omitted -->feature_index<!-- raw HTML omitted --> to PANGO_OT_NO_FEATURE,
+which is safe to pass to [method<!-- raw HTML omitted -->PangoOT<!-- raw HTML omitted -->.Ruleset.add_feature] and similar
 functions.</p>
-<p>In the future, this may set <!-- raw HTML omitted -->feature_index<!-- raw HTML omitted --> to an special value that if<br />
-used in [method<!-- raw HTML omitted -->PangoOT<!-- raw HTML omitted -->.Ruleset.add_feature] will ask Pango to synthesize<br />
-the requested feature based on Unicode properties and data. However, this<br />
-function will still return false in those cases. So, users may want to<br />
+<p>In the future, this may set <!-- raw HTML omitted -->feature_index<!-- raw HTML omitted --> to an special value that if
+used in [method<!-- raw HTML omitted -->PangoOT<!-- raw HTML omitted -->.Ruleset.add_feature] will ask Pango to synthesize
+the requested feature based on Unicode properties and data. However, this
+function will still return false in those cases. So, users may want to
 ignore the return value of this function in certain cases.</p>
 
 
@@ -446,7 +446,7 @@ ignore the return value of this function in certain cases.</p>
       
       
         &mdash;
-        <div class='inline'><p>the index of the language whose features are searched,<br />
+        <div class='inline'><p>the index of the language whose features are searched,
 or %PANGO_OT_DEFAULT_LANGUAGE to use the default language of the script</p>
 </div>
       
@@ -462,7 +462,7 @@ or %PANGO_OT_DEFAULT_LANGUAGE to use the default language of the script</p>
       
       
         &mdash;
-        <div class='inline'><p>location to store the index of<br />
+        <div class='inline'><p>location to store the index of
 the feature</p>
 </div>
       
@@ -503,12 +503,12 @@ the feature</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finds the index of a language and its required feature index.</p>
-<p>If the language is not found, sets <!-- raw HTML omitted -->language_index<!-- raw HTML omitted --> to %PANGO_OT_DEFAULT_LANGUAGE<br />
-and the required feature of the default language system is returned in<br />
-required_feature_index. For best compatibility with some fonts, also<br />
-searches the language system tag 'dflt' before falling back to the default<br />
-language system, but that is transparent to the user. The user can simply<br />
-ignore the return value of this function to automatically fall back to the<br />
+<p>If the language is not found, sets <!-- raw HTML omitted -->language_index<!-- raw HTML omitted --> to %PANGO_OT_DEFAULT_LANGUAGE
+and the required feature of the default language system is returned in
+required_feature_index. For best compatibility with some fonts, also
+searches the language system tag 'dflt' before falling back to the default
+language system, but that is transparent to the user. The user can simply
+ignore the return value of this function to automatically fall back to the
 default language system.</p>
 
 
@@ -588,7 +588,7 @@ default language system.</p>
       
       
         &mdash;
-        <div class='inline'><p>location to store the<br />
+        <div class='inline'><p>location to store the
 required feature index of the language</p>
 </div>
       
@@ -629,12 +629,12 @@ required feature index of the language</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finds the index of a script.</p>
-<p>If not found, tries to find the 'DFLT' and then 'dflt' scripts and<br />
-return the index of that in <!-- raw HTML omitted -->script_index<!-- raw HTML omitted -->. If none of those is found<br />
+<p>If not found, tries to find the 'DFLT' and then 'dflt' scripts and
+return the index of that in <!-- raw HTML omitted -->script_index<!-- raw HTML omitted -->. If none of those is found
 either, %PANGO_OT_NO_SCRIPT is placed in <!-- raw HTML omitted -->script_index<!-- raw HTML omitted -->.</p>
-<p>All other functions taking an input script_index parameter know<br />
-how to handle %PANGO_OT_NO_SCRIPT, so one can ignore the return<br />
-value of this function completely and proceed, to enjoy the automatic<br />
+<p>All other functions taking an input script_index parameter know
+how to handle %PANGO_OT_NO_SCRIPT, so one can ignore the return
+value of this function completely and proceed, to enjoy the automatic
 fallback to the 'DFLT'/'dflt' script.</p>
 
 
@@ -787,8 +787,8 @@ fallback to the 'DFLT'/'dflt' script.</p>
       
       
         &mdash;
-        <div class='inline'><p>the index of the language to list features for, or<br />
-%PANGO_OT_DEFAULT_LANGUAGE, to list features for the default<br />
+        <div class='inline'><p>the index of the language to list features for, or
+%PANGO_OT_DEFAULT_LANGUAGE, to list features for the default
 language of the script</p>
 </div>
       
@@ -807,7 +807,7 @@ language of the script</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly-allocated zero-terminated<br />
+        <div class='inline'><p>a newly-allocated zero-terminated
 array containing the tags of the available features</p>
 </div>
       
@@ -896,7 +896,7 @@ array containing the tags of the available features</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly-allocated zero-terminated<br />
+        <div class='inline'><p>a newly-allocated zero-terminated
 array containing the tags of the available languages</p>
 </div>
       
@@ -955,7 +955,7 @@ array containing the tags of the available languages</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly-allocated zero-terminated<br />
+        <div class='inline'><p>a newly-allocated zero-terminated
 array containing the tags of the available scripts</p>
 </div>
       
@@ -973,7 +973,7 @@ array containing the tags of the available scripts</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

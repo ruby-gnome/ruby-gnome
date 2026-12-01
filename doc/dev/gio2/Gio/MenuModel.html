@@ -326,18 +326,18 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queries item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted --> for the attribute<br />
+    <p>Queries item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted --> for the attribute
 specified by <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->.</p>
-<p>If the attribute exists and matches the GVariant::Type corresponding<br />
-to <!-- raw HTML omitted -->format_string<!-- raw HTML omitted --> then <!-- raw HTML omitted -->format_string<!-- raw HTML omitted --> is used to deconstruct the<br />
+<p>If the attribute exists and matches the GVariant::Type corresponding
+to <!-- raw HTML omitted -->format_string<!-- raw HTML omitted --> then <!-- raw HTML omitted -->format_string<!-- raw HTML omitted --> is used to deconstruct the
 value into the positional parameters and true is returned.</p>
-<p>If the attribute does not exist, or it does exist but has the wrong<br />
-type, then the positional parameters are ignored and false is<br />
+<p>If the attribute does not exist, or it does exist but has the wrong
+type, then the positional parameters are ignored and false is
 returned.</p>
-<p>This function is a mix of g_menu_model_get_item_attribute_value() and<br />
-g_variant_get(), followed by a g_variant_unref().  As such,<br />
-<!-- raw HTML omitted -->format_string<!-- raw HTML omitted --> must make a complete copy of the data (since the<br />
-#GVariant may go away after the call to g_variant_unref()).  In<br />
+<p>This function is a mix of g_menu_model_get_item_attribute_value() and
+g_variant_get(), followed by a g_variant_unref().  As such,
+<!-- raw HTML omitted -->format_string<!-- raw HTML omitted --> must make a complete copy of the data (since the
+#GVariant may go away after the call to g_variant_unref()).  In
 particular, no '&amp;' characters are allowed in <!-- raw HTML omitted -->format_string<!-- raw HTML omitted -->.</p>
 
 
@@ -420,7 +420,7 @@ particular, no '&amp;' characters are allowed in <!-- raw HTML omitted -->format
       
       
         &mdash;
-        <div class='inline'><p>true if the named attribute was found with the expected<br />
+        <div class='inline'><p>true if the named attribute was found with the expected
 type</p>
 </div>
       
@@ -442,13 +442,13 @@ type</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queries the item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted --> for the attribute<br />
+    <p>Queries the item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted --> for the attribute
 specified by <!-- raw HTML omitted -->attribute<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->expected_type<!-- raw HTML omitted --> is non-nil then it specifies the expected type of<br />
+<p>If <!-- raw HTML omitted -->expected_type<!-- raw HTML omitted --> is non-nil then it specifies the expected type of
 the attribute.  If it is nil then any type will be accepted.</p>
-<p>If the attribute exists and matches <!-- raw HTML omitted -->expected_type<!-- raw HTML omitted --> (or if the<br />
+<p>If the attribute exists and matches <!-- raw HTML omitted -->expected_type<!-- raw HTML omitted --> (or if the
 expected type is unspecified) then the value is returned.</p>
-<p>If the attribute does not exist, or does not match the expected type<br />
+<p>If the attribute does not exist, or does not match the expected type
 then nil is returned.</p>
 
 
@@ -498,7 +498,7 @@ then nil is returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>the expected type of the attribute, or<br />
+        <div class='inline'><p>the expected type of the attribute, or
 nil</p>
 </div>
       
@@ -538,9 +538,9 @@ nil</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Queries the item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted --> for the link<br />
+    <p>Queries the item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted --> for the link
 specified by <!-- raw HTML omitted -->link<!-- raw HTML omitted -->.</p>
-<p>If the link exists, the linked GMenu::Model is returned.  If the link<br />
+<p>If the link exists, the linked GMenu::Model is returned.  If the link
 does not exist, nil is returned.</p>
 
 
@@ -615,7 +615,7 @@ does not exist, nil is returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Queries if <!-- raw HTML omitted -->model<!-- raw HTML omitted --> is mutable.</p>
-<p>An immutable GMenu::Model will never emit the #GMenuModel::items-changed<br />
+<p>An immutable GMenu::Model will never emit the #GMenuModel::items-changed
 signal. Consumers of the model may make optimisations accordingly.</p>
 
 
@@ -634,7 +634,7 @@ signal. Consumers of the model may make optimisations accordingly.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the model is mutable (ie: &quot;items-changed&quot; may be<br />
+        <div class='inline'><p>true if the model is mutable (ie: &quot;items-changed&quot; may be
 emitted).</p>
 </div>
       
@@ -657,16 +657,16 @@ emitted).</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Requests emission of the GMenu::Model::items-changed signal on <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
-<p>This function should never be called except by GMenu::Model<br />
-subclasses.  Any other calls to this function will very likely lead<br />
+<p>This function should never be called except by GMenu::Model
+subclasses.  Any other calls to this function will very likely lead
 to a violation of the interface of the model.</p>
-<p>The implementation should update its internal representation of the<br />
-menu before emitting the signal.  The implementation should further<br />
-expect to receive queries about the new state of the menu (and<br />
+<p>The implementation should update its internal representation of the
+menu before emitting the signal.  The implementation should further
+expect to receive queries about the new state of the menu (and
 particularly added menu items) while signal handlers are running.</p>
-<p>The implementation must dispatch this call directly from a mainloop<br />
-entry and not in response to calls -- particularly those from the<br />
-GMenu::Model API.  Said another way: the menu must not change while<br />
+<p>The implementation must dispatch this call directly from a mainloop
+entry and not in response to calls -- particularly those from the
+GMenu::Model API.  Said another way: the menu must not change while
 user code is running without returning to the mainloop.</p>
 
 
@@ -751,7 +751,7 @@ user code is running without returning to the mainloop.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a GMenu::AttributeIter to iterate over the attributes of<br />
+    <p>Creates a GMenu::AttributeIter to iterate over the attributes of
 the item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
 <p>You must free the iterator with g_object_unref() when you are done.</p>
 
@@ -811,7 +811,7 @@ the item at position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a GMenu::LinkIter to iterate over the links of the item at<br />
+    <p>Creates a GMenu::LinkIter to iterate over the links of the item at
 position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->.</p>
 <p>You must free the iterator with g_object_unref() when you are done.</p>
 
@@ -906,7 +906,7 @@ position <!-- raw HTML omitted -->item_index<!-- raw HTML omitted --> in <!-- ra
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

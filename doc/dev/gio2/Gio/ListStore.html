@@ -482,7 +482,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new GList::Store with items of type <!-- raw HTML omitted -->item_type<!-- raw HTML omitted -->. <!-- raw HTML omitted -->item_type<!-- raw HTML omitted --><br />
+    <p>Creates a new GList::Store with items of type <!-- raw HTML omitted -->item_type<!-- raw HTML omitted -->. <!-- raw HTML omitted -->item_type<!-- raw HTML omitted -->
 must be a subclass of #GObject.</p>
 
 
@@ -533,7 +533,7 @@ must be a subclass of #GObject.</p>
   <div class="discussion">
     <p>Appends <!-- raw HTML omitted -->item<!-- raw HTML omitted --> to <!-- raw HTML omitted -->store<!-- raw HTML omitted -->. <!-- raw HTML omitted -->item<!-- raw HTML omitted --> must be of type GList::Store:item-type.</p>
 <p>This function takes a ref on <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.</p>
-<p>Use g_list_store_splice() to append multiple items at the same time<br />
+<p>Use g_list_store_splice() to append multiple items at the same time
 efficiently.</p>
 
 
@@ -588,11 +588,11 @@ efficiently.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Looks up the given <!-- raw HTML omitted -->item<!-- raw HTML omitted --> in the list store by looping over the items until<br />
-the first occurrence of <!-- raw HTML omitted -->item<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->item<!-- raw HTML omitted --> was not found, then <!-- raw HTML omitted -->position<!-- raw HTML omitted --> will<br />
+    <p>Looks up the given <!-- raw HTML omitted -->item<!-- raw HTML omitted --> in the list store by looping over the items until
+the first occurrence of <!-- raw HTML omitted -->item<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->item<!-- raw HTML omitted --> was not found, then <!-- raw HTML omitted -->position<!-- raw HTML omitted --> will
 not be set, and this method will return false.</p>
-<p>If you need to compare the two items with a custom comparison function, use<br />
-g_list_store_find_with_equal_func() with a custom GEqual::Func instead.<br />
+<p>If you need to compare the two items with a custom comparison function, use
+g_list_store_find_with_equal_func() with a custom GEqual::Func instead.
 set to the position where <!-- raw HTML omitted -->item<!-- raw HTML omitted --> occurred for the first time.</p>
 
 
@@ -666,12 +666,12 @@ set to the position where <!-- raw HTML omitted -->item<!-- raw HTML omitted -->
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Looks up the given <!-- raw HTML omitted -->item<!-- raw HTML omitted --> in the list store by looping over the items and<br />
-comparing them with <!-- raw HTML omitted -->equal_func<!-- raw HTML omitted --> until the first occurrence of <!-- raw HTML omitted -->item<!-- raw HTML omitted --> which<br />
-matches. If <!-- raw HTML omitted -->item<!-- raw HTML omitted --> was not found, then <!-- raw HTML omitted -->position<!-- raw HTML omitted --> will not be set, and this<br />
+    <p>Looks up the given <!-- raw HTML omitted -->item<!-- raw HTML omitted --> in the list store by looping over the items and
+comparing them with <!-- raw HTML omitted -->equal_func<!-- raw HTML omitted --> until the first occurrence of <!-- raw HTML omitted -->item<!-- raw HTML omitted --> which
+matches. If <!-- raw HTML omitted -->item<!-- raw HTML omitted --> was not found, then <!-- raw HTML omitted -->position<!-- raw HTML omitted --> will not be set, and this
 method will return false.</p>
 <p><!-- raw HTML omitted -->item<!-- raw HTML omitted --> is always passed as second parameter to <!-- raw HTML omitted -->equal_func<!-- raw HTML omitted -->.</p>
-<p>Since GLib 2.76 it is possible to pass <code>NULL</code> for <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.<br />
+<p>Since GLib 2.76 it is possible to pass <code>NULL</code> for <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.
 set to the position where <!-- raw HTML omitted -->item<!-- raw HTML omitted --> occurred for the first time.</p>
 
 
@@ -760,10 +760,10 @@ set to the position where <!-- raw HTML omitted -->item<!-- raw HTML omitted -->
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Like g_list_store_find_with_equal_func() but with an additional <!-- raw HTML omitted -->user_data<!-- raw HTML omitted --><br />
+    <p>Like g_list_store_find_with_equal_func() but with an additional <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -->
 that is passed to <!-- raw HTML omitted -->equal_func<!-- raw HTML omitted -->.</p>
 <p><!-- raw HTML omitted -->item<!-- raw HTML omitted --> is always passed as second parameter to <!-- raw HTML omitted -->equal_func<!-- raw HTML omitted -->.</p>
-<p>Since GLib 2.76 it is possible to pass <code>NULL</code> for <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.<br />
+<p>Since GLib 2.76 it is possible to pass <code>NULL</code> for <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.
 set to the position where <!-- raw HTML omitted -->item<!-- raw HTML omitted --> occurred for the first time.</p>
 
 
@@ -867,11 +867,11 @@ set to the position where <!-- raw HTML omitted -->item<!-- raw HTML omitted -->
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts <!-- raw HTML omitted -->item<!-- raw HTML omitted --> into <!-- raw HTML omitted -->store<!-- raw HTML omitted --> at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. <!-- raw HTML omitted -->item<!-- raw HTML omitted --> must be of type<br />
-GList::Store:item-type or derived from it. <!-- raw HTML omitted -->position<!-- raw HTML omitted --> must be smaller<br />
+    <p>Inserts <!-- raw HTML omitted -->item<!-- raw HTML omitted --> into <!-- raw HTML omitted -->store<!-- raw HTML omitted --> at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. <!-- raw HTML omitted -->item<!-- raw HTML omitted --> must be of type
+GList::Store:item-type or derived from it. <!-- raw HTML omitted -->position<!-- raw HTML omitted --> must be smaller
 than the length of the list, or equal to it to append.</p>
 <p>This function takes a ref on <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.</p>
-<p>Use g_list_store_splice() to insert multiple items at the same time<br />
+<p>Use g_list_store_splice() to insert multiple items at the same time
 efficiently.</p>
 
 
@@ -941,10 +941,10 @@ efficiently.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts <!-- raw HTML omitted -->item<!-- raw HTML omitted --> into <!-- raw HTML omitted -->store<!-- raw HTML omitted --> at a position to be determined by the<br />
+    <p>Inserts <!-- raw HTML omitted -->item<!-- raw HTML omitted --> into <!-- raw HTML omitted -->store<!-- raw HTML omitted --> at a position to be determined by the
 <!-- raw HTML omitted -->compare_func<!-- raw HTML omitted -->.</p>
-<p>The list must already be sorted before calling this function or the<br />
-result is undefined.  Usually you would approach this by only ever<br />
+<p>The list must already be sorted before calling this function or the
+result is undefined.  Usually you would approach this by only ever
 inserting items by way of this function.</p>
 <p>This function takes a ref on <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.</p>
 
@@ -1034,7 +1034,7 @@ inserting items by way of this function.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The type of items contained in this list store. Items must be<br />
+    <p>The type of items contained in this list store. Items must be
 subclasses of #GObject.</p>
 
 
@@ -1074,7 +1074,7 @@ subclasses of #GObject.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The type of items contained in this list store. Items must be<br />
+    <p>The type of items contained in this list store. Items must be
 subclasses of #GObject.</p>
 
 
@@ -1248,9 +1248,9 @@ subclasses of #GObject.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes the item from <!-- raw HTML omitted -->store<!-- raw HTML omitted --> that is at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. <!-- raw HTML omitted -->position<!-- raw HTML omitted --> must be<br />
+    <p>Removes the item from <!-- raw HTML omitted -->store<!-- raw HTML omitted --> that is at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. <!-- raw HTML omitted -->position<!-- raw HTML omitted --> must be
 smaller than the current length of the list.</p>
-<p>Use g_list_store_splice() to remove multiple items at the same time<br />
+<p>Use g_list_store_splice() to remove multiple items at the same time
 efficiently.</p>
 
 
@@ -1409,15 +1409,15 @@ efficiently.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Changes <!-- raw HTML omitted -->store<!-- raw HTML omitted --> by removing <!-- raw HTML omitted -->n_removals<!-- raw HTML omitted --> items and adding <!-- raw HTML omitted -->n_additions<!-- raw HTML omitted --><br />
-items to it. <!-- raw HTML omitted -->additions<!-- raw HTML omitted --> must contain <!-- raw HTML omitted -->n_additions<!-- raw HTML omitted --> items of type<br />
+    <p>Changes <!-- raw HTML omitted -->store<!-- raw HTML omitted --> by removing <!-- raw HTML omitted -->n_removals<!-- raw HTML omitted --> items and adding <!-- raw HTML omitted -->n_additions<!-- raw HTML omitted -->
+items to it. <!-- raw HTML omitted -->additions<!-- raw HTML omitted --> must contain <!-- raw HTML omitted -->n_additions<!-- raw HTML omitted --> items of type
 GList::Store:item-type.  nil is not permitted.</p>
-<p>This function is more efficient than g_list_store_insert() and<br />
-g_list_store_remove(), because it only emits<br />
+<p>This function is more efficient than g_list_store_insert() and
+g_list_store_remove(), because it only emits
 GList::Model::items-changed once for the change.</p>
 <p>This function takes a ref on each item in <!-- raw HTML omitted -->additions<!-- raw HTML omitted -->.</p>
-<p>The parameters <!-- raw HTML omitted -->position<!-- raw HTML omitted --> and <!-- raw HTML omitted -->n_removals<!-- raw HTML omitted --> must be correct (ie:<br />
-<!-- raw HTML omitted -->position<!-- raw HTML omitted --> + <!-- raw HTML omitted -->n_removals<!-- raw HTML omitted --> must be less than or equal to the length of<br />
+<p>The parameters <!-- raw HTML omitted -->position<!-- raw HTML omitted --> and <!-- raw HTML omitted -->n_removals<!-- raw HTML omitted --> must be correct (ie:
+<!-- raw HTML omitted -->position<!-- raw HTML omitted --> + <!-- raw HTML omitted -->n_removals<!-- raw HTML omitted --> must be less than or equal to the length of
 the list at the time this function is called).</p>
 
 
@@ -1513,7 +1513,7 @@ the list at the time this function is called).</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

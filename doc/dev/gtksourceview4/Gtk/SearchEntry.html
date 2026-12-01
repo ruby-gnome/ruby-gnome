@@ -109,28 +109,28 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>A single-line text entry widget for use as a search entry.</p>
-<p>The main API for interacting with a <code>GtkSearchEntry</code> as entry<br />
+<p>The main API for interacting with a <code>GtkSearchEntry</code> as entry
 is the <code>GtkEditable</code> interface.</p>
 <!-- raw HTML omitted -->
-<p>It will show an inactive symbolic “find” icon when the search<br />
-entry is empty, and a symbolic “clear” icon when there is text.<br />
+<p>It will show an inactive symbolic “find” icon when the search
+entry is empty, and a symbolic “clear” icon when there is text.
 Clicking on the “clear” icon will empty the search entry.</p>
-<p>To make filtering appear more reactive, it is a good idea to<br />
-not react to every change in the entry text immediately, but<br />
-only after a short delay. To support this, <code>GtkSearchEntry</code><br />
-emits the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::search-changed] signal which<br />
+<p>To make filtering appear more reactive, it is a good idea to
+not react to every change in the entry text immediately, but
+only after a short delay. To support this, <code>GtkSearchEntry</code>
+emits the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::search-changed] signal which
 can be used instead of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable::changed] signal.</p>
-<p>The [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::previous-match],<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::next-match] and<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::stop-search] signals can be used to<br />
+<p>The [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::previous-match],
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::next-match] and
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::stop-search] signals can be used to
 implement moving between search results and ending the search.</p>
-<p>Often, <code>GtkSearchEntry</code> will be fed events by means of being<br />
-placed inside a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchBar]. If that is not the case,<br />
-you can use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry.set_key_capture_widget] to<br />
+<p>Often, <code>GtkSearchEntry</code> will be fed events by means of being
+placed inside a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchBar]. If that is not the case,
+you can use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry.set_key_capture_widget] to
 let it capture key input from another widget.</p>
-<p><code>GtkSearchEntry</code> provides only minimal API and should be used with<br />
+<p><code>GtkSearchEntry</code> provides only minimal API and should be used with
 the [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable] API.</p>
-<h2 id="shortcuts-and-gestures">Shortcuts and Gestures<a href="#shortcuts-and-gestures" aria-label="Link to heading 'Shortcuts and Gestures'" data-heading-content="Shortcuts and Gestures" class="anchor"></a></h2>
+<h2>Shortcuts and Gestures</h2>
 <p>The following signals have default keybindings:</p>
 <ul>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::activate]</li>
@@ -138,13 +138,13 @@ the [iface<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Editable] API.</
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::previous-match]</li>
 <li>[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SearchEntry::stop-search]</li>
 </ul>
-<h2 id="css-nodes">CSS Nodes<a href="#css-nodes" aria-label="Link to heading 'CSS Nodes'" data-heading-content="CSS Nodes" class="anchor"></a></h2>
+<h2>CSS Nodes</h2>
 <pre class="code ruby"><code class="ruby"><span class='id identifier rubyid_entry'>entry</span><span class='period'>.</span><span class='id identifier rubyid_search'>search</span>
 <span class='id identifier rubyid_╰──'>╰──</span> <span class='id identifier rubyid_text'>text</span>
 </code></pre>
-<p><code>GtkSearchEntry</code> has a single CSS node with name entry that carries<br />
+<p><code>GtkSearchEntry</code> has a single CSS node with name entry that carries
 a <code>.search</code> style class, and the text node is a child of that.</p>
-<h2 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h2>
+<h2>Accessibility</h2>
 <p><code>GtkSearchEntry</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.search_box] role.</p>
 
 
@@ -635,7 +635,7 @@ a <code>.search</code> style class, and the text node is a child of that.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The hints about input for the <code>GtkSearchEntry</code> used to alter the<br />
+    <p>The hints about input for the <code>GtkSearchEntry</code> used to alter the
 behaviour of input methods.</p>
 
 
@@ -675,7 +675,7 @@ behaviour of input methods.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The hints about input for the <code>GtkSearchEntry</code> used to alter the<br />
+    <p>The hints about input for the <code>GtkSearchEntry</code> used to alter the
 behaviour of input methods.</p>
 
 
@@ -743,7 +743,7 @@ behaviour of input methods.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The purpose for the <code>GtkSearchEntry</code> input used to alter the<br />
+    <p>The purpose for the <code>GtkSearchEntry</code> input used to alter the
 behaviour of input methods.</p>
 
 
@@ -783,7 +783,7 @@ behaviour of input methods.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The purpose for the <code>GtkSearchEntry</code> input used to alter the<br />
+    <p>The purpose for the <code>GtkSearchEntry</code> input used to alter the
 behaviour of input methods.</p>
 
 
@@ -959,7 +959,7 @@ behaviour of input methods.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The text that will be displayed in the <code>GtkSearchEntry</code><br />
+    <p>The text that will be displayed in the <code>GtkSearchEntry</code>
 when it is empty and unfocused.</p>
 
 
@@ -999,7 +999,7 @@ when it is empty and unfocused.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The text that will be displayed in the <code>GtkSearchEntry</code><br />
+    <p>The text that will be displayed in the <code>GtkSearchEntry</code>
 when it is empty and unfocused.</p>
 
 
@@ -1067,7 +1067,7 @@ when it is empty and unfocused.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The delay in milliseconds from last keypress to the search<br />
+    <p>The delay in milliseconds from last keypress to the search
 changed signal.</p>
 
 
@@ -1107,7 +1107,7 @@ changed signal.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The delay in milliseconds from last keypress to the search<br />
+    <p>The delay in milliseconds from last keypress to the search
 changed signal.</p>
 
 
@@ -1171,7 +1171,7 @@ changed signal.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

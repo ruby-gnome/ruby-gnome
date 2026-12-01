@@ -1942,9 +1942,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a preexisting Wnck::Window for the X window <!-- raw HTML omitted -->xwindow<!-- raw HTML omitted -->. This will not<br />
-create a Wnck::Window if none exists. The function is robust against bogus<br />
-window IDs.<br />
+    <p>Gets a preexisting Wnck::Window for the X window <!-- raw HTML omitted -->xwindow<!-- raw HTML omitted -->. This will not
+create a Wnck::Window if none exists. The function is robust against bogus
+window IDs.
 Wnck::Window is owned by libwnck and must not be referenced or unreferenced.</p>
 
 
@@ -2048,12 +2048,12 @@ Wnck::Window is owned by libwnck and must not be referenced or unreferenced.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to make <!-- raw HTML omitted -->window<!-- raw HTML omitted --> the active window. The<br />
-window manager may choose to raise <!-- raw HTML omitted -->window<!-- raw HTML omitted --> along with focusing it, and may<br />
-decide to refuse the request (to not steal the focus if there is a more<br />
+    <p>Asks the window manager to make <!-- raw HTML omitted -->window<!-- raw HTML omitted --> the active window. The
+window manager may choose to raise <!-- raw HTML omitted -->window<!-- raw HTML omitted --> along with focusing it, and may
+decide to refuse the request (to not steal the focus if there is a more
 recent user activity, for example).</p>
-<p>This function existed before 2.10, but the <!-- raw HTML omitted -->timestamp<!-- raw HTML omitted --> argument was missing<br />
-in earlier versions.<br />
+<p>This function existed before 2.10, but the <!-- raw HTML omitted -->timestamp<!-- raw HTML omitted --> argument was missing
+in earlier versions.
 this call to occur.</p>
 
 
@@ -2108,13 +2108,13 @@ this call to occur.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has transients, activates the most likely transient<br />
+    <p>If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has transients, activates the most likely transient
 instead of the window itself. Otherwise activates <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.</p>
-<p>FIXME the ideal behavior of this function is probably to activate<br />
-the most recently active window among <!-- raw HTML omitted -->window<!-- raw HTML omitted --> and its transients.<br />
+<p>FIXME the ideal behavior of this function is probably to activate
+the most recently active window among <!-- raw HTML omitted -->window<!-- raw HTML omitted --> and its transients.
 This is probably best implemented on the window manager side.</p>
-<p>This function existed before 2.10, but the <!-- raw HTML omitted -->timestamp<!-- raw HTML omitted --> argument was missing<br />
-in earlier versions.<br />
+<p>This function existed before 2.10, but the <!-- raw HTML omitted -->timestamp<!-- raw HTML omitted --> argument was missing
+in earlier versions.
 this call to occur.</p>
 
 
@@ -2169,8 +2169,8 @@ this call to occur.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the Wnck::Application to which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.<br />
-The returned Wnck::Application is owned by libwnck and must not be referenced<br />
+    <p>Gets the Wnck::Application to which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.
+The returned Wnck::Application is owned by libwnck and must not be referenced
 or unreferenced.</p>
 
 
@@ -2210,8 +2210,8 @@ or unreferenced.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the Wnck::ClassGroup to which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.<br />
-The returned Wnck::ClassGroup is owned by libwnck and must not be referenced<br />
+    <p>Gets the Wnck::ClassGroup to which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.
+The returned Wnck::ClassGroup is owned by libwnck and must not be referenced
 or unreferenced.</p>
 
 
@@ -2251,10 +2251,10 @@ or unreferenced.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the class group name from the <!-- raw HTML omitted -->WM_CLASS Property<!-- raw HTML omitted --><br />
+    <p>Gets the class group name from the <!-- raw HTML omitted -->WM_CLASS Property<!-- raw HTML omitted -->
 for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.</p>
-<p>The class group name is also the identifier name of the Wnck::ClassGroup to<br />
-which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.<br />
+<p>The class group name is also the identifier name of the Wnck::ClassGroup to
+which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.
 to no class group.</p>
 
 
@@ -2294,10 +2294,10 @@ to no class group.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the class instance name from the <!-- raw HTML omitted -->WM_CLASS Property<!-- raw HTML omitted --><br />
+    <p>Gets the class instance name from the <!-- raw HTML omitted -->WM_CLASS Property<!-- raw HTML omitted -->
 for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.</p>
-<p>The class instance name allows to differentiate windows belonging to the<br />
-same class group, so that they can use different resources.<br />
+<p>The class instance name allows to differentiate windows belonging to the
+same class group, so that they can use different resources.
 no class instance.</p>
 
 
@@ -2338,8 +2338,8 @@ no class instance.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Closes <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.</p>
-<p>This function existed before 2.6, but the <!-- raw HTML omitted -->timestamp<!-- raw HTML omitted --> argument was missing<br />
-in earlier versions.<br />
+<p>This function existed before 2.6, but the <!-- raw HTML omitted -->timestamp<!-- raw HTML omitted --> argument was missing
+in earlier versions.
 this call to occur.</p>
 
 
@@ -2394,7 +2394,7 @@ this call to occur.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to set the fullscreen state of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> according to<br />
+    <p>Asks the window manager to set the fullscreen state of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> according to
 <!-- raw HTML omitted -->fullscreen<!-- raw HTML omitted -->.</p>
 
 
@@ -2449,12 +2449,12 @@ this call to occur.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the size and position of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, as last received<br />
-in a ConfigureNotify event (i.e. this call does not round-trip<br />
-to the server, just gets the last size we were notified of).<br />
+    <p>Gets the size and position of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, as last received
+in a ConfigureNotify event (i.e. this call does not round-trip
+to the server, just gets the last size we were notified of).
 The X and Y coordinates are relative to the root window.</p>
-<p>The window manager usually adds a frame around windows. If<br />
-you need to know the size of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> with the frame, use<br />
+<p>The window manager usually adds a frame around windows. If
+you need to know the size of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> with the frame, use
 wnck_window_get_geometry().</p>
 
 
@@ -2554,13 +2554,13 @@ wnck_window_get_geometry().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the size and position of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, including decorations. This<br />
-function uses the information last received in a ConfigureNotify<br />
-event and adjusts it according to the size of the frame that is<br />
-added by the window manager (this call does not round-trip to the<br />
-server, it just gets the last sizes that were notified). The<br />
+    <p>Gets the size and position of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, including decorations. This
+function uses the information last received in a ConfigureNotify
+event and adjusts it according to the size of the frame that is
+added by the window manager (this call does not round-trip to the
+server, it just gets the last sizes that were notified). The
 X and Y coordinates are relative to the root window.</p>
-<p>If you need to know the actual size of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> ignoring the frame<br />
+<p>If you need to know the actual size of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> ignoring the frame
 added by the window manager, use wnck_window_get_client_window_geometry().</p>
 
 
@@ -2660,8 +2660,8 @@ added by the window manager, use wnck_window_get_client_window_geometry().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the group leader of the group of windows to which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.<br />
-belongs, or the X window ID of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> does not belong to any<br />
+    <p>Gets the group leader of the group of windows to which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> belongs.
+belongs, or the X window ID of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> does not belong to any
 group.</p>
 
 
@@ -2701,15 +2701,15 @@ group.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks whether or not <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has an icon name.<br />
-wnck_window_get_icon_name() will always return some value, even if<br />
-<!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no icon name set; wnck_window_has_icon_name() can<br />
+    <p>Checks whether or not <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has an icon name.
+wnck_window_get_icon_name() will always return some value, even if
+<!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no icon name set; wnck_window_has_icon_name() can
 be used to tell if that icon name is real or not.</p>
-<p>(Note that if wnck_window_has_icon_name() returns false, but<br />
-wnck_window_has_name() returns true, then the name returned by<br />
-wnck_window_get_icon_name() is <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s name. Only when both<br />
-methods return false does wnck_window_get_icon_name() return a<br />
-generic fallback name.)<br />
+<p>(Note that if wnck_window_has_icon_name() returns false, but
+wnck_window_has_name() returns true, then the name returned by
+wnck_window_get_icon_name() is <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s name. Only when both
+methods return false does wnck_window_get_icon_name() return a
+generic fallback name.)
 <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s icon name, false if it returns a fallback name.</p>
 
 
@@ -2749,11 +2749,11 @@ generic fallback name.)<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks whether or not <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has a name. wnck_window_get_name()<br />
-will always return some value, even if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no name set;<br />
-wnck_window_has_name() can be used to tell if that name is<br />
+    <p>Checks whether or not <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has a name. wnck_window_get_name()
+will always return some value, even if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no name set;
+wnck_window_has_name() can be used to tell if that name is
 real or not.</p>
-<p>For icons titles, use wnck_window_has_icon_name() instead.<br />
+<p>For icons titles, use wnck_window_has_icon_name() instead.
 name, false if it returns a fallback name.</p>
 
 
@@ -2793,10 +2793,10 @@ name, false if it returns a fallback name.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the icon to be used for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. If no icon was found, a fallback<br />
-icon is used. wnck_window_get_icon_is_fallback() can be used to tell if the<br />
-icon is the fallback icon.<br />
-reference the returned <!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted --> if it needs to keep<br />
+    <p>Gets the icon to be used for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. If no icon was found, a fallback
+icon is used. wnck_window_get_icon_is_fallback() can be used to tell if the
+icon is the fallback icon.
+reference the returned <!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted --> if it needs to keep
 the icon around.</p>
 
 
@@ -2836,7 +2836,7 @@ the icon around.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether a default fallback icon is used for <!-- raw HTML omitted -->window<!-- raw HTML omitted --> (because none<br />
+    <p>Gets whether a default fallback icon is used for <!-- raw HTML omitted -->window<!-- raw HTML omitted --> (because none
 was set on <!-- raw HTML omitted -->window<!-- raw HTML omitted -->).</p>
 
 
@@ -2876,12 +2876,12 @@ was set on <!-- raw HTML omitted -->window<!-- raw HTML omitted -->).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the icon name of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, as it should be displayed for an icon<br />
-(minimized state). Always returns some value, even if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no icon<br />
-name set; use wnck_window_has_icon_name() if you need to know whether the<br />
+    <p>Gets the icon name of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, as it should be displayed for an icon
+(minimized state). Always returns some value, even if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no icon
+name set; use wnck_window_has_icon_name() if you need to know whether the
 returned icon name is &quot;real&quot; or not.</p>
-<p>Contrast with wnck_window_get_name(), which returns <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s<br />
-title, not its icon title.<br />
+<p>Contrast with wnck_window_get_name(), which returns <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s
+title, not its icon title.
 name is available.</p>
 
 
@@ -2921,7 +2921,7 @@ name is available.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is above other windows. This state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is above other windows. This state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
 <p>See wnck_window_make_above() for more details on this state.</p>
 
@@ -2962,7 +2962,7 @@ anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is the active window on its Wnck::Screen.<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is the active window on its Wnck::Screen.
 false otherwise.</p>
 
 
@@ -3002,7 +3002,7 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is below other windows. This state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is below other windows. This state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
 <p>See wnck_window_make_below() for more details on this state.</p>
 
@@ -3043,7 +3043,7 @@ anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is fullscreen. Fullscreen state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is fullscreen. Fullscreen state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3083,7 +3083,7 @@ anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets true if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> appears in the current viewport of <!-- raw HTML omitted -->workspace<!-- raw HTML omitted -->.<br />
+    <p>Gets true if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> appears in the current viewport of <!-- raw HTML omitted -->workspace<!-- raw HTML omitted -->.
 false otherwise.</p>
 
 
@@ -3142,11 +3142,11 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is maximized. Maximization state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is maximized. Maximization state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
-<p>As for GDK, &quot;maximized&quot; means both vertically and horizontally. If <!-- raw HTML omitted -->window<!-- raw HTML omitted --><br />
-is maximized in only one direction, then <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is not considered<br />
-maximized.<br />
+<p>As for GDK, &quot;maximized&quot; means both vertically and horizontally. If <!-- raw HTML omitted -->window<!-- raw HTML omitted -->
+is maximized in only one direction, then <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is not considered
+maximized.
 otherwise.</p>
 
 
@@ -3186,7 +3186,7 @@ otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is maximized horizontally. Horizontal maximization<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is maximized horizontally. Horizontal maximization
 state may change anytime a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3226,7 +3226,7 @@ state may change anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is maximized vertically. vertiVal maximization<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is maximized vertically. vertiVal maximization
 state may change anytime a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3266,7 +3266,7 @@ state may change anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is minimized. Minimization state may change anytime<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is minimized. Minimization state may change anytime
 a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3306,12 +3306,12 @@ a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is the most recently activated window on its<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is the most recently activated window on its
 Wnck::Screen.</p>
-<p>The most recently activated window is identical to the active<br />
-window for click and sloppy focus methods (since a window is always<br />
-active in those cases) but differs slightly for mouse focus since<br />
-there often is no active window.<br />
+<p>The most recently activated window is identical to the active
+window for click and sloppy focus methods (since a window is always
+active in those cases) but differs slightly for mouse focus since
+there often is no active window.
 Wnck::Screen, false otherwise.</p>
 
 
@@ -3409,8 +3409,8 @@ Wnck::Screen, false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is on all workspace. Pinned state may change<br />
-anytime a Wnck::Window::workspace-changed signal gets emitted, but not when<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is on all workspace. Pinned state may change
+anytime a Wnck::Window::workspace-changed signal gets emitted, but not when
 a Wnck::Window::state-changed gets emitted.</p>
 
 
@@ -3450,7 +3450,7 @@ a Wnck::Window::state-changed gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is shaded. Shade state may change anytime<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is shaded. Shade state may change anytime
 a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3490,7 +3490,7 @@ a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is included on pagers. This state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is included on pagers. This state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3530,7 +3530,7 @@ anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is included on tasklists. This state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is included on tasklists. This state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
 
 
@@ -3570,11 +3570,11 @@ anytime a Wnck::Window::state-changed signal gets emitted.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is sticky. Sticky state may change<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is sticky. Sticky state may change
 anytime a Wnck::Window::state-changed signal gets emitted.</p>
-<p>Sticky here means &quot;stuck to the glass&quot;, i.e. does not scroll with the<br />
-viewport. In GDK/GTK+ (e.g. gdk_window_stick()/gtk_window_stick()), sticky<br />
-means &quot;stuck to the glass&quot; and <!-- raw HTML omitted -->also<!-- raw HTML omitted --> that the window is<br />
+<p>Sticky here means &quot;stuck to the glass&quot;, i.e. does not scroll with the
+viewport. In GDK/GTK+ (e.g. gdk_window_stick()/gtk_window_stick()), sticky
+means &quot;stuck to the glass&quot; and <!-- raw HTML omitted -->also<!-- raw HTML omitted --> that the window is
 on all workspaces. But here it only means the viewport aspect of it.</p>
 
 
@@ -3614,8 +3614,8 @@ on all workspaces. But here it only means the viewport aspect of it.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Like wnck_window_is_on_workspace(), but also checks that<br />
-the window is in a visible state (i.e. not minimized or shaded).<br />
+    <p>Like wnck_window_is_on_workspace(), but also checks that
+the window is in a visible state (i.e. not minimized or shaded).
 otherwise.</p>
 
 
@@ -3744,8 +3744,8 @@ otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> on top of most windows (<!-- raw HTML omitted -->window<!-- raw HTML omitted --> will<br />
-not be on top of focused fullscreen windows, of other windows with this<br />
+    <p>Asks the window manager to put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> on top of most windows (<!-- raw HTML omitted -->window<!-- raw HTML omitted --> will
+not be on top of focused fullscreen windows, of other windows with this
 setting and of dock windows).</p>
 
 
@@ -3921,10 +3921,10 @@ setting and of dock windows).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the mini-icon to be used for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. If no mini-icon was found, a<br />
-fallback mini-icon is used. wnck_window_get_icon_is_fallback() can be used<br />
-to tell if the mini-icon is the fallback mini-icon.<br />
-reference the returned <!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted --> if it needs to keep<br />
+    <p>Gets the mini-icon to be used for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. If no mini-icon was found, a
+fallback mini-icon is used. wnck_window_get_icon_is_fallback() can be used
+to tell if the mini-icon is the fallback mini-icon.
+reference the returned <!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted --> if it needs to keep
 the icon around.</p>
 
 
@@ -3999,7 +3999,7 @@ the icon around.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to move <!-- raw HTML omitted -->window<!-- raw HTML omitted --> to <!-- raw HTML omitted -->space<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> was pinned, it<br />
+    <p>Asks the window manager to move <!-- raw HTML omitted -->window<!-- raw HTML omitted --> to <!-- raw HTML omitted -->space<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> was pinned, it
 will also result in <!-- raw HTML omitted -->window<!-- raw HTML omitted --> being visible only on <!-- raw HTML omitted -->space<!-- raw HTML omitted -->.</p>
 
 
@@ -4054,11 +4054,11 @@ will also result in <!-- raw HTML omitted -->window<!-- raw HTML omitted --> bei
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the name of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, as it should be displayed in a pager<br />
-or tasklist. Always returns some value, even if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no name<br />
-set; use wnck_window_has_name() if you need to know whether the returned<br />
+    <p>Gets the name of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, as it should be displayed in a pager
+or tasklist. Always returns some value, even if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> has no name
+set; use wnck_window_has_name() if you need to know whether the returned
 name is &quot;real&quot; or not.</p>
-<p>For icons titles, use wnck_window_get_icon_name() instead.<br />
+<p>For icons titles, use wnck_window_get_icon_name() instead.
 available.</p>
 
 
@@ -4098,9 +4098,9 @@ available.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> needs attention. This state may change anytime<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> needs attention. This state may change anytime
 a Wnck::Window::state-changed signal gets emitted.</p>
-<p>This state depends on flags such as the demands_attention and is_urgent<br />
+<p>This state depends on flags such as the demands_attention and is_urgent
 hints.</p>
 
 
@@ -4140,8 +4140,8 @@ hints.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> or one of its transients needs attention. This state<br />
-may change anytime a Wnck::Window::state-changed signal gets emitted.<br />
+    <p>Gets whether <!-- raw HTML omitted -->window<!-- raw HTML omitted --> or one of its transients needs attention. This state
+may change anytime a Wnck::Window::state-changed signal gets emitted.
 false otherwise.</p>
 
 
@@ -4255,8 +4255,8 @@ false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the role for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.<br />
-The role uniquely identifies a window among all windows that have the same<br />
+    <p>Gets the role for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.
+The role uniquely identifies a window among all windows that have the same
 client leader window.</p>
 
 
@@ -4296,7 +4296,7 @@ client leader window.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the Wnck::Screen <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is on.<br />
+    <p>Gets the Wnck::Screen <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is on.
 Wnck::Screen is owned by libwnck and must not be referenced or unreferenced.</p>
 
 
@@ -4336,10 +4336,10 @@ Wnck::Screen is owned by libwnck and must not be referenced or unreferenced.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the session ID for <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in Latin-1 encoding.<br />
-NOTE: this is invalid UTF-8. You can't display this<br />
-string in a GTK+ widget without converting to UTF-8.<br />
-See wnck_window_get_session_id_utf8().<br />
+    <p>Gets the session ID for <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in Latin-1 encoding.
+NOTE: this is invalid UTF-8. You can't display this
+string in a GTK+ widget without converting to UTF-8.
+See wnck_window_get_session_id_utf8().
 no session ID.</p>
 
 
@@ -4379,10 +4379,10 @@ no session ID.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the session ID for <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in UTF-8 encoding.<br />
-The session ID should be in Latin-1 encoding, so the conversion should work,<br />
-but a broken client could set a session ID that might not be convertable to<br />
-UTF-8.<br />
+    <p>Gets the session ID for <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in UTF-8 encoding.
+The session ID should be in Latin-1 encoding, so the conversion should work,
+but a broken client could set a session ID that might not be convertable to
+UTF-8.
 no session ID.</p>
 
 
@@ -4422,13 +4422,13 @@ no session ID.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the size and position of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. The X and Y coordinates should be<br />
+    <p>Sets the size and position of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. The X and Y coordinates should be
 relative to the root window.</p>
-<p>Note that the new size and position apply to <!-- raw HTML omitted -->window<!-- raw HTML omitted --> with its frame added<br />
-by the window manager. Therefore, using wnck_window_set_geometry() with<br />
-the values returned by wnck_window_get_geometry() should be a no-op, while<br />
-using wnck_window_set_geometry() with the values returned by<br />
-wnck_window_get_client_window_geometry() should reduce the size of <!-- raw HTML omitted -->window<!-- raw HTML omitted --><br />
+<p>Note that the new size and position apply to <!-- raw HTML omitted -->window<!-- raw HTML omitted --> with its frame added
+by the window manager. Therefore, using wnck_window_set_geometry() with
+the values returned by wnck_window_get_geometry() should be a no-op, while
+using wnck_window_set_geometry() with the values returned by
+wnck_window_get_client_window_geometry() should reduce the size of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->
 and move it.</p>
 
 
@@ -4558,7 +4558,7 @@ and move it.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the icon geometry for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. A typical use case for this is the<br />
+    <p>Sets the icon geometry for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. A typical use case for this is the
 destination of the minimization animation of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->.</p>
 
 
@@ -4747,7 +4747,7 @@ destination of the minimization animation of <!-- raw HTML omitted -->window<!--
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to make <!-- raw HTML omitted -->window<!-- raw HTML omitted --> included or not included on<br />
+    <p>Asks the window manager to make <!-- raw HTML omitted -->window<!-- raw HTML omitted --> included or not included on
 tasklists.</p>
 
 
@@ -4802,8 +4802,8 @@ tasklists.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the sort order of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, used for ordering of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in<br />
-Wnck::Selector and #WnckTasklist. The sort order is an internal state in<br />
+    <p>Gets the sort order of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->, used for ordering of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in
+Wnck::Selector and #WnckTasklist. The sort order is an internal state in
 libwnck. The initial value is defined when the window is created.</p>
 
 
@@ -4843,7 +4843,7 @@ libwnck. The initial value is defined when the window is created.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the sort order of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. The sort order is used for ordering of<br />
+    <p>Sets the sort order of <!-- raw HTML omitted -->window<!-- raw HTML omitted -->. The sort order is used for ordering of
 <!-- raw HTML omitted -->window<!-- raw HTML omitted --> in Wnck::Selector and #WnckTasklist.</p>
 
 
@@ -4937,7 +4937,7 @@ libwnck. The initial value is defined when the window is created.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to keep the <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s position fixed on the<br />
+    <p>Asks the window manager to keep the <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s position fixed on the
 screen, even when the workspace or viewport scrolls.</p>
 
 
@@ -4973,9 +4973,9 @@ screen, even when the workspace or viewport scrolls.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the Wnck::Window for which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is transient.<br />
-transient, or nil if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is not transient for any Wnck::Window.<br />
-The returned Wnck::Window is owned by libwnck and must not be referenced or<br />
+    <p>Gets the Wnck::Window for which <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is transient.
+transient, or nil if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is not transient for any Wnck::Window.
+The returned Wnck::Window is owned by libwnck and must not be referenced or
 unreferenced.</p>
 
 
@@ -5015,16 +5015,16 @@ unreferenced.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets whether one of the transients of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is the most<br />
-recently activated window. See<br />
-wnck_window_is_most_recently_activated() for a more complete<br />
-description of what is meant by most recently activated.  This<br />
-function is needed because clicking on a Wnck::Tasklist once will<br />
-activate a transient instead of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> itself<br />
-(wnck_window_activate_transient), and clicking again should<br />
-minimize <!-- raw HTML omitted -->window<!-- raw HTML omitted --> and its transients.  (Not doing this can be<br />
-especially annoying in the case of modal dialogs that don't appear<br />
-in the Wnck::Tasklist).<br />
+    <p>Gets whether one of the transients of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is the most
+recently activated window. See
+wnck_window_is_most_recently_activated() for a more complete
+description of what is meant by most recently activated.  This
+function is needed because clicking on a Wnck::Tasklist once will
+activate a transient instead of <!-- raw HTML omitted -->window<!-- raw HTML omitted --> itself
+(wnck_window_activate_transient), and clicking again should
+minimize <!-- raw HTML omitted -->window<!-- raw HTML omitted --> and its transients.  (Not doing this can be
+especially annoying in the case of modal dialogs that don't appear
+in the Wnck::Tasklist).
 activated window, false otherwise.</p>
 
 
@@ -5064,7 +5064,7 @@ activated window, false otherwise.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to not put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> on top of most windows, and to<br />
+    <p>Asks the window manager to not put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> on top of most windows, and to
 put it again in the stack with other windows.</p>
 
 
@@ -5100,7 +5100,7 @@ put it again in the stack with other windows.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to not put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> below most windows, and to<br />
+    <p>Asks the window manager to not put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> below most windows, and to
 put it again in the stack with other windows.</p>
 
 
@@ -5241,8 +5241,8 @@ put it again in the stack with other windows.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Unminimizes <!-- raw HTML omitted -->window<!-- raw HTML omitted --> by activating it or one of its transients. See<br />
-wnck_window_activate_transient() for details on how the activation is done.<br />
+    <p>Unminimizes <!-- raw HTML omitted -->window<!-- raw HTML omitted --> by activating it or one of its transients. See
+wnck_window_activate_transient() for details on how the activation is done.
 this call to occur.</p>
 
 
@@ -5297,10 +5297,10 @@ this call to occur.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> only in the currently active<br />
-workspace, if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> was previously pinned. If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> was not pinned,<br />
-does not change <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s workspace. If the active workspace<br />
-is not known for some reason (it should not happen much), sets<br />
+    <p>Asks the window manager to put <!-- raw HTML omitted -->window<!-- raw HTML omitted --> only in the currently active
+workspace, if <!-- raw HTML omitted -->window<!-- raw HTML omitted --> was previously pinned. If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> was not pinned,
+does not change <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s workspace. If the active workspace
+is not known for some reason (it should not happen much), sets
 <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s workspace to the first workspace.</p>
 
 
@@ -5371,7 +5371,7 @@ is not known for some reason (it should not happen much), sets<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks the window manager to not have <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s position fixed on the<br />
+    <p>Asks the window manager to not have <!-- raw HTML omitted -->window<!-- raw HTML omitted --><!-- raw HTML omitted -->'s position fixed on the
 screen when the workspace or viewport scrolls.</p>
 
 
@@ -5500,9 +5500,9 @@ screen when the workspace or viewport scrolls.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the current workspace <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is on. If the window is pinned (on all<br />
-workspaces), or not on any workspaces, nil may be returned.<br />
-nil. The returned Wnck::Workspace is owned by libwnck and must not be<br />
+    <p>Gets the current workspace <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is on. If the window is pinned (on all
+workspaces), or not on any workspaces, nil may be returned.
+nil. The returned Wnck::Workspace is owned by libwnck and must not be
 referenced or unreferenced.</p>
 
 
@@ -5577,7 +5577,7 @@ referenced or unreferenced.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -493,7 +493,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the first connection that <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> is exported on, if any.<br />
+    <p>Gets the first connection that <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> is exported on, if any.
 not exported anywhere. Do not free, the object belongs to <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->.</p>
 
 
@@ -551,9 +551,9 @@ not exported anywhere. Do not free, the object belongs to <!-- raw HTML omitted 
       
       
         &mdash;
-        <div class='inline'><p>A list of<br />
-all the connections that <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> is exported on. The returned<br />
-list should be freed with g_list_free() after each element has<br />
+        <div class='inline'><p>A list of
+all the connections that <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> is exported on. The returned
+list should be freed with g_list_free() after each element has
 been freed with g_object_unref().</p>
 </div>
       
@@ -576,10 +576,10 @@ been freed with g_object_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Exports <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> at <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> on <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->.</p>
-<p>This can be called multiple times to export the same <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --><br />
-onto multiple connections however the <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> provided must be<br />
+<p>This can be called multiple times to export the same <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->
+onto multiple connections however the <!-- raw HTML omitted -->object_path<!-- raw HTML omitted --> provided must be
 the same for all connections.</p>
-<p>Use g_dbus_interface_skeleton_unexport() to unexport the object.<br />
+<p>Use g_dbus_interface_skeleton_unexport() to unexport the object.
 <!-- raw HTML omitted -->error<!-- raw HTML omitted --> set.</p>
 
 
@@ -653,7 +653,7 @@ the same for all connections.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the GDBus::InterfaceSkeletonFlags that describes what the behavior<br />
+    <p>Gets the GDBus::InterfaceSkeletonFlags that describes what the behavior
 of <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --></p>
 
 
@@ -747,12 +747,12 @@ of <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> has outstanding changes, request for these changes to be<br />
+    <p>If <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> has outstanding changes, request for these changes to be
 emitted immediately.</p>
-<p>For example, an exported D-Bus interface may queue up property<br />
-changes and emit the<br />
-<code>org.freedesktop.DBus.Properties.PropertiesChanged</code><br />
-signal later (e.g. in an idle handler). This technique is useful<br />
+<p>For example, an exported D-Bus interface may queue up property
+changes and emit the
+<code>org.freedesktop.DBus.Properties.PropertiesChanged</code>
+signal later (e.g. in an idle handler). This technique is useful
 for collapsing multiple property changes into one.</p>
 
 
@@ -952,7 +952,7 @@ for collapsing multiple property changes into one.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets D-Bus introspection information for the D-Bus interface<br />
+    <p>Gets D-Bus introspection information for the D-Bus interface
 implemented by <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->.</p>
 
 
@@ -992,7 +992,7 @@ implemented by <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the object path that <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> is exported on, if any.<br />
+    <p>Gets the object path that <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> is exported on, if any.
 anywhere. Do not free, the string belongs to <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->.</p>
 
 
@@ -1032,8 +1032,8 @@ anywhere. Do not free, the string belongs to <!-- raw HTML omitted -->interface_
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets all D-Bus properties for <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->.<br />
-<a href="../glib/gvariant-text-format.html#dictionaries-and-dictionary-entries">'asv'</a>.<br />
+    <p>Gets all D-Bus properties for <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->.
+<a href="../glib/gvariant-text-format.html#dictionaries-and-dictionary-entries">'asv'</a>.
 Free with g_variant_unref().</p>
 
 
@@ -1074,7 +1074,7 @@ Free with g_variant_unref().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Stops exporting <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> on all connections it is exported on.</p>
-<p>To unexport <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> from only a single connection, use<br />
+<p>To unexport <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> from only a single connection, use
 g_dbus_interface_skeleton_unexport_from_connection()</p>
 
 
@@ -1111,7 +1111,7 @@ g_dbus_interface_skeleton_unexport_from_connection()</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Stops exporting <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --> on <!-- raw HTML omitted -->connection<!-- raw HTML omitted -->.</p>
-<p>To stop exporting on all connections the interface is exported on,<br />
+<p>To stop exporting on all connections the interface is exported on,
 use g_dbus_interface_skeleton_unexport().</p>
 
 
@@ -1166,8 +1166,8 @@ use g_dbus_interface_skeleton_unexport().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the interface vtable for the D-Bus interface implemented by<br />
-<!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->. The returned function pointers should expect <!-- raw HTML omitted -->interface_<!-- raw HTML omitted --><br />
+    <p>Gets the interface vtable for the D-Bus interface implemented by
+<!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->. The returned function pointers should expect <!-- raw HTML omitted -->interface_<!-- raw HTML omitted -->
 itself to be passed as <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -->.</p>
 
 
@@ -1203,7 +1203,7 @@ itself to be passed as <!-- raw HTML omitted -->user_data<!-- raw HTML omitted -
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

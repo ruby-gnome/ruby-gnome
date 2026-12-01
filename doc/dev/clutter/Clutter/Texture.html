@@ -1077,9 +1077,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new ClutterTexture actor to display the image contained a<br />
-file. If the image failed to load then NULL is returned and <!-- raw HTML omitted -->error<!-- raw HTML omitted --><br />
-is set.<br />
+    <p>Creates a new ClutterTexture actor to display the image contained a
+file. If the image failed to load then NULL is returned and <!-- raw HTML omitted -->error<!-- raw HTML omitted -->
+is set.
 error.</p>
 
 
@@ -1443,9 +1443,9 @@ error.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The path of the file containing the image data to be displayed by<br />
+    <p>The path of the file containing the image data to be displayed by
 the texture.</p>
-<p>This property is unset when using the clutter_texture_set_from_*_data()<br />
+<p>This property is unset when using the clutter_texture_set_from_*_data()
 family of functions.</p>
 
 
@@ -1485,9 +1485,9 @@ family of functions.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The path of the file containing the image data to be displayed by<br />
+    <p>The path of the file containing the image data to be displayed by
 the texture.</p>
-<p>This property is unset when using the clutter_texture_set_from_*_data()<br />
+<p>This property is unset when using the clutter_texture_set_from_*_data()
 family of functions.</p>
 
 
@@ -1660,13 +1660,13 @@ family of functions.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the Clutter::Texture image data from an image file. In case of<br />
+    <p>Sets the Clutter::Texture image data from an image file. In case of
 failure, false is returned and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set.</p>
-<p>If Clutter::Texture:load-async is set to true, this function<br />
-will return as soon as possible, and the actual image loading<br />
-from disk will be performed asynchronously. Clutter::Texture::size-change<br />
-will be emitten when the size of the texture is available and<br />
-Clutter::Texture::load-finished will be emitted when the image has been<br />
+<p>If Clutter::Texture:load-async is set to true, this function
+will return as soon as possible, and the actual image loading
+from disk will be performed asynchronously. Clutter::Texture::size-change
+will be emitten when the size of the texture is available and
+Clutter::Texture::load-finished will be emitted when the image has been
 loaded or if an error occurred.</p>
 
 
@@ -1794,7 +1794,7 @@ loaded or if an error occurred.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the horizontal and vertical repeat values set<br />
+    <p>Retrieves the horizontal and vertical repeat values set
 using clutter_texture_set_repeat()</p>
 
 
@@ -1882,7 +1882,7 @@ using clutter_texture_set_repeat()</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the Clutter::Texture should maintain the<br />
+        <div class='inline'><p>true if the Clutter::Texture should maintain the
 aspect ratio of the underlying image</p>
 </div>
       
@@ -2027,7 +2027,7 @@ aspect ratio of the underlying image</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the Clutter::Texture should load the data from<br />
+        <div class='inline'><p>true if the Clutter::Texture should load the data from
 disk asynchronously</p>
 </div>
       
@@ -2049,16 +2049,16 @@ disk asynchronously</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Tries to load a texture from a filename by using a local thread to perform<br />
-the read operations. The initially created texture has dimensions 0x0 when<br />
-the true size becomes available the Clutter::Texture::size-change signal is<br />
-emitted and when the image has completed loading the<br />
+    <p>Tries to load a texture from a filename by using a local thread to perform
+the read operations. The initially created texture has dimensions 0x0 when
+the true size becomes available the Clutter::Texture::size-change signal is
+emitted and when the image has completed loading the
 Clutter::Texture::load-finished signal is emitted.</p>
-<p>Threading is only enabled if g_thread_init() has been called prior to<br />
-clutter_init(), otherwise Clutter::Texture will use the main loop to load<br />
+<p>Threading is only enabled if g_thread_init() has been called prior to
+clutter_init(), otherwise Clutter::Texture will use the main loop to load
 the image.</p>
-<p>The upload of the texture data on the GL pipeline is not asynchronous, as<br />
-it must be performed from within the same thread that called<br />
+<p>The upload of the texture data on the GL pipeline is not asynchronous, as
+it must be performed from within the same thread that called
 clutter_main().</p>
 
 
@@ -2131,7 +2131,7 @@ clutter_main().</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the Clutter::Texture should load the image<br />
+        <div class='inline'><p>true if the Clutter::Texture should load the image
 data from a file asynchronously</p>
 </div>
       
@@ -2153,7 +2153,7 @@ data from a file asynchronously</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Like Clutter::Texture:load-async but loads the width and height<br />
+    <p>Like Clutter::Texture:load-async but loads the width and height
 synchronously causing some blocking.</p>
 
 
@@ -2208,7 +2208,7 @@ synchronously causing some blocking.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the maximum waste that will be used when creating a texture or<br />
+    <p>Gets the maximum waste that will be used when creating a texture or
 -1 if slicing is disabled.</p>
 
 
@@ -2227,7 +2227,7 @@ synchronously causing some blocking.</p>
       
       
         &mdash;
-        <div class='inline'><p>The maximum waste or -1 if the texture waste is<br />
+        <div class='inline'><p>The maximum waste or -1 if the texture waste is
 unlimited.</p>
 </div>
       
@@ -2249,7 +2249,7 @@ unlimited.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the value set by clutter_texture_set_load_data_async()<br />
+    <p>Retrieves the value set by clutter_texture_set_load_data_async()
 using the alpha channel when picking.</p>
 
 
@@ -2833,7 +2833,7 @@ using the alpha channel when picking.</p>
       
       
         &mdash;
-        <div class='inline'><p>bytes per pixel (Currently only 3 and 4 supported,<br />
+        <div class='inline'><p>bytes per pixel (Currently only 3 and 4 supported,
 depending on <!-- raw HTML omitted -->has_alpha<!-- raw HTML omitted -->)</p>
 </div>
       
@@ -2982,7 +2982,7 @@ depending on <!-- raw HTML omitted -->has_alpha<!-- raw HTML omitted -->)</p>
       
       
         &mdash;
-        <div class='inline'><p>bytes per pixel (currently only 3 and 4 supported, depending<br />
+        <div class='inline'><p>bytes per pixel (currently only 3 and 4 supported, depending
 on the value of <!-- raw HTML omitted -->has_alpha<!-- raw HTML omitted -->)</p>
 </div>
       
@@ -3037,12 +3037,12 @@ on the value of <!-- raw HTML omitted -->has_alpha<!-- raw HTML omitted -->)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets a Clutter::Texture from YUV image data. If an error occurred,<br />
+    <p>Sets a Clutter::Texture from YUV image data. If an error occurred,
 false is returned and <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set.</p>
-<p>The YUV support depends on the driver; the format supported by the<br />
+<p>The YUV support depends on the driver; the format supported by the
 few drivers exposing this capability are not really useful.</p>
-<p>The proper way to convert image data in any YUV colorspace to any<br />
-RGB colorspace is to use a fragment shader associated with the<br />
+<p>The proper way to convert image data in any YUV colorspace to any
+RGB colorspace is to use a fragment shader associated with the
 Clutter::Texture material.</p>
 
 
@@ -3146,7 +3146,7 @@ Clutter::Texture material.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets whether the <!-- raw HTML omitted -->texture<!-- raw HTML omitted --> should repeat horizontally or<br />
+    <p>Sets whether the <!-- raw HTML omitted -->texture<!-- raw HTML omitted --> should repeat horizontally or
 vertically when the actor size is bigger than the image size</p>
 
 
@@ -3234,7 +3234,7 @@ vertically when the actor size is bigger than the image size</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the Clutter::Texture should have the same<br />
+        <div class='inline'><p>true if the Clutter::Texture should have the same
 preferred size of the underlying image data</p>
 </div>
       
@@ -3462,7 +3462,7 @@ preferred size of the underlying image data</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

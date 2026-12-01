@@ -89,10 +89,10 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>An interface for accessible objects containing formatted text.</p>
-<p>The <code>GtkAccessibleText</code> interfaces is meant to be implemented by accessible<br />
+<p>The <code>GtkAccessibleText</code> interfaces is meant to be implemented by accessible
 objects that have text formatted with attributes, or non-trivial text contents.</p>
-<p>You should use the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.LABEL] or the<br />
-[enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.DESCRIPTION] properties for accessible<br />
+<p>You should use the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.LABEL] or the
+[enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.DESCRIPTION] properties for accessible
 objects containing simple, unformatted text.</p>
 
 
@@ -540,12 +540,12 @@ objects containing simple, unformatted text.</p>
 <li>a name</li>
 <li>a value</li>
 </ul>
-<p>It is left to the implementation to determine the serialization format<br />
+<p>It is left to the implementation to determine the serialization format
 of the value to a string.</p>
-<p>GTK provides support for various text attribute names and values, but<br />
+<p>GTK provides support for various text attribute names and values, but
 implementations of this interface are free to add their own attributes.</p>
-<p>If this function returns true, <code>n_ranges</code> will be set to a value<br />
-greater than or equal to one, <!-- raw HTML omitted -->ranges<!-- raw HTML omitted --> will be set to a newly<br />
+<p>If this function returns true, <code>n_ranges</code> will be set to a value
+greater than or equal to one, <!-- raw HTML omitted -->ranges<!-- raw HTML omitted --> will be set to a newly
 allocated array of [struct#Gtk.AccessibleTextRange].</p>
 
 
@@ -595,7 +595,7 @@ allocated array of [struct#Gtk.AccessibleTextRange].</p>
       
       
         &mdash;
-        <div class='inline'><p>the ranges of the attributes<br />
+        <div class='inline'><p>the ranges of the attributes
 inside the accessible object</p>
 </div>
       
@@ -611,7 +611,7 @@ inside the accessible object</p>
       
       
         &mdash;
-        <div class='inline'><p>the<br />
+        <div class='inline'><p>the
 names of the attributes inside the accessible object</p>
 </div>
       
@@ -627,7 +627,7 @@ names of the attributes inside the accessible object</p>
       
       
         &mdash;
-        <div class='inline'><p>the<br />
+        <div class='inline'><p>the
 values of the attributes inside the accessible object</p>
 </div>
       
@@ -646,7 +646,7 @@ values of the attributes inside the accessible object</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the accessible object has at least an attribute,<br />
+        <div class='inline'><p>true if the accessible object has at least an attribute,
 and false otherwise</p>
 </div>
       
@@ -668,9 +668,9 @@ and false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieve the current contents of the accessible object within<br />
+    <p>Retrieve the current contents of the accessible object within
 the given range.</p>
-<p>If <!-- raw HTML omitted -->end<!-- raw HTML omitted --> is <code>G_MAXUINT</code>, the end of the range is the full content<br />
+<p>If <!-- raw HTML omitted -->end<!-- raw HTML omitted --> is <code>G_MAXUINT</code>, the end of the range is the full content
 of the accessible object.</p>
 
 
@@ -723,8 +723,8 @@ of the accessible object.</p>
       
       
         &mdash;
-        <div class='inline'><p>the requested slice of the contents of the<br />
-accessible object, as UTF-8. Note that the slice does not have to<br />
+        <div class='inline'><p>the requested slice of the contents of the
+accessible object, as UTF-8. Note that the slice does not have to
 be NUL-terminated</p>
 </div>
       
@@ -746,7 +746,7 @@ be NUL-terminated</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieve the current contents of the accessible object starting<br />
+    <p>Retrieve the current contents of the accessible object starting
 from the given offset, and using the given granularity.</p>
 <p>The <!-- raw HTML omitted -->start<!-- raw HTML omitted --> and <!-- raw HTML omitted -->end<!-- raw HTML omitted --> values contain the boundaries of the text.</p>
 
@@ -830,8 +830,8 @@ from the given offset, and using the given granularity.</p>
       
       
         &mdash;
-        <div class='inline'><p>the requested slice of the contents of the<br />
-accessible object, as UTF-8. Note that the slice does not have to<br />
+        <div class='inline'><p>the requested slice of the contents of the
+accessible object, as UTF-8. Note that the slice does not have to
 be NUL-terminated</p>
 </div>
       
@@ -859,9 +859,9 @@ be NUL-terminated</p>
 <li>a name</li>
 <li>a value</li>
 </ul>
-<p>It is left to the implementation to determine the serialization format<br />
+<p>It is left to the implementation to determine the serialization format
 of the value to a string.</p>
-<p>GTK provides support for various text attribute names and values, but<br />
+<p>GTK provides support for various text attribute names and values, but
 implementations of this interface are free to add their own attributes.</p>
 
 
@@ -881,7 +881,7 @@ implementations of this interface are free to add their own attributes.</p>
       
       
         &mdash;
-        <div class='inline'><p>the<br />
+        <div class='inline'><p>the
 names of the default attributes inside the accessible object</p>
 </div>
       
@@ -897,7 +897,7 @@ names of the default attributes inside the accessible object</p>
       
       
         &mdash;
-        <div class='inline'><p>the<br />
+        <div class='inline'><p>the
 values of the default attributes inside the accessible object</p>
 </div>
       
@@ -933,7 +933,7 @@ values of the default attributes inside the accessible object</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the extents of a range of text, in widget coordinates.<br />
+    <p>Obtains the extents of a range of text, in widget coordinates.
 <!-- raw HTML omitted -->extents<!-- raw HTML omitted --> (out caller-allocates): return location for the extents</p>
 
 
@@ -1092,8 +1092,8 @@ values of the default attributes inside the accessible object</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the selection ranges in the accessible object.</p>
-<p>If this function returns true, <code>n_ranges</code> will be set to a value<br />
-greater than or equal to one, and <!-- raw HTML omitted -->ranges<!-- raw HTML omitted --> will be set to a newly<br />
+<p>If this function returns true, <code>n_ranges</code> will be set to a value
+greater than or equal to one, and <!-- raw HTML omitted -->ranges<!-- raw HTML omitted --> will be set to a newly
 allocated array of [struct#Gtk.AccessibleTextRange].</p>
 
 
@@ -1146,7 +1146,7 @@ allocated array of [struct#Gtk.AccessibleTextRange].</p>
       
       
         &mdash;
-        <div class='inline'><p>true if there is at least a selection inside the<br />
+        <div class='inline'><p>true if there is at least a selection inside the
 accessible object, and false otherwise</p>
 </div>
       
@@ -1242,8 +1242,8 @@ accessible object, and false otherwise</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Updates the position of the caret.</p>
-<p>Implementations of the <code>GtkAccessibleText</code> interface should call this<br />
-function every time the caret has moved, in order to notify assistive<br />
+<p>Implementations of the <code>GtkAccessibleText</code> interface should call this
+function every time the caret has moved, in order to notify assistive
 technologies.</p>
 
 
@@ -1280,11 +1280,11 @@ technologies.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Notifies assistive technologies of a change in contents.</p>
-<p>Implementations of the <code>GtkAccessibleText</code> interface should call this<br />
-function every time their contents change as the result of an operation,<br />
+<p>Implementations of the <code>GtkAccessibleText</code> interface should call this
+function every time their contents change as the result of an operation,
 like an insertion or a removal.</p>
-<p>Note: If the change is a deletion, this function must be called <em>before</em><br />
-removing the contents, if it is an insertion, it must be called <em>after</em><br />
+<p>Note: If the change is a deletion, this function must be called <em>before</em>
+removing the contents, if it is an insertion, it must be called <em>after</em>
 inserting the new contents.</p>
 
 
@@ -1370,8 +1370,8 @@ inserting the new contents.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Updates the boundary of the selection.</p>
-<p>Implementations of the <code>GtkAccessibleText</code> interface should call this<br />
-function every time the selection has moved, in order to notify assistive<br />
+<p>Implementations of the <code>GtkAccessibleText</code> interface should call this
+function every time the selection has moved, in order to notify assistive
 technologies.</p>
 
 
@@ -1403,7 +1403,7 @@ technologies.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

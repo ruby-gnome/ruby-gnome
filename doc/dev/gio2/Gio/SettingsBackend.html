@@ -342,8 +342,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the default GSettings::Backend. It is possible to override<br />
-the default by setting the <code>GSETTINGS_BACKEND</code> environment variable<br />
+    <p>Returns the default GSettings::Backend. It is possible to override
+the default by setting the <code>GSETTINGS_BACKEND</code> environment variable
 to the name of a settings backend.</p>
 <p>The user gets a reference to the backend.</p>
 
@@ -363,8 +363,8 @@ to the name of a settings backend.</p>
       
       
         &mdash;
-        <div class='inline'><p>the default GSettings::Backend,<br />
-which will be a dummy (memory) settings backend if no other settings<br />
+        <div class='inline'><p>the default GSettings::Backend,
+which will be a dummy (memory) settings backend if no other settings
 backend is available.</p>
 </div>
       
@@ -386,11 +386,11 @@ backend is available.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Calculate the longest common prefix of all keys in a tree and write<br />
-out an array of the key names relative to that prefix and,<br />
+    <p>Calculate the longest common prefix of all keys in a tree and write
+out an array of the key names relative to that prefix and,
 optionally, the value to store at each of those keys.</p>
-<p>You must free the value returned in <!-- raw HTML omitted -->path<!-- raw HTML omitted -->, <!-- raw HTML omitted -->keys<!-- raw HTML omitted --> and <!-- raw HTML omitted -->values<!-- raw HTML omitted --> using<br />
-g_free().  You should not attempt to free or unref the contents of<br />
+<p>You must free the value returned in <!-- raw HTML omitted -->path<!-- raw HTML omitted -->, <!-- raw HTML omitted -->keys<!-- raw HTML omitted --> and <!-- raw HTML omitted -->values<!-- raw HTML omitted --> using
+g_free().  You should not attempt to free or unref the contents of
 <!-- raw HTML omitted -->keys<!-- raw HTML omitted --> or <!-- raw HTML omitted -->values<!-- raw HTML omitted -->.</p>
 
 
@@ -440,7 +440,7 @@ g_free().  You should not attempt to free or unref the contents of<br />
       
       
         &mdash;
-        <div class='inline'><p>the<br />
+        <div class='inline'><p>the
 location to save the relative keys</p>
 </div>
       
@@ -497,23 +497,23 @@ location to save the relative keys</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Signals that a single key has possibly changed.  Backend<br />
-implementations should call this if a key has possibly changed its<br />
+    <p>Signals that a single key has possibly changed.  Backend
+implementations should call this if a key has possibly changed its
 value.</p>
-<p><!-- raw HTML omitted -->key<!-- raw HTML omitted --> must be a valid key (ie starting with a slash, not containing<br />
+<p><!-- raw HTML omitted -->key<!-- raw HTML omitted --> must be a valid key (ie starting with a slash, not containing
 '//', and not ending with a slash).</p>
-<p>The implementation must call this function during any call to<br />
-g_settings_backend_write(), before the call returns (except in the<br />
-case that no keys are actually changed and it cares to detect this<br />
-fact).  It may not rely on the existence of a mainloop for<br />
+<p>The implementation must call this function during any call to
+g_settings_backend_write(), before the call returns (except in the
+case that no keys are actually changed and it cares to detect this
+fact).  It may not rely on the existence of a mainloop for
 dispatching the signal later.</p>
-<p>The implementation may call this function at any other time it likes<br />
-in response to other events (such as changes occurring outside of the<br />
-program).  These calls may originate from a mainloop or may originate<br />
-in response to any other action (including from calls to<br />
+<p>The implementation may call this function at any other time it likes
+in response to other events (such as changes occurring outside of the
+program).  These calls may originate from a mainloop or may originate
+in response to any other action (including from calls to
 g_settings_backend_write()).</p>
-<p>In the case that this call is in response to a call to<br />
-g_settings_backend_write() then <!-- raw HTML omitted -->origin_tag<!-- raw HTML omitted --> must be set to the same<br />
+<p>In the case that this call is in response to a call to
+g_settings_backend_write() then <!-- raw HTML omitted -->origin_tag<!-- raw HTML omitted --> must be set to the same
 value that was passed to that call.</p>
 
 
@@ -583,8 +583,8 @@ value that was passed to that call.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This call is a convenience wrapper.  It gets the list of changes from<br />
-<!-- raw HTML omitted -->tree<!-- raw HTML omitted -->, computes the longest common prefix and calls<br />
+    <p>This call is a convenience wrapper.  It gets the list of changes from
+<!-- raw HTML omitted -->tree<!-- raw HTML omitted -->, computes the longest common prefix and calls
 g_settings_backend_changed().</p>
 
 
@@ -654,22 +654,22 @@ g_settings_backend_changed().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Signals that a list of keys have possibly changed.  Backend<br />
-implementations should call this if keys have possibly changed their<br />
+    <p>Signals that a list of keys have possibly changed.  Backend
+implementations should call this if keys have possibly changed their
 values.</p>
-<p><!-- raw HTML omitted -->path<!-- raw HTML omitted --> must be a valid path (ie starting and ending with a slash and<br />
-not containing '//').  Each string in <!-- raw HTML omitted -->items<!-- raw HTML omitted --> must form a valid key<br />
-name when <!-- raw HTML omitted -->path<!-- raw HTML omitted --> is prefixed to it (ie: each item must not start or<br />
+<p><!-- raw HTML omitted -->path<!-- raw HTML omitted --> must be a valid path (ie starting and ending with a slash and
+not containing '//').  Each string in <!-- raw HTML omitted -->items<!-- raw HTML omitted --> must form a valid key
+name when <!-- raw HTML omitted -->path<!-- raw HTML omitted --> is prefixed to it (ie: each item must not start or
 end with '/' and must not contain '//').</p>
-<p>The meaning of this signal is that any of the key names resulting<br />
-from the concatenation of <!-- raw HTML omitted -->path<!-- raw HTML omitted --> with each item in <!-- raw HTML omitted -->items<!-- raw HTML omitted --> may have<br />
+<p>The meaning of this signal is that any of the key names resulting
+from the concatenation of <!-- raw HTML omitted -->path<!-- raw HTML omitted --> with each item in <!-- raw HTML omitted -->items<!-- raw HTML omitted --> may have
 changed.</p>
-<p>The same rules for when notifications must occur apply as per<br />
-g_settings_backend_changed().  These two calls can be used<br />
-interchangeably if exactly one item has changed (although in that<br />
+<p>The same rules for when notifications must occur apply as per
+g_settings_backend_changed().  These two calls can be used
+interchangeably if exactly one item has changed (although in that
 case g_settings_backend_changed() is definitely preferred).</p>
-<p>For efficiency reasons, the implementation should strive for <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to<br />
-be as long as possible (ie: the longest common prefix of all of the<br />
+<p>For efficiency reasons, the implementation should strive for <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to
+be as long as possible (ie: the longest common prefix of all of the
 keys that were changed) but this is not strictly required.</p>
 
 
@@ -754,22 +754,22 @@ keys that were changed) but this is not strictly required.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Signals that all keys below a given path may have possibly changed.<br />
-Backend implementations should call this if an entire path of keys<br />
+    <p>Signals that all keys below a given path may have possibly changed.
+Backend implementations should call this if an entire path of keys
 have possibly changed their values.</p>
-<p><!-- raw HTML omitted -->path<!-- raw HTML omitted --> must be a valid path (ie starting and ending with a slash and<br />
+<p><!-- raw HTML omitted -->path<!-- raw HTML omitted --> must be a valid path (ie starting and ending with a slash and
 not containing '//').</p>
-<p>The meaning of this signal is that any of the key which has a name<br />
+<p>The meaning of this signal is that any of the key which has a name
 starting with <!-- raw HTML omitted -->path<!-- raw HTML omitted --> may have changed.</p>
-<p>The same rules for when notifications must occur apply as per<br />
-g_settings_backend_changed().  This call might be an appropriate<br />
-reasponse to a 'reset' call but implementations are also free to<br />
-explicitly list the keys that were affected by that call if they can<br />
+<p>The same rules for when notifications must occur apply as per
+g_settings_backend_changed().  This call might be an appropriate
+reasponse to a 'reset' call but implementations are also free to
+explicitly list the keys that were affected by that call if they can
 easily do so.</p>
-<p>For efficiency reasons, the implementation should strive for <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to<br />
-be as long as possible (ie: the longest common prefix of all of the<br />
-keys that were changed) but this is not strictly required.  As an<br />
-example, if this function is called with the path of &quot;/&quot; then every<br />
+<p>For efficiency reasons, the implementation should strive for <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to
+be as long as possible (ie: the longest common prefix of all of the
+keys that were changed) but this is not strictly required.  As an
+example, if this function is called with the path of &quot;/&quot; then every
 single key in the application will be notified of a possible change.</p>
 
 
@@ -839,9 +839,9 @@ single key in the application will be notified of a possible change.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Signals that the writability of all keys below a given path may have<br />
+    <p>Signals that the writability of all keys below a given path may have
 changed.</p>
-<p>Since GSettings performs no locking operations for itself, this call<br />
+<p>Since GSettings performs no locking operations for itself, this call
 will always be made in response to external events.</p>
 
 
@@ -897,7 +897,7 @@ will always be made in response to external events.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Signals that the writability of a single key has possibly changed.</p>
-<p>Since GSettings performs no locking operations for itself, this call<br />
+<p>Since GSettings performs no locking operations for itself, this call
 will always be made in response to external events.</p>
 
 
@@ -948,7 +948,7 @@ will always be made in response to external events.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

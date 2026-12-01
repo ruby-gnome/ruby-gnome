@@ -96,16 +96,16 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Copyright (C) 2017  Ruby-GNOME2 Project Team</p>
-<p>This library is free software; you can redistribute it and/or<br />
-modify it under the terms of the GNU Lesser General Public<br />
-License as published by the Free Software Foundation; either<br />
+<p>This library is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
 version 2.1 of the License, or (at your option) any later version.</p>
-<p>This library is distributed in the hope that it will be useful,<br />
-but WITHOUT ANY WARRANTY; without even the implied warranty of<br />
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU<br />
+<p>This library is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 Lesser General Public License for more details.</p>
-<p>You should have received a copy of the GNU Lesser General Public<br />
-License along with this library; if not, write to the Free Software<br />
+<p>You should have received a copy of the GNU Lesser General Public
+License along with this library; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</p>
 
 
@@ -184,7 +184,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</
         <dt id="ATTR_INDEX_FROM_TEXT_BEGINNING-constant" class="">ATTR_INDEX_FROM_TEXT_BEGINNING =
           <div class="docstring">
   <div class="discussion">
-    <p>Value for <!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> in <code>PangoAttribute</code> that indicates<br />
+    <p>Value for <!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> in <code>PangoAttribute</code> that indicates
 the beginning of the text.</p>
 
 
@@ -200,7 +200,7 @@ the beginning of the text.</p>
         <dt id="ATTR_INDEX_TO_TEXT_END-constant" class="">ATTR_INDEX_TO_TEXT_END =
           <div class="docstring">
   <div class="discussion">
-    <p>Value for <!-- raw HTML omitted -->end_index<!-- raw HTML omitted --> in <code>PangoAttribute</code> that indicates<br />
+    <p>Value for <!-- raw HTML omitted -->end_index<!-- raw HTML omitted --> in <code>PangoAttribute</code> that indicates
 the end of the text.</p>
 
 
@@ -217,7 +217,7 @@ the end of the text.</p>
           <div class="docstring">
   <div class="discussion">
     <p>A <code>PangoGlyph</code> value that indicates a zero-width empty glpyh.</p>
-<p>This is useful for example in shaper modules, to use as the glyph for<br />
+<p>This is useful for example in shaper modules, to use as the glyph for
 various zero-width Unicode characters (those passing [func<!-- raw HTML omitted -->is_zero_width<!-- raw HTML omitted -->]).</p>
 
 
@@ -234,9 +234,9 @@ various zero-width Unicode characters (those passing [func<!-- raw HTML omitted 
           <div class="docstring">
   <div class="discussion">
     <p>A <code>PangoGlyph</code> value for invalid input.</p>
-<p><code>PangoLayout</code> produces one such glyph per invalid input UTF-8 byte and such<br />
+<p><code>PangoLayout</code> produces one such glyph per invalid input UTF-8 byte and such
 a glyph is rendered as a crossed box.</p>
-<p>Note that this value is defined such that it has the %PANGO_GLYPH_UNKNOWN_FLAG<br />
+<p>Note that this value is defined such that it has the %PANGO_GLYPH_UNKNOWN_FLAG
 set.</p>
 
 
@@ -252,7 +252,7 @@ set.</p>
         <dt id="GLYPH_UNKNOWN_FLAG-constant" class="">GLYPH_UNKNOWN_FLAG =
           <div class="docstring">
   <div class="discussion">
-    <p>Flag used in <code>PangoGlyph</code> to turn a <code>gunichar</code> value of a valid Unicode<br />
+    <p>Flag used in <code>PangoGlyph</code> to turn a <code>gunichar</code> value of a valid Unicode
 character into an unknown-character glyph for that <code>gunichar</code>.</p>
 <p>Such unknown-character glyphs may be rendered as a 'hex box'.</p>
 
@@ -270,10 +270,10 @@ character into an unknown-character glyph for that <code>gunichar</code>.</p>
           <div class="docstring">
   <div class="discussion">
     <p>The scale between dimensions used for Pango distances and device units.</p>
-<p>The definition of device units is dependent on the output device; it will<br />
-typically be pixels for a screen, and points for a printer. %PANGO_SCALE is<br />
+<p>The definition of device units is dependent on the output device; it will
+typically be pixels for a screen, and points for a printer. %PANGO_SCALE is
 currently 1024, but this may be changed in the future.</p>
-<p>When setting font sizes, device units are always considered to be<br />
+<p>When setting font sizes, device units are always considered to be
 points (as in &quot;12 point font&quot;), rather than pixels.</p>
 
 
@@ -2684,7 +2684,7 @@ points (as in &quot;12 point font&quot;), rather than pixels.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new allow-breaks attribute.</p>
-<p>If breaks are disabled, the range will be kept in a<br />
+<p>If breaks are disabled, the range will be kept in a
 single run, as far as possible.</p>
 
 
@@ -2722,8 +2722,8 @@ single run, as far as possible.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -2782,8 +2782,8 @@ single run, as far as possible.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -2872,8 +2872,8 @@ single run, as far as possible.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -2896,7 +2896,7 @@ single run, as far as possible.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new baseline displacement attribute.</p>
-<p>The effect of this attribute is to shift the baseline of a run,<br />
+<p>The effect of this attribute is to shift the baseline of a run,
 relative to the run of preceding run.</p>
 <!-- raw HTML omitted -->
 
@@ -2917,8 +2917,8 @@ relative to the run of preceding run.</p>
       
       
         &mdash;
-        <div class='inline'><p>either a <code>PangoBaselineShift</code> enumeration value or an absolute value (&gt; 1024)<br />
-in Pango units, relative to the baseline of the previous run.<br />
+        <div class='inline'><p>either a <code>PangoBaselineShift</code> enumeration value or an absolute value (&gt; 1024)
+in Pango units, relative to the baseline of the previous run.
 Positive values displace the text upwards.</p>
 </div>
       
@@ -2937,8 +2937,8 @@ Positive values displace the text upwards.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -2961,7 +2961,7 @@ Positive values displace the text upwards.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Apply customization from attributes to the breaks in <!-- raw HTML omitted -->attrs<!-- raw HTML omitted -->.</p>
-<p>The line breaks are assumed to have been produced<br />
+<p>The line breaks are assumed to have been produced
 by [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.default_break] and [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.tailor_break].</p>
 
 
@@ -3041,7 +3041,7 @@ by [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.default_break] a
       
       
         &mdash;
-        <div class='inline'><p>array with one<br />
+        <div class='inline'><p>array with one
 <code>PangoLogAttr</code> per character in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->, plus one extra, to be filled in</p>
 </div>
       
@@ -3093,9 +3093,9 @@ by [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.default_break] a
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new font fallback attribute.</p>
-<p>If fallback is disabled, characters will only be<br />
-used from the closest matching font on the system.<br />
-No fallback will be done to other fonts on the system<br />
+<p>If fallback is disabled, characters will only be
+used from the closest matching font on the system.
+No fallback will be done to other fonts on the system
 that might contain the characters in the text.</p>
 
 
@@ -3115,7 +3115,7 @@ that might contain the characters in the text.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if we should fall back on other fonts<br />
+        <div class='inline'><p>true if we should fall back on other fonts
 for characters the active font is missing</p>
 </div>
       
@@ -3134,8 +3134,8 @@ for characters the active font is missing</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3194,8 +3194,8 @@ for characters the active font is missing</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3218,7 +3218,7 @@ for characters the active font is missing</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new font description attribute.</p>
-<p>This attribute allows setting family, style, weight, variant,<br />
+<p>This attribute allows setting family, style, weight, variant,
 stretch, and size simultaneously.</p>
 
 
@@ -3256,8 +3256,8 @@ stretch, and size simultaneously.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3280,9 +3280,9 @@ stretch, and size simultaneously.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new font features tag attribute.</p>
-<p>You can use this attribute to select OpenType font features like small-caps,<br />
-alternative glyphs, ligatures, etc. for fonts that support them.<br />
-font-feature-settings property](<a href="https://www.w3.org/TR/css-fonts-4/#font-rend-desc">https://www.w3.org/TR/css-fonts-4/#font-rend-desc</a>)</p>
+<p>You can use this attribute to select OpenType font features like small-caps,
+alternative glyphs, ligatures, etc. for fonts that support them.
+font-feature-settings property](https://www.w3.org/TR/css-fonts-4/#font-rend-desc)</p>
 
 
   </div>
@@ -3319,8 +3319,8 @@ font-feature-settings property](<a href="https://www.w3.org/TR/css-fonts-4/#font
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3343,7 +3343,7 @@ font-feature-settings property](<a href="https://www.w3.org/TR/css-fonts-4/#font
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new font scale attribute.</p>
-<p>The effect of this attribute is to change the font size of a run,<br />
+<p>The effect of this attribute is to change the font size of a run,
 relative to the size of preceding run.</p>
 
 
@@ -3363,7 +3363,7 @@ relative to the size of preceding run.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>PangoFontScale</code> value, which indicates font size change relative<br />
+        <div class='inline'><p>a <code>PangoFontScale</code> value, which indicates font size change relative
 to the size of the previous run.</p>
 </div>
       
@@ -3382,8 +3382,8 @@ to the size of the previous run.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3442,8 +3442,8 @@ to the size of the previous run.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3532,8 +3532,8 @@ to the size of the previous run.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3592,8 +3592,8 @@ to the size of the previous run.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3652,8 +3652,8 @@ to the size of the previous run.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3676,8 +3676,8 @@ to the size of the previous run.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new insert-hyphens attribute.</p>
-<p>Pango will insert hyphens when breaking lines in<br />
-the middle of a word. This attribute can be used<br />
+<p>Pango will insert hyphens when breaking lines in
+the middle of a word. This attribute can be used
 to suppress the hyphen.</p>
 
 
@@ -3715,8 +3715,8 @@ to suppress the hyphen.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3775,8 +3775,8 @@ to suppress the hyphen.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3817,7 +3817,7 @@ to suppress the hyphen.</p>
       
       
         &mdash;
-        <div class='inline'><p>amount of extra space to add between<br />
+        <div class='inline'><p>amount of extra space to add between
 graphemes of the text, in Pango units</p>
 </div>
       
@@ -3836,8 +3836,8 @@ graphemes of the text, in Pango units</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -3860,9 +3860,9 @@ graphemes of the text, in Pango units</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Modify the height of logical line extents by a factor.</p>
-<p>This affects the values returned by<br />
-[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_extents],<br />
-[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_pixel_extents] and<br />
+<p>This affects the values returned by
+[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_extents],
+[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_pixel_extents] and
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutIter.get_line_extents].</p>
 
 
@@ -3918,9 +3918,9 @@ graphemes of the text, in Pango units</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Override the height of logical line extents to be <!-- raw HTML omitted -->height<!-- raw HTML omitted -->.</p>
-<p>This affects the values returned by<br />
-[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_extents],<br />
-[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_pixel_extents] and<br />
+<p>This affects the values returned by
+[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_extents],
+[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutLine.get_pixel_extents] and
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.LayoutIter.get_line_extents].</p>
 
 
@@ -3976,7 +3976,7 @@ graphemes of the text, in Pango units</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Deserializes a <code>PangoAttrList</code> from a string.</p>
-<p>This is the counterpart to [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrList.to_string].<br />
+<p>This is the counterpart to [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrList.to_string].
 See that functions for details about the format.</p>
 
 
@@ -4036,7 +4036,7 @@ See that functions for details about the format.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new overline color attribute.</p>
-<p>This attribute modifies the color of overlines.<br />
+<p>This attribute modifies the color of overlines.
 If not set, overlines will use the foreground color.</p>
 
 
@@ -4104,8 +4104,8 @@ If not set, overlines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4164,8 +4164,8 @@ If not set, overlines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4206,7 +4206,7 @@ If not set, overlines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the amount that the text should be displaced vertically,<br />
+        <div class='inline'><p>the amount that the text should be displaced vertically,
 in Pango units. Positive values displace the text upwards.</p>
 </div>
       
@@ -4225,8 +4225,8 @@ in Pango units. Positive values displace the text upwards.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4249,7 +4249,7 @@ in Pango units. Positive values displace the text upwards.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new font size scale attribute.</p>
-<p>The base font for the affected text will have<br />
+<p>The base font for the affected text will have
 its size multiplied by <!-- raw HTML omitted -->scale_factor<!-- raw HTML omitted -->.</p>
 
 
@@ -4287,8 +4287,8 @@ its size multiplied by <!-- raw HTML omitted -->scale_factor<!-- raw HTML omitte
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4311,7 +4311,7 @@ its size multiplied by <!-- raw HTML omitted -->scale_factor<!-- raw HTML omitte
 </h3><div class="docstring">
   <div class="discussion">
     <p>Marks the range of the attribute as a single sentence.</p>
-<p>Note that this may require adjustments to word and<br />
+<p>Note that this may require adjustments to word and
 sentence classification around the range.</p>
 
 
@@ -4330,8 +4330,8 @@ sentence classification around the range.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4354,9 +4354,9 @@ sentence classification around the range.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new shape attribute.</p>
-<p>A shape is used to impose a particular ink and logical<br />
-rectangle on the result of shaping a particular glyph.<br />
-This might be used, for instance, for embedding a picture<br />
+<p>A shape is used to impose a particular ink and logical
+rectangle on the result of shaping a particular glyph.
+This might be used, for instance, for embedding a picture
 or a widget inside a <code>PangoLayout</code>.</p>
 
 
@@ -4409,8 +4409,8 @@ or a widget inside a <code>PangoLayout</code>.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4433,8 +4433,8 @@ or a widget inside a <code>PangoLayout</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new shape attribute.</p>
-<p>Like [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrShape.new], but a user data pointer<br />
-is also provided; this pointer can be accessed when later<br />
+<p>Like [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrShape.new], but a user data pointer
+is also provided; this pointer can be accessed when later
 rendering the glyph.</p>
 
 
@@ -4499,8 +4499,8 @@ rendering the glyph.</p>
       
       
         &mdash;
-        <div class='inline'><p>function to copy <!-- raw HTML omitted -->data<!-- raw HTML omitted --> when the<br />
-attribute is copied. If nil, <!-- raw HTML omitted -->data<!-- raw HTML omitted --> is simply copied<br />
+        <div class='inline'><p>function to copy <!-- raw HTML omitted -->data<!-- raw HTML omitted --> when the
+attribute is copied. If nil, <!-- raw HTML omitted -->data<!-- raw HTML omitted --> is simply copied
 as a pointer</p>
 </div>
       
@@ -4516,7 +4516,7 @@ as a pointer</p>
       
       
         &mdash;
-        <div class='inline'><p>function to free <!-- raw HTML omitted -->data<!-- raw HTML omitted --> when the<br />
+        <div class='inline'><p>function to free <!-- raw HTML omitted -->data<!-- raw HTML omitted --> when the
 attribute is freed</p>
 </div>
       
@@ -4535,8 +4535,8 @@ attribute is freed</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4558,7 +4558,7 @@ attribute is freed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create a new attribute that influences how invisible<br />
+    <p>Create a new attribute that influences how invisible
 characters are rendered.</p>
 
 
@@ -4596,8 +4596,8 @@ characters are rendered.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4656,8 +4656,8 @@ characters are rendered.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4716,8 +4716,8 @@ characters are rendered.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4776,8 +4776,8 @@ characters are rendered.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4800,7 +4800,7 @@ characters are rendered.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new strikethrough color attribute.</p>
-<p>This attribute modifies the color of strikethrough lines.<br />
+<p>This attribute modifies the color of strikethrough lines.
 If not set, strikethrough lines will use the foreground color.</p>
 
 
@@ -4868,8 +4868,8 @@ If not set, strikethrough lines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4928,8 +4928,8 @@ If not set, strikethrough lines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -4988,8 +4988,8 @@ If not set, strikethrough lines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -5011,7 +5011,7 @@ If not set, strikethrough lines will use the foreground color.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create a new attribute that influences how characters<br />
+    <p>Create a new attribute that influences how characters
 are transformed during shaping.</p>
 
 
@@ -5049,8 +5049,8 @@ are transformed during shaping.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -5073,11 +5073,11 @@ are transformed during shaping.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Fetches the attribute type name.</p>
-<p>The attribute type name is the string passed in<br />
-when registering the type using<br />
+<p>The attribute type name is the string passed in
+when registering the type using
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrType.register].</p>
-<p>The returned value is an interned string (see<br />
-g_intern_string() for what that means) that should<br />
+<p>The returned value is an interned string (see
+g_intern_string() for what that means) that should
 not be modified or freed.</p>
 
 
@@ -5115,8 +5115,8 @@ not be modified or freed.</p>
       
       
         &mdash;
-        <div class='inline'><p>the type ID name (which<br />
-may be nil), or nil if <!-- raw HTML omitted -->type<!-- raw HTML omitted --> is a built-in Pango<br />
+        <div class='inline'><p>the type ID name (which
+may be nil), or nil if <!-- raw HTML omitted -->type<!-- raw HTML omitted --> is a built-in Pango
 attribute type or invalid.</p>
 </div>
       
@@ -5139,7 +5139,7 @@ attribute type or invalid.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Allocate a new attribute type ID.</p>
-<p>The attribute type name can be accessed later<br />
+<p>The attribute type name can be accessed later
 by using [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrType.get_name].</p>
 
 
@@ -5199,7 +5199,7 @@ by using [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.AttrType.g
 </h3><div class="docstring">
   <div class="discussion">
     <p>Create a new underline color attribute.</p>
-<p>This attribute modifies the color of underlines.<br />
+<p>This attribute modifies the color of underlines.
 If not set, underlines will use the foreground color.</p>
 
 
@@ -5267,8 +5267,8 @@ If not set, underlines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -5327,8 +5327,8 @@ If not set, underlines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -5387,7 +5387,7 @@ If not set, underlines will use the foreground color.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated <code>PangoAttribute</code>,<br />
+        <div class='inline'><p>the newly allocated <code>PangoAttribute</code>,
 which should be freed with [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy].</p>
 </div>
       
@@ -5446,8 +5446,8 @@ which should be freed with [method<!-- raw HTML omitted -->Pango<!-- raw HTML om
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -5470,7 +5470,7 @@ which should be freed with [method<!-- raw HTML omitted -->Pango<!-- raw HTML om
 </h3><div class="docstring">
   <div class="discussion">
     <p>Marks the range of the attribute as a single word.</p>
-<p>Note that this may require adjustments to word and<br />
+<p>Note that this may require adjustments to word and
 sentence classification around the range.</p>
 
 
@@ -5489,8 +5489,8 @@ sentence classification around the range.</p>
       
       
         &mdash;
-        <div class='inline'><p>the newly allocated<br />
-<code>PangoAttribute</code>, which should be freed with<br />
+        <div class='inline'><p>the newly allocated
+<code>PangoAttribute</code>, which should be freed with
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Attribute.destroy]</p>
 </div>
       
@@ -5514,7 +5514,7 @@ sentence classification around the range.</p>
   <div class="discussion">
     <p>Determines the bidirectional type of a character.</p>
 <p>The bidirectional type is specified in the Unicode Character Database.</p>
-<p>A simplified version of this function is available as [func<!-- raw HTML omitted -->unichar_direction<!-- raw HTML omitted -->].<br />
+<p>A simplified version of this function is available as [func<!-- raw HTML omitted -->unichar_direction<!-- raw HTML omitted -->].
 Unicode bidirectional algorithm.</p>
 
 
@@ -5573,7 +5573,7 @@ Unicode bidirectional algorithm.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines possible line, word, and character breaks<br />
+    <p>Determines possible line, word, and character breaks
 for a string of Unicode text with a single analysis.</p>
 <p>For most purposes you may want to use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.get_log_attrs].</p>
 
@@ -5639,7 +5639,7 @@ for a string of Unicode text with a single analysis.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array to<br />
+        <div class='inline'><p>an array to
 store character information in</p>
 </div>
       
@@ -5691,8 +5691,8 @@ store character information in</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>This is the default break algorithm.</p>
-<p>It applies rules from the <a href="http://www.unicode.org/unicode/reports/tr14/">Unicode Line Breaking Algorithm</a><br />
-without language-specific tailoring, therefore the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> argument is unused<br />
+<p>It applies rules from the <a href="http://www.unicode.org/unicode/reports/tr14/">Unicode Line Breaking Algorithm</a>
+without language-specific tailoring, therefore the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> argument is unused
 and can be nil.</p>
 <p>See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.tailor_break] for language-specific breaks.</p>
 <p>See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.attr_break] for attribute-based customization.</p>
@@ -5759,7 +5759,7 @@ and can be nil.</p>
       
       
         &mdash;
-        <div class='inline'><p>logical<br />
+        <div class='inline'><p>logical
 attributes to fill in</p>
 </div>
       
@@ -5811,17 +5811,17 @@ attributes to fill in</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Converts extents from Pango units to device units.</p>
-<p>The conversion is done by dividing by the %PANGO_SCALE factor and<br />
+<p>The conversion is done by dividing by the %PANGO_SCALE factor and
 performing rounding.</p>
-<p>The <!-- raw HTML omitted -->inclusive<!-- raw HTML omitted --> rectangle is converted by flooring the x/y coordinates<br />
-and extending width/height, such that the final rectangle completely<br />
+<p>The <!-- raw HTML omitted -->inclusive<!-- raw HTML omitted --> rectangle is converted by flooring the x/y coordinates
+and extending width/height, such that the final rectangle completely
 includes the original rectangle.</p>
-<p>The <!-- raw HTML omitted -->nearest<!-- raw HTML omitted --> rectangle is converted by rounding the coordinates<br />
+<p>The <!-- raw HTML omitted -->nearest<!-- raw HTML omitted --> rectangle is converted by rounding the coordinates
 of the rectangle to the nearest device unit (pixel).</p>
-<p>The rule to which argument to use is: if you want the resulting device-space<br />
-rectangle to completely contain the original rectangle, pass it in as<br />
-<!-- raw HTML omitted -->inclusive<!-- raw HTML omitted -->. If you want two touching-but-not-overlapping rectangles stay<br />
-touching-but-not-overlapping after rounding to device units, pass them in<br />
+<p>The rule to which argument to use is: if you want the resulting device-space
+rectangle to completely contain the original rectangle, pass it in as
+<!-- raw HTML omitted -->inclusive<!-- raw HTML omitted -->. If you want two touching-but-not-overlapping rectangles stay
+touching-but-not-overlapping after rounding to device units, pass them in
 as <!-- raw HTML omitted -->nearest<!-- raw HTML omitted -->.</p>
 
 
@@ -5891,7 +5891,7 @@ as <!-- raw HTML omitted -->nearest<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Searches a string the first character that has a strong<br />
+    <p>Searches a string the first character that has a strong
 direction, according to the Unicode bidirectional algorithm.</p>
 
 
@@ -5944,7 +5944,7 @@ direction, according to the Unicode bidirectional algorithm.</p>
       
       
         &mdash;
-        <div class='inline'><p>The direction corresponding to the first strong character.<br />
+        <div class='inline'><p>The direction corresponding to the first strong character.
 If no such character is found, then %PANGO_DIRECTION_NEUTRAL is returned.</p>
 </div>
       
@@ -5967,15 +5967,15 @@ If no such character is found, then %PANGO_DIRECTION_NEUTRAL is returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Locates a paragraph boundary in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->.</p>
-<p>A boundary is caused by delimiter characters, such as<br />
-a newline, carriage return, carriage return-newline pair,<br />
+<p>A boundary is caused by delimiter characters, such as
+a newline, carriage return, carriage return-newline pair,
 or Unicode paragraph separator character.</p>
-<p>The index of the run of delimiters is returned in<br />
-<!-- raw HTML omitted -->paragraph_delimiter_index<!-- raw HTML omitted -->. The index of the start of the<br />
-next paragraph (index after all delimiters) is stored n<br />
+<p>The index of the run of delimiters is returned in
+<!-- raw HTML omitted -->paragraph_delimiter_index<!-- raw HTML omitted -->. The index of the start of the
+next paragraph (index after all delimiters) is stored n
 <!-- raw HTML omitted -->next_paragraph_start<!-- raw HTML omitted -->.</p>
-<p>If no delimiters are found, both <!-- raw HTML omitted -->paragraph_delimiter_index<!-- raw HTML omitted --><br />
-and <!-- raw HTML omitted -->next_paragraph_start<!-- raw HTML omitted --> are filled with the length of <!-- raw HTML omitted -->text<!-- raw HTML omitted --><br />
+<p>If no delimiters are found, both <!-- raw HTML omitted -->paragraph_delimiter_index<!-- raw HTML omitted -->
+and <!-- raw HTML omitted -->next_paragraph_start<!-- raw HTML omitted --> are filled with the length of <!-- raw HTML omitted -->text<!-- raw HTML omitted -->
 (an index one off the end).</p>
 
 
@@ -6025,7 +6025,7 @@ and <!-- raw HTML omitted -->next_paragraph_start<!-- raw HTML omitted --> are f
       
       
         &mdash;
-        <div class='inline'><p>return location<br />
+        <div class='inline'><p>return location
 for index of delimiter</p>
 </div>
       
@@ -6041,7 +6041,7 @@ for index of delimiter</p>
       
       
         &mdash;
-        <div class='inline'><p>return location for<br />
+        <div class='inline'><p>return location for
 start of next paragraph</p>
 </div>
       
@@ -6081,38 +6081,38 @@ start of next paragraph</p>
 <p>The string must have the form</p>
 <pre class="code ruby"><code class="ruby"><span class='lbracket'>[</span><span class='const'>FAMILY</span><span class='op'>-</span><span class='const'>LIST</span><span class='rbracket'>]</span> <span class='lbracket'>[</span><span class='const'>STYLE</span><span class='op'>-</span><span class='const'>OPTIONS</span><span class='rbracket'>]</span> <span class='lbracket'>[</span><span class='const'>SIZE</span><span class='rbracket'>]</span> <span class='lbracket'>[</span><span class='const'>VARIATIONS</span><span class='rbracket'>]</span> <span class='lbracket'>[</span><span class='const'>FEATURES</span><span class='rbracket'>]</span>
 </code></pre>
-<p>where FAMILY-LIST is a comma-separated list of families optionally<br />
-terminated by a comma, STYLE_OPTIONS is a whitespace-separated list<br />
-of words where each word describes one of style, variant, weight,<br />
-stretch, or gravity, and SIZE is a decimal number (size in points)<br />
+<p>where FAMILY-LIST is a comma-separated list of families optionally
+terminated by a comma, STYLE_OPTIONS is a whitespace-separated list
+of words where each word describes one of style, variant, weight,
+stretch, or gravity, and SIZE is a decimal number (size in points)
 or optionally followed by the unit modifier &quot;px&quot; for absolute size.</p>
-<p>The following words are understood as styles:<br />
+<p>The following words are understood as styles:
 &quot;Normal&quot;, &quot;Roman&quot;, &quot;Oblique&quot;, &quot;Italic&quot;.</p>
-<p>The following words are understood as variants:<br />
-&quot;Small-Caps&quot;, &quot;All-Small-Caps&quot;, &quot;Petite-Caps&quot;, &quot;All-Petite-Caps&quot;,<br />
+<p>The following words are understood as variants:
+&quot;Small-Caps&quot;, &quot;All-Small-Caps&quot;, &quot;Petite-Caps&quot;, &quot;All-Petite-Caps&quot;,
 &quot;Unicase&quot;, &quot;Title-Caps&quot;.</p>
-<p>The following words are understood as weights:<br />
-&quot;Thin&quot;, &quot;Ultra-Light&quot;, &quot;Extra-Light&quot;, &quot;Light&quot;, &quot;Semi-Light&quot;,<br />
-&quot;Demi-Light&quot;, &quot;Book&quot;, &quot;Regular&quot;, &quot;Medium&quot;, &quot;Semi-Bold&quot;, &quot;Demi-Bold&quot;,<br />
-&quot;Bold&quot;, &quot;Ultra-Bold&quot;, &quot;Extra-Bold&quot;, &quot;Heavy&quot;, &quot;Black&quot;, &quot;Ultra-Black&quot;,<br />
+<p>The following words are understood as weights:
+&quot;Thin&quot;, &quot;Ultra-Light&quot;, &quot;Extra-Light&quot;, &quot;Light&quot;, &quot;Semi-Light&quot;,
+&quot;Demi-Light&quot;, &quot;Book&quot;, &quot;Regular&quot;, &quot;Medium&quot;, &quot;Semi-Bold&quot;, &quot;Demi-Bold&quot;,
+&quot;Bold&quot;, &quot;Ultra-Bold&quot;, &quot;Extra-Bold&quot;, &quot;Heavy&quot;, &quot;Black&quot;, &quot;Ultra-Black&quot;,
 &quot;Extra-Black&quot;.</p>
-<p>The following words are understood as stretch values:<br />
-&quot;Ultra-Condensed&quot;, &quot;Extra-Condensed&quot;, &quot;Condensed&quot;, &quot;Semi-Condensed&quot;,<br />
+<p>The following words are understood as stretch values:
+&quot;Ultra-Condensed&quot;, &quot;Extra-Condensed&quot;, &quot;Condensed&quot;, &quot;Semi-Condensed&quot;,
 &quot;Semi-Expanded&quot;, &quot;Expanded&quot;, &quot;Extra-Expanded&quot;, &quot;Ultra-Expanded&quot;.</p>
-<p>The following words are understood as gravity values:<br />
-&quot;Not-Rotated&quot;, &quot;South&quot;, &quot;Upside-Down&quot;, &quot;North&quot;, &quot;Rotated-Left&quot;,<br />
+<p>The following words are understood as gravity values:
+&quot;Not-Rotated&quot;, &quot;South&quot;, &quot;Upside-Down&quot;, &quot;North&quot;, &quot;Rotated-Left&quot;,
 &quot;East&quot;, &quot;Rotated-Right&quot;, &quot;West&quot;.</p>
-<p>The following words are understood as color values:<br />
+<p>The following words are understood as color values:
 &quot;With-Color&quot;, &quot;Without-Color&quot;.</p>
-<p>VARIATIONS is a comma-separated list of font variations<br />
+<p>VARIATIONS is a comma-separated list of font variations
 of the form @‍axis1=value,axis2=value,...</p>
-<p>FEATURES is a comma-separated list of font features of the form<br />
-<span data-escaped-char>#</span>‍feature1=value,feature2=value,...<br />
+<p>FEATURES is a comma-separated list of font features of the form
+#‍feature1=value,feature2=value,...
 The =value part can be ommitted if the value is 1.</p>
-<p>Any one of the options may be absent. If FAMILY-LIST is absent, then<br />
-the family_name field of the resulting font description will be<br />
-initialized to nil. If STYLE-OPTIONS is missing, then all style<br />
-options will be set to the default values. If SIZE is missing, the<br />
+<p>Any one of the options may be absent. If FAMILY-LIST is absent, then
+the family_name field of the resulting font description will be
+initialized to nil. If STYLE-OPTIONS is missing, then all style
+options will be set to the default values. If SIZE is missing, the
 size in the resulting font description will be set to 0.</p>
 <p>A typical example:</p>
 <pre class="code ruby"><code class="ruby">Cantarell Italic Light 15 @‍wght=200 #‍tnum=1
@@ -6175,12 +6175,12 @@ size in the resulting font description will be set to 0.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Computes a <code>PangoLogAttr</code> for each character in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->.</p>
-<p>The <!-- raw HTML omitted -->attrs<!-- raw HTML omitted --> array must have one <code>PangoLogAttr</code> for<br />
-each position in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->; if <!-- raw HTML omitted -->text<!-- raw HTML omitted --> contains N characters,<br />
-it has N+1 positions, including the last position at the<br />
-end of the text. <!-- raw HTML omitted -->text<!-- raw HTML omitted --> should be an entire paragraph;<br />
-logical attributes can't be computed without context<br />
-(for example you need to see spaces on either side of<br />
+<p>The <!-- raw HTML omitted -->attrs<!-- raw HTML omitted --> array must have one <code>PangoLogAttr</code> for
+each position in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->; if <!-- raw HTML omitted -->text<!-- raw HTML omitted --> contains N characters,
+it has N+1 positions, including the last position at the
+end of the text. <!-- raw HTML omitted -->text<!-- raw HTML omitted --> should be an entire paragraph;
+logical attributes can't be computed without context
+(for example you need to see spaces on either side of
 a word to know the word is a word).</p>
 
 
@@ -6260,7 +6260,7 @@ a word to know the word is a word).</p>
       
       
         &mdash;
-        <div class='inline'><p>array with one<br />
+        <div class='inline'><p>array with one
 <code>PangoLogAttr</code> per character in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->, plus one extra, to be filled in</p>
 </div>
       
@@ -6312,7 +6312,7 @@ a word to know the word is a word).</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the mirrored character of a Unicode character.</p>
-<p>Mirror characters are determined by the Unicode mirrored property.<br />
+<p>Mirror characters are determined by the Unicode mirrored property.
 filled in, false otherwise</p>
 
 
@@ -6386,8 +6386,8 @@ filled in, false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finds the gravity that best matches the rotation component<br />
-in a <code>PangoMatrix</code>.<br />
+    <p>Finds the gravity that best matches the rotation component
+in a <code>PangoMatrix</code>.
 %PANGO_GRAVITY_AUTO, or %PANGO_GRAVITY_SOUTH if <!-- raw HTML omitted -->matrix<!-- raw HTML omitted --> is nil</p>
 
 
@@ -6448,9 +6448,9 @@ in a <code>PangoMatrix</code>.<br />
   <div class="discussion">
     <p>Returns the gravity to use in laying out a <code>PangoItem</code>.</p>
 <p>The gravity is determined based on the script, base gravity, and hint.</p>
-<p>If <!-- raw HTML omitted -->base_gravity<!-- raw HTML omitted --> is %PANGO_GRAVITY_AUTO, it is first replaced with the<br />
-preferred gravity of <!-- raw HTML omitted -->script<!-- raw HTML omitted -->.  To get the preferred gravity of a script,<br />
-pass %PANGO_GRAVITY_AUTO and %PANGO_GRAVITY_HINT_STRONG in.<br />
+<p>If <!-- raw HTML omitted -->base_gravity<!-- raw HTML omitted --> is %PANGO_GRAVITY_AUTO, it is first replaced with the
+preferred gravity of <!-- raw HTML omitted -->script<!-- raw HTML omitted -->.  To get the preferred gravity of a script,
+pass %PANGO_GRAVITY_AUTO and %PANGO_GRAVITY_HINT_STRONG in.
 with <!-- raw HTML omitted -->script<!-- raw HTML omitted --></p>
 
 
@@ -6539,18 +6539,18 @@ with <!-- raw HTML omitted -->script<!-- raw HTML omitted --></p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the gravity to use in laying out a single character<br />
+    <p>Returns the gravity to use in laying out a single character
 or <code>PangoItem</code>.</p>
-<p>The gravity is determined based on the script, East Asian width,<br />
+<p>The gravity is determined based on the script, East Asian width,
 base gravity, and hint,</p>
-<p>This function is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Gravity.get_for_script] except<br />
-that this function makes a distinction between narrow/half-width and<br />
-wide/full-width characters also. Wide/full-width characters always<br />
-stand <em>upright</em>, that is, they always take the base gravity,<br />
-whereas narrow/full-width characters are always rotated in vertical<br />
+<p>This function is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Gravity.get_for_script] except
+that this function makes a distinction between narrow/half-width and
+wide/full-width characters also. Wide/full-width characters always
+stand <em>upright</em>, that is, they always take the base gravity,
+whereas narrow/full-width characters are always rotated in vertical
 context.</p>
-<p>If <!-- raw HTML omitted -->base_gravity<!-- raw HTML omitted --> is %PANGO_GRAVITY_AUTO, it is first replaced with the<br />
-preferred gravity of <!-- raw HTML omitted -->script<!-- raw HTML omitted -->.<br />
+<p>If <!-- raw HTML omitted -->base_gravity<!-- raw HTML omitted --> is %PANGO_GRAVITY_AUTO, it is first replaced with the
+preferred gravity of <!-- raw HTML omitted -->script<!-- raw HTML omitted -->.
 with <!-- raw HTML omitted -->script<!-- raw HTML omitted --> and <!-- raw HTML omitted -->wide<!-- raw HTML omitted -->.</p>
 
 
@@ -6655,8 +6655,8 @@ with <!-- raw HTML omitted -->script<!-- raw HTML omitted --> and <!-- raw HTML 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Converts a <code>PangoGravity</code> value to its natural rotation in radians.</p>
-<p>Note that [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Matrix.rotate] takes angle in degrees, not radians.<br />
-So, to call [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Matrix,rotate] with the output of this function<br />
+<p>Note that [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Matrix.rotate] takes angle in degrees, not radians.
+So, to call [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Matrix,rotate] with the output of this function
 you should multiply it by (180. / G_PI).</p>
 
 
@@ -6716,7 +6716,7 @@ you should multiply it by (180. / G_PI).</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if a character that should not be normally rendered.</p>
-<p>This includes all Unicode characters with &quot;ZERO WIDTH&quot; in their name,<br />
+<p>This includes all Unicode characters with &quot;ZERO WIDTH&quot; in their name,
 as well as <em>bidi</em> formatting characters, and a few other ones.</p>
 <p>This is totally different from [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.unichar_iszerowidth] and is at best misnamed.</p>
 
@@ -6776,15 +6776,15 @@ as well as <em>bidi</em> formatting characters, and a few other ones.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Breaks a piece of text into segments with consistent directional<br />
+    <p>Breaks a piece of text into segments with consistent directional
 level and font.</p>
-<p>Each byte of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> will be contained in exactly one of the items in the<br />
-returned list; the generated list of items will be in logical order (the<br />
+<p>Each byte of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> will be contained in exactly one of the items in the
+returned list; the generated list of items will be in logical order (the
 start offsets of the items are ascending).</p>
-<p><!-- raw HTML omitted -->cached_iter<!-- raw HTML omitted --> should be an iterator over <!-- raw HTML omitted -->attrs<!-- raw HTML omitted --> currently positioned<br />
-at a range before or containing <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->; <!-- raw HTML omitted -->cached_iter<!-- raw HTML omitted --> will be<br />
-advanced to the range covering the position just after<br />
-<!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> + <!-- raw HTML omitted -->length<!-- raw HTML omitted -->. (i.e. if itemizing in a loop, just keep passing<br />
+<p><!-- raw HTML omitted -->cached_iter<!-- raw HTML omitted --> should be an iterator over <!-- raw HTML omitted -->attrs<!-- raw HTML omitted --> currently positioned
+at a range before or containing <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->; <!-- raw HTML omitted -->cached_iter<!-- raw HTML omitted --> will be
+advanced to the range covering the position just after
+<!-- raw HTML omitted -->start_index<!-- raw HTML omitted --> + <!-- raw HTML omitted -->length<!-- raw HTML omitted -->. (i.e. if itemizing in a loop, just keep passing
 in the same <!-- raw HTML omitted -->cached_iter<!-- raw HTML omitted -->).</p>
 
 
@@ -6804,7 +6804,7 @@ in the same <!-- raw HTML omitted -->cached_iter<!-- raw HTML omitted -->).</p>
       
       
         &mdash;
-        <div class='inline'><p>a structure holding information that affects<br />
+        <div class='inline'><p>a structure holding information that affects
 the itemization process.</p>
 </div>
       
@@ -6850,7 +6850,7 @@ the itemization process.</p>
       
       
         &mdash;
-        <div class='inline'><p>the number of bytes (not characters) to process<br />
+        <div class='inline'><p>the number of bytes (not characters) to process
 after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must be &gt;= 0.</p>
 </div>
       
@@ -6899,8 +6899,8 @@ after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must b
       
       
         &mdash;
-        <div class='inline'><p>a <code>GList</code> of<br />
-[struct<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Item] structures. The items should be freed using<br />
+        <div class='inline'><p>a <code>GList</code> of
+[struct<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Item] structures. The items should be freed using
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Item.free] in combination with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.List.free_full].</p>
 </div>
       
@@ -6923,8 +6923,8 @@ after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must b
 </h3><div class="docstring">
   <div class="discussion">
     <p>Like <code>pango_itemize()</code>, but with an explicitly specified base direction.</p>
-<p>The base direction is used when computing bidirectional levels.<br />
-[func<!-- raw HTML omitted -->itemize<!-- raw HTML omitted -->] gets the base direction from the <code>PangoContext</code><br />
+<p>The base direction is used when computing bidirectional levels.
+[func<!-- raw HTML omitted -->itemize<!-- raw HTML omitted -->] gets the base direction from the <code>PangoContext</code>
 (see [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Context.set_base_dir]).</p>
 
 
@@ -6944,7 +6944,7 @@ after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must b
       
       
         &mdash;
-        <div class='inline'><p>a structure holding information that affects<br />
+        <div class='inline'><p>a structure holding information that affects
 the itemization process.</p>
 </div>
       
@@ -7005,7 +7005,7 @@ the itemization process.</p>
       
       
         &mdash;
-        <div class='inline'><p>the number of bytes (not characters) to process<br />
+        <div class='inline'><p>the number of bytes (not characters) to process
 after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must be &gt;= 0.</p>
 </div>
       
@@ -7054,8 +7054,8 @@ after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must b
       
       
         &mdash;
-        <div class='inline'><p>a <code>GList</code> of<br />
-[struct<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Item] structures. The items should be freed using<br />
+        <div class='inline'><p>a <code>GList</code> of
+[struct<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Item] structures. The items should be freed using
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Item.free] probably in combination with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.List.free_full].</p>
 </div>
       
@@ -7078,13 +7078,13 @@ after <!-- raw HTML omitted -->start_index<!-- raw HTML omitted -->. This must b
 </h3><div class="docstring">
   <div class="discussion">
     <p>Convert a language tag to a <code>PangoLanguage</code>.</p>
-<p>The language tag must be in a RFC-3066 format. <code>PangoLanguage</code> pointers<br />
-can be efficiently copied (copy the pointer) and compared with other<br />
+<p>The language tag must be in a RFC-3066 format. <code>PangoLanguage</code> pointers
+can be efficiently copied (copy the pointer) and compared with other
 language tags (compare the pointer.)</p>
-<p>This function first canonicalizes the string by converting it to<br />
-lowercase, mapping '_' to '-', and stripping all characters other<br />
+<p>This function first canonicalizes the string by converting it to
+lowercase, mapping '_' to '-', and stripping all characters other
 than letters and '-'.</p>
-<p>Use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.get_default] if you want to get the<br />
+<p>Use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.get_default] if you want to get the
 <code>PangoLanguage</code> for the current locale of the process.</p>
 
 
@@ -7144,30 +7144,30 @@ than letters and '-'.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the <code>PangoLanguage</code> for the current locale of the process.</p>
-<p>On Unix systems, this is the return value is derived from<br />
-<code>setlocale (LC_CTYPE, NULL)</code>, and the user can<br />
-affect this through the environment variables LC_ALL, LC_CTYPE or<br />
-LANG (checked in that order). The locale string typically is in<br />
-the form lang_COUNTRY, where lang is an ISO-639 language code, and<br />
-COUNTRY is an ISO-3166 country code. For instance, sv_FI for<br />
-Swedish as written in Finland or pt_BR for Portuguese as written in<br />
+<p>On Unix systems, this is the return value is derived from
+<code>setlocale (LC_CTYPE, NULL)</code>, and the user can
+affect this through the environment variables LC_ALL, LC_CTYPE or
+LANG (checked in that order). The locale string typically is in
+the form lang_COUNTRY, where lang is an ISO-639 language code, and
+COUNTRY is an ISO-3166 country code. For instance, sv_FI for
+Swedish as written in Finland or pt_BR for Portuguese as written in
 Brazil.</p>
-<p>On Windows, the C library does not use any such environment<br />
-variables, and setting them won't affect the behavior of functions<br />
-like ctime(). The user sets the locale through the Regional Options<br />
-in the Control Panel. The C library (in the setlocale() function)<br />
-does not use country and language codes, but country and language<br />
-names spelled out in English.<br />
-However, this function does check the above environment<br />
-variables, and does return a Unix-style locale string based on<br />
+<p>On Windows, the C library does not use any such environment
+variables, and setting them won't affect the behavior of functions
+like ctime(). The user sets the locale through the Regional Options
+in the Control Panel. The C library (in the setlocale() function)
+does not use country and language codes, but country and language
+names spelled out in English.
+However, this function does check the above environment
+variables, and does return a Unix-style locale string based on
 either said environment variables or the thread's current locale.</p>
-<p>Your application should call <code>setlocale(LC_ALL, &quot;&quot;)</code> for the user<br />
-settings to take effect. GTK does this in its initialization<br />
-functions automatically (by calling gtk_set_locale()).<br />
+<p>Your application should call <code>setlocale(LC_ALL, &quot;&quot;)</code> for the user
+settings to take effect. GTK does this in its initialization
+functions automatically (by calling gtk_set_locale()).
 See the setlocale() manpage for more details.</p>
 <p>Note that the default language can change over the life of an application.</p>
-<p>Also note that this function will not do the right thing if you<br />
-use per-thread locales with uselocale(). In that case, you should<br />
+<p>Also note that this function will not do the right thing if you
+use per-thread locales with uselocale(). In that case, you should
 just call pango_language_from_string() yourself.</p>
 
 
@@ -7208,13 +7208,13 @@ just call pango_language_from_string() yourself.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the list of languages that the user prefers.</p>
-<p>The list is specified by the <code>PANGO_LANGUAGE</code> or <code>LANGUAGE</code><br />
-environment variables, in order of preference. Note that this<br />
-list does not necessarily include the language returned by<br />
+<p>The list is specified by the <code>PANGO_LANGUAGE</code> or <code>LANGUAGE</code>
+environment variables, in order of preference. Note that this
+list does not necessarily include the language returned by
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.get_default].</p>
-<p>When choosing language-specific resources, such as the sample<br />
-text returned by [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.get_sample_string],<br />
-you should first try the default language, followed by the<br />
+<p>When choosing language-specific resources, such as the sample
+text returned by [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.get_sample_string],
+you should first try the default language, followed by the
 languages returned by this function.</p>
 
 
@@ -7233,7 +7233,7 @@ languages returned by this function.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array<br />
+        <div class='inline'><p>an array
 of <code>PangoLanguage</code>*</p>
 </div>
       
@@ -7290,9 +7290,9 @@ of <code>PangoLanguage</code>*</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Return the bidirectional embedding levels of the input paragraph.</p>
-<p>The bidirectional embedding levels are defined by the <a href="http://www.unicode.org/reports/tr9/">Unicode Bidirectional<br />
+<p>The bidirectional embedding levels are defined by the <a href="http://www.unicode.org/reports/tr9/">Unicode Bidirectional
 Algorithm</a>.</p>
-<p>If the input base direction is a weak direction, the direction of the<br />
+<p>If the input base direction is a weak direction, the direction of the
 characters in the text will determine the final resolved direction.</p>
 
 
@@ -7327,7 +7327,7 @@ characters in the text will determine the final resolved direction.</p>
       
       
         &mdash;
-        <div class='inline'><p>the number of bytes (not characters) to process, or -1<br />
+        <div class='inline'><p>the number of bytes (not characters) to process, or -1
 if <!-- raw HTML omitted -->text<!-- raw HTML omitted --> is nul-terminated and the length should be calculated.</p>
 </div>
       
@@ -7361,8 +7361,8 @@ if <!-- raw HTML omitted -->text<!-- raw HTML omitted --> is nul-terminated and 
       
       
         &mdash;
-        <div class='inline'><p>a newly allocated array of embedding<br />
-levels, one item per character (not byte), that should be freed using<br />
+        <div class='inline'><p>a newly allocated array of embedding
+levels, one item per character (not byte), that should be freed using
 [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.free].</p>
 </div>
       
@@ -7385,9 +7385,9 @@ levels, one item per character (not byte), that should be freed using<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finishes parsing markup.</p>
-<p>After feeding a Pango markup parser some data with [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.parse],<br />
-use this function to get the list of attributes and text out of the<br />
-markup. This function will not free <!-- raw HTML omitted -->context<!-- raw HTML omitted -->, use [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.free]<br />
+<p>After feeding a Pango markup parser some data with [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.parse],
+use this function to get the list of attributes and text out of the
+markup. This function will not free <!-- raw HTML omitted -->context<!-- raw HTML omitted -->, use [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.free]
 to do so.</p>
 
 
@@ -7491,24 +7491,24 @@ to do so.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Incrementally parses marked-up text to create a plain-text string<br />
+    <p>Incrementally parses marked-up text to create a plain-text string
 and an attribute list.</p>
-<p>See the <a href="pango_markup.html">Pango Markup</a> docs for details about the<br />
+<p>See the <a href="pango_markup.html">Pango Markup</a> docs for details about the
 supported markup.</p>
-<p>If <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> is nonzero, the given character will mark the<br />
-character following it as an accelerator. For example, <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --><br />
-might be an ampersand or underscore. All characters marked<br />
-as an accelerator will receive a %PANGO_UNDERLINE_LOW attribute,<br />
-and the first character so marked will be returned in <!-- raw HTML omitted -->accel_char<!-- raw HTML omitted -->,<br />
-when calling [func<!-- raw HTML omitted -->markup_parser_finish<!-- raw HTML omitted -->]. Two <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> characters<br />
+<p>If <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> is nonzero, the given character will mark the
+character following it as an accelerator. For example, <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted -->
+might be an ampersand or underscore. All characters marked
+as an accelerator will receive a %PANGO_UNDERLINE_LOW attribute,
+and the first character so marked will be returned in <!-- raw HTML omitted -->accel_char<!-- raw HTML omitted -->,
+when calling [func<!-- raw HTML omitted -->markup_parser_finish<!-- raw HTML omitted -->]. Two <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> characters
 following each other produce a single literal <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> character.</p>
-<p>To feed markup to the parser, use [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.parse]<br />
-on the returned [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext]. When done with feeding markup<br />
-to the parser, use [func<!-- raw HTML omitted -->markup_parser_finish<!-- raw HTML omitted -->] to get the data out<br />
+<p>To feed markup to the parser, use [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.parse]
+on the returned [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext]. When done with feeding markup
+to the parser, use [func<!-- raw HTML omitted -->markup_parser_finish<!-- raw HTML omitted -->] to get the data out
 of it, and then use [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.free] to free it.</p>
-<p>This function is designed for applications that read Pango markup<br />
-from streams. To simply parse a string containing Pango markup,<br />
-the [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.parse_markup] API is recommended instead.<br />
+<p>This function is designed for applications that read Pango markup
+from streams. To simply parse a string containing Pango markup,
+the [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.parse_markup] API is recommended instead.
 destroyed with [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.MarkupParseContext.free].</p>
 
 
@@ -7568,12 +7568,12 @@ destroyed with [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Mar
 </h3><div class="docstring">
   <div class="discussion">
     <p>Parses an enum type and stores the result in <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->str<!-- raw HTML omitted --> does not match the nick name of any of the possible values<br />
-for the enum and is not an integer, false is returned, a warning<br />
-is issued if <!-- raw HTML omitted -->warn<!-- raw HTML omitted --> is true, and a string representing the list of<br />
-possible values is stored in <!-- raw HTML omitted -->possible_values<!-- raw HTML omitted -->. The list is<br />
+<p>If <!-- raw HTML omitted -->str<!-- raw HTML omitted --> does not match the nick name of any of the possible values
+for the enum and is not an integer, false is returned, a warning
+is issued if <!-- raw HTML omitted -->warn<!-- raw HTML omitted --> is true, and a string representing the list of
+possible values is stored in <!-- raw HTML omitted -->possible_values<!-- raw HTML omitted -->. The list is
 slash-separated, eg. &quot;none/start/middle/end&quot;.</p>
-<p>If failed and <!-- raw HTML omitted -->possible_values<!-- raw HTML omitted --> is not nil, returned string should<br />
+<p>If failed and <!-- raw HTML omitted -->possible_values<!-- raw HTML omitted --> is not nil, returned string should
 be freed using g_free().</p>
 
 
@@ -7653,7 +7653,7 @@ be freed using g_free().</p>
       
       
         &mdash;
-        <div class='inline'><p>place to store list of possible<br />
+        <div class='inline'><p>place to store list of possible
 values on failure</p>
 </div>
       
@@ -7694,17 +7694,17 @@ values on failure</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Parses marked-up text to create a plain-text string and an attribute list.</p>
-<p>See the <a href="pango_markup.html">Pango Markup</a> docs for details about the<br />
+<p>See the <a href="pango_markup.html">Pango Markup</a> docs for details about the
 supported markup.</p>
-<p>If <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> is nonzero, the given character will mark the<br />
-character following it as an accelerator. For example, <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --><br />
-might be an ampersand or underscore. All characters marked<br />
-as an accelerator will receive a %PANGO_UNDERLINE_LOW attribute,<br />
-and the first character so marked will be returned in <!-- raw HTML omitted -->accel_char<!-- raw HTML omitted -->.<br />
-Two <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> characters following each other produce a single<br />
+<p>If <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> is nonzero, the given character will mark the
+character following it as an accelerator. For example, <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted -->
+might be an ampersand or underscore. All characters marked
+as an accelerator will receive a %PANGO_UNDERLINE_LOW attribute,
+and the first character so marked will be returned in <!-- raw HTML omitted -->accel_char<!-- raw HTML omitted -->.
+Two <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> characters following each other produce a single
 literal <!-- raw HTML omitted -->accel_marker<!-- raw HTML omitted --> character.</p>
 <p>To parse a stream of pango markup incrementally, use [func<!-- raw HTML omitted -->markup_parser_new<!-- raw HTML omitted -->].</p>
-<p>If any error happens, none of the output arguments are touched except<br />
+<p>If any error happens, none of the output arguments are touched except
 for <!-- raw HTML omitted -->error<!-- raw HTML omitted -->.</p>
 
 
@@ -7839,10 +7839,10 @@ for <!-- raw HTML omitted -->error<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Parses a font stretch.</p>
-<p>The allowed values are<br />
-&quot;ultra_condensed&quot;, &quot;extra_condensed&quot;, &quot;condensed&quot;,<br />
-&quot;semi_condensed&quot;, &quot;normal&quot;, &quot;semi_expanded&quot;, &quot;expanded&quot;,<br />
-&quot;extra_expanded&quot; and &quot;ultra_expanded&quot;. Case variations are<br />
+<p>The allowed values are
+&quot;ultra_condensed&quot;, &quot;extra_condensed&quot;, &quot;condensed&quot;,
+&quot;semi_condensed&quot;, &quot;normal&quot;, &quot;semi_expanded&quot;, &quot;expanded&quot;,
+&quot;extra_expanded&quot; and &quot;ultra_expanded&quot;. Case variations are
 ignored and the '_' characters may be omitted.</p>
 
 
@@ -7932,8 +7932,8 @@ ignored and the '_' characters may be omitted.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Parses a font style.</p>
-<p>The allowed values are &quot;normal&quot;, &quot;italic&quot; and &quot;oblique&quot;, case<br />
-variations being<br />
+<p>The allowed values are &quot;normal&quot;, &quot;italic&quot; and &quot;oblique&quot;, case
+variations being
 ignored.</p>
 
 
@@ -8023,8 +8023,8 @@ ignored.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Parses a font variant.</p>
-<p>The allowed values are &quot;normal&quot;, &quot;small-caps&quot;, &quot;all-small-caps&quot;,<br />
-&quot;petite-caps&quot;, &quot;all-petite-caps&quot;, &quot;unicase&quot; and &quot;title-caps&quot;,<br />
+<p>The allowed values are &quot;normal&quot;, &quot;small-caps&quot;, &quot;all-small-caps&quot;,
+&quot;petite-caps&quot;, &quot;all-petite-caps&quot;, &quot;unicase&quot; and &quot;title-caps&quot;,
 case variations being ignored.</p>
 
 
@@ -8114,8 +8114,8 @@ case variations being ignored.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Parses a font weight.</p>
-<p>The allowed values are &quot;heavy&quot;,<br />
-&quot;ultrabold&quot;, &quot;bold&quot;, &quot;normal&quot;, &quot;light&quot;, &quot;ultraleight&quot;<br />
+<p>The allowed values are &quot;heavy&quot;,
+&quot;ultrabold&quot;, &quot;bold&quot;, &quot;normal&quot;, &quot;light&quot;, &quot;ultraleight&quot;
 and integers. Case variations are ignored.</p>
 
 
@@ -8205,10 +8205,10 @@ and integers. Case variations are ignored.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Quantizes the thickness and position of a line to whole device pixels.</p>
-<p>This is typically used for underline or strikethrough. The purpose of<br />
+<p>This is typically used for underline or strikethrough. The purpose of
 this function is to avoid such lines looking blurry.</p>
-<p>Care is taken to make sure <!-- raw HTML omitted -->thickness<!-- raw HTML omitted --> is at least one pixel when this<br />
-function returns, but returned <!-- raw HTML omitted -->position<!-- raw HTML omitted --> may become zero as a result<br />
+<p>Care is taken to make sure <!-- raw HTML omitted -->thickness<!-- raw HTML omitted --> is at least one pixel when this
+function returns, but returned <!-- raw HTML omitted -->position<!-- raw HTML omitted --> may become zero as a result
 of rounding.</p>
 
 
@@ -8279,11 +8279,11 @@ of rounding.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Reads an entire line from a file into a buffer.</p>
-<p>Lines may be delimited with '\n', '\r', '\n\r', or '\r\n'. The delimiter<br />
-is not written into the buffer. Text after a '#' character is treated as<br />
-a comment and skipped. '<span data-escaped-char>'</span> can be used to escape a # character.<br />
-'<span data-escaped-char>'</span> proceeding a line delimiter combines adjacent lines. A '<span data-escaped-char>'</span> proceeding<br />
-any other character is ignored and written into the output buffer<br />
+<p>Lines may be delimited with '\n', '\r', '\n\r', or '\r\n'. The delimiter
+is not written into the buffer. Text after a '#' character is treated as
+a comment and skipped. '' can be used to escape a # character.
+'' proceeding a line delimiter combines adjacent lines. A '' proceeding
+any other character is ignored and written into the output buffer
 unmodified.</p>
 
 
@@ -8336,9 +8336,9 @@ unmodified.</p>
       
       
         &mdash;
-        <div class='inline'><p>0 if the stream was already at an %EOF character,<br />
-otherwise the number of lines read (this is useful for maintaining<br />
-a line number counter which doesn't combine lines with '<span data-escaped-char>'</span>)</p>
+        <div class='inline'><p>0 if the stream was already at an %EOF character,
+otherwise the number of lines read (this is useful for maintaining
+a line number counter which doesn't combine lines with '')</p>
 </div>
       
     </li>
@@ -8360,10 +8360,10 @@ a line number counter which doesn't combine lines with '<span data-escaped-char>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Reorder items from logical order to visual order.</p>
-<p>The visual order is determined from the associated directional<br />
+<p>The visual order is determined from the associated directional
 levels of the items. The original list is unmodified.</p>
-<p>(Please open a bug if you use this function.<br />
-It is not a particularly convenient interface, and the code<br />
+<p>(Please open a bug if you use this function.
+It is not a particularly convenient interface, and the code
 is duplicated elsewhere in Pango for that reason.)</p>
 
 
@@ -8383,7 +8383,7 @@ is duplicated elsewhere in Pango for that reason.)</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>GList</code> of <code>PangoItem</code><br />
+        <div class='inline'><p>a <code>GList</code> of <code>PangoItem</code>
 in logical order.</p>
 </div>
       
@@ -8402,7 +8402,7 @@ in logical order.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>GList</code><br />
+        <div class='inline'><p>a <code>GList</code>
 of <code>PangoItem</code> structures in visual order.</p>
 </div>
       
@@ -8499,8 +8499,8 @@ of <code>PangoItem</code> structures in visual order.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Scans a string into a <code>GString</code> buffer.</p>
-<p>The string may either be a sequence of non-white-space characters,<br />
-or a quoted string with '&quot;'. Instead a quoted string, '<span data-escaped-char>&quot;</span>' represents<br />
+<p>The string may either be a sequence of non-white-space characters,
+or a quoted string with '&quot;'. Instead a quoted string, '&quot;' represents
 a literal quote. Leading white space outside of quotes is skipped.</p>
 
 
@@ -8575,7 +8575,7 @@ a literal quote. Leading white space outside of quotes is skipped.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Scans a word into a <code>GString</code> buffer.</p>
-<p>A word consists of [A-Za-z_] followed by zero or more<br />
+<p>A word consists of [A-Za-z_] followed by zero or more
 [A-Za-z_0-9]. Leading white space is skipped.</p>
 
 
@@ -8650,13 +8650,13 @@ a literal quote. Leading white space outside of quotes is skipped.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Looks up the script for a particular character.</p>
-<p>The script of a character is defined by<br />
+<p>The script of a character is defined by
 <a href="http://www.unicode.org/reports/tr24/">Unicode Standard Annex 24: Script names</a>.</p>
-<p>No check is made for <!-- raw HTML omitted -->ch<!-- raw HTML omitted --> being a valid Unicode character; if you pass<br />
+<p>No check is made for <!-- raw HTML omitted -->ch<!-- raw HTML omitted --> being a valid Unicode character; if you pass
 in invalid character, the result is undefined.</p>
-<p>Note that while the return type of this function is declared<br />
-as <code>PangoScript</code>, as of Pango 1.18, this function simply returns<br />
-the return value of [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.unichar_get_script]. Callers must be<br />
+<p>Note that while the return type of this function is declared
+as <code>PangoScript</code>, as of Pango 1.18, this function simply returns
+the return value of [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.unichar_get_script]. Callers must be
 prepared to handle unknown values.</p>
 
 
@@ -8716,30 +8716,30 @@ prepared to handle unknown values.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Finds a language tag that is reasonably representative of <!-- raw HTML omitted -->script<!-- raw HTML omitted -->.</p>
-<p>The language will usually be the most widely spoken or used language<br />
-written in that script: for instance, the sample language for<br />
-%PANGO_SCRIPT_CYRILLIC is ru (Russian), the sample language for<br />
+<p>The language will usually be the most widely spoken or used language
+written in that script: for instance, the sample language for
+%PANGO_SCRIPT_CYRILLIC is ru (Russian), the sample language for
 %PANGO_SCRIPT_ARABIC is ar.</p>
-<p>For some scripts, no sample language will be returned because<br />
-there is no language that is sufficiently representative. The<br />
-best example of this is %PANGO_SCRIPT_HAN, where various different<br />
-variants of written Chinese, Japanese, and Korean all use<br />
-significantly different sets of Han characters and forms<br />
-of shared characters. No sample language can be provided<br />
+<p>For some scripts, no sample language will be returned because
+there is no language that is sufficiently representative. The
+best example of this is %PANGO_SCRIPT_HAN, where various different
+variants of written Chinese, Japanese, and Korean all use
+significantly different sets of Han characters and forms
+of shared characters. No sample language can be provided
 for many historical scripts as well.</p>
-<p>As of 1.18, this function checks the environment variables<br />
-<code>PANGO_LANGUAGE</code> and <code>LANGUAGE</code> (checked in that order) first.<br />
-If one of them is set, it is parsed as a list of language tags<br />
-separated by colons or other separators. This function<br />
-will return the first language in the parsed list that Pango<br />
-believes may use <!-- raw HTML omitted -->script<!-- raw HTML omitted --> for writing. This last predicate<br />
-is tested using [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.includes_script]. This can<br />
-be used to control Pango's font selection for non-primary<br />
-languages. For example, a <code>PANGO_LANGUAGE</code> enviroment variable<br />
-set to &quot;en:fa&quot; makes Pango choose fonts suitable for Persian (fa)<br />
-instead of Arabic (ar) when a segment of Arabic text is found<br />
-in an otherwise non-Arabic text. The same trick can be used to<br />
-choose a default language for %PANGO_SCRIPT_HAN when setting<br />
+<p>As of 1.18, this function checks the environment variables
+<code>PANGO_LANGUAGE</code> and <code>LANGUAGE</code> (checked in that order) first.
+If one of them is set, it is parsed as a list of language tags
+separated by colons or other separators. This function
+will return the first language in the parsed list that Pango
+believes may use <!-- raw HTML omitted -->script<!-- raw HTML omitted --> for writing. This last predicate
+is tested using [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Language.includes_script]. This can
+be used to control Pango's font selection for non-primary
+languages. For example, a <code>PANGO_LANGUAGE</code> enviroment variable
+set to &quot;en:fa&quot; makes Pango choose fonts suitable for Persian (fa)
+instead of Arabic (ar) when a segment of Arabic text is found
+in an otherwise non-Arabic text. The same trick can be used to
+choose a default language for %PANGO_SCRIPT_HAN when setting
 context language is not feasible.</p>
 
 
@@ -8777,7 +8777,7 @@ context language is not feasible.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>PangoLanguage</code> that is representative<br />
+        <div class='inline'><p>a <code>PangoLanguage</code> that is representative
 of the script</p>
 </div>
       
@@ -8800,18 +8800,18 @@ of the script</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Convert the characters in <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into glyphs.</p>
-<p>Given a segment of text and the corresponding <code>PangoAnalysis</code> structure<br />
-returned from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize], convert the characters into glyphs. You<br />
+<p>Given a segment of text and the corresponding <code>PangoAnalysis</code> structure
+returned from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize], convert the characters into glyphs. You
 may also pass in only a substring of the item from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize].</p>
-<p>It is recommended that you use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_full] instead, since<br />
-that API allows for shaping interaction happening across text item<br />
+<p>It is recommended that you use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_full] instead, since
+that API allows for shaping interaction happening across text item
 boundaries.</p>
-<p>Some aspects of hyphen insertion and text transformation (in particular,<br />
-capitalization) require log attrs, and thus can only be handled by<br />
+<p>Some aspects of hyphen insertion and text transformation (in particular,
+capitalization) require log attrs, and thus can only be handled by
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_item].</p>
-<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from<br />
-[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,<br />
-so you need to subtract the item offset from their indices before<br />
+<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from
+[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,
+so you need to subtract the item offset from their indices before
 calling [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape].</p>
 
 
@@ -8912,21 +8912,21 @@ calling [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape].</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Convert the characters in <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into glyphs.</p>
-<p>Given a segment of text and the corresponding <code>PangoAnalysis</code> structure<br />
-returned from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize], convert the characters into glyphs.<br />
+<p>Given a segment of text and the corresponding <code>PangoAnalysis</code> structure
+returned from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize], convert the characters into glyphs.
 You may also pass in only a substring of the item from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize].</p>
-<p>This is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape], except it also can optionally take<br />
-the full paragraph text as input, which will then be used to perform<br />
-certain cross-item shaping interactions. If you have access to the broader<br />
-text of which <!-- raw HTML omitted -->item_text<!-- raw HTML omitted --> is part of, provide the broader text as<br />
+<p>This is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape], except it also can optionally take
+the full paragraph text as input, which will then be used to perform
+certain cross-item shaping interactions. If you have access to the broader
+text of which <!-- raw HTML omitted -->item_text<!-- raw HTML omitted --> is part of, provide the broader text as
 <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted --> is nil, item text is used instead.</p>
-<p>Some aspects of hyphen insertion and text transformation (in particular,<br />
-capitalization) require log attrs, and thus can only be handled by<br />
+<p>Some aspects of hyphen insertion and text transformation (in particular,
+capitalization) require log attrs, and thus can only be handled by
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_item].</p>
-<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from<br />
-[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,<br />
-so you do not pass the full paragraph text as <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->, you need<br />
-to subtract the item offset from their indices before calling<br />
+<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from
+[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,
+so you do not pass the full paragraph text as <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->, you need
+to subtract the item offset from their indices before calling
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_full].</p>
 
 
@@ -9057,14 +9057,14 @@ to subtract the item offset from their indices before calling<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Convert the characters in <!-- raw HTML omitted -->item<!-- raw HTML omitted --> into glyphs.</p>
-<p>This is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_with_flags], except it takes a<br />
+<p>This is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_with_flags], except it takes a
 <code>PangoItem</code> instead of separate <!-- raw HTML omitted -->item_text<!-- raw HTML omitted --> and <!-- raw HTML omitted -->analysis<!-- raw HTML omitted --> arguments.</p>
-<p>It also takes <!-- raw HTML omitted -->log_attrs<!-- raw HTML omitted -->, which are needed for implementing some aspects<br />
+<p>It also takes <!-- raw HTML omitted -->log_attrs<!-- raw HTML omitted -->, which are needed for implementing some aspects
 of hyphen insertion and text transforms (in particular, capitalization).</p>
-<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from<br />
-[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,<br />
-so you do not pass the full paragraph text as <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->, you need<br />
-to subtract the item offset from their indices before calling<br />
+<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from
+[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,
+so you do not pass the full paragraph text as <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->, you need
+to subtract the item offset from their indices before calling
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_with_flags].</p>
 
 
@@ -9114,7 +9114,7 @@ to subtract the item offset from their indices before calling<br />
       
       
         &mdash;
-        <div class='inline'><p>the length (in bytes) of <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>the length (in bytes) of <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->.
 -1 means nul-terminated text.</p>
 </div>
       
@@ -9196,18 +9196,18 @@ to subtract the item offset from their indices before calling<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Convert the characters in <!-- raw HTML omitted -->text<!-- raw HTML omitted --> into glyphs.</p>
-<p>Given a segment of text and the corresponding <code>PangoAnalysis</code> structure<br />
-returned from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize], convert the characters into glyphs.<br />
+<p>Given a segment of text and the corresponding <code>PangoAnalysis</code> structure
+returned from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize], convert the characters into glyphs.
 You may also pass in only a substring of the item from [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize].</p>
-<p>This is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_full], except it also takes flags<br />
+<p>This is similar to [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_full], except it also takes flags
 that can influence the shaping process.</p>
-<p>Some aspects of hyphen insertion and text transformation (in particular,<br />
-capitalization) require log attrs, and thus can only be handled by<br />
+<p>Some aspects of hyphen insertion and text transformation (in particular,
+capitalization) require log attrs, and thus can only be handled by
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_item].</p>
-<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from<br />
-[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,<br />
-so you do not pass the full paragraph text as <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->, you need<br />
-to subtract the item offset from their indices before calling<br />
+<p>Note that the extra attributes in the <!-- raw HTML omitted -->analyis<!-- raw HTML omitted --> that is returned from
+[func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.itemize] have indices that are relative to the entire paragraph,
+so you do not pass the full paragraph text as <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->, you need
+to subtract the item offset from their indices before calling
 [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.shape_with_flags].</p>
 
 
@@ -9242,7 +9242,7 @@ to subtract the item offset from their indices before calling<br />
       
       
         &mdash;
-        <div class='inline'><p>the length (in bytes) of <!-- raw HTML omitted -->item_text<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>the length (in bytes) of <!-- raw HTML omitted -->item_text<!-- raw HTML omitted -->.
 -1 means nul-terminated text.</p>
 </div>
       
@@ -9273,7 +9273,7 @@ to subtract the item offset from their indices before calling<br />
       
       
         &mdash;
-        <div class='inline'><p>the length (in bytes) of <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->.<br />
+        <div class='inline'><p>the length (in bytes) of <!-- raw HTML omitted -->paragraph_text<!-- raw HTML omitted -->.
 -1 means nul-terminated text.</p>
 </div>
       
@@ -9391,7 +9391,7 @@ to subtract the item offset from their indices before calling<br />
       
       
         &mdash;
-        <div class='inline'><p>false if skipping the white space leaves<br />
+        <div class='inline'><p>false if skipping the white space leaves
 the position at a '\0' character.</p>
 </div>
       
@@ -9413,7 +9413,7 @@ the position at a '\0' character.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Splits a %G_SEARCHPATH_SEPARATOR-separated list of files, stripping<br />
+    <p>Splits a %G_SEARCHPATH_SEPARATOR-separated list of files, stripping
 white space and substituting ~/ with $HOME/.</p>
 
 
@@ -9451,7 +9451,7 @@ white space and substituting ~/ with $HOME/.</p>
       
       
         &mdash;
-        <div class='inline'><p>a list of<br />
+        <div class='inline'><p>a list of
 strings to be freed with g_strfreev()</p>
 </div>
       
@@ -9474,7 +9474,7 @@ strings to be freed with g_strfreev()</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Deserializes a <code>PangoTabArray</code> from a string.</p>
-<p>This is the counterpart to [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.TabArray.to_string].<br />
+<p>This is the counterpart to [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.TabArray.to_string].
 See that functions for details about the format.</p>
 
 
@@ -9535,9 +9535,9 @@ See that functions for details about the format.</p>
   <div class="discussion">
     <p>Apply language-specific tailoring to the breaks in <!-- raw HTML omitted -->attrs<!-- raw HTML omitted -->.</p>
 <p>The line breaks are assumed to have been produced by [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.default_break].</p>
-<p>If <!-- raw HTML omitted -->offset<!-- raw HTML omitted --> is not -1, it is used to apply attributes from <!-- raw HTML omitted -->analysis<!-- raw HTML omitted --> that are<br />
+<p>If <!-- raw HTML omitted -->offset<!-- raw HTML omitted --> is not -1, it is used to apply attributes from <!-- raw HTML omitted -->analysis<!-- raw HTML omitted --> that are
 relevant to line breaking.</p>
-<p>Note that it is better to pass -1 for <!-- raw HTML omitted -->offset<!-- raw HTML omitted --> and use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.attr_break]<br />
+<p>Note that it is better to pass -1 for <!-- raw HTML omitted -->offset<!-- raw HTML omitted --> and use [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.attr_break]
 to apply attributes to the whole paragraph.</p>
 
 
@@ -9602,7 +9602,7 @@ to apply attributes to the whole paragraph.</p>
       
       
         &mdash;
-        <div class='inline'><p>Byte offset of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> from the beginning of the<br />
+        <div class='inline'><p>Byte offset of <!-- raw HTML omitted -->text<!-- raw HTML omitted --> from the beginning of the
 paragraph, or -1 to ignore attributes from <!-- raw HTML omitted -->analysis<!-- raw HTML omitted --></p>
 </div>
       
@@ -9618,7 +9618,7 @@ paragraph, or -1 to ignore attributes from <!-- raw HTML omitted -->analysis<!--
       
       
         &mdash;
-        <div class='inline'><p>array with one<br />
+        <div class='inline'><p>array with one
 <code>PangoLogAttr</code> per character in <!-- raw HTML omitted -->text<!-- raw HTML omitted -->, plus one extra, to be filled in</p>
 </div>
       
@@ -9728,11 +9728,11 @@ paragraph, or -1 to ignore attributes from <!-- raw HTML omitted -->analysis<!--
 </h3><div class="docstring">
   <div class="discussion">
     <p>Determines the inherent direction of a character.</p>
-<p>The inherent direction is either <code>PANGO_DIRECTION_LTR</code>, <code>PANGO_DIRECTION_RTL</code>,<br />
+<p>The inherent direction is either <code>PANGO_DIRECTION_LTR</code>, <code>PANGO_DIRECTION_RTL</code>,
 or <code>PANGO_DIRECTION_NEUTRAL</code>.</p>
-<p>This function is useful to categorize characters into left-to-right<br />
-letters, right-to-left letters, and everything else. If full Unicode<br />
-bidirectional type of a character is needed, [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.BidiType.for_unichar]<br />
+<p>This function is useful to categorize characters into left-to-right
+letters, right-to-left letters, and everything else. If full Unicode
+bidirectional type of a character is needed, [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.BidiType.for_unichar]
 can be used instead.</p>
 
 
@@ -9792,7 +9792,7 @@ can be used instead.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Converts a floating-point number to Pango units.</p>
-<p>The conversion is done by multiplying <!-- raw HTML omitted -->d<!-- raw HTML omitted --> by %PANGO_SCALE and<br />
+<p>The conversion is done by multiplying <!-- raw HTML omitted -->d<!-- raw HTML omitted --> by %PANGO_SCALE and
 rounding the result to nearest integer.</p>
 
 
@@ -9911,8 +9911,8 @@ rounding the result to nearest integer.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the encoded version of Pango available at run-time.</p>
-<p>This is similar to the macro %PANGO_VERSION except that the macro<br />
-returns the encoded version available at compile-time. A version<br />
+<p>This is similar to the macro %PANGO_VERSION except that the macro
+returns the encoded version available at compile-time. A version
 number can be encoded into an integer using PANGO_VERSION_ENCODE().</p>
 
 
@@ -9952,18 +9952,18 @@ number can be encoded into an integer using PANGO_VERSION_ENCODE().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks that the Pango library in use is compatible with the<br />
+    <p>Checks that the Pango library in use is compatible with the
 given version.</p>
-<p>Generally you would pass in the constants %PANGO_VERSION_MAJOR,<br />
-%PANGO_VERSION_MINOR, %PANGO_VERSION_MICRO as the three arguments<br />
-to this function; that produces a check that the library in use at<br />
-run-time is compatible with the version of Pango the application or<br />
+<p>Generally you would pass in the constants %PANGO_VERSION_MAJOR,
+%PANGO_VERSION_MINOR, %PANGO_VERSION_MICRO as the three arguments
+to this function; that produces a check that the library in use at
+run-time is compatible with the version of Pango the application or
 module was compiled against.</p>
-<p>Compatibility is defined by two things: first the version<br />
-of the running library is newer than the version<br />
-<!-- raw HTML omitted -->required_major<!-- raw HTML omitted -->.required_minor.<!-- raw HTML omitted -->required_micro<!-- raw HTML omitted -->. Second<br />
-the running library must be binary compatible with the<br />
-version <!-- raw HTML omitted -->required_major<!-- raw HTML omitted -->.required_minor.<!-- raw HTML omitted -->required_micro<!-- raw HTML omitted --><br />
+<p>Compatibility is defined by two things: first the version
+of the running library is newer than the version
+<!-- raw HTML omitted -->required_major<!-- raw HTML omitted -->.required_minor.<!-- raw HTML omitted -->required_micro<!-- raw HTML omitted -->. Second
+the running library must be binary compatible with the
+version <!-- raw HTML omitted -->required_major<!-- raw HTML omitted -->.required_minor.<!-- raw HTML omitted -->required_micro<!-- raw HTML omitted -->
 (same major version.)</p>
 <p>For compile-time version checking use PANGO_VERSION_CHECK().</p>
 
@@ -10032,9 +10032,9 @@ version <!-- raw HTML omitted -->required_major<!-- raw HTML omitted -->.require
       
       
         &mdash;
-        <div class='inline'><p>nil if the Pango library is compatible<br />
-with the given version, or a string describing the version<br />
-mismatch.  The returned string is owned by Pango and should not<br />
+        <div class='inline'><p>nil if the Pango library is compatible
+with the given version, or a string describing the version
+mismatch.  The returned string is owned by Pango and should not
 be modified or freed.</p>
 </div>
       
@@ -10057,7 +10057,7 @@ be modified or freed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the version of Pango available at run-time.</p>
-<p>This is similar to the macro %PANGO_VERSION_STRING except that the<br />
+<p>This is similar to the macro %PANGO_VERSION_STRING except that the
 macro returns the version available at compile-time.</p>
 
 
@@ -10076,8 +10076,8 @@ macro returns the version available at compile-time.</p>
       
       
         &mdash;
-        <div class='inline'><p>A string containing the version of Pango library available<br />
-at run time. The returned string is owned by Pango and should not<br />
+        <div class='inline'><p>A string containing the version of Pango library available
+at run time. The returned string is owned by Pango and should not
 be modified or freed.</p>
 </div>
       
@@ -10095,7 +10095,7 @@ be modified or freed.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

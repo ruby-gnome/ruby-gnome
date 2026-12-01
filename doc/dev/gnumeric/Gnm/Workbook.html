@@ -1867,11 +1867,11 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The supplied value must be a cellrange.<br />
-The range bounds are calculated relative to the eval position<br />
-and normalized.<br />
-For each existing cell in the range specified, invoke the<br />
-callback routine.  If the only_existing flag is true, then<br />
+    <p>The supplied value must be a cellrange.
+The range bounds are calculated relative to the eval position
+and normalized.
+For each existing cell in the range specified, invoke the
+callback routine.  If the only_existing flag is true, then
 callbacks are only invoked for existing cells.</p>
 <p>Note: this function does not honour the CELL_ITER_IGNORE_SUBTOTAL flag.</p>
 
@@ -1970,7 +1970,7 @@ callbacks are only invoked for existing cells.</p>
       
       
         &mdash;
-        <div class='inline'><p>non-nil on error, or VALUE_TERMINATE if some the handler requested<br />
+        <div class='inline'><p>non-nil on error, or VALUE_TERMINATE if some the handler requested
 to stop (by returning non-nil).</p>
 </div>
       
@@ -1992,8 +1992,8 @@ to stop (by returning non-nil).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This function detaches the given sheet from its parent workbook and<br />
-invalidates all references to the deleted sheet from other sheets and<br />
+    <p>This function detaches the given sheet from its parent workbook and
+invalidates all references to the deleted sheet from other sheets and
 clears all references in the clipboard to this sheet.</p>
 
 
@@ -2048,8 +2048,8 @@ clears all references in the clipboard to this sheet.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Moves the sheet up or down <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> spots in the sheet list<br />
-If <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> is negative, move left. If positive, move right.<br />
+    <p>Moves the sheet up or down <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> spots in the sheet list
+If <!-- raw HTML omitted -->direction<!-- raw HTML omitted --> is negative, move left. If positive, move right.
 for left.</p>
 
 
@@ -2279,7 +2279,7 @@ for left.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Collects a GPtrArray of GnmEvalPos pointers for all cells in a workbook.<br />
+    <p>Collects a GPtrArray of GnmEvalPos pointers for all cells in a workbook.
 No particular order should be assumed.</p>
 
 
@@ -2392,9 +2392,9 @@ No particular order should be assumed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the date convention <!-- raw HTML omitted -->date_conv<!-- raw HTML omitted -->.<br />
-NOTE : THIS IS NOT A SMART ROUTINE.  If you want to actually change this<br />
-We'll need to recalc and rerender everything.  That will need to be done<br />
+    <p>Sets the date convention <!-- raw HTML omitted -->date_conv<!-- raw HTML omitted -->.
+NOTE : THIS IS NOT A SMART ROUTINE.  If you want to actually change this
+We'll need to recalc and rerender everything.  That will need to be done
 externally.</p>
 
 
@@ -3152,7 +3152,7 @@ externally.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Computes all dependents in <!-- raw HTML omitted -->wb<!-- raw HTML omitted --> that have been flaged as requiring<br />
+    <p>Computes all dependents in <!-- raw HTML omitted -->wb<!-- raw HTML omitted --> that have been flaged as requiring
 recomputation.</p>
 <p>NOTE! This does not recalc dependents in other workbooks.</p>
 
@@ -3412,7 +3412,7 @@ recomputation.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If level is sufficiently advanced, assign the info.<br />
+    <p>If level is sufficiently advanced, assign the info.
 FIXME : Add a check to ensure the name is unique.</p>
 
 
@@ -3535,7 +3535,7 @@ FIXME : Add a check to ensure the name is unique.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create and name a new sheet, putting it at position <!-- raw HTML omitted -->pos<!-- raw HTML omitted -->.  The sheet<br />
+    <p>Create and name a new sheet, putting it at position <!-- raw HTML omitted -->pos<!-- raw HTML omitted -->.  The sheet
 returned is not ref'd.  (The ref belongs to the workbook.)</p>
 
 
@@ -3624,7 +3624,7 @@ returned is not ref'd.  (The ref belongs to the workbook.)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create and name a new sheet, putting it at position <!-- raw HTML omitted -->pos<!-- raw HTML omitted -->.  The sheet<br />
+    <p>Create and name a new sheet, putting it at position <!-- raw HTML omitted -->pos<!-- raw HTML omitted -->.  The sheet
 returned is not ref'd.  (The ref belongs to the workbook.)</p>
 
 
@@ -3728,7 +3728,7 @@ returned is not ref'd.  (The ref belongs to the workbook.)</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Add <!-- raw HTML omitted -->new_sheet<!-- raw HTML omitted --> to <!-- raw HTML omitted -->wb<!-- raw HTML omitted -->, placing it at the end.  SURPRISE: This assumes<br />
+    <p>Add <!-- raw HTML omitted -->new_sheet<!-- raw HTML omitted --> to <!-- raw HTML omitted -->wb<!-- raw HTML omitted -->, placing it at the end.  SURPRISE: This assumes
 a ref to the sheet.</p>
 
 
@@ -4002,7 +4002,7 @@ a ref to the sheet.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a new unquoted name for a sheets such that it does not exist on the<br />
+    <p>Gets a new unquoted name for a sheets such that it does not exist on the
 workbook.</p>
 
 
@@ -4091,7 +4091,7 @@ workbook.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Adjusts the names of the sheets. We assume that everything is<br />
+    <p>Adjusts the names of the sheets. We assume that everything is
 valid. If in doubt call workbook_sheet_reorder_check first.</p>
 
 
@@ -4231,8 +4231,8 @@ valid. If in doubt call workbook_sheet_reorder_check first.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>not of uniform size, this will be some size that is big enough in both<br />
-directions for all sheets.  That size isn't necessarily one that could<br />
+    <p>not of uniform size, this will be some size that is big enough in both
+directions for all sheets.  That size isn't necessarily one that could
 be used to create a new sheet.</p>
 
 
@@ -4478,7 +4478,7 @@ be used to create a new sheet.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

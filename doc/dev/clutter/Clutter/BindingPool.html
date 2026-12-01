@@ -469,9 +469,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new Clutter::BindingPool that can be used to store<br />
-key bindings for an actor. The <!-- raw HTML omitted -->name<!-- raw HTML omitted --> must be a unique identifier<br />
-for the binding pool, so that clutter_binding_pool_find() will<br />
+    <p>Creates a new Clutter::BindingPool that can be used to store
+key bindings for an actor. The <!-- raw HTML omitted -->name<!-- raw HTML omitted --> must be a unique identifier
+for the binding pool, so that clutter_binding_pool_find() will
 be able to return the correct binding pool.</p>
 
 
@@ -578,16 +578,16 @@ be able to return the correct binding pool.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the Clutter::BindingPool for the given #GObject class<br />
-and, eventually, creates it. This function is a wrapper around<br />
-clutter_binding_pool_new() and uses the class type name as the<br />
+    <p>Retrieves the Clutter::BindingPool for the given #GObject class
+and, eventually, creates it. This function is a wrapper around
+clutter_binding_pool_new() and uses the class type name as the
 unique name for the binding pool.</p>
-<p>Calling this function multiple times will return the same<br />
+<p>Calling this function multiple times will return the same
 Clutter::BindingPool.</p>
-<p>A binding pool for a class can also be retrieved using<br />
+<p>A binding pool for a class can also be retrieved using
 clutter_binding_pool_find() with the class type name:</p>
-<p>|[<br />
-pool = clutter_binding_pool_find (G_OBJECT_TYPE_NAME (instance));<br />
+<p>|[
+pool = clutter_binding_pool_find (G_OBJECT_TYPE_NAME (instance));
 ]|</p>
 
 
@@ -625,8 +625,8 @@ pool = clutter_binding_pool_find (G_OBJECT_TYPE_NAME (instance));<br />
       
       
         &mdash;
-        <div class='inline'><p>the binding pool for the given class.<br />
-The returned Clutter::BindingPool is owned by Clutter and should not<br />
+        <div class='inline'><p>the binding pool for the given class.
+The returned Clutter::BindingPool is owned by Clutter and should not
 be freed directly</p>
 </div>
       
@@ -654,21 +654,21 @@ be freed directly</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Activates the callback associated to the action that is<br />
+    <p>Activates the callback associated to the action that is
 bound to the <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> pair.</p>
 <p>The callback has the following signature:</p>
-<p>|[<br />
-void (* callback) (GObject             *gobject,<br />
-const gchar         *action_name,<br />
-guint                key_val,<br />
-ClutterModifierType  modifiers,<br />
-gpointer             user_data);<br />
+<p>|[
+void (* callback) (GObject             *gobject,
+const gchar         *action_name,
+guint                key_val,
+ClutterModifierType  modifiers,
+gpointer             user_data);
 ]|</p>
-<p>Where the #GObject instance is <!-- raw HTML omitted -->gobject<!-- raw HTML omitted --> and the user data<br />
-is the one passed when installing the action with<br />
+<p>Where the #GObject instance is <!-- raw HTML omitted -->gobject<!-- raw HTML omitted --> and the user data
+is the one passed when installing the action with
 clutter_binding_pool_install_action().</p>
-<p>If the action bound to the <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> pair has been<br />
-blocked using clutter_binding_pool_block_action(), the callback<br />
+<p>If the action bound to the <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> pair has been
+blocked using clutter_binding_pool_block_action(), the callback
 will not be invoked, and this function will return false.</p>
 
 
@@ -811,7 +811,7 @@ will not be invoked, and this function will return false.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Retrieves the name of the action matching the given key symbol<br />
+    <p>Retrieves the name of the action matching the given key symbol
 and modifiers bitmask.</p>
 
 
@@ -864,8 +864,8 @@ and modifiers bitmask.</p>
       
       
         &mdash;
-        <div class='inline'><p>the name of the action, if found, or nil. The<br />
-returned string is owned by the binding pool and should never<br />
+        <div class='inline'><p>the name of the action, if found, or nil. The
+returned string is owned by the binding pool and should never
 be modified or freed</p>
 </div>
       
@@ -887,13 +887,13 @@ be modified or freed</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Installs a new action inside a Clutter::BindingPool. The action<br />
+    <p>Installs a new action inside a Clutter::BindingPool. The action
 is bound to <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted -->.</p>
-<p>The same action name can be used for multiple <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --><br />
+<p>The same action name can be used for multiple <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted -->
 pairs.</p>
-<p>When an action has been activated using clutter_binding_pool_activate()<br />
+<p>When an action has been activated using clutter_binding_pool_activate()
 the passed <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked (with <!-- raw HTML omitted -->data<!-- raw HTML omitted -->).</p>
-<p>Actions can be blocked with clutter_binding_pool_block_action()<br />
+<p>Actions can be blocked with clutter_binding_pool_block_action()
 and then unblocked using clutter_binding_pool_unblock_action().</p>
 
 
@@ -958,7 +958,7 @@ and then unblocked using clutter_binding_pool_unblock_action().</p>
       
       
         &mdash;
-        <div class='inline'><p>function to be called<br />
+        <div class='inline'><p>function to be called
 when the action is activated</p>
 </div>
       
@@ -989,7 +989,7 @@ when the action is activated</p>
       
       
         &mdash;
-        <div class='inline'><p>function to be called when the action is removed<br />
+        <div class='inline'><p>function to be called when the action is removed
 from the pool</p>
 </div>
       
@@ -1026,13 +1026,13 @@ from the pool</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A #GClosure variant of clutter_binding_pool_install_action().</p>
-<p>Installs a new action inside a Clutter::BindingPool. The action<br />
+<p>Installs a new action inside a Clutter::BindingPool. The action
 is bound to <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted -->.</p>
-<p>The same action name can be used for multiple <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --><br />
+<p>The same action name can be used for multiple <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted -->
 pairs.</p>
-<p>When an action has been activated using clutter_binding_pool_activate()<br />
+<p>When an action has been activated using clutter_binding_pool_activate()
 the passed <!-- raw HTML omitted -->closure<!-- raw HTML omitted --> will be invoked.</p>
-<p>Actions can be blocked with clutter_binding_pool_block_action()<br />
+<p>Actions can be blocked with clutter_binding_pool_block_action()
 and then unblocked using clutter_binding_pool_unblock_action().</p>
 
 
@@ -1238,11 +1238,11 @@ and then unblocked using clutter_binding_pool_unblock_action().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Allows overriding the action for <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> inside a<br />
+    <p>Allows overriding the action for <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> inside a
 Clutter::BindingPool. See clutter_binding_pool_install_action().</p>
-<p>When an action has been activated using clutter_binding_pool_activate()<br />
+<p>When an action has been activated using clutter_binding_pool_activate()
 the passed <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked (with <!-- raw HTML omitted -->data<!-- raw HTML omitted -->).</p>
-<p>Actions can be blocked with clutter_binding_pool_block_action()<br />
+<p>Actions can be blocked with clutter_binding_pool_block_action()
 and then unblocked using clutter_binding_pool_unblock_action().</p>
 
 
@@ -1322,7 +1322,7 @@ and then unblocked using clutter_binding_pool_unblock_action().</p>
       
       
         &mdash;
-        <div class='inline'><p>function to be called when the action is removed<br />
+        <div class='inline'><p>function to be called when the action is removed
 from the pool</p>
 </div>
       
@@ -1359,11 +1359,11 @@ from the pool</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>A #GClosure variant of clutter_binding_pool_override_action().</p>
-<p>Allows overriding the action for <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> inside a<br />
+<p>Allows overriding the action for <!-- raw HTML omitted -->key_val<!-- raw HTML omitted --> and <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> inside a
 Clutter::BindingPool. See clutter_binding_pool_install_closure().</p>
-<p>When an action has been activated using clutter_binding_pool_activate()<br />
+<p>When an action has been activated using clutter_binding_pool_activate()
 the passed <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be invoked (with <!-- raw HTML omitted -->data<!-- raw HTML omitted -->).</p>
-<p>Actions can be blocked with clutter_binding_pool_block_action()<br />
+<p>Actions can be blocked with clutter_binding_pool_block_action()
 and then unblocked using clutter_binding_pool_unblock_action().</p>
 
 
@@ -1448,7 +1448,7 @@ and then unblocked using clutter_binding_pool_unblock_action().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes the action matching the given <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> pair,<br />
+    <p>Removes the action matching the given <!-- raw HTML omitted -->key_val<!-- raw HTML omitted -->, <!-- raw HTML omitted -->modifiers<!-- raw HTML omitted --> pair,
 if any exists.</p>
 
 
@@ -1519,8 +1519,8 @@ if any exists.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Unblockes all the actions with name <!-- raw HTML omitted -->action_name<!-- raw HTML omitted --> inside <!-- raw HTML omitted -->pool<!-- raw HTML omitted -->.</p>
-<p>Unblocking an action does not cause the callback bound to it to<br />
-be invoked in case clutter_binding_pool_activate() was called on<br />
+<p>Unblocking an action does not cause the callback bound to it to
+be invoked in case clutter_binding_pool_activate() was called on
 an action previously blocked with clutter_binding_pool_block_action().</p>
 
 
@@ -1571,7 +1571,7 @@ an action previously blocked with clutter_binding_pool_block_action().</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

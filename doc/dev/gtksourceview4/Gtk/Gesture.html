@@ -570,7 +570,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the logical <code>GdkDevice</code> that is currently operating<br />
+    <p>Returns the logical <code>GdkDevice</code> that is currently operating
 on <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->.</p>
 <p>This returns nil if the gesture is not being interacted.</p>
 
@@ -611,14 +611,14 @@ on <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If there are touch sequences being currently handled by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,<br />
-returns true and fills in <!-- raw HTML omitted -->rect<!-- raw HTML omitted --> with the bounding box containing<br />
+    <p>If there are touch sequences being currently handled by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,
+returns true and fills in <!-- raw HTML omitted -->rect<!-- raw HTML omitted --> with the bounding box containing
 all active touches.</p>
 <p>Otherwise, false will be returned.</p>
-<p>Note: This function will yield unexpected results on touchpad<br />
-gestures. Since there is no correlation between physical and<br />
-pixel distances, these will look as if constrained in an<br />
-infinitely small area, <!-- raw HTML omitted -->rect<!-- raw HTML omitted --> width and height will thus be 0<br />
+<p>Note: This function will yield unexpected results on touchpad
+gestures. Since there is no correlation between physical and
+pixel distances, these will look as if constrained in an
+infinitely small area, <!-- raw HTML omitted -->rect<!-- raw HTML omitted --> width and height will thus be 0
 regardless of the number of touchpoints.</p>
 
 
@@ -677,8 +677,8 @@ regardless of the number of touchpoints.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If there are touch sequences being currently handled by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,<br />
-returns true and fills in <!-- raw HTML omitted -->x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y<!-- raw HTML omitted --> with the center of the bounding<br />
+    <p>If there are touch sequences being currently handled by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,
+returns true and fills in <!-- raw HTML omitted -->x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y<!-- raw HTML omitted --> with the center of the bounding
 box containing all active touches.</p>
 <p>Otherwise, false will be returned.</p>
 
@@ -754,8 +754,8 @@ box containing all active touches.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the last event that was processed for <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->.</p>
-<p>Note that the returned pointer is only valid as long as the<br />
-<!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> is still interpreted by the <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->. If in doubt,<br />
+<p>Note that the returned pointer is only valid as long as the
+<!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> is still interpreted by the <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->. If in doubt,
 you should make a copy of the event.</p>
 
 
@@ -814,8 +814,8 @@ you should make a copy of the event.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> is currently being interpreted by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,<br />
-returns true and fills in <!-- raw HTML omitted -->x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y<!-- raw HTML omitted --> with the last coordinates<br />
+    <p>If <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> is currently being interpreted by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,
+returns true and fills in <!-- raw HTML omitted -->x<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y<!-- raw HTML omitted --> with the last coordinates
 stored for that event sequence.</p>
 <p>The coordinates are always relative to the widget allocation.</p>
 
@@ -965,16 +965,16 @@ stored for that event sequence.</p>
   <div class="discussion">
     <p>Adds <!-- raw HTML omitted -->gesture<!-- raw HTML omitted --> to the same group than <!-- raw HTML omitted -->group_gesture<!-- raw HTML omitted -->.</p>
 <p>Gestures are by default isolated in their own groups.</p>
-<p>Both gestures must have been added to the same widget before<br />
+<p>Both gestures must have been added to the same widget before
 they can be grouped.</p>
-<p>When gestures are grouped, the state of <code>GdkEventSequences</code><br />
-is kept in sync for all of those, so calling<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Gesture.set_sequence_state], on one will transfer<br />
+<p>When gestures are grouped, the state of <code>GdkEventSequences</code>
+is kept in sync for all of those, so calling
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Gesture.set_sequence_state], on one will transfer
 the same value to the others.</p>
-<p>Groups also perform an &quot;implicit grabbing&quot; of sequences, if a<br />
-<code>GdkEventSequence</code> state is set to %GTK_EVENT_SEQUENCE_CLAIMED<br />
-on one group, every other gesture group attached to the same<br />
-<code>GtkWidget</code> will switch the state for that sequence to<br />
+<p>Groups also perform an &quot;implicit grabbing&quot; of sequences, if a
+<code>GdkEventSequence</code> state is set to %GTK_EVENT_SEQUENCE_CLAIMED
+on one group, every other gesture group attached to the same
+<code>GtkWidget</code> will switch the state for that sequence to
 %GTK_EVENT_SEQUENCE_DENIED.</p>
 
 
@@ -1029,7 +1029,7 @@ on one group, every other gesture group attached to the same<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if <!-- raw HTML omitted -->gesture<!-- raw HTML omitted --> is currently handling events<br />
+    <p>Returns true if <!-- raw HTML omitted -->gesture<!-- raw HTML omitted --> is currently handling events
 corresponding to <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->.</p>
 
 
@@ -1089,7 +1089,7 @@ corresponding to <!-- raw HTML omitted -->sequence<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns true if the gesture is currently active.</p>
-<p>A gesture is active while there are touch sequences<br />
+<p>A gesture is active while there are touch sequences
 interacting with it.</p>
 
 
@@ -1188,7 +1188,7 @@ interacting with it.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns true if the gesture is currently recognized.</p>
-<p>A gesture is recognized if there are as many interacting<br />
+<p>A gesture is recognized if there are as many interacting
 touch sequences as required by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->.</p>
 
 
@@ -1267,7 +1267,7 @@ touch sequences as required by <!-- raw HTML omitted -->gesture<!-- raw HTML omi
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The number of touch points that trigger<br />
+    <p>The number of touch points that trigger
 recognition on this gesture.</p>
 
 
@@ -1307,7 +1307,7 @@ recognition on this gesture.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The number of touch points that trigger<br />
+    <p>The number of touch points that trigger
 recognition on this gesture.</p>
 
 
@@ -1375,7 +1375,7 @@ recognition on this gesture.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the list of <code>GdkEventSequences</code> currently being interpreted<br />
+    <p>Returns the list of <code>GdkEventSequences</code> currently being interpreted
 by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->.</p>
 
 
@@ -1394,9 +1394,9 @@ by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>A list<br />
-of <code>GdkEventSequence</code>, the list elements are owned by GTK and must<br />
-not be freed or modified, the list itself must be deleted<br />
+        <div class='inline'><p>A list
+of <code>GdkEventSequence</code>, the list elements are owned by GTK and must
+not be freed or modified, the list itself must be deleted
 through g_list_free()</p>
 </div>
       
@@ -1419,10 +1419,10 @@ through g_list_free()</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the state of <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> in <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->.</p>
-<p>Sequences start in state %GTK_EVENT_SEQUENCE_NONE, and whenever<br />
-they change state, they can never go back to that state. Likewise,<br />
-sequences in state %GTK_EVENT_SEQUENCE_DENIED cannot turn back to<br />
-a not denied state. With these rules, the lifetime of an event<br />
+<p>Sequences start in state %GTK_EVENT_SEQUENCE_NONE, and whenever
+they change state, they can never go back to that state. Likewise,
+sequences in state %GTK_EVENT_SEQUENCE_DENIED cannot turn back to
+a not denied state. With these rules, the lifetime of an event
 sequence is constrained to the next four:</p>
 <ul>
 <li>None</li>
@@ -1430,11 +1430,11 @@ sequence is constrained to the next four:</p>
 <li>None → Claimed</li>
 <li>None → Claimed → Denied</li>
 </ul>
-<p>Note: Due to event handling ordering, it may be unsafe to set the<br />
-state on another gesture within a [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Gesture::begin] signal<br />
-handler, as the callback might be executed before the other gesture<br />
+<p>Note: Due to event handling ordering, it may be unsafe to set the
+state on another gesture within a [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Gesture::begin] signal
+handler, as the callback might be executed before the other gesture
 knows about the sequence. A safe way to perform this could be:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 first_gesture_begin_cb (GtkGesture       *first_gesture,
                         GdkEventSequence *sequence,
                         gpointer          user_data)
@@ -1452,9 +1452,9 @@ second_gesture_begin_cb (GtkGesture       *second_gesture,
     gtk_gesture_set_sequence_state (second_gesture, sequence, GTK_EVENT_SEQUENCE_DENIED);
 }
 </code></pre>
-<p>If both gestures are in the same group, just set the state on<br />
-the gesture emitting the event, the sequence will be already<br />
-be initialized to the group's global state when the second<br />
+<p>If both gestures are in the same group, just set the state on
+the gesture emitting the event, the sequence will be already
+be initialized to the group's global state when the second
 gesture processes the event.</p>
 
 
@@ -1507,7 +1507,7 @@ gesture processes the event.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> is handled by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->sequence<!-- raw HTML omitted --> is handled by <!-- raw HTML omitted -->gesture<!-- raw HTML omitted -->,
 and the state is changed successfully</p>
 </div>
       
@@ -1529,12 +1529,12 @@ and the state is changed successfully</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the state of all sequences that <!-- raw HTML omitted -->gesture<!-- raw HTML omitted --> is currently<br />
+    <p>Sets the state of all sequences that <!-- raw HTML omitted -->gesture<!-- raw HTML omitted --> is currently
 interacting with.</p>
-<p>Sequences start in state %GTK_EVENT_SEQUENCE_NONE, and whenever<br />
-they change state, they can never go back to that state. Likewise,<br />
-sequences in state %GTK_EVENT_SEQUENCE_DENIED cannot turn back to<br />
-a not denied state. With these rules, the lifetime of an event<br />
+<p>Sequences start in state %GTK_EVENT_SEQUENCE_NONE, and whenever
+they change state, they can never go back to that state. Likewise,
+sequences in state %GTK_EVENT_SEQUENCE_DENIED cannot turn back to
+a not denied state. With these rules, the lifetime of an event
 sequence is constrained to the next four:</p>
 <ul>
 <li>None</li>
@@ -1542,11 +1542,11 @@ sequence is constrained to the next four:</p>
 <li>None → Claimed</li>
 <li>None → Claimed → Denied</li>
 </ul>
-<p>Note: Due to event handling ordering, it may be unsafe to set the<br />
-state on another gesture within a [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Gesture::begin] signal<br />
-handler, as the callback might be executed before the other gesture<br />
+<p>Note: Due to event handling ordering, it may be unsafe to set the
+state on another gesture within a [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Gesture::begin] signal
+handler, as the callback might be executed before the other gesture
 knows about the sequence. A safe way to perform this could be:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 first_gesture_begin_cb (GtkGesture       *first_gesture,
                         GdkEventSequence *sequence,
                         gpointer          user_data)
@@ -1564,9 +1564,9 @@ second_gesture_begin_cb (GtkGesture       *second_gesture,
     gtk_gesture_set_state (second_gesture, GTK_EVENT_SEQUENCE_DENIED);
 }
 </code></pre>
-<p>If both gestures are in the same group, just set the state on<br />
-the gesture emitting the event, the sequence will be already<br />
-be initialized to the group's global state when the second<br />
+<p>If both gestures are in the same group, just set the state on
+the gesture emitting the event, the sequence will be already
+be initialized to the group's global state when the second
 gesture processes the event.</p>
 
 
@@ -1604,7 +1604,7 @@ gesture processes the event.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the state of at least one sequence<br />
+        <div class='inline'><p>true if the state of at least one sequence
 was changed successfully</p>
 </div>
       
@@ -1657,7 +1657,7 @@ was changed successfully</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

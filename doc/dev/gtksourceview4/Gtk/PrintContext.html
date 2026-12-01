@@ -104,19 +104,19 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>Encapsulates context information that is required when<br />
+    <p>Encapsulates context information that is required when
 drawing pages for printing.</p>
-<p>This includes the cairo context and important parameters like page size<br />
-and resolution. It also lets you easily create [class<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Layout] and<br />
+<p>This includes the cairo context and important parameters like page size
+and resolution. It also lets you easily create [class<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Layout] and
 [class<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Context] objects that match the font metrics of the cairo surface.</p>
-<p><code>GtkPrintContext</code> objects get passed to the<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::begin-print],<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::end-print],<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::request-page-setup] and<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::draw-page] signals on the<br />
+<p><code>GtkPrintContext</code> objects get passed to the
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::begin-print],
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::end-print],
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::request-page-setup] and
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::draw-page] signals on the
 [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation] object.</p>
-<h2 id="using-gtkprintcontext-in-a-draw-page-callback">Using GtkPrintContext in a ::draw-page callback<a href="#using-gtkprintcontext-in-a-draw-page-callback" aria-label="Link to heading 'Using GtkPrintContext in a ::draw-page callback'" data-heading-content="Using GtkPrintContext in a ::draw-page callback" class="anchor"></a></h2>
-<pre class="code c"><code class="c">static void
+<h2>Using GtkPrintContext in a ::draw-page callback</h2>
+<pre class="code language-c"><code class="language-c">static void
 draw_page (GtkPrintOperation *operation,
            GtkPrintContext   *context,
            int                page_nr)
@@ -464,7 +464,7 @@ draw_page (GtkPrintOperation *operation,
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the cairo context that is associated with the<br />
+    <p>Obtains the cairo context that is associated with the
 <code>GtkPrintContext</code>.</p>
 
 
@@ -504,7 +504,7 @@ draw_page (GtkPrintOperation *operation,
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new <code>PangoContext</code> that can be used with the<br />
+    <p>Creates a new <code>PangoContext</code> that can be used with the
 <code>GtkPrintContext</code>.</p>
 
 
@@ -544,7 +544,7 @@ draw_page (GtkPrintOperation *operation,
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new <code>PangoLayout</code> that is suitable for use<br />
+    <p>Creates a new <code>PangoLayout</code> that is suitable for use
 with the <code>GtkPrintContext</code>.</p>
 
 
@@ -584,7 +584,7 @@ with the <code>GtkPrintContext</code>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the horizontal resolution of the <code>GtkPrintContext</code>,<br />
+    <p>Obtains the horizontal resolution of the <code>GtkPrintContext</code>,
 in dots per inch.</p>
 
 
@@ -624,7 +624,7 @@ in dots per inch.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the vertical resolution of the <code>GtkPrintContext</code>,<br />
+    <p>Obtains the vertical resolution of the <code>GtkPrintContext</code>,
 in dots per inch.</p>
 
 
@@ -664,7 +664,7 @@ in dots per inch.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the hardware printer margins of the <code>GtkPrintContext</code>,<br />
+    <p>Obtains the hardware printer margins of the <code>GtkPrintContext</code>,
 in units.</p>
 
 
@@ -807,7 +807,7 @@ in units.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the <code>GtkPageSetup</code> that determines the page<br />
+    <p>Obtains the <code>GtkPageSetup</code> that determines the page
 dimensions of the <code>GtkPrintContext</code>.</p>
 
 
@@ -847,7 +847,7 @@ dimensions of the <code>GtkPrintContext</code>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a <code>PangoFontMap</code> that is suitable for use<br />
+    <p>Returns a <code>PangoFontMap</code> that is suitable for use
 with the <code>GtkPrintContext</code>.</p>
 
 
@@ -888,9 +888,9 @@ with the <code>GtkPrintContext</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a new cairo context on a print context.</p>
-<p>This function is intended to be used when implementing<br />
-an internal print preview, it is not needed for printing,<br />
-since GTK itself creates a suitable cairo context in that<br />
+<p>This function is intended to be used when implementing
+an internal print preview, it is not needed for printing,
+since GTK itself creates a suitable cairo context in that
 case.</p>
 
 
@@ -1010,7 +1010,7 @@ case.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

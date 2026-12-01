@@ -537,13 +537,13 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new scale widget with a range from <!-- raw HTML omitted -->min<!-- raw HTML omitted --> to <!-- raw HTML omitted -->max<!-- raw HTML omitted -->.</p>
-<p>The returns scale will have the given orientation and will let the<br />
-user input a number between <!-- raw HTML omitted -->min<!-- raw HTML omitted --> and <!-- raw HTML omitted -->max<!-- raw HTML omitted --> (including <!-- raw HTML omitted -->min<!-- raw HTML omitted --> and <!-- raw HTML omitted -->max<!-- raw HTML omitted -->)<br />
-with the increment <!-- raw HTML omitted -->step<!-- raw HTML omitted -->. <!-- raw HTML omitted -->step<!-- raw HTML omitted --> must be nonzero; it’s the distance<br />
-the slider moves when using the arrow keys to adjust the scale<br />
+<p>The returns scale will have the given orientation and will let the
+user input a number between <!-- raw HTML omitted -->min<!-- raw HTML omitted --> and <!-- raw HTML omitted -->max<!-- raw HTML omitted --> (including <!-- raw HTML omitted -->min<!-- raw HTML omitted --> and <!-- raw HTML omitted -->max<!-- raw HTML omitted -->)
+with the increment <!-- raw HTML omitted -->step<!-- raw HTML omitted -->. <!-- raw HTML omitted -->step<!-- raw HTML omitted --> must be nonzero; it’s the distance
+the slider moves when using the arrow keys to adjust the scale
 value.</p>
-<p>Note that the way in which the precision is derived works best if<br />
-<!-- raw HTML omitted -->step<!-- raw HTML omitted --> is a power of ten. If the resulting precision is not suitable<br />
+<p>Note that the way in which the precision is derived works best if
+<!-- raw HTML omitted -->step<!-- raw HTML omitted --> is a power of ten. If the resulting precision is not suitable
 for your needs, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale.set_digits] to correct it.</p>
 
 
@@ -638,8 +638,8 @@ for your needs, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a mark at <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>A mark is indicated visually by drawing a tick mark next to the scale,<br />
-and GTK makes it easy for the user to position the scale exactly at the<br />
+<p>A mark is indicated visually by drawing a tick mark next to the scale,
+and GTK makes it easy for the user to position the scale exactly at the
 marks value.</p>
 <p>If <!-- raw HTML omitted -->markup<!-- raw HTML omitted --> is not nil, text is shown next to the tick mark.</p>
 <p>To remove marks from a scale, use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale.clear_marks].</p>
@@ -661,7 +661,7 @@ marks value.</p>
       
       
         &mdash;
-        <div class='inline'><p>the value at which the mark is placed, must be between<br />
+        <div class='inline'><p>the value at which the mark is placed, must be between
 the lower and upper limits of the scales’ adjustment</p>
 </div>
       
@@ -677,9 +677,9 @@ the lower and upper limits of the scales’ adjustment</p>
       
       
         &mdash;
-        <div class='inline'><p>where to draw the mark. For a horizontal scale, %GTK_POS_TOP<br />
-and %GTK_POS_LEFT are drawn above the scale, anything else below.<br />
-For a vertical scale, %GTK_POS_LEFT and %GTK_POS_TOP are drawn to<br />
+        <div class='inline'><p>where to draw the mark. For a horizontal scale, %GTK_POS_TOP
+and %GTK_POS_LEFT are drawn above the scale, anything else below.
+For a vertical scale, %GTK_POS_LEFT and %GTK_POS_TOP are drawn to
 the left of the scale, anything else to the right.</p>
 </div>
       
@@ -871,7 +871,7 @@ the left of the scale, anything else to the right.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the current value is displayed as a string<br />
+    <p>Returns whether the current value is displayed as a string
 next to the slider.</p>
 
 
@@ -1017,11 +1017,11 @@ next to the slider.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the coordinates where the scale will draw the<br />
+    <p>Obtains the coordinates where the scale will draw the
 <code>PangoLayout</code> representing the text in the scale.</p>
-<p>Remember when using the <code>PangoLayout</code> function you need to<br />
+<p>Remember when using the <code>PangoLayout</code> function you need to
 convert to and from pixels using <code>PANGO_PIXELS()</code> or <code>PANGO_SCALE</code>.</p>
-<p>If the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale:draw-value] property is false, the return<br />
+<p>If the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale:draw-value] property is false, the return
 values are undefined.</p>
 
 
@@ -1237,7 +1237,7 @@ values are undefined.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the <code>PangoLayout</code> used to display the scale.</p>
-<p>The returned object is owned by the scale so does not need<br />
+<p>The returned object is owned by the scale so does not need
 to be freed by the caller.</p>
 
 
@@ -1256,8 +1256,8 @@ to be freed by the caller.</p>
       
       
         &mdash;
-        <div class='inline'><p>the [class<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Layout]<br />
-for this scale, or nil if the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale:draw-value]<br />
+        <div class='inline'><p>the [class<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Layout]
+for this scale, or nil if the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale:draw-value]
 property is false.</p>
 </div>
       
@@ -1280,10 +1280,10 @@ property is false.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p><!-- raw HTML omitted -->func<!-- raw HTML omitted --> allows you to change how the scale value is displayed.</p>
-<p>The given function will return an allocated string representing<br />
+<p>The given function will return an allocated string representing
 <!-- raw HTML omitted -->value<!-- raw HTML omitted -->. That string will then be used to display the scale's value.</p>
-<p>If #NULL is passed as <!-- raw HTML omitted -->func<!-- raw HTML omitted -->, the value will be displayed on<br />
-its own, rounded according to the value of the<br />
+<p>If #NULL is passed as <!-- raw HTML omitted -->func<!-- raw HTML omitted -->, the value will be displayed on
+its own, rounded according to the value of the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Scale:digits] property.</p>
 
 
@@ -1303,7 +1303,7 @@ its own, rounded according to the value of the<br />
       
       
         &mdash;
-        <div class='inline'><p>function<br />
+        <div class='inline'><p>function
 that formats the value</p>
 </div>
       
@@ -1471,7 +1471,7 @@ that formats the value</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

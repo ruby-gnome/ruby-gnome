@@ -350,11 +350,11 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Receives credentials from the sending end of the connection.  The<br />
-sending end has to call g_unix_connection_send_credentials() (or<br />
+    <p>Receives credentials from the sending end of the connection.  The
+sending end has to call g_unix_connection_send_credentials() (or
 similar) for this to work.</p>
-<p>As well as reading the credentials this also reads (and discards) a<br />
-single byte from the stream, as this is required for credentials<br />
+<p>As well as reading the credentials this also reads (and discards) a
+single byte from the stream, as this is required for credentials
 passing to work on some implementations.</p>
 <p>This method can be expected to be available on the following platforms:</p>
 <ul>
@@ -364,8 +364,8 @@ passing to work on some implementations.</p>
 <li>Solaris, Illumos and OpenSolaris since GLib 2.40</li>
 <li>GNU/Hurd since GLib 2.40</li>
 </ul>
-<p>Other ways to exchange credentials with a foreign peer includes the<br />
-GUnix::CredentialsMessage type and g_socket_get_credentials() function.<br />
+<p>Other ways to exchange credentials with a foreign peer includes the
+GUnix::CredentialsMessage type and g_socket_get_credentials() function.
 g_object_unref()), nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set.</p>
 
 
@@ -425,9 +425,9 @@ g_object_unref()), nil if <!-- raw HTML omitted -->error<!-- raw HTML omitted --
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asynchronously receive credentials.</p>
-<p>For more details, see g_unix_connection_receive_credentials() which is<br />
+<p>For more details, see g_unix_connection_receive_credentials() which is
 the synchronous version of this call.</p>
-<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called. You can then call<br />
+<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called. You can then call
 g_unix_connection_receive_credentials_finish() to get the result of the operation.</p>
 
 
@@ -462,7 +462,7 @@ g_unix_connection_receive_credentials_finish() to get the result of the operatio
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -513,7 +513,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an asynchronous receive credentials operation started with<br />
+    <p>Finishes an asynchronous receive credentials operation started with
 g_unix_connection_receive_credentials_async().</p>
 
 
@@ -551,7 +551,7 @@ g_unix_connection_receive_credentials_async().</p>
       
       
         &mdash;
-        <div class='inline'><p>a #GCredentials, or nil on error.<br />
+        <div class='inline'><p>a #GCredentials, or nil on error.
 Free the returned object with g_object_unref().</p>
 </div>
       
@@ -573,11 +573,11 @@ Free the returned object with g_object_unref().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Receives a file descriptor from the sending end of the connection.<br />
-The sending end has to call g_unix_connection_send_fd() for this<br />
+    <p>Receives a file descriptor from the sending end of the connection.
+The sending end has to call g_unix_connection_send_fd() for this
 to work.</p>
-<p>As well as reading the fd this also reads a single byte from the<br />
-stream, as this is required for fd passing to work on some<br />
+<p>As well as reading the fd this also reads a single byte from the
+stream, as this is required for fd passing to work on some
 implementations.</p>
 
 
@@ -636,12 +636,12 @@ implementations.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Passes the credentials of the current user the receiving side<br />
-of the connection. The receiving end has to call<br />
-g_unix_connection_receive_credentials() (or similar) to accept the<br />
+    <p>Passes the credentials of the current user the receiving side
+of the connection. The receiving end has to call
+g_unix_connection_receive_credentials() (or similar) to accept the
 credentials.</p>
-<p>As well as sending the credentials this also writes a single NUL<br />
-byte to the stream, as this is required for credentials passing to<br />
+<p>As well as sending the credentials this also writes a single NUL
+byte to the stream, as this is required for credentials passing to
 work on some implementations.</p>
 <p>This method can be expected to be available on the following platforms:</p>
 <ul>
@@ -651,7 +651,7 @@ work on some implementations.</p>
 <li>Solaris, Illumos and OpenSolaris since GLib 2.40</li>
 <li>GNU/Hurd since GLib 2.40</li>
 </ul>
-<p>Other ways to exchange credentials with a foreign peer includes the<br />
+<p>Other ways to exchange credentials with a foreign peer includes the
 GUnix::CredentialsMessage type and g_socket_get_credentials() function.</p>
 
 
@@ -711,9 +711,9 @@ GUnix::CredentialsMessage type and g_socket_get_credentials() function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asynchronously send credentials.</p>
-<p>For more details, see g_unix_connection_send_credentials() which is<br />
+<p>For more details, see g_unix_connection_send_credentials() which is
 the synchronous version of this call.</p>
-<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called. You can then call<br />
+<p>When the operation is finished, <!-- raw HTML omitted -->callback<!-- raw HTML omitted --> will be called. You can then call
 g_unix_connection_send_credentials_finish() to get the result of the operation.</p>
 
 
@@ -748,7 +748,7 @@ g_unix_connection_send_credentials_finish() to get the result of the operation.<
       
       
         &mdash;
-        <div class='inline'><p>a GAsync::ReadyCallback<br />
+        <div class='inline'><p>a GAsync::ReadyCallback
 to call when the request is satisfied</p>
 </div>
       
@@ -799,7 +799,7 @@ to call when the request is satisfied</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Finishes an asynchronous send credentials operation started with<br />
+    <p>Finishes an asynchronous send credentials operation started with
 g_unix_connection_send_credentials_async().</p>
 
 
@@ -858,11 +858,11 @@ g_unix_connection_send_credentials_async().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Passes a file descriptor to the receiving side of the<br />
-connection. The receiving end has to call g_unix_connection_receive_fd()<br />
+    <p>Passes a file descriptor to the receiving side of the
+connection. The receiving end has to call g_unix_connection_receive_fd()
 to accept the file descriptor.</p>
-<p>As well as sending the fd this also writes a single byte to the<br />
-stream, as this is required for fd passing to work on some<br />
+<p>As well as sending the fd this also writes a single byte to the
+stream, as this is required for fd passing to work on some
 implementations.</p>
 
 
@@ -932,7 +932,7 @@ implementations.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

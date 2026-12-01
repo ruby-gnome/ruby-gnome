@@ -88,14 +88,14 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p>The ATK interface which represents the toplevel<br />
+    <p>The ATK interface which represents the toplevel
 container for document content.</p>
-<p>The AtkDocument interface should be supported by any object whose<br />
-content is a representation or view of a document.  The AtkDocument<br />
-interface should appear on the toplevel container for the document<br />
-content; however AtkDocument instances may be nested (i.e. an<br />
-AtkDocument may be a descendant of another AtkDocument) in those<br />
-cases where one document contains &quot;embedded content&quot; which can<br />
+<p>The AtkDocument interface should be supported by any object whose
+content is a representation or view of a document.  The AtkDocument
+interface should appear on the toplevel container for the document
+content; however AtkDocument instances may be nested (i.e. an
+AtkDocument may be a descendant of another AtkDocument) in those
+cases where one document contains &quot;embedded content&quot; which can
 reasonably be considered a document in its own right.</p>
 
 
@@ -646,7 +646,7 @@ reasonably be considered a document in its own right.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets an AtkAttributeSet which describes document-wide<br />
+    <p>Gets an AtkAttributeSet which describes document-wide
 attributes as name-value pairs.</p>
 
 
@@ -665,8 +665,8 @@ attributes as name-value pairs.</p>
       
       
         &mdash;
-        <div class='inline'><p>An AtkAttributeSet containing the explicitly<br />
-set name-value-pair attributes associated with this document<br />
+        <div class='inline'><p>An AtkAttributeSet containing the explicitly
+set name-value-pair attributes associated with this document
 as a whole.</p>
 </div>
       
@@ -706,7 +706,7 @@ as a whole.</p>
       
       
         &mdash;
-        <div class='inline'><p>the current page number inside <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if<br />
+        <div class='inline'><p>the current page number inside <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if
 not implemented, not know by the implementor, or irrelevant.</p>
 </div>
       
@@ -728,8 +728,8 @@ not implemented, not know by the implementor, or irrelevant.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a %gpointer that points to an instance of the DOM.  It is<br />
-up to the caller to check atk_document_get_type to determine<br />
+    <p>Gets a %gpointer that points to an instance of the DOM.  It is
+up to the caller to check atk_document_get_type to determine
 how to cast this pointer.</p>
 
 
@@ -769,7 +769,7 @@ how to cast this pointer.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets an AtkAttributeSet which describes document-wide<br />
+    <p>Gets an AtkAttributeSet which describes document-wide
 attributes as name-value pairs.</p>
 
 
@@ -788,8 +788,8 @@ attributes as name-value pairs.</p>
       
       
         &mdash;
-        <div class='inline'><p>An AtkAttributeSet containing the explicitly<br />
-set name-value-pair attributes associated with this document<br />
+        <div class='inline'><p>An AtkAttributeSet containing the explicitly
+set name-value-pair attributes associated with this document
 as a whole.</p>
 </div>
       
@@ -811,10 +811,10 @@ as a whole.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a UTF-8 string indicating the POSIX-style LC_MESSAGES locale<br />
-of the content of this document instance.  Individual<br />
-text substrings or images within this document may have<br />
-a different locale, see atk_text_get_attributes and<br />
+    <p>Gets a UTF-8 string indicating the POSIX-style LC_MESSAGES locale
+of the content of this document instance.  Individual
+text substrings or images within this document may have
+a different locale, see atk_text_get_attributes and
 atk_image_get_image_locale.</p>
 
 
@@ -833,8 +833,8 @@ atk_image_get_image_locale.</p>
       
       
         &mdash;
-        <div class='inline'><p>a UTF-8 string indicating the POSIX-style LC_MESSAGES<br />
-locale of the document content as a whole, or NULL if<br />
+        <div class='inline'><p>a UTF-8 string indicating the POSIX-style LC_MESSAGES
+locale of the document content as a whole, or NULL if
 the document content does not specify a locale.</p>
 </div>
       
@@ -914,7 +914,7 @@ the document content does not specify a locale.</p>
       
       
         &mdash;
-        <div class='inline'><p>a character string representing the name of the attribute<br />
+        <div class='inline'><p>a character string representing the name of the attribute
 whose value is being queried.</p>
 </div>
       
@@ -933,8 +933,8 @@ whose value is being queried.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string value associated with the named<br />
-attribute for this document, or nil if a value for<br />
+        <div class='inline'><p>a string value associated with the named
+attribute for this document, or nil if a value for
 <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> has not been specified for this document.</p>
 </div>
       
@@ -956,7 +956,7 @@ attribute for this document, or nil if a value for<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the current page number inside <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if<br />
+    <p>Returns the current page number inside <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if
 not implemented, not know by the implementor, or irrelevant.</p>
 
 
@@ -994,7 +994,7 @@ not implemented, not know by the implementor, or irrelevant.</p>
       
       
         &mdash;
-        <div class='inline'><p>the current page number inside <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if<br />
+        <div class='inline'><p>the current page number inside <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if
 not implemented, not know by the implementor, or irrelevant.</p>
 </div>
       
@@ -1074,8 +1074,8 @@ not implemented, not know by the implementor, or irrelevant.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a string value associated with the named<br />
-attribute for this document, or nil if a value for<br />
+    <p>Returns a string value associated with the named
+attribute for this document, or nil if a value for
 <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> has not been specified for this document.</p>
 
 
@@ -1110,7 +1110,7 @@ attribute for this document, or nil if a value for<br />
       
       
         &mdash;
-        <div class='inline'><p>a character string representing the name of the attribute<br />
+        <div class='inline'><p>a character string representing the name of the attribute
 whose value is being queried.</p>
 </div>
       
@@ -1129,8 +1129,8 @@ whose value is being queried.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string value associated with the named<br />
-attribute for this document, or nil if a value for<br />
+        <div class='inline'><p>a string value associated with the named
+attribute for this document, or nil if a value for
 <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> has not been specified for this document.</p>
 </div>
       
@@ -1152,8 +1152,8 @@ attribute for this document, or nil if a value for<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns An AtkAttributeSet containing the explicitly<br />
-set name-value-pair attributes associated with this document<br />
+    <p>Returns An AtkAttributeSet containing the explicitly
+set name-value-pair attributes associated with this document
 as a whole.</p>
 
 
@@ -1191,8 +1191,8 @@ as a whole.</p>
       
       
         &mdash;
-        <div class='inline'><p>An AtkAttributeSet containing the explicitly<br />
-set name-value-pair attributes associated with this document<br />
+        <div class='inline'><p>An AtkAttributeSet containing the explicitly
+set name-value-pair attributes associated with this document
 as a whole.</p>
 </div>
       
@@ -1214,8 +1214,8 @@ as a whole.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns a UTF-8 string indicating the POSIX-style LC_MESSAGES<br />
-locale of the document content as a whole, or NULL if<br />
+    <p>Returns a UTF-8 string indicating the POSIX-style LC_MESSAGES
+locale of the document content as a whole, or NULL if
 the document content does not specify a locale.</p>
 
 
@@ -1253,8 +1253,8 @@ the document content does not specify a locale.</p>
       
       
         &mdash;
-        <div class='inline'><p>a UTF-8 string indicating the POSIX-style LC_MESSAGES<br />
-locale of the document content as a whole, or NULL if<br />
+        <div class='inline'><p>a UTF-8 string indicating the POSIX-style LC_MESSAGES
+locale of the document content as a whole, or NULL if
 the document content does not specify a locale.</p>
 </div>
       
@@ -1334,7 +1334,7 @@ the document content does not specify a locale.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns total page count of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if not implemented,<br />
+    <p>Returns total page count of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if not implemented,
 not know by the implementor or irrelevant.</p>
 
 
@@ -1372,7 +1372,7 @@ not know by the implementor or irrelevant.</p>
       
       
         &mdash;
-        <div class='inline'><p>total page count of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if not implemented,<br />
+        <div class='inline'><p>total page count of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if not implemented,
 not know by the implementor or irrelevant.</p>
 </div>
       
@@ -1452,10 +1452,10 @@ not know by the implementor or irrelevant.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets a UTF-8 string indicating the POSIX-style LC_MESSAGES locale<br />
-of the content of this document instance.  Individual<br />
-text substrings or images within this document may have<br />
-a different locale, see atk_text_get_attributes and<br />
+    <p>Gets a UTF-8 string indicating the POSIX-style LC_MESSAGES locale
+of the content of this document instance.  Individual
+text substrings or images within this document may have
+a different locale, see atk_text_get_attributes and
 atk_image_get_image_locale.</p>
 
 
@@ -1474,8 +1474,8 @@ atk_image_get_image_locale.</p>
       
       
         &mdash;
-        <div class='inline'><p>a UTF-8 string indicating the POSIX-style LC_MESSAGES<br />
-locale of the document content as a whole, or NULL if<br />
+        <div class='inline'><p>a UTF-8 string indicating the POSIX-style LC_MESSAGES
+locale of the document content as a whole, or NULL if
 the document content does not specify a locale.</p>
 </div>
       
@@ -1515,7 +1515,7 @@ the document content does not specify a locale.</p>
       
       
         &mdash;
-        <div class='inline'><p>total page count of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if not implemented,<br />
+        <div class='inline'><p>total page count of <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, or -1 if not implemented,
 not know by the implementor or irrelevant.</p>
 </div>
       
@@ -1556,7 +1556,7 @@ not know by the implementor or irrelevant.</p>
       
       
         &mdash;
-        <div class='inline'><p>a character string representing the name of the attribute<br />
+        <div class='inline'><p>a character string representing the name of the attribute
 whose value is being set.</p>
 </div>
       
@@ -1590,8 +1590,8 @@ whose value is being set.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->attribute_value<!-- raw HTML omitted --> is successfully associated<br />
-with <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> for this <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, and false if if the<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->attribute_value<!-- raw HTML omitted --> is successfully associated
+with <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> for this <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, and false if if the
 document does not allow the attribute to be modified</p>
 </div>
       
@@ -1613,8 +1613,8 @@ document does not allow the attribute to be modified</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns true if <!-- raw HTML omitted -->attribute_value<!-- raw HTML omitted --> is successfully associated<br />
-with <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> for this <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, and false if if the<br />
+    <p>Returns true if <!-- raw HTML omitted -->attribute_value<!-- raw HTML omitted --> is successfully associated
+with <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> for this <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, and false if if the
 document does not allow the attribute to be modified.</p>
 
 
@@ -1649,7 +1649,7 @@ document does not allow the attribute to be modified.</p>
       
       
         &mdash;
-        <div class='inline'><p>a character string representing the name of the attribute<br />
+        <div class='inline'><p>a character string representing the name of the attribute
 whose value is being set.</p>
 </div>
       
@@ -1683,8 +1683,8 @@ whose value is being set.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->attribute_value<!-- raw HTML omitted --> is successfully associated<br />
-with <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> for this <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, and false if if the<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->attribute_value<!-- raw HTML omitted --> is successfully associated
+with <!-- raw HTML omitted -->attribute_name<!-- raw HTML omitted --> for this <!-- raw HTML omitted -->document<!-- raw HTML omitted -->, and false if if the
 document does not allow the attribute to be modified</p>
 </div>
       
@@ -1740,7 +1740,7 @@ document does not allow the attribute to be modified</p>
       
       
         &mdash;
-        <div class='inline'><p>a GArray of AtkTextSelections<br />
+        <div class='inline'><p>a GArray of AtkTextSelections
 to be selected.</p>
 </div>
       
@@ -1780,7 +1780,7 @@ to be selected.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns an array of AtkTextSelections within this document.<br />
+    <p>Returns an array of AtkTextSelections within this document.
 AtkTextSelection structures representing the selection.</p>
 
 
@@ -1820,10 +1820,10 @@ AtkTextSelection structures representing the selection.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Makes 1 or more selections within this document denoted by the given<br />
-array of AtkTextSelections. Any existing physical selection (inside or<br />
-outside this document) is replaced by the new selections. All objects within<br />
-the given selection ranges must be descendants of this document. Otherwise<br />
+    <p>Makes 1 or more selections within this document denoted by the given
+array of AtkTextSelections. Any existing physical selection (inside or
+outside this document) is replaced by the new selections. All objects within
+the given selection ranges must be descendants of this document. Otherwise
 FALSE will be returned.</p>
 
 
@@ -1843,7 +1843,7 @@ FALSE will be returned.</p>
       
       
         &mdash;
-        <div class='inline'><p>a GArray of AtkTextSelections<br />
+        <div class='inline'><p>a GArray of AtkTextSelections
 to be selected.</p>
 </div>
       
@@ -1879,7 +1879,7 @@ to be selected.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -298,8 +298,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new application launch context. This is not normally used,<br />
-instead you instantiate a subclass of this, such as<br />
+    <p>Creates a new application launch context. This is not normally used,
+instead you instantiate a subclass of this, such as
 <a href="https://docs.gtk.org/gdk4/class.AppLaunchContext.html"><code>GdkAppLaunchContext</code></a>.</p>
 
 
@@ -329,9 +329,9 @@ instead you instantiate a subclass of this, such as<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the complete environment variable list to be passed to<br />
-the child process when <!-- raw HTML omitted -->context<!-- raw HTML omitted --> is used to launch an application.<br />
-This is a <code>NULL</code>-terminated array of strings, where each string has<br />
+    <p>Gets the complete environment variable list to be passed to
+the child process when <!-- raw HTML omitted -->context<!-- raw HTML omitted --> is used to launch an application.
+This is a <code>NULL</code>-terminated array of strings, where each string has
 the form <code>KEY=VALUE</code>.</p>
 
 
@@ -371,8 +371,8 @@ the form <code>KEY=VALUE</code>.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the display string for the <!-- raw HTML omitted -->context<!-- raw HTML omitted -->. This is used to ensure new<br />
-applications are started on the same display as the launching<br />
+    <p>Gets the display string for the <!-- raw HTML omitted -->context<!-- raw HTML omitted -->. This is used to ensure new
+applications are started on the same display as the launching
 application, by setting the <code>DISPLAY</code> environment variable.</p>
 
 
@@ -446,17 +446,17 @@ application, by setting the <code>DISPLAY</code> environment variable.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Initiates startup notification for the application and returns the<br />
-<code>XDG_ACTIVATION_TOKEN</code> or <code>DESKTOP_STARTUP_ID</code> for the launched operation,<br />
+    <p>Initiates startup notification for the application and returns the
+<code>XDG_ACTIVATION_TOKEN</code> or <code>DESKTOP_STARTUP_ID</code> for the launched operation,
 if supported.</p>
-<p>The returned token may be referred to equivalently as an ‘activation token’<br />
-(using Wayland terminology) or a ‘startup sequence ID’ (using X11 terminology).<br />
+<p>The returned token may be referred to equivalently as an ‘activation token’
+(using Wayland terminology) or a ‘startup sequence ID’ (using X11 terminology).
 The two <a href="https://gitlab.freedesktop.org/wayland/wayland-protocols/-/blob/main/staging/xdg-activation/x11-interoperation.rst">are interoperable</a>.</p>
-<p>Activation tokens are defined in the <a href="https://wayland.app/protocols/xdg-activation-v1">XDG Activation Protocol</a>,<br />
-and startup notification IDs are defined in the<br />
+<p>Activation tokens are defined in the <a href="https://wayland.app/protocols/xdg-activation-v1">XDG Activation Protocol</a>,
+and startup notification IDs are defined in the
 <a href="http://standards.freedesktop.org/startup-notification-spec/startup-notification-latest.txt">freedesktop.org Startup Notification Protocol</a>.</p>
-<p>Support for the XDG Activation Protocol was added in GLib 2.76.<br />
-Since GLib 2.82 <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and <!-- raw HTML omitted -->files<!-- raw HTML omitted --> can be <code>NULL</code>. If that’s not supported by the backend,<br />
+<p>Support for the XDG Activation Protocol was added in GLib 2.76.
+Since GLib 2.82 <!-- raw HTML omitted -->info<!-- raw HTML omitted --> and <!-- raw HTML omitted -->files<!-- raw HTML omitted --> can be <code>NULL</code>. If that’s not supported by the backend,
 the returned token will be <code>NULL</code>.</p>
 
 
@@ -509,7 +509,7 @@ the returned token will be <code>NULL</code>.</p>
       
       
         &mdash;
-        <div class='inline'><p>a startup notification ID for the application, or <code>NULL</code> if<br />
+        <div class='inline'><p>a startup notification ID for the application, or <code>NULL</code> if
 not supported.</p>
 </div>
       
@@ -531,8 +531,8 @@ not supported.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Called when an application has failed to launch, so that it can cancel<br />
-the application startup notification started in<br />
+    <p>Called when an application has failed to launch, so that it can cancel
+the application startup notification started in
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AppLaunchContext.get_startup_notify_id].</p>
 
 
@@ -552,7 +552,7 @@ the application startup notification started in<br />
       
       
         &mdash;
-        <div class='inline'><p>the startup notification id that was returned by<br />
+        <div class='inline'><p>the startup notification id that was returned by
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.AppLaunchContext.get_startup_notify_id].</p>
 </div>
       
@@ -588,7 +588,7 @@ the application startup notification started in<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Arranges for <!-- raw HTML omitted -->variable<!-- raw HTML omitted --> to be set to <!-- raw HTML omitted -->value<!-- raw HTML omitted --> in the child’s environment when<br />
+    <p>Arranges for <!-- raw HTML omitted -->variable<!-- raw HTML omitted --> to be set to <!-- raw HTML omitted -->value<!-- raw HTML omitted --> in the child’s environment when
 <!-- raw HTML omitted -->context<!-- raw HTML omitted --> is used to launch an application.</p>
 
 
@@ -658,7 +658,7 @@ the application startup notification started in<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Arranges for <!-- raw HTML omitted -->variable<!-- raw HTML omitted --> to be unset in the child’s environment when <!-- raw HTML omitted -->context<!-- raw HTML omitted --><br />
+    <p>Arranges for <!-- raw HTML omitted -->variable<!-- raw HTML omitted --> to be unset in the child’s environment when <!-- raw HTML omitted -->context<!-- raw HTML omitted -->
 is used to launch an application.</p>
 
 
@@ -709,7 +709,7 @@ is used to launch an application.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

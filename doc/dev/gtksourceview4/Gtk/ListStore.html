@@ -661,8 +661,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Appends a new row to <!-- raw HTML omitted -->list_store<!-- raw HTML omitted -->.  <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new<br />
-row.  The row will be empty after this function is called.  To fill in<br />
+    <p>Appends a new row to <!-- raw HTML omitted -->list_store<!-- raw HTML omitted -->.  <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new
+row.  The row will be empty after this function is called.  To fill in
 values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
 
 
@@ -752,10 +752,10 @@ values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new row at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.  <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new<br />
-row.  If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1 or is larger than the number of rows on the list,<br />
-then the new row will be appended to the list. The row will be empty after<br />
-this function is called.  To fill in values, you need to call<br />
+    <p>Creates a new row at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.  <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new
+row.  If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1 or is larger than the number of rows on the list,
+then the new row will be appended to the list. The row will be empty after
+this function is called.  To fill in values, you need to call
 gtk_list_store_set() or gtk_list_store_set_value().</p>
 
 
@@ -825,9 +825,9 @@ gtk_list_store_set() or gtk_list_store_set_value().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts a new row after <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is nil, then the row will be<br />
-prepended to the beginning of the list. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to<br />
-this new row. The row will be empty after this function is called. To fill<br />
+    <p>Inserts a new row after <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is nil, then the row will be
+prepended to the beginning of the list. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to
+this new row. The row will be empty after this function is called. To fill
 in values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
 
 
@@ -897,9 +897,9 @@ in values, you need to call gtk_list_store_set() or gtk_list_store_set_value().<
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Inserts a new row before <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is nil, then the row will<br />
-be appended to the end of the list. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this<br />
-new row. The row will be empty after this function is called. To fill in<br />
+    <p>Inserts a new row before <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->. If <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is nil, then the row will
+be appended to the end of the list. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this
+new row. The row will be empty after this function is called. To fill in
 values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
 
 
@@ -969,14 +969,14 @@ values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new row at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new<br />
-row. If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the number of rows in the list, then<br />
-the new row will be appended to the list. The row will be filled with the<br />
+    <p>Creates a new row at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new
+row. If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the number of rows in the list, then
+the new row will be appended to the list. The row will be filled with the
 values given to this function.</p>
-<p>Calling<br />
-<code>gtk_list_store_insert_with_values (list_store, iter, position...)</code><br />
+<p>Calling
+<code>gtk_list_store_insert_with_values (list_store, iter, position...)</code>
 has the same effect as calling:</p>
-<pre class="code c"><code class="c">static void
+<pre class="code language-c"><code class="language-c">static void
 insert_value (GtkListStore *list_store,
               GtkTreeIter  *iter,
               int           position)
@@ -988,12 +988,12 @@ insert_value (GtkListStore *list_store,
                       );
 }
 </code></pre>
-<p>with the difference that the former will only emit <code>GtkTreeModel</code>::row-inserted<br />
-once, while the latter will emit <code>GtkTreeModel</code>::row-inserted,<br />
-<code>GtkTreeModel</code>::row-changed and, if the list store is sorted,<br />
+<p>with the difference that the former will only emit <code>GtkTreeModel</code>::row-inserted
+once, while the latter will emit <code>GtkTreeModel</code>::row-inserted,
+<code>GtkTreeModel</code>::row-changed and, if the list store is sorted,
 <code>GtkTreeModel</code>::rows-reordered for every inserted value.</p>
-<p>Since emitting the <code>GtkTreeModel::rows-reordered</code> signal repeatedly can<br />
-affect the performance of the program, gtk_list_store_insert_with_values()<br />
+<p>Since emitting the <code>GtkTreeModel::rows-reordered</code> signal repeatedly can
+affect the performance of the program, gtk_list_store_insert_with_values()
 should generally be preferred when inserting rows in a sorted list store.</p>
 
 
@@ -1028,7 +1028,7 @@ should generally be preferred when inserting rows in a sorted list store.</p>
       
       
         &mdash;
-        <div class='inline'><p>position to insert the new row, or -1 to append after existing<br />
+        <div class='inline'><p>position to insert the new row, or -1 to append after existing
 rows</p>
 </div>
       
@@ -1079,8 +1079,8 @@ rows</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A variant of gtk_list_store_insert_with_values() which<br />
-takes the columns and values as two arrays, instead of<br />
+    <p>A variant of gtk_list_store_insert_with_values() which
+takes the columns and values as two arrays, instead of
 varargs.</p>
 <p>This function is mainly intended for language-bindings.</p>
 
@@ -1197,7 +1197,7 @@ varargs.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if the given iter is a valid iter for this <code>GtkListStore</code>.</p>
-<p>This function is slow. Only use it for debugging and/or testing<br />
+<p>This function is slow. Only use it for debugging and/or testing
 purposes.</p>
 
 
@@ -1256,8 +1256,8 @@ purposes.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Moves <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> in <!-- raw HTML omitted -->store<!-- raw HTML omitted --> to the position after <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. Note that this<br />
-function only works with unsorted stores. If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is nil, <!-- raw HTML omitted -->iter<!-- raw HTML omitted --><br />
+    <p>Moves <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> in <!-- raw HTML omitted -->store<!-- raw HTML omitted --> to the position after <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. Note that this
+function only works with unsorted stores. If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is nil, <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->
 will be moved to the start of the list.</p>
 
 
@@ -1327,8 +1327,8 @@ will be moved to the start of the list.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Moves <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> in <!-- raw HTML omitted -->store<!-- raw HTML omitted --> to the position before <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. Note that this<br />
-function only works with unsorted stores. If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is nil, <!-- raw HTML omitted -->iter<!-- raw HTML omitted --><br />
+    <p>Moves <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> in <!-- raw HTML omitted -->store<!-- raw HTML omitted --> to the position before <!-- raw HTML omitted -->position<!-- raw HTML omitted -->. Note that this
+function only works with unsorted stores. If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is nil, <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->
 will be moved to the end of the list.</p>
 
 
@@ -1398,8 +1398,8 @@ will be moved to the end of the list.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Prepends a new row to <!-- raw HTML omitted -->list_store<!-- raw HTML omitted -->. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new<br />
-row. The row will be empty after this function is called. To fill in<br />
+    <p>Prepends a new row to <!-- raw HTML omitted -->list_store<!-- raw HTML omitted -->. <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> will be changed to point to this new
+row. The row will be empty after this function is called. To fill in
 values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
 
 
@@ -1454,8 +1454,8 @@ values, you need to call gtk_list_store_set() or gtk_list_store_set_value().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Removes the given row from the list store.  After being removed,<br />
-<!-- raw HTML omitted -->iter<!-- raw HTML omitted --> is set to be the next valid row, or invalidated if it pointed<br />
+    <p>Removes the given row from the list store.  After being removed,
+<!-- raw HTML omitted -->iter<!-- raw HTML omitted --> is set to be the next valid row, or invalidated if it pointed
 to the last row in <!-- raw HTML omitted -->list_store<!-- raw HTML omitted -->.</p>
 
 
@@ -1514,7 +1514,7 @@ to the last row in <!-- raw HTML omitted -->list_store<!-- raw HTML omitted -->.
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reorders <!-- raw HTML omitted -->store<!-- raw HTML omitted --> to follow the order indicated by <!-- raw HTML omitted -->new_order<!-- raw HTML omitted -->. Note that<br />
+    <p>Reorders <!-- raw HTML omitted -->store<!-- raw HTML omitted --> to follow the order indicated by <!-- raw HTML omitted -->new_order<!-- raw HTML omitted -->. Note that
 this function only works with unsorted stores.</p>
 
 
@@ -1534,9 +1534,9 @@ this function only works with unsorted stores.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of integers mapping the new<br />
-position of each child to its old position before the re-ordering,<br />
-i.e. <!-- raw HTML omitted -->new_order<!-- raw HTML omitted --><code>[newpos] = oldpos</code>. It must have<br />
+        <div class='inline'><p>an array of integers mapping the new
+position of each child to its old position before the re-ordering,
+i.e. <!-- raw HTML omitted -->new_order<!-- raw HTML omitted --><code>[newpos] = oldpos</code>. It must have
 exactly as many items as the list store’s length.</p>
 </div>
       
@@ -1572,12 +1572,12 @@ exactly as many items as the list store’s length.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the value of one or more cells in the row referenced by <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.<br />
-The variable argument list should contain integer column numbers,<br />
-each column number followed by the value to be set.<br />
-The list is terminated by a -1. For example, to set column 0 with type<br />
+    <p>Sets the value of one or more cells in the row referenced by <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.
+The variable argument list should contain integer column numbers,
+each column number followed by the value to be set.
+The list is terminated by a -1. For example, to set column 0 with type
 %G_TYPE_STRING to “Foo”, you would write <code>gtk_list_store_set (store, iter, 0, &quot;Foo&quot;, -1)</code>.</p>
-<p>The value will be referenced by the store if it is a %G_TYPE_OBJECT, and it<br />
+<p>The value will be referenced by the store if it is a %G_TYPE_OBJECT, and it
 will be copied if it is a %G_TYPE_STRING or %G_TYPE_BOXED.</p>
 
 
@@ -1648,10 +1648,10 @@ will be copied if it is a %G_TYPE_STRING or %G_TYPE_BOXED.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the types of the columns of a list store.</p>
-<p>This function is meant primarily for objects that inherit<br />
-from <code>GtkListStore</code>, and should only be used when constructing<br />
+<p>This function is meant primarily for objects that inherit
+from <code>GtkListStore</code>, and should only be used when constructing
 a new instance.</p>
-<p>This function cannot be called after a row has been added, or<br />
+<p>This function cannot be called after a row has been added, or
 a method on the <code>GtkTreeModel</code> interface is called.</p>
 
 
@@ -1721,7 +1721,7 @@ a method on the <code>GtkTreeModel</code> interface is called.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>See gtk_list_store_set(); this version takes a va_list for use by language<br />
+    <p>See gtk_list_store_set(); this version takes a va_list for use by language
 bindings.</p>
 
 
@@ -1791,8 +1791,8 @@ bindings.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets the data in the cell specified by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> and <!-- raw HTML omitted -->column<!-- raw HTML omitted -->.<br />
-The type of <!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be convertible to the type of the<br />
+    <p>Sets the data in the cell specified by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> and <!-- raw HTML omitted -->column<!-- raw HTML omitted -->.
+The type of <!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be convertible to the type of the
 column.</p>
 
 
@@ -1877,10 +1877,10 @@ column.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A variant of gtk_list_store_set_valist() which<br />
-takes the columns and values as two arrays, instead of<br />
-varargs. This function is mainly intended for<br />
-language-bindings and in case the number of columns to<br />
+    <p>A variant of gtk_list_store_set_valist() which
+takes the columns and values as two arrays, instead of
+varargs. This function is mainly intended for
+language-bindings and in case the number of columns to
 change is not known until run-time.</p>
 
 
@@ -1980,7 +1980,7 @@ change is not known until run-time.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Swaps <!-- raw HTML omitted -->a<!-- raw HTML omitted --> and <!-- raw HTML omitted -->b<!-- raw HTML omitted --> in <!-- raw HTML omitted -->store<!-- raw HTML omitted -->. Note that this function only works with<br />
+    <p>Swaps <!-- raw HTML omitted -->a<!-- raw HTML omitted --> and <!-- raw HTML omitted -->b<!-- raw HTML omitted --> in <!-- raw HTML omitted -->store<!-- raw HTML omitted -->. Note that this function only works with
 unsorted stores.</p>
 
 
@@ -2046,7 +2046,7 @@ unsorted stores.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

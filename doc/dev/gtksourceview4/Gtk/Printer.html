@@ -105,11 +105,11 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Represents a printer.</p>
-<p>You only need to deal directly with printers if you use the<br />
+<p>You only need to deal directly with printers if you use the
 non-portable [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintUnixDialog] API.</p>
-<p>A <code>GtkPrinter</code> allows to get status information about the printer,<br />
-such as its description, its location, the number of queued jobs,<br />
-etc. Most importantly, a <code>GtkPrinter</code> object can be used to create<br />
+<p>A <code>GtkPrinter</code> allows to get status information about the printer,
+such as its description, its location, the number of queued jobs,
+etc. Most importantly, a <code>GtkPrinter</code> object can be used to create
 a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintJob] object, which lets you print to the printer.</p>
 
 
@@ -1234,7 +1234,7 @@ a [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintJob] object, 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the printer accepts input in<br />
+    <p>Returns whether the printer accepts input in
 PDF format.</p>
 
 
@@ -1380,7 +1380,7 @@ PDF format.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the printer accepts input in<br />
+    <p>Returns whether the printer accepts input in
 PostScript format.</p>
 
 
@@ -1633,11 +1633,11 @@ PostScript format.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the printer’s capabilities.</p>
-<p>This is useful when you’re using <code>GtkPrintUnixDialog</code>’s<br />
-manual-capabilities setting and need to know which settings<br />
+<p>This is useful when you’re using <code>GtkPrintUnixDialog</code>’s
+manual-capabilities setting and need to know which settings
 the printer can handle and which you must handle yourself.</p>
-<p>This will return 0 unless the printer’s details are<br />
-available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and<br />
+<p>This will return 0 unless the printer’s details are
+available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.request_details].</p>
 
 
@@ -1714,7 +1714,7 @@ available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Prin
       
       
         &mdash;
-        <div class='inline'><p>0 if the printer match, a negative value if <!-- raw HTML omitted -->a<!-- raw HTML omitted --> &lt; <!-- raw HTML omitted -->b<!-- raw HTML omitted -->,<br />
+        <div class='inline'><p>0 if the printer match, a negative value if <!-- raw HTML omitted -->a<!-- raw HTML omitted --> &lt; <!-- raw HTML omitted -->b<!-- raw HTML omitted -->,
 or a positive value if <!-- raw HTML omitted -->a<!-- raw HTML omitted --> &gt; <!-- raw HTML omitted -->b<!-- raw HTML omitted --></p>
 </div>
       
@@ -1754,7 +1754,7 @@ or a positive value if <!-- raw HTML omitted -->a<!-- raw HTML omitted --> &gt; 
       
       
         &mdash;
-        <div class='inline'><p>a newly allocated <code>GtkPageSetup</code> with default page size<br />
+        <div class='inline'><p>a newly allocated <code>GtkPageSetup</code> with default page size
 of the printer.</p>
 </div>
       
@@ -1816,10 +1816,10 @@ of the printer.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieve the hard margins of <!-- raw HTML omitted -->printer<!-- raw HTML omitted -->.</p>
-<p>These are the margins that define the area at the borders<br />
+<p>These are the margins that define the area at the borders
 of the paper that the printer cannot print to.</p>
-<p>Note: This will not succeed unless the printer’s details are<br />
-available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and<br />
+<p>Note: This will not succeed unless the printer’s details are
+available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.request_details].</p>
 
 
@@ -1924,10 +1924,10 @@ available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Prin
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieve the hard margins of <!-- raw HTML omitted -->printer<!-- raw HTML omitted --> for <!-- raw HTML omitted -->paper_size<!-- raw HTML omitted -->.</p>
-<p>These are the margins that define the area at the borders<br />
+<p>These are the margins that define the area at the borders
 of the paper that the printer cannot print to.</p>
-<p>Note: This will not succeed unless the printer’s details are<br />
-available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and<br />
+<p>Note: This will not succeed unless the printer’s details are
+available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.request_details].</p>
 
 
@@ -2230,7 +2230,7 @@ available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Prin
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the printer is currently active (i.e.<br />
+    <p>Returns whether the printer is currently active (i.e.
 accepts new jobs).</p>
 
 
@@ -2310,7 +2310,7 @@ accepts new jobs).</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns whether the printer is currently paused.</p>
-<p>A paused printer still accepts jobs, but it is not<br />
+<p>A paused printer still accepts jobs, but it is not
 printing them.</p>
 
 
@@ -2350,8 +2350,8 @@ printing them.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the printer is virtual (i.e. does not<br />
-represent actual printer hardware, but something like<br />
+    <p>Returns whether the printer is virtual (i.e. does not
+represent actual printer hardware, but something like
 a CUPS class).</p>
 
 
@@ -2604,8 +2604,8 @@ a CUPS class).</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Lists all the paper sizes <!-- raw HTML omitted -->printer<!-- raw HTML omitted --> supports.</p>
-<p>This will return and empty list unless the printer’s details<br />
-are available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and<br />
+<p>This will return and empty list unless the printer’s details
+are available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.has_details] and
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer.request_details].</p>
 
 
@@ -2624,7 +2624,7 @@ are available, see [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.
       
       
         &mdash;
-        <div class='inline'><p>a newly<br />
+        <div class='inline'><p>a newly
 allocated list of newly allocated <code>GtkPageSetup</code>s.</p>
 </div>
       
@@ -2859,7 +2859,7 @@ allocated list of newly allocated <code>GtkPageSetup</code>s.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>true if this printer is paused.</p>
-<p>A paused printer still accepts jobs, but it does<br />
+<p>A paused printer still accepts jobs, but it does
 not print them.</p>
 
 
@@ -2928,7 +2928,7 @@ not print them.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>true if this printer is paused.</p>
-<p>A paused printer still accepts jobs, but it does<br />
+<p>A paused printer still accepts jobs, but it does
 not print them.</p>
 
 
@@ -2969,8 +2969,8 @@ not print them.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Requests the printer details.</p>
-<p>When the details are available, the<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer::details-acquired] signal<br />
+<p>When the details are available, the
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Printer::details-acquired] signal
 will be emitted on <!-- raw HTML omitted -->printer<!-- raw HTML omitted -->.</p>
 
 
@@ -3108,7 +3108,7 @@ will be emitted on <!-- raw HTML omitted -->printer<!-- raw HTML omitted -->.</p
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

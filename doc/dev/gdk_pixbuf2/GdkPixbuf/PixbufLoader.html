@@ -343,17 +343,17 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new pixbuf loader object that always attempts to parse<br />
-image data as if it were an image of type <!-- raw HTML omitted -->image_type<!-- raw HTML omitted -->, instead of<br />
+    <p>Creates a new pixbuf loader object that always attempts to parse
+image data as if it were an image of type <!-- raw HTML omitted -->image_type<!-- raw HTML omitted -->, instead of
 identifying the type automatically.</p>
-<p>This function is useful if you want an error if the image isn't the<br />
-expected type; for loading image formats that can't be reliably<br />
-identified by looking at the data; or if the user manually forces<br />
+<p>This function is useful if you want an error if the image isn't the
+expected type; for loading image formats that can't be reliably
+identified by looking at the data; or if the user manually forces
 a specific type.</p>
-<p>The list of supported image formats depends on what image loaders<br />
-are installed, but typically &quot;png&quot;, &quot;jpeg&quot;, &quot;gif&quot;, &quot;tiff&quot; and<br />
-&quot;xpm&quot; are among the supported formats. To obtain the full list of<br />
-supported image formats, call gdk_pixbuf_format_get_name() on each<br />
+<p>The list of supported image formats depends on what image loaders
+are installed, but typically &quot;png&quot;, &quot;jpeg&quot;, &quot;gif&quot;, &quot;tiff&quot; and
+&quot;xpm&quot; are among the supported formats. To obtain the full list of
+supported image formats, call gdk_pixbuf_format_get_name() on each
 of the Gdk::PixbufFormat structs returned by gdk_pixbuf_get_formats().</p>
 
 
@@ -403,10 +403,10 @@ of the Gdk::PixbufFormat structs returned by gdk_pixbuf_get_formats().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Queries the Gdk::PixbufAnimation that a pixbuf loader is currently creating.</p>
-<p>In general it only makes sense to call this function after the<br />
-[signal<!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted -->.PixbufLoader::area-prepared] signal has been emitted by<br />
+<p>In general it only makes sense to call this function after the
+[signal<!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted -->.PixbufLoader::area-prepared] signal has been emitted by
 the loader.</p>
-<p>If the loader doesn't have enough bytes yet, and hasn't emitted the <code>area-prepared</code><br />
+<p>If the loader doesn't have enough bytes yet, and hasn't emitted the <code>area-prepared</code>
 signal, this function will return <code>NULL</code>.</p>
 
 
@@ -425,7 +425,7 @@ signal, this function will return <code>NULL</code>.</p>
       
       
         &mdash;
-        <div class='inline'><p>The animation that the loader is<br />
+        <div class='inline'><p>The animation that the loader is
 currently loading</p>
 </div>
       
@@ -447,16 +447,16 @@ currently loading</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Informs a pixbuf loader that no further writes with<br />
-gdk_pixbuf_loader_write() will occur, so that it can free its<br />
+    <p>Informs a pixbuf loader that no further writes with
+gdk_pixbuf_loader_write() will occur, so that it can free its
 internal loading structures.</p>
-<p>This function also tries to parse any data that hasn't yet been parsed;<br />
+<p>This function also tries to parse any data that hasn't yet been parsed;
 if the remaining data is partial or corrupt, an error will be returned.</p>
-<p>If <code>FALSE</code> is returned, <code>error</code> will be set to an error from the<br />
+<p>If <code>FALSE</code> is returned, <code>error</code> will be set to an error from the
 <code>GDK_PIXBUF_ERROR</code> or <code>G_FILE_ERROR</code> domains.</p>
-<p>If you're just cancelling a load rather than expecting it to be finished,<br />
+<p>If you're just cancelling a load rather than expecting it to be finished,
 passing <code>NULL</code> for <code>error</code> to ignore it is reasonable.</p>
-<p>Remember that this function does not release a reference on the loader, so<br />
+<p>Remember that this function does not release a reference on the loader, so
 you will need to explicitly release any reference you hold.</p>
 
 
@@ -475,7 +475,7 @@ you will need to explicitly release any reference you hold.</p>
       
       
         &mdash;
-        <div class='inline'><p><code>TRUE</code> if all image data written so far was successfully<br />
+        <div class='inline'><p><code>TRUE</code> if all image data written so far was successfully
 passed out via the update_area signal</p>
 </div>
       
@@ -497,7 +497,7 @@ passed out via the update_area signal</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains the available information about the format of the<br />
+    <p>Obtains the available information about the format of the
 currently loading image file.</p>
 
 
@@ -570,15 +570,15 @@ currently loading image file.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Queries the Gdk::Pixbuf that a pixbuf loader is currently creating.</p>
-<p>In general it only makes sense to call this function after the<br />
-[signal<!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted -->.PixbufLoader::area-prepared] signal has been<br />
-emitted by the loader; this means that enough data has been read<br />
+<p>In general it only makes sense to call this function after the
+[signal<!-- raw HTML omitted -->GdkPixbuf<!-- raw HTML omitted -->.PixbufLoader::area-prepared] signal has been
+emitted by the loader; this means that enough data has been read
 to know the size of the image that will be allocated.</p>
-<p>If the loader has not received enough data via gdk_pixbuf_loader_write(),<br />
+<p>If the loader has not received enough data via gdk_pixbuf_loader_write(),
 then this function returns <code>NULL</code>.</p>
-<p>The returned pixbuf will be the same in all future calls to the loader,<br />
+<p>The returned pixbuf will be the same in all future calls to the loader,
 so if you want to keep using it, you should acquire a reference to it.</p>
-<p>Additionally, if the loader is an animation, it will return the &quot;static<br />
+<p>Additionally, if the loader is an animation, it will return the &quot;static
 image&quot; of the animation (see gdk_pixbuf_animation_get_static_image()).</p>
 
 
@@ -597,7 +597,7 @@ image&quot; of the animation (see gdk_pixbuf_animation_get_static_image()).</p>
       
       
         &mdash;
-        <div class='inline'><p>The pixbuf that the loader is<br />
+        <div class='inline'><p>The pixbuf that the loader is
 creating</p>
 </div>
       
@@ -620,10 +620,10 @@ creating</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Causes the image to be scaled while it is loaded.</p>
-<p>The desired image size can be determined relative to the original<br />
-size of the image by calling gdk_pixbuf_loader_set_size() from a<br />
+<p>The desired image size can be determined relative to the original
+size of the image by calling gdk_pixbuf_loader_set_size() from a
 signal handler for the ::size-prepared signal.</p>
-<p>Attempts to set the desired image size  are ignored after the<br />
+<p>Attempts to set the desired image size  are ignored after the
 emission of the ::size-prepared signal.</p>
 
 
@@ -745,7 +745,7 @@ emission of the ::size-prepared signal.</p>
       
       
         &mdash;
-        <div class='inline'><p><code>TRUE</code> if the write was successful, or<br />
+        <div class='inline'><p><code>TRUE</code> if the write was successful, or
 <code>FALSE</code> if the loader cannot parse the buffer</p>
 </div>
       
@@ -804,7 +804,7 @@ emission of the ::size-prepared signal.</p>
       
       
         &mdash;
-        <div class='inline'><p><code>TRUE</code> if the write was successful, or <code>FALSE</code> if<br />
+        <div class='inline'><p><code>TRUE</code> if the write was successful, or <code>FALSE</code> if
 the loader cannot parse the buffer</p>
 </div>
       
@@ -822,7 +822,7 @@ the loader cannot parse the buffer</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

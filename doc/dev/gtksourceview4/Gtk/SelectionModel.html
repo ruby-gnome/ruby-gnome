@@ -89,34 +89,34 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>An interface that adds support for selection to list models.</p>
-<p>This support is then used by widgets using list models to add the ability<br />
+<p>This support is then used by widgets using list models to add the ability
 to select and unselect various items.</p>
-<p>GTK provides default implementations of the most common selection modes such<br />
-as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SingleSelection], so you will only need to implement this<br />
+<p>GTK provides default implementations of the most common selection modes such
+as [class<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SingleSelection], so you will only need to implement this
 interface if you want detailed control about how selections should be handled.</p>
-<p>A <code>GtkSelectionModel</code> supports a single boolean per item indicating if an item is<br />
-selected or not. This can be queried via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.is_selected].<br />
-When the selected state of one or more items changes, the model will emit the<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed] signal by calling the<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.selection_changed] function. The positions given<br />
-in that signal may have their selection state changed, though that is not a<br />
-requirement. If new items added to the model via the<br />
-[signal<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ListModel::items-changed] signal are selected or not is up to the<br />
+<p>A <code>GtkSelectionModel</code> supports a single boolean per item indicating if an item is
+selected or not. This can be queried via [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.is_selected].
+When the selected state of one or more items changes, the model will emit the
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed] signal by calling the
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.selection_changed] function. The positions given
+in that signal may have their selection state changed, though that is not a
+requirement. If new items added to the model via the
+[signal<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ListModel::items-changed] signal are selected or not is up to the
 implementation.</p>
-<p>Note that items added via [signal<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ListModel::items-changed] may already<br />
-be selected and no [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed] will be<br />
-emitted for them. So to track which items are selected, it is necessary to<br />
+<p>Note that items added via [signal<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.ListModel::items-changed] may already
+be selected and no [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed] will be
+emitted for them. So to track which items are selected, it is necessary to
 listen to both signals.</p>
-<p>Additionally, the interface can expose functionality to select and unselect<br />
-items. If these functions are implemented, GTK's list widgets will allow users<br />
-to select and unselect items. However, <code>GtkSelectionModel</code>s are free to only<br />
-implement them partially or not at all. In that case the widgets will not<br />
+<p>Additionally, the interface can expose functionality to select and unselect
+items. If these functions are implemented, GTK's list widgets will allow users
+to select and unselect items. However, <code>GtkSelectionModel</code>s are free to only
+implement them partially or not at all. In that case the widgets will not
 support the unimplemented operations.</p>
-<p>When selecting or unselecting is supported by a model, the return values of<br />
-the selection functions do <em>not</em> indicate if selection or unselection happened.<br />
-They are only meant to indicate complete failure, like when this mode of<br />
+<p>When selecting or unselecting is supported by a model, the return values of
+the selection functions do <em>not</em> indicate if selection or unselection happened.
+They are only meant to indicate complete failure, like when this mode of
 selecting is not supported by the model.</p>
-<p>Selections may happen asynchronously, so the only reliable way to find out<br />
+<p>Selections may happen asynchronously, so the only reliable way to find out
 when an item was selected is to listen to the signals that indicate selection.</p>
 
 
@@ -415,10 +415,10 @@ when an item was selected is to listen to the signals that indicate selection.</
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the set of selected items in a range.</p>
-<p>This function is an optimization for<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.get_selection] when you are only<br />
-interested in part of the model's selected state. A common use<br />
-case is in response to the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed]<br />
+<p>This function is an optimization for
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.get_selection] when you are only
+interested in part of the model's selected state. A common use
+case is in response to the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed]
 signal.</p>
 
 
@@ -471,8 +471,8 @@ signal.</p>
       
       
         &mdash;
-        <div class='inline'><p>A <code>GtkBitset</code> that matches the selection state<br />
-for the given range with all other values being undefined.<br />
+        <div class='inline'><p>A <code>GtkBitset</code> that matches the selection state
+for the given range with all other values being undefined.
 The bitset must not be modified.</p>
 </div>
       
@@ -570,7 +570,7 @@ The bitset must not be modified.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
 tried. This does not mean that all items are now selected.</p>
 </div>
       
@@ -644,7 +644,7 @@ tried. This does not mean that all items are now selected.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
 tried. This does not mean the item was selected.</p>
 </div>
       
@@ -733,7 +733,7 @@ tried. This does not mean the item was selected.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
 tried. This does not mean the range was selected.</p>
 </div>
       
@@ -756,8 +756,8 @@ tried. This does not mean the range was selected.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the set containing all currently selected items in the model.</p>
-<p>This function may be slow, so if you are only interested in single item,<br />
-consider using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.is_selected] or if you are only<br />
+<p>This function may be slow, so if you are only interested in single item,
+consider using [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.is_selected] or if you are only
 interested in a few, consider [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel.get_selection_in_range].</p>
 
 
@@ -776,8 +776,8 @@ interested in a few, consider [method<!-- raw HTML omitted -->Gtk<!-- raw HTML o
       
       
         &mdash;
-        <div class='inline'><p>a <code>GtkBitset</code> containing all the values currently<br />
-selected in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. If no items are selected, the bitset is empty.<br />
+        <div class='inline'><p>a <code>GtkBitset</code> containing all the values currently
+selected in <!-- raw HTML omitted -->model<!-- raw HTML omitted -->. If no items are selected, the bitset is empty.
 The bitset must not be modified.</p>
 </div>
       
@@ -800,7 +800,7 @@ The bitset must not be modified.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Helper function for implementations of <code>GtkSelectionModel</code>.</p>
-<p>Call this when the selection changes to emit the<br />
+<p>Call this when the selection changes to emit the
 [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.SelectionModel::selection-changed] signal.</p>
 
 
@@ -871,14 +871,14 @@ The bitset must not be modified.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Make selection changes.</p>
-<p>This is the most advanced selection updating method that allows<br />
-the most fine-grained control over selection changes. If you can,<br />
-you should try the simpler versions, as implementations are more<br />
+<p>This is the most advanced selection updating method that allows
+the most fine-grained control over selection changes. If you can,
+you should try the simpler versions, as implementations are more
 likely to implement support for those.</p>
-<p>Requests that the selection state of all positions set in <!-- raw HTML omitted -->mask<!-- raw HTML omitted --><br />
+<p>Requests that the selection state of all positions set in <!-- raw HTML omitted -->mask<!-- raw HTML omitted -->
 be updated to the respective value in the <!-- raw HTML omitted -->selected<!-- raw HTML omitted --> bitmask.</p>
 <p>In pseudocode, it would look something like this:</p>
-<pre class="code c"><code class="c">for (i = 0; i &lt; n_items; i++)
+<pre class="code language-c"><code class="language-c">for (i = 0; i &lt; n_items; i++)
   {
     // don&#39;t change values not in the mask
     if (!gtk_bitset_contains (mask, i))
@@ -894,8 +894,8 @@ gtk_selection_model_selection_changed (model,
                                        first_changed_item,
                                        n_changed_items);
 </code></pre>
-<p><!-- raw HTML omitted -->mask<!-- raw HTML omitted --> and <!-- raw HTML omitted -->selected<!-- raw HTML omitted --> must not be modified. They may refer to the<br />
-same bitset, which would mean that every item in the set should<br />
+<p><!-- raw HTML omitted -->mask<!-- raw HTML omitted --> and <!-- raw HTML omitted -->selected<!-- raw HTML omitted --> must not be modified. They may refer to the
+same bitset, which would mean that every item in the set should
 be selected.</p>
 
 
@@ -948,8 +948,8 @@ be selected.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
-tried. This does not mean that all items were updated according<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
+tried. This does not mean that all items were updated according
 to the inputs.</p>
 </div>
       
@@ -989,7 +989,7 @@ to the inputs.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
 tried. This does not mean that all items are now unselected.</p>
 </div>
       
@@ -1048,7 +1048,7 @@ tried. This does not mean that all items are now unselected.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
 tried. This does not mean the item was unselected.</p>
 </div>
       
@@ -1122,7 +1122,7 @@ tried. This does not mean the item was unselected.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if this action was supported and no fallback should be<br />
+        <div class='inline'><p>true if this action was supported and no fallback should be
 tried. This does not mean the range was unselected.</p>
 </div>
       
@@ -1140,7 +1140,7 @@ tried. This does not mean the range was unselected.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -708,10 +708,10 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Appends a new row to <!-- raw HTML omitted -->tree_store<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is non-nil, then it will append the new row after the last<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is non-nil, then it will append the new row after the last
 child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, otherwise it will append a row to the top level.</p>
-<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row will<br />
-be empty after this function is called. To fill in values, you need to call<br />
+<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row will
+be empty after this function is called. To fill in values, you need to call
 gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 
 
@@ -817,12 +817,12 @@ gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new row at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>If parent is non-nil, then the row will be made a child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->.<br />
+<p>If parent is non-nil, then the row will be made a child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->.
 Otherwise, the row will be created at the toplevel.</p>
-<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is <code>-1</code> or is larger than the number of rows at that level,<br />
+<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is <code>-1</code> or is larger than the number of rows at that level,
 then the new row will be inserted to the end of the list.</p>
-<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row<br />
-will be empty after this function is called. To fill in values, you<br />
+<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row
+will be empty after this function is called. To fill in values, you
 need to call gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 
 
@@ -909,12 +909,12 @@ need to call gtk_tree_store_set() or gtk_tree_store_set_value().</p>
   <div class="discussion">
     <p>Inserts a new row after <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->.</p>
 <p>If <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is nil, then the row will be prepended to <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->’s children.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> and <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> are nil, then the row will be prepended to the<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> and <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> are nil, then the row will be prepended to the
 toplevel.</p>
-<p>If both <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> and <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> are set, then <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> must be the parent<br />
+<p>If both <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> and <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> are set, then <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> must be the parent
 of <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->. When <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is set, <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is optional.</p>
-<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row will<br />
-be empty after this function is called. To fill in values, you need to call<br />
+<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row will
+be empty after this function is called. To fill in values, you need to call
 gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 
 
@@ -1001,12 +1001,12 @@ gtk_tree_store_set() or gtk_tree_store_set_value().</p>
   <div class="discussion">
     <p>Inserts a new row before <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->.</p>
 <p>If <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is nil, then the row will be appended to <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->’s children.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> and <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> are nil, then the row will be appended to the<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> and <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> are nil, then the row will be appended to the
 toplevel.</p>
-<p>If both <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> and <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> are set, then <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> must be the parent<br />
+<p>If both <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> and <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> are set, then <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> must be the parent
 of <!-- raw HTML omitted -->sibling<!-- raw HTML omitted -->. When <!-- raw HTML omitted -->sibling<!-- raw HTML omitted --> is set, <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is optional.</p>
-<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row will<br />
-be empty after this function is called. To fill in values, you need to call<br />
+<p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this new row. The row will
+be empty after this function is called. To fill in values, you need to call
 gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 
 
@@ -1093,21 +1093,21 @@ gtk_tree_store_set() or gtk_tree_store_set_value().</p>
   <div class="discussion">
     <p>Creates a new row at the given <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
 <p>The <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> parameter will be changed to point to this  new row.</p>
-<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the number of rows on the list, then<br />
-the new row will be appended to the list. The row will be filled with<br />
+<p>If <!-- raw HTML omitted -->position<!-- raw HTML omitted --> is -1, or larger than the number of rows on the list, then
+the new row will be appended to the list. The row will be filled with
 the values given to this function.</p>
 <p>Calling</p>
 <pre class="code ruby"><code class="ruby">gtk_tree_store_insert_with_values (tree_store, iter, position, ...)
 </code></pre>
 <p>has the same effect as calling</p>
-<pre class="code c"><code class="c">gtk_tree_store_insert (tree_store, iter, position);
+<pre class="code language-c"><code class="language-c">gtk_tree_store_insert (tree_store, iter, position);
 gtk_tree_store_set (tree_store, iter, ...);
 </code></pre>
-<p>with the different that the former will only emit a row_inserted signal,<br />
-while the latter will emit row_inserted, row_changed and if the tree store<br />
+<p>with the different that the former will only emit a row_inserted signal,
+while the latter will emit row_inserted, row_changed and if the tree store
 is sorted, rows_reordered.</p>
-<p>Since emitting the rows_reordered signal repeatedly can affect the<br />
-performance of the program, gtk_tree_store_insert_with_values() should<br />
+<p>Since emitting the rows_reordered signal repeatedly can affect the
+performance of the program, gtk_tree_store_insert_with_values() should
 generally be preferred when inserting rows in a sorted tree store.</p>
 
 
@@ -1207,7 +1207,7 @@ generally be preferred when inserting rows in a sorted tree store.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A variant of gtk_tree_store_insert_with_values() which takes<br />
+    <p>A variant of gtk_tree_store_insert_with_values() which takes
 the columns and values as two arrays, instead of varargs.</p>
 <p>This function is mainly intended for language bindings.</p>
 
@@ -1412,7 +1412,7 @@ the columns and values as two arrays, instead of varargs.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the depth of the position pointed by the iterator</p>
-<p>The depth will be 0 for anything on the root level, 1 for anything down<br />
+<p>The depth will be 0 for anything on the root level, 1 for anything down
 a level, etc.</p>
 
 
@@ -1472,7 +1472,7 @@ a level, etc.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Checks if the given iter is a valid iter for this <code>GtkTreeStore</code>.</p>
-<p>This function is slow. Only use it for debugging and/or testing<br />
+<p>This function is slow. Only use it for debugging and/or testing
 purposes.</p>
 
 
@@ -1676,10 +1676,10 @@ purposes.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Prepends a new row to <!-- raw HTML omitted -->tree_store<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is non-nil, then it will prepend the new row before the first<br />
-child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, otherwise it will prepend a row to the top level. The<br />
-<code>iter</code> parameter will be changed to point to this new row.  The row will<br />
-be empty after this function is called. To fill in values, you need to<br />
+<p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is non-nil, then it will prepend the new row before the first
+child of <!-- raw HTML omitted -->parent<!-- raw HTML omitted -->, otherwise it will prepend a row to the top level. The
+<code>iter</code> parameter will be changed to point to this new row.  The row will
+be empty after this function is called. To fill in values, you need to
 call gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 
 
@@ -1750,7 +1750,7 @@ call gtk_tree_store_set() or gtk_tree_store_set_value().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Removes <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> from <!-- raw HTML omitted -->tree_store<!-- raw HTML omitted -->.</p>
-<p>After being removed, <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> is set to the next valid row at that level, or<br />
+<p>After being removed, <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> is set to the next valid row at that level, or
 invalidated if it previously pointed to the last one.</p>
 
 
@@ -1809,7 +1809,7 @@ invalidated if it previously pointed to the last one.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Reorders the children of <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> in <!-- raw HTML omitted -->tree_store<!-- raw HTML omitted --> to follow the order<br />
+    <p>Reorders the children of <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> in <!-- raw HTML omitted -->tree_store<!-- raw HTML omitted --> to follow the order
 indicated by <!-- raw HTML omitted -->new_order<!-- raw HTML omitted -->.</p>
 <p>Note that this function only works with unsorted stores.</p>
 
@@ -1845,8 +1845,8 @@ indicated by <!-- raw HTML omitted -->new_order<!-- raw HTML omitted -->.</p>
       
       
         &mdash;
-        <div class='inline'><p>an array of integers mapping the new position<br />
-of each child to its old position before the re-ordering,<br />
+        <div class='inline'><p>an array of integers mapping the new position
+of each child to its old position before the re-ordering,
 i.e. <code>new_order[newpos] = oldpos</code></p>
 </div>
       
@@ -1883,14 +1883,14 @@ i.e. <code>new_order[newpos] = oldpos</code></p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the value of one or more cells in the row referenced by <!-- raw HTML omitted -->iter<!-- raw HTML omitted -->.</p>
-<p>The variable argument list should contain integer column numbers,<br />
+<p>The variable argument list should contain integer column numbers,
 each column number followed by the value to be set.</p>
 <p>The list is terminated by a value of <code>-1</code>.</p>
-<p>For example, to set column 0 with type <code>G_TYPE_STRING</code> to “Foo”, you would<br />
+<p>For example, to set column 0 with type <code>G_TYPE_STRING</code> to “Foo”, you would
 write</p>
-<pre class="code c"><code class="c">gtk_tree_store_set (store, iter, 0, &quot;Foo&quot;, -1);
+<pre class="code language-c"><code class="language-c">gtk_tree_store_set (store, iter, 0, &quot;Foo&quot;, -1);
 </code></pre>
-<p>The value will be referenced by the store if it is a <code>G_TYPE_OBJECT</code>, and it<br />
+<p>The value will be referenced by the store if it is a <code>G_TYPE_OBJECT</code>, and it
 will be copied if it is a <code>G_TYPE_STRING</code> or <code>G_TYPE_BOXED</code>.</p>
 
 
@@ -1961,11 +1961,11 @@ will be copied if it is a <code>G_TYPE_STRING</code> or <code>G_TYPE_BOXED</code
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the type of the columns in a tree store.</p>
-<p>This function is meant primarily for types that inherit from<br />
-<code>GtkTreeStore</code>, and should only be used when constructing a new<br />
+<p>This function is meant primarily for types that inherit from
+<code>GtkTreeStore</code>, and should only be used when constructing a new
 <code>GtkTreeStore</code>.</p>
-<p>This functions cannot be called after a row has been added,<br />
-or a method on the <code>GtkTreeModel</code> interface is called on the<br />
+<p>This functions cannot be called after a row has been added,
+or a method on the <code>GtkTreeModel</code> interface is called on the
 tree store.</p>
 
 
@@ -2105,7 +2105,7 @@ tree store.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the data in the cell specified by <!-- raw HTML omitted -->iter<!-- raw HTML omitted --> and <!-- raw HTML omitted -->column<!-- raw HTML omitted -->.</p>
-<p>The type of <!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be convertible to the type of the<br />
+<p>The type of <!-- raw HTML omitted -->value<!-- raw HTML omitted --> must be convertible to the type of the
 column.</p>
 
 
@@ -2190,10 +2190,10 @@ column.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>A variant of gtk_tree_store_set_valist() which takes<br />
-the columns and values as two arrays, instead of using variadic<br />
+    <p>A variant of gtk_tree_store_set_valist() which takes
+the columns and values as two arrays, instead of using variadic
 arguments.</p>
-<p>This function is mainly intended for language bindings or in case<br />
+<p>This function is mainly intended for language bindings or in case
 the number of columns to change is not known until run-time.</p>
 
 
@@ -2359,7 +2359,7 @@ the number of columns to change is not known until run-time.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

@@ -354,15 +354,15 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new GSocket::Connectable for connecting to the local host<br />
-over a loopback connection to the given <!-- raw HTML omitted -->port<!-- raw HTML omitted -->. This is intended for<br />
-use in connecting to local services which may be running on IPv4 or<br />
+    <p>Creates a new GSocket::Connectable for connecting to the local host
+over a loopback connection to the given <!-- raw HTML omitted -->port<!-- raw HTML omitted -->. This is intended for
+use in connecting to local services which may be running on IPv4 or
 IPv6.</p>
-<p>The connectable will return IPv4 and IPv6 loopback addresses,<br />
-regardless of how the host resolves <code>localhost</code>. By contrast,<br />
-g_network_address_new() will often only return an IPv4 address when<br />
+<p>The connectable will return IPv4 and IPv6 loopback addresses,
+regardless of how the host resolves <code>localhost</code>. By contrast,
+g_network_address_new() will often only return an IPv4 address when
 resolving <code>localhost</code>, and an IPv6 address for <code>localhost6</code>.</p>
-<p>g_network_address_get_hostname() will always return <code>localhost</code> for<br />
+<p>g_network_address_get_hostname() will always return <code>localhost</code> for
 a GNetwork::Address created with this constructor.</p>
 
 
@@ -411,22 +411,22 @@ a GNetwork::Address created with this constructor.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new GSocket::Connectable for connecting to the given<br />
-<!-- raw HTML omitted -->hostname<!-- raw HTML omitted --> and <!-- raw HTML omitted -->port<!-- raw HTML omitted -->. May fail and return nil in case<br />
+    <p>Creates a new GSocket::Connectable for connecting to the given
+<!-- raw HTML omitted -->hostname<!-- raw HTML omitted --> and <!-- raw HTML omitted -->port<!-- raw HTML omitted -->. May fail and return nil in case
 parsing <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> fails.</p>
-<p><!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> may be in any of a number of recognised formats; an IPv6<br />
-address, an IPv4 address, or a domain name (in which case a DNS<br />
-lookup is performed). Quoting with [] is supported for all address<br />
-types. A port override may be specified in the usual way with a<br />
+<p><!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> may be in any of a number of recognised formats; an IPv6
+address, an IPv4 address, or a domain name (in which case a DNS
+lookup is performed). Quoting with [] is supported for all address
+types. A port override may be specified in the usual way with a
 colon.</p>
-<p>If no port is specified in <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> then <!-- raw HTML omitted -->default_port<!-- raw HTML omitted --> will be<br />
+<p>If no port is specified in <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> then <!-- raw HTML omitted -->default_port<!-- raw HTML omitted --> will be
 used as the port number to connect to.</p>
-<p>In general, <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> is expected to be provided by the user<br />
-(allowing them to give the hostname, and a port override if necessary)<br />
+<p>In general, <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> is expected to be provided by the user
+(allowing them to give the hostname, and a port override if necessary)
 and <!-- raw HTML omitted -->default_port<!-- raw HTML omitted --> is expected to be provided by the application.</p>
-<p>(The port component of <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> can also be specified as a<br />
-service name rather than as a numeric port, but this functionality<br />
-is deprecated, because it depends on the contents of /etc/services,<br />
+<p>(The port component of <!-- raw HTML omitted -->host_and_port<!-- raw HTML omitted --> can also be specified as a
+service name rather than as a numeric port, but this functionality
+is deprecated, because it depends on the contents of /etc/services,
 which is generally quite sparse on platforms other than Linux.)</p>
 
 
@@ -479,7 +479,7 @@ which is generally quite sparse on platforms other than Linux.)</p>
       
       
         &mdash;
-        <div class='inline'><p>the new<br />
+        <div class='inline'><p>the new
 GNetwork::Address, or nil on error</p>
 </div>
       
@@ -501,10 +501,10 @@ GNetwork::Address, or nil on error</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new GSocket::Connectable for connecting to the given<br />
+    <p>Creates a new GSocket::Connectable for connecting to the given
 <!-- raw HTML omitted -->uri<!-- raw HTML omitted -->. May fail and return nil in case parsing <!-- raw HTML omitted -->uri<!-- raw HTML omitted --> fails.</p>
-<p>Using this rather than g_network_address_new() or<br />
-g_network_address_parse() allows GSocket::Client to determine<br />
+<p>Using this rather than g_network_address_new() or
+g_network_address_parse() allows GSocket::Client to determine
 when to use application-specific proxy protocols.</p>
 
 
@@ -557,7 +557,7 @@ when to use application-specific proxy protocols.</p>
       
       
         &mdash;
-        <div class='inline'><p>the new<br />
+        <div class='inline'><p>the new
 GNetwork::Address, or nil on error</p>
 </div>
       
@@ -899,7 +899,7 @@ GNetwork::Address, or nil on error</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

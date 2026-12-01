@@ -96,16 +96,16 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Copyright (C) 2017  Ruby-GNOME2 Project Team</p>
-<p>This library is free software; you can redistribute it and/or<br />
-modify it under the terms of the GNU Lesser General Public<br />
-License as published by the Free Software Foundation; either<br />
+<p>This library is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
 version 2.1 of the License, or (at your option) any later version.</p>
-<p>This library is distributed in the hope that it will be useful,<br />
-but WITHOUT ANY WARRANTY; without even the implied warranty of<br />
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU<br />
+<p>This library is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 Lesser General Public License for more details.</p>
-<p>You should have received a copy of the GNU Lesser General Public<br />
-License along with this library; if not, write to the Free Software<br />
+<p>You should have received a copy of the GNU Lesser General Public
+License along with this library; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</p>
 
 
@@ -139,7 +139,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA</
           <div class="docstring">
   <div class="discussion">
     <p>Defines all possible DND actions.</p>
-<p>This can be used in [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Drop.status] messages when any drop<br />
+<p>This can be used in [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Drop.status] messages when any drop
 can be accepted or a more specific drop method is not yet known.</p>
 
 
@@ -170,7 +170,7 @@ can be accepted or a more specific drop method is not yet known.</p>
         <dt id="BUTTON_PRIMARY-constant" class="">BUTTON_PRIMARY =
           <div class="docstring">
   <div class="discussion">
-    <p>The primary button. This is typically the left mouse button, or the<br />
+    <p>The primary button. This is typically the left mouse button, or the
 right button in a left-handed setup.</p>
 
 
@@ -186,7 +186,7 @@ right button in a left-handed setup.</p>
         <dt id="BUTTON_SECONDARY-constant" class="">BUTTON_SECONDARY =
           <div class="docstring">
   <div class="discussion">
-    <p>The secondary button. This is typically the right mouse button, or the<br />
+    <p>The secondary button. This is typically the right mouse button, or the
 left button in a left-handed setup.</p>
 
 
@@ -217,7 +217,7 @@ left button in a left-handed setup.</p>
         <dt id="EVENT_PROPAGATE-constant" class="">EVENT_PROPAGATE =
           <div class="docstring">
   <div class="discussion">
-    <p>Use this macro as the return value for continuing the propagation of<br />
+    <p>Use this macro as the return value for continuing the propagation of
 an event handler.</p>
 
 
@@ -233,7 +233,7 @@ an event handler.</p>
         <dt id="EVENT_STOP-constant" class="">EVENT_STOP =
           <div class="docstring">
   <div class="discussion">
-    <p>Use this macro as the return value for stopping the propagation of<br />
+    <p>Use this macro as the return value for stopping the propagation of
 an event handler.</p>
 
 
@@ -12514,7 +12514,7 @@ an event handler.</p>
         <dt id="PRIORITY_REDRAW-constant" class="">PRIORITY_REDRAW =
           <div class="docstring">
   <div class="discussion">
-    <p>This is the priority that the idle handler processing surface updates<br />
+    <p>This is the priority that the idle handler processing surface updates
 is given in the main loop.</p>
 
 
@@ -13850,16 +13850,16 @@ is given in the main loop.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets a list of backends that GDK should try to use.</p>
-<p>This can be useful if your application does not<br />
+<p>This can be useful if your application does not
 work with certain GDK backends.</p>
 <p>By default, GDK tries all included backends.</p>
 <p>For example:</p>
-<pre class="code c"><code class="c">gdk_set_allowed_backends (&quot;wayland,macos,*&quot;);
+<pre class="code language-c"><code class="language-c">gdk_set_allowed_backends (&quot;wayland,macos,*&quot;);
 </code></pre>
-<p>instructs GDK to try the Wayland backend first, followed by the<br />
+<p>instructs GDK to try the Wayland backend first, followed by the
 MacOs backend, and then all others.</p>
-<p>If the <code>GDK_BACKEND</code> environment variable is set, it determines<br />
-what backends are tried in what order, while still respecting the<br />
+<p>If the <code>GDK_BACKEND</code> environment variable is set, it determines
+what backends are tried in what order, while still respecting the
 set of allowed backends that are specified by this function.</p>
 <p>The possible backend names are:</p>
 <ul>
@@ -13870,8 +13870,8 @@ set of allowed backends that are specified by this function.</p>
 <li><code>x11</code></li>
 </ul>
 <p>You can also include a <code>*</code> in the list to try all remaining backends.</p>
-<p>This call must happen prior to functions that open a display, such<br />
-as [func<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Display.open], <code>gtk_init()</code>, or <code>gtk_init_check()</code><br />
+<p>This call must happen prior to functions that open a display, such
+as [func<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Display.open], <code>gtk_init()</code>, or <code>gtk_init_check()</code>
 in order to take effect.</p>
 
 
@@ -13927,17 +13927,17 @@ in order to take effect.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Draws GL content onto a cairo context.</p>
-<p>It takes a render buffer ID (<!-- raw HTML omitted -->source_type<!-- raw HTML omitted --> == GL_RENDERBUFFER) or a texture<br />
-id (<!-- raw HTML omitted -->source_type<!-- raw HTML omitted --> == GL_TEXTURE) and draws it onto <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> with an OVER operation,<br />
-respecting the current clip. The top left corner of the rectangle specified<br />
-by <!-- raw HTML omitted -->x<!-- raw HTML omitted -->, <!-- raw HTML omitted -->y<!-- raw HTML omitted -->, <!-- raw HTML omitted -->width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->height<!-- raw HTML omitted --> will be drawn at the current (0,0) position of<br />
+<p>It takes a render buffer ID (<!-- raw HTML omitted -->source_type<!-- raw HTML omitted --> == GL_RENDERBUFFER) or a texture
+id (<!-- raw HTML omitted -->source_type<!-- raw HTML omitted --> == GL_TEXTURE) and draws it onto <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> with an OVER operation,
+respecting the current clip. The top left corner of the rectangle specified
+by <!-- raw HTML omitted -->x<!-- raw HTML omitted -->, <!-- raw HTML omitted -->y<!-- raw HTML omitted -->, <!-- raw HTML omitted -->width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->height<!-- raw HTML omitted --> will be drawn at the current (0,0) position of
 the <code>cairo_t</code>.</p>
-<p>This will work for <em>all</em> <code>cairo_t</code>, as long as <!-- raw HTML omitted -->surface<!-- raw HTML omitted --> is realized, but the<br />
-fallback implementation that reads back the pixels from the buffer may be<br />
-used in the general case. In the case of direct drawing to a surface with<br />
-no special effects applied to <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> it will however use a more efficient<br />
+<p>This will work for <em>all</em> <code>cairo_t</code>, as long as <!-- raw HTML omitted -->surface<!-- raw HTML omitted --> is realized, but the
+fallback implementation that reads back the pixels from the buffer may be
+used in the general case. In the case of direct drawing to a surface with
+no special effects applied to <!-- raw HTML omitted -->cr<!-- raw HTML omitted --> it will however use a more efficient
 approach.</p>
-<p>For GL_RENDERBUFFER the code will always fall back to software for buffers<br />
+<p>For GL_RENDERBUFFER the code will always fall back to software for buffers
 with alpha components, so make sure you use GL_TEXTURE if using alpha.</p>
 <p>Calling this may change the current GL context.</p>
 
@@ -14251,9 +14251,9 @@ with alpha components, so make sure you use GL_TEXTURE if using alpha.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates region that covers the area where the given<br />
+    <p>Creates region that covers the area where the given
 <!-- raw HTML omitted -->surface<!-- raw HTML omitted --> is more than 50% opaque.</p>
-<p>This function takes into account device offsets that might be<br />
+<p>This function takes into account device offsets that might be
 set with cairo_surface_set_device_offset().</p>
 
 
@@ -14313,7 +14313,7 @@ set with cairo_surface_set_device_offset().</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the given pixbuf as the source pattern for <!-- raw HTML omitted -->cr<!-- raw HTML omitted -->.</p>
-<p>The pattern has an extend mode of %CAIRO_EXTEND_NONE and is aligned<br />
+<p>The pattern has an extend mode of %CAIRO_EXTEND_NONE and is aligned
 so that the origin of <!-- raw HTML omitted -->pixbuf<!-- raw HTML omitted --> is <!-- raw HTML omitted -->pixbuf_x<!-- raw HTML omitted -->, <!-- raw HTML omitted -->pixbuf_y<!-- raw HTML omitted -->.</p>
 
 
@@ -14523,7 +14523,7 @@ so that the origin of <!-- raw HTML omitted -->pixbuf<!-- raw HTML omitted --> i
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the color state object representing the oklch color space.</p>
-<p>This is the polar variant of oklab, in which the hue is encoded as<br />
+<p>This is the polar variant of oklab, in which the hue is encoded as
 a polar coordinate.</p>
 
 
@@ -14564,10 +14564,10 @@ a polar coordinate.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the color state object representing the linear rec2100 color space.</p>
-<p>This color state uses the primaries defined by BT.2020-2 and BT.2100-0 and a linear<br />
+<p>This color state uses the primaries defined by BT.2020-2 and BT.2100-0 and a linear
 transfer function.</p>
 <p>It is equivalent to the <a href="class.CicpParams.html">Cicp</a> tuple 9/8/0/1.</p>
-<p>See e.g. <a href="https://drafts.csswg.org/css-color-hdr/#valdef-color-rec2100-linear">the CSS HDR Module</a><br />
+<p>See e.g. <a href="https://drafts.csswg.org/css-color-hdr/#valdef-color-rec2100-linear">the CSS HDR Module</a>
 for details about this colorstate.</p>
 
 
@@ -14608,10 +14608,10 @@ for details about this colorstate.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the color state object representing the rec2100-pq color space.</p>
-<p>This color state uses the primaries defined by BT.2020-2 and BT.2100-0 and the transfer<br />
+<p>This color state uses the primaries defined by BT.2020-2 and BT.2100-0 and the transfer
 function defined by SMPTE ST 2084 and BT.2100-2.</p>
 <p>It is equivalent to the <a href="class.CicpParams.html">Cicp</a> tuple 9/16/0/1.</p>
-<p>See e.g. <a href="https://drafts.csswg.org/css-color-hdr/#valdef-color-rec2100-pq">the CSS HDR Module</a><br />
+<p>See e.g. <a href="https://drafts.csswg.org/css-color-hdr/#valdef-color-rec2100-pq">the CSS HDR Module</a>
 for details about this colorstate.</p>
 
 
@@ -14652,10 +14652,10 @@ for details about this colorstate.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the color state object representing the sRGB color space.</p>
-<p>This color state uses the primaries defined by BT.709-6 and the transfer function<br />
+<p>This color state uses the primaries defined by BT.709-6 and the transfer function
 defined by IEC 61966-2-1.</p>
 <p>It is equivalent to the <a href="class.CicpParams.html">Cicp</a> tuple 1/13/0/1.</p>
-<p>See e.g. <a href="https://www.w3.org/TR/css-color-4/#predefined-sRGB">the CSS Color Module</a><br />
+<p>See e.g. <a href="https://www.w3.org/TR/css-color-4/#predefined-sRGB">the CSS Color Module</a>
 for details about this colorstate.</p>
 
 
@@ -14698,7 +14698,7 @@ for details about this colorstate.</p>
     <p>Returns the color state object representing the linearized sRGB color space.</p>
 <p>This color state uses the primaries defined by BT.709-6 and a linear transfer function.</p>
 <p>It is equivalent to the <a href="class.CicpParams.html">Cicp</a> tuple 1/8/0/1.</p>
-<p>See e.g. <a href="https://www.w3.org/TR/css-color-4/#predefined-sRGB-linear">the CSS Color Module</a><br />
+<p>See e.g. <a href="https://www.w3.org/TR/css-color-4/#predefined-sRGB-linear">the CSS Color Module</a>
 for details about this colorstate.</p>
 
 
@@ -14739,7 +14739,7 @@ for details about this colorstate.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Reads content from the given input stream and deserialize it, asynchronously.</p>
-<p>The default I/O priority is <code>G_PRIORITY_DEFAULT</code> (i.e. 0), and lower numbers<br />
+<p>The default I/O priority is <code>G_PRIORITY_DEFAULT</code> (i.e. 0), and lower numbers
 indicate a higher priority.</p>
 
 
@@ -14936,8 +14936,8 @@ indicate a higher priority.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the operation was successful. In this case,<br />
-<!-- raw HTML omitted -->value<!-- raw HTML omitted --> is set. false if an error occurred. In this case,<br />
+        <div class='inline'><p>true if the operation was successful. In this case,
+<!-- raw HTML omitted -->value<!-- raw HTML omitted --> is set. false if an error occurred. In this case,
 <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set</p>
 </div>
       
@@ -14959,11 +14959,11 @@ indicate a higher priority.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Parses the given <!-- raw HTML omitted -->string<!-- raw HTML omitted --> into <code>GdkContentFormats</code> and<br />
+    <p>Parses the given <!-- raw HTML omitted -->string<!-- raw HTML omitted --> into <code>GdkContentFormats</code> and
 returns the formats.</p>
-<p>Strings printed via [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentFormats.to_string]<br />
+<p>Strings printed via [method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.ContentFormats.to_string]
 can be read in again successfully using this function.</p>
-<p>If <!-- raw HTML omitted -->string<!-- raw HTML omitted --> does not describe valid content formats, nil<br />
+<p>If <!-- raw HTML omitted -->string<!-- raw HTML omitted --> does not describe valid content formats, nil
 is returned.</p>
 
 
@@ -15023,8 +15023,8 @@ is returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Registers a function to deserialize object of a given type.</p>
-<p>Since 4.20, when looking up a deserializer to use, GTK will<br />
-use the last registered deserializer for a given mime type,<br />
+<p>Since 4.20, when looking up a deserializer to use, GTK will
+use the last registered deserializer for a given mime type,
 so applications can override the built-in deserializers.</p>
 
 
@@ -15140,8 +15140,8 @@ so applications can override the built-in deserializers.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Registers a function to serialize objects of a given type.</p>
-<p>Since 4.20, when looking up a serializer to use, GTK will<br />
-use the last registered serializer for a given mime type,<br />
+<p>Since 4.20, when looking up a serializer to use, GTK will
+use the last registered serializer for a given mime type,
 so applications can override the built-in serializers.</p>
 
 
@@ -15257,7 +15257,7 @@ so applications can override the built-in serializers.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Serialize content and write it to the given output stream, asynchronously.</p>
-<p>The default I/O priority is %G_PRIORITY_DEFAULT (i.e. 0), and lower numbers<br />
+<p>The default I/O priority is %G_PRIORITY_DEFAULT (i.e. 0), and lower numbers
 indicate a higher priority.</p>
 
 
@@ -15439,7 +15439,7 @@ indicate a higher priority.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the operation was successful, false if an<br />
+        <div class='inline'><p>true if the operation was successful, false if an
 error occurred. In this case, <!-- raw HTML omitted -->error<!-- raw HTML omitted --> is set</p>
 </div>
       
@@ -15500,9 +15500,9 @@ error occurred. In this case, <!-- raw HTML omitted -->error<!-- raw HTML omitte
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks if <!-- raw HTML omitted -->action<!-- raw HTML omitted --> represents a single action or includes<br />
+    <p>Checks if <!-- raw HTML omitted -->action<!-- raw HTML omitted --> represents a single action or includes
 multiple actions.</p>
-<p>When <!-- raw HTML omitted -->action<!-- raw HTML omitted --> is <code>GDK_ACTION_NONE</code> - ie no action was given, <code>TRUE</code><br />
+<p>When <!-- raw HTML omitted -->action<!-- raw HTML omitted --> is <code>GDK_ACTION_NONE</code> - ie no action was given, <code>TRUE</code>
 is returned.</p>
 
 
@@ -15562,10 +15562,10 @@ is returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the relative angle from <!-- raw HTML omitted -->event1<!-- raw HTML omitted --> to <!-- raw HTML omitted -->event2<!-- raw HTML omitted -->.</p>
-<p>The relative angle is the angle between the X axis and the line<br />
-through both events' positions. The rotation direction for positive<br />
+<p>The relative angle is the angle between the X axis and the line
+through both events' positions. The rotation direction for positive
 angles is from the positive X axis towards the positive Y axis.</p>
-<p>This assumes that both events have X/Y information.<br />
+<p>This assumes that both events have X/Y information.
 If not, this function returns false.</p>
 
 
@@ -15655,7 +15655,7 @@ If not, this function returns false.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the point halfway between the events' positions.</p>
-<p>This assumes that both events have X/Y information.<br />
+<p>This assumes that both events have X/Y information.
 If not, this function returns false.</p>
 
 
@@ -15760,7 +15760,7 @@ If not, this function returns false.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the distance between the event locations.</p>
-<p>This assumes that both events have X/Y information.<br />
+<p>This assumes that both events have X/Y information.
 If not, this function returns false.</p>
 
 
@@ -15889,7 +15889,7 @@ If not, this function returns false.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Canonicalizes the given mime type and interns the result.</p>
-<p>If <!-- raw HTML omitted -->string<!-- raw HTML omitted --> is not a valid mime type, nil is returned instead.<br />
+<p>If <!-- raw HTML omitted -->string<!-- raw HTML omitted --> is not a valid mime type, nil is returned instead.
 See RFC 2048 for the syntax if mime types.</p>
 
 
@@ -15927,7 +15927,7 @@ See RFC 2048 for the syntax if mime types.</p>
       
       
         &mdash;
-        <div class='inline'><p>An interned string for the canonicalized<br />
+        <div class='inline'><p>An interned string for the canonicalized
 mime type or nil if the string wasn't a valid mime type</p>
 </div>
       
@@ -16035,8 +16035,8 @@ mime type or nil if the string wasn't a valid mime type</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Converts a key name to a key value.</p>
-<p>The names are the same as those in the<br />
-<code>gdk/gdkkeysyms.h</code> header file<br />
+<p>The names are the same as those in the
+<code>gdk/gdkkeysyms.h</code> header file
 but without the leading “GDK_KEY_”.</p>
 
 
@@ -16074,7 +16074,7 @@ but without the leading “GDK_KEY_”.</p>
       
       
         &mdash;
-        <div class='inline'><p>the corresponding key value, or <code>GDK_KEY_VoidSymbol</code><br />
+        <div class='inline'><p>the corresponding key value, or <code>GDK_KEY_VoidSymbol</code>
 if the key name is not a valid key</p>
 </div>
       
@@ -16133,7 +16133,7 @@ if the key name is not a valid key</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is in lower case, or if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is not<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is in lower case, or if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is not
 subject to case conversion.</p>
 </div>
       
@@ -16192,7 +16192,7 @@ subject to case conversion.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is in upper case, or if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is not subject to<br />
+        <div class='inline'><p>true if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is in upper case, or if <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> is not subject to
 case conversion.</p>
 </div>
       
@@ -16215,8 +16215,8 @@ case conversion.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Converts a key value into a symbolic name.</p>
-<p>The names are the same as those in the<br />
-<code>gdk/gdkkeysyms.h</code> header file<br />
+<p>The names are the same as those in the
+<code>gdk/gdkkeysyms.h</code> header file
 but without the leading “GDK_KEY_”.</p>
 
 
@@ -16254,7 +16254,7 @@ but without the leading “GDK_KEY_”.</p>
       
       
         &mdash;
-        <div class='inline'><p>a string containing the name<br />
+        <div class='inline'><p>a string containing the name
 of the key</p>
 </div>
       
@@ -16313,7 +16313,7 @@ of the key</p>
       
       
         &mdash;
-        <div class='inline'><p>the lower case form of <!-- raw HTML omitted -->keyval<!-- raw HTML omitted -->, or <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> itself if it is already<br />
+        <div class='inline'><p>the lower case form of <!-- raw HTML omitted -->keyval<!-- raw HTML omitted -->, or <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> itself if it is already
 in lower case or it is not subject to case conversion.</p>
 </div>
       
@@ -16335,10 +16335,10 @@ in lower case or it is not subject to case conversion.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Converts from a GDK key symbol to the corresponding Unicode<br />
+    <p>Converts from a GDK key symbol to the corresponding Unicode
 character.</p>
-<p>Note that the conversion does not take the current locale<br />
-into consideration, which might be expected for particular<br />
+<p>Note that the conversion does not take the current locale
+into consideration, which might be expected for particular
 keyvals, such as <code>GDK_KEY_KP_Decimal</code>.</p>
 
 
@@ -16376,7 +16376,7 @@ keyvals, such as <code>GDK_KEY_KP_Decimal</code>.</p>
       
       
         &mdash;
-        <div class='inline'><p>the corresponding unicode character, or 0 if there<br />
+        <div class='inline'><p>the corresponding unicode character, or 0 if there
 is no corresponding character.</p>
 </div>
       
@@ -16435,7 +16435,7 @@ is no corresponding character.</p>
       
       
         &mdash;
-        <div class='inline'><p>the upper case form of <!-- raw HTML omitted -->keyval<!-- raw HTML omitted -->, or <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> itself if it is already<br />
+        <div class='inline'><p>the upper case form of <!-- raw HTML omitted -->keyval<!-- raw HTML omitted -->, or <!-- raw HTML omitted -->keyval<!-- raw HTML omitted --> itself if it is already
 in upper case or it is not subject to case conversion.</p>
 </div>
       
@@ -16458,10 +16458,10 @@ in upper case or it is not subject to case conversion.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns a paintable that has the given intrinsic size and draws nothing.</p>
-<p>This is often useful for implementing the<br />
-[vfunc<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Paintable.get_current_image] virtual function<br />
-when the paintable is in an incomplete state (like a<br />
-<a href="../gtk4/class.MediaStream.html">GtkMediaStream</a> before receiving<br />
+<p>This is often useful for implementing the
+[vfunc<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Paintable.get_current_image] virtual function
+when the paintable is in an incomplete state (like a
+<a href="../gtk4/class.MediaStream.html">GtkMediaStream</a> before receiving
 the first frame).</p>
 
 
@@ -16535,13 +16535,13 @@ the first frame).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains a clip region which contains the areas where the given ranges<br />
+    <p>Obtains a clip region which contains the areas where the given ranges
 of text would be drawn.</p>
-<p><!-- raw HTML omitted -->x_origin<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y_origin<!-- raw HTML omitted --> are the top left point to center the layout.<br />
+<p><!-- raw HTML omitted -->x_origin<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y_origin<!-- raw HTML omitted --> are the top left point to center the layout.
 <!-- raw HTML omitted -->index_ranges<!-- raw HTML omitted --> should contain ranges of bytes in the layout’s text.</p>
-<p>Note that the regions returned correspond to logical extents of the text<br />
-ranges, not ink extents. So the drawn layout may in fact touch areas out of<br />
-the clip region.  The clip region is mainly useful for highlightling parts<br />
+<p>Note that the regions returned correspond to logical extents of the text
+ranges, not ink extents. So the drawn layout may in fact touch areas out of
+the clip region.  The clip region is mainly useful for highlightling parts
 of text, such as when text is selected.</p>
 
 
@@ -16660,18 +16660,18 @@ of text, such as when text is selected.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Obtains a clip region which contains the areas where the given<br />
+    <p>Obtains a clip region which contains the areas where the given
 ranges of text would be drawn.</p>
-<p><!-- raw HTML omitted -->x_origin<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y_origin<!-- raw HTML omitted --> are the top left position of the layout.<br />
-<!-- raw HTML omitted -->index_ranges<!-- raw HTML omitted --> should contain ranges of bytes in the layout’s text.<br />
-The clip region will include space to the left or right of the line<br />
-(to the layout bounding box) if you have indexes above or below the<br />
-indexes contained inside the line. This is to draw the selection all<br />
-the way to the side of the layout. However, the clip region is in line<br />
+<p><!-- raw HTML omitted -->x_origin<!-- raw HTML omitted --> and <!-- raw HTML omitted -->y_origin<!-- raw HTML omitted --> are the top left position of the layout.
+<!-- raw HTML omitted -->index_ranges<!-- raw HTML omitted --> should contain ranges of bytes in the layout’s text.
+The clip region will include space to the left or right of the line
+(to the layout bounding box) if you have indexes above or below the
+indexes contained inside the line. This is to draw the selection all
+the way to the side of the layout. However, the clip region is in line
 coordinates, not layout coordinates.</p>
-<p>Note that the regions returned correspond to logical extents of the text<br />
-ranges, not ink extents. So the drawn line may in fact touch areas out of<br />
-the clip region.  The clip region is mainly useful for highlightling parts<br />
+<p>Note that the regions returned correspond to logical extents of the text
+ranges, not ink extents. So the drawn line may in fact touch areas out of
+the clip region.  The clip region is mainly useful for highlightling parts
 of text, such as when text is selected.</p>
 
 
@@ -16736,7 +16736,7 @@ of text, such as when text is selected.</p>
       
       
         &mdash;
-        <div class='inline'><p>array of byte indexes into the layout, where even<br />
+        <div class='inline'><p>array of byte indexes into the layout, where even
 members of array are start indexes and odd elements are end indexes</p>
 </div>
       
@@ -16791,10 +16791,10 @@ members of array are start indexes and odd elements are end indexes</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Transfers image data from a <code>cairo_surface_t</code> and converts it<br />
+    <p>Transfers image data from a <code>cairo_surface_t</code> and converts it
 to a <code>GdkPixbuf</code>.</p>
 <p>This allows you to efficiently read individual pixels from cairo surfaces.</p>
-<p>This function will create an RGB pixbuf with 8 bits per channel.<br />
+<p>This function will create an RGB pixbuf with 8 bits per channel.
 The pixbuf will contain an alpha channel if the <!-- raw HTML omitted -->surface<!-- raw HTML omitted --> contains one.</p>
 
 
@@ -16892,7 +16892,7 @@ The pixbuf will contain an alpha channel if the <!-- raw HTML omitted -->surface
       
       
         &mdash;
-        <div class='inline'><p>A newly-created pixbuf with a<br />
+        <div class='inline'><p>A newly-created pixbuf with a
 reference count of 1</p>
 </div>
       
@@ -16915,8 +16915,8 @@ reference count of 1</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new pixbuf from <!-- raw HTML omitted -->texture<!-- raw HTML omitted -->.</p>
-<p>This should generally not be used in newly written code as later<br />
-stages will almost certainly convert the pixbuf back into a texture<br />
+<p>This should generally not be used in newly written code as later
+stages will almost certainly convert the pixbuf back into a texture
 to draw it on screen.</p>
 
 
@@ -17051,7 +17051,7 @@ to draw it on screen.</p>
       
       
         &mdash;
-        <div class='inline'><p>the corresponding GDK key symbol, if one exists,<br />
+        <div class='inline'><p>the corresponding GDK key symbol, if one exists,
 or, if there is no corresponding symbol, <code>wc | 0x01000000</code></p>
 </div>
       
@@ -17108,7 +17108,7 @@ or, if there is no corresponding symbol, <code>wc | 0x01000000</code></p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

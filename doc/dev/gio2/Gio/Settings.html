@@ -1645,15 +1645,15 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object with the relocatable schema specified<br />
+    <p>Creates a new [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object with the relocatable schema specified
 by <!-- raw HTML omitted -->schema_id<!-- raw HTML omitted --> and a given path.</p>
-<p>You only need to do this if you want to directly create a settings<br />
-object with a schema that doesn’t have a specified path of its own.<br />
+<p>You only need to do this if you want to directly create a settings
+object with a schema that doesn’t have a specified path of its own.
 That’s quite rare.</p>
-<p>It is a programmer error to call this function for a schema that<br />
+<p>It is a programmer error to call this function for a schema that
 has an explicitly specified path.</p>
-<p>It is a programmer error if <!-- raw HTML omitted -->path<!-- raw HTML omitted --> is not a valid path.  A valid path<br />
-begins and ends with <code>/</code> and does not contain two consecutive <code>/</code><br />
+<p>It is a programmer error if <!-- raw HTML omitted -->path<!-- raw HTML omitted --> is not a valid path.  A valid path
+begins and ends with <code>/</code> and does not contain two consecutive <code>/</code>
 characters.</p>
 
 
@@ -1811,8 +1811,8 @@ characters.</p>
       
       
         &mdash;
-        <div class='inline'><p>a list of<br />
-relocatable #GSettings schemas that are available, in no defined order.<br />
+        <div class='inline'><p>a list of
+relocatable #GSettings schemas that are available, in no defined order.
 The list must not be modified or freed.</p>
 </div>
       
@@ -1852,8 +1852,8 @@ The list must not be modified or freed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a list of<br />
-#GSettings schemas that are available, in no defined order.  The list<br />
+        <div class='inline'><p>a list of
+#GSettings schemas that are available, in no defined order.  The list
 must not be modified or freed.</p>
 </div>
       
@@ -1876,12 +1876,12 @@ must not be modified or freed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Ensures that all pending operations are complete for the default backend.</p>
-<p>Writes made to a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] are handled asynchronously.  For this<br />
-reason, it is very unlikely that the changes have it to disk by the<br />
+<p>Writes made to a [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] are handled asynchronously.  For this
+reason, it is very unlikely that the changes have it to disk by the
 time [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] returns.</p>
-<p>This call will block until all of the writes have made it to the<br />
-backend.  Since the main loop is not running, no change notifications<br />
-will be dispatched during this call (but some may be queued by the<br />
+<p>This call will block until all of the writes have made it to the
+backend.  Since the main loop is not running, no change notifications
+will be dispatched during this call (but some may be queued by the
 time the call is done).</p>
 
 
@@ -1918,8 +1918,8 @@ time the call is done).</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Removes an existing binding for <!-- raw HTML omitted -->property<!-- raw HTML omitted --> on <!-- raw HTML omitted -->object<!-- raw HTML omitted -->.</p>
-<p>Note that bindings are automatically removed when the<br />
-object is finalized, so it is rarely necessary to call this<br />
+<p>Note that bindings are automatically removed when the
+object is finalized, so it is rarely necessary to call this
 function.</p>
 
 
@@ -1996,8 +1996,8 @@ function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Applies any changes that have been made to the settings.</p>
-<p>This function does nothing unless <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> is in<br />
-<a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.  In the normal<br />
+<p>This function does nothing unless <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> is in
+<a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.  In the normal
 case settings are always applied immediately.</p>
 
 
@@ -2139,22 +2139,22 @@ case settings are always applied immediately.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create a binding between the <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in the <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> object<br />
+    <p>Create a binding between the <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in the <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> object
 and the property <!-- raw HTML omitted -->property<!-- raw HTML omitted --> of <!-- raw HTML omitted -->object<!-- raw HTML omitted -->.</p>
-<p>The binding uses the default GIO mapping functions to map<br />
-between the settings and property values. These functions<br />
-handle booleans, numeric types and string types in a<br />
-straightforward way. Use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.bind_with_mapping] if<br />
-you need a custom mapping, or map between types that are not<br />
+<p>The binding uses the default GIO mapping functions to map
+between the settings and property values. These functions
+handle booleans, numeric types and string types in a
+straightforward way. Use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.bind_with_mapping] if
+you need a custom mapping, or map between types that are not
 supported by the default mapping functions.</p>
-<p>Unless the <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> include [flags<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsBindFlags.NO_SENSITIVITY], this<br />
-function also establishes a binding between the writability of<br />
-<!-- raw HTML omitted -->key<!-- raw HTML omitted --> and the <code>sensitive</code> property of <!-- raw HTML omitted -->object<!-- raw HTML omitted --> (if <!-- raw HTML omitted -->object<!-- raw HTML omitted --> has<br />
-a boolean property by that name). See [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.bind_writable]<br />
+<p>Unless the <!-- raw HTML omitted -->flags<!-- raw HTML omitted --> include [flags<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsBindFlags.NO_SENSITIVITY], this
+function also establishes a binding between the writability of
+<!-- raw HTML omitted -->key<!-- raw HTML omitted --> and the <code>sensitive</code> property of <!-- raw HTML omitted -->object<!-- raw HTML omitted --> (if <!-- raw HTML omitted -->object<!-- raw HTML omitted --> has
+a boolean property by that name). See [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.bind_writable]
 for more details about writable bindings.</p>
-<p>Note that the lifecycle of the binding is tied to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->,<br />
-and that you can have only one binding per object property.<br />
-If you bind the same property twice on the same object, the second<br />
+<p>Note that the lifecycle of the binding is tied to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->,
+and that you can have only one binding per object property.
+If you bind the same property twice on the same object, the second
 binding overrides the first one.</p>
 
 
@@ -2254,13 +2254,13 @@ binding overrides the first one.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create a binding between the <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in the <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> object<br />
+    <p>Create a binding between the <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in the <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> object
 and the property <!-- raw HTML omitted -->property<!-- raw HTML omitted --> of <!-- raw HTML omitted -->object<!-- raw HTML omitted -->.</p>
-<p>The binding uses the provided mapping functions to map between<br />
+<p>The binding uses the provided mapping functions to map between
 settings and property values.</p>
-<p>Note that the lifecycle of the binding is tied to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->,<br />
-and that you can have only one binding per object property.<br />
-If you bind the same property twice on the same object, the second<br />
+<p>Note that the lifecycle of the binding is tied to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->,
+and that you can have only one binding per object property.
+If you bind the same property twice on the same object, the second
 binding overrides the first one.</p>
 
 
@@ -2340,7 +2340,7 @@ binding overrides the first one.</p>
       
       
         &mdash;
-        <div class='inline'><p>a function that gets called to convert values<br />
+        <div class='inline'><p>a function that gets called to convert values
 from <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->, or <code>NULL</code> to use the default GIO mapping</p>
 </div>
       
@@ -2356,7 +2356,7 @@ from <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML
       
       
         &mdash;
-        <div class='inline'><p>a function that gets called to convert values<br />
+        <div class='inline'><p>a function that gets called to convert values
 from <!-- raw HTML omitted -->object<!-- raw HTML omitted --> to <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, or <code>NULL</code> to use the default GIO mapping</p>
 </div>
       
@@ -2422,7 +2422,7 @@ from <!-- raw HTML omitted -->object<!-- raw HTML omitted --> to <!-- raw HTML o
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.bind_with_mapping] using closures instead of<br />
+    <p>Version of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.bind_with_mapping] using closures instead of
 callbacks for easier binding in other languages.</p>
 
 
@@ -2502,7 +2502,7 @@ callbacks for easier binding in other languages.</p>
       
       
         &mdash;
-        <div class='inline'><p>a function that gets called to convert values<br />
+        <div class='inline'><p>a function that gets called to convert values
 from <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->, or <code>NULL</code> to use the default GIO mapping</p>
 </div>
       
@@ -2518,7 +2518,7 @@ from <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML
       
       
         &mdash;
-        <div class='inline'><p>a function that gets called to convert values<br />
+        <div class='inline'><p>a function that gets called to convert values
 from <!-- raw HTML omitted -->object<!-- raw HTML omitted --> to <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, or <code>NULL</code> to use the default GIO mapping</p>
 </div>
       
@@ -2554,19 +2554,19 @@ from <!-- raw HTML omitted -->object<!-- raw HTML omitted --> to <!-- raw HTML o
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Create a binding between the writability of <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in the<br />
+    <p>Create a binding between the writability of <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in the
 <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> object and the property <!-- raw HTML omitted -->property<!-- raw HTML omitted --> of <!-- raw HTML omitted -->object<!-- raw HTML omitted -->.</p>
-<p>The property must be boolean; <code>sensitive</code> or <code>visible</code><br />
+<p>The property must be boolean; <code>sensitive</code> or <code>visible</code>
 properties of widgets are the most likely candidates.</p>
-<p>Writable bindings are always uni-directional; changes of the<br />
-writability of the setting will be propagated to the object<br />
+<p>Writable bindings are always uni-directional; changes of the
+writability of the setting will be propagated to the object
 property, not the other way.</p>
-<p>When the <!-- raw HTML omitted -->inverted<!-- raw HTML omitted --> argument is true, the binding inverts the<br />
-value as it passes from the setting to the object, i.e. <!-- raw HTML omitted -->property<!-- raw HTML omitted --><br />
+<p>When the <!-- raw HTML omitted -->inverted<!-- raw HTML omitted --> argument is true, the binding inverts the
+value as it passes from the setting to the object, i.e. <!-- raw HTML omitted -->property<!-- raw HTML omitted -->
 will be set to true if the key is not writable.</p>
-<p>Note that the lifecycle of the binding is tied to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->,<br />
-and that you can have only one binding per object property.<br />
-If you bind the same property twice on the same object, the second<br />
+<p>Note that the lifecycle of the binding is tied to <!-- raw HTML omitted -->object<!-- raw HTML omitted -->,
+and that you can have only one binding per object property.
+If you bind the same property twice on the same object, the second
 binding overrides the first one.</p>
 
 
@@ -2668,14 +2668,14 @@ binding overrides the first one.</p>
   <div class="discussion">
     <p>Creates a [iface<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Action] corresponding to a given [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] key.</p>
 <p>The action has the same name as the key.</p>
-<p>The value of the key becomes the state of the action and the action<br />
-is enabled when the key is writable.  Changing the state of the<br />
-action results in the key being written to.  Changes to the value or<br />
-writability of the key cause appropriate change notifications to be<br />
+<p>The value of the key becomes the state of the action and the action
+is enabled when the key is writable.  Changing the state of the
+action results in the key being written to.  Changes to the value or
+writability of the key cause appropriate change notifications to be
 emitted for the action.</p>
-<p>For boolean-valued keys, action activations take no parameter and<br />
-result in the toggling of the value.  For all other types,<br />
-activations take the new value for the key (which must have the<br />
+<p>For boolean-valued keys, action activations take no parameter and
+result in the toggling of the value.  For all other types,
+activations take the new value for the key (which must have the
 correct type).</p>
 
 
@@ -2734,10 +2734,10 @@ correct type).</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Changes the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object into<br />
+    <p>Changes the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object into
 <a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.</p>
-<p>In this<br />
-mode, changes to <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> are not immediately propagated to the<br />
+<p>In this
+mode, changes to <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> are not immediately propagated to the
 backend, but kept locally until [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.apply] is called.</p>
 
 
@@ -2773,7 +2773,7 @@ backend, but kept locally until [method<!-- raw HTML omitted -->Gio<!-- raw HTML
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object is in<br />
+    <p>Whether the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object is in
 <a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.</p>
 
 
@@ -2841,7 +2841,7 @@ backend, but kept locally until [method<!-- raw HTML omitted -->Gio<!-- raw HTML
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object is in<br />
+    <p>Whether the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object is in
 <a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.</p>
 
 
@@ -2882,10 +2882,10 @@ backend, but kept locally until [method<!-- raw HTML omitted -->Gio<!-- raw HTML
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>A convenience function that combines [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_value] with<br />
+<p>A convenience function that combines [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_value] with
 [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.get].</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
-schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for the [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType] of <!-- raw HTML omitted -->format<!-- raw HTML omitted --> to mismatch<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
+schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for the [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType] of <!-- raw HTML omitted -->format<!-- raw HTML omitted --> to mismatch
 the type given in the schema.</p>
 
 
@@ -2972,7 +2972,7 @@ the type given in the schema.</p>
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for booleans.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>b</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3031,12 +3031,12 @@ having a <code>b</code> type in the schema for <!-- raw HTML omitted -->settings
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a child settings object which has a base path of<br />
-<code>base-path/name</code>, where <code>base-path</code> is the base path of<br />
+    <p>Creates a child settings object which has a base path of
+<code>base-path/name</code>, where <code>base-path</code> is the base path of
 <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> and <code>name</code> is as specified by the caller.</p>
-<p>The schema for the child settings object must have been declared<br />
+<p>The schema for the child settings object must have been declared
 in the schema of <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> using a <code>&lt;child&gt;</code> element.</p>
-<p>The created child settings object will inherit the<br />
+<p>The created child settings object will inherit the
 [property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:delay-apply] mode from <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 
 
@@ -3096,20 +3096,20 @@ in the schema of <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> usin
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the ‘default value’ of a key.</p>
-<p>This is the value that would be read if [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.reset] were to be<br />
+<p>This is the value that would be read if [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.reset] were to be
 called on the key.</p>
-<p>Note that this may be a different value than returned by<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchemaKey.get_default_value] if the system administrator<br />
+<p>Note that this may be a different value than returned by
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchemaKey.get_default_value] if the system administrator
 has provided a default value.</p>
-<p>Comparing the return values of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_default_value] and<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_value] is not sufficient for determining if a value<br />
-has been set because the user may have explicitly set the value to<br />
-something that happens to be equal to the default.  The difference<br />
-here is that if the default changes in the future, the user’s key<br />
+<p>Comparing the return values of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_default_value] and
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_value] is not sufficient for determining if a value
+has been set because the user may have explicitly set the value to
+something that happens to be equal to the default.  The difference
+here is that if the default changes in the future, the user’s key
 will still be set.</p>
-<p>This function may be useful for adding an indication to a UI of what<br />
+<p>This function may be useful for adding an indication to a UI of what
 the default value was before the user set it.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
 schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 
 
@@ -3170,7 +3170,7 @@ schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for doubles.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>d</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3229,14 +3229,14 @@ having a <code>d</code> type in the schema for <!-- raw HTML omitted -->settings
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value that is stored in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> for <!-- raw HTML omitted -->key<!-- raw HTML omitted --> and converts it<br />
+    <p>Gets the value that is stored in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> for <!-- raw HTML omitted -->key<!-- raw HTML omitted --> and converts it
 to the enum value that it represents.</p>
-<p>In order to use this function the type of the value must be a string<br />
+<p>In order to use this function the type of the value must be a string
 and it must be marked in the schema file as an enumerated type.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
 schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not marked as an enumerated type.</p>
-<p>If the value stored in the configuration database is not a valid<br />
-value for the enumerated type then this function will return the<br />
+<p>If the value stored in the configuration database is not a valid
+value for the enumerated type then this function will return the
 default value.</p>
 
 
@@ -3295,14 +3295,14 @@ default value.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value that is stored in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> for <!-- raw HTML omitted -->key<!-- raw HTML omitted --> and converts it<br />
+    <p>Gets the value that is stored in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> for <!-- raw HTML omitted -->key<!-- raw HTML omitted --> and converts it
 to the flags value that it represents.</p>
-<p>In order to use this function the type of the value must be an array<br />
+<p>In order to use this function the type of the value must be an array
 of strings and it must be marked in the schema file as a flags type.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
 schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not marked as a flags type.</p>
-<p>If the value stored in the configuration database is not a valid<br />
-value for the flags type then this function will return the default<br />
+<p>If the value stored in the configuration database is not a valid
+value for the flags type then this function will return the default
 value.</p>
 
 
@@ -3363,7 +3363,7 @@ value.</p>
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for 32-bit integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>i</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3424,7 +3424,7 @@ having an <code>i</code> type in the schema for <!-- raw HTML omitted -->setting
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for 64-bit integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>x</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3483,27 +3483,27 @@ having an <code>x</code> type in the schema for <!-- raw HTML omitted -->setting
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, subject to<br />
+    <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, subject to
 application-level validation/mapping.</p>
-<p>You should use this function when the application needs to perform<br />
-some processing on the value of the key (for example, parsing).  The<br />
-<!-- raw HTML omitted -->mapping<!-- raw HTML omitted --> function performs that processing.  If the function<br />
-indicates that the processing was unsuccessful (due to a parse error,<br />
+<p>You should use this function when the application needs to perform
+some processing on the value of the key (for example, parsing).  The
+<!-- raw HTML omitted -->mapping<!-- raw HTML omitted --> function performs that processing.  If the function
+indicates that the processing was unsuccessful (due to a parse error,
 for example) then the mapping is tried again with another value.</p>
-<p>This allows a robust ‘fall back to defaults’ behaviour to be<br />
+<p>This allows a robust ‘fall back to defaults’ behaviour to be
 implemented somewhat automatically.</p>
-<p>The first value that is tried is the user’s setting for the key.  If<br />
-the mapping function fails to map this value, other values may be<br />
-tried in an unspecified order (system or site defaults, translated<br />
+<p>The first value that is tried is the user’s setting for the key.  If
+the mapping function fails to map this value, other values may be
+tried in an unspecified order (system or site defaults, translated
 schema default values, untranslated schema default values, etc).</p>
-<p>If the mapping function fails for all possible values, one additional<br />
-attempt is made: the mapping function is called with a <code>NULL</code> value.<br />
-If the mapping function still indicates failure at this point then<br />
+<p>If the mapping function fails for all possible values, one additional
+attempt is made: the mapping function is called with a <code>NULL</code> value.
+If the mapping function still indicates failure at this point then
 the application will be aborted.</p>
-<p>The result parameter for the <!-- raw HTML omitted -->mapping<!-- raw HTML omitted --> function is pointed to a<br />
-<code>gpointer</code> which is initially set to <code>NULL</code>.  The same pointer is given<br />
-to each invocation of <!-- raw HTML omitted -->mapping<!-- raw HTML omitted -->.  The final value of that <code>gpointer</code> is<br />
-what is returned by this function.  <code>NULL</code> is valid; it is returned<br />
+<p>The result parameter for the <!-- raw HTML omitted -->mapping<!-- raw HTML omitted --> function is pointed to a
+<code>gpointer</code> which is initially set to <code>NULL</code>.  The same pointer is given
+to each invocation of <!-- raw HTML omitted -->mapping<!-- raw HTML omitted -->.  The final value of that <code>gpointer</code> is
+what is returned by this function.  <code>NULL</code> is valid; it is returned
 just as any other value would be.</p>
 
 
@@ -3538,7 +3538,7 @@ just as any other value would be.</p>
       
       
         &mdash;
-        <div class='inline'><p>the function to map the value in the<br />
+        <div class='inline'><p>the function to map the value in the
 settings database to the value used by the application</p>
 </div>
       
@@ -3649,7 +3649,7 @@ settings database to the value used by the application</p>
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for strings.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>s</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3709,7 +3709,7 @@ having an <code>s</code> type in the schema for <!-- raw HTML omitted -->setting
 </h3><div class="docstring">
   <div class="discussion">
     <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for string arrays.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>as</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3747,8 +3747,8 @@ having an <code>as</code> type in the schema for <!-- raw HTML omitted -->settin
       
       
         &mdash;
-        <div class='inline'><p>a<br />
-newly-allocated, <code>NULL</code>-terminated array of strings, the value that<br />
+        <div class='inline'><p>a
+newly-allocated, <code>NULL</code>-terminated array of strings, the value that
 is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 </div>
       
@@ -3771,9 +3771,9 @@ is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw H
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for 32-bit unsigned<br />
+<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for 32-bit unsigned
 integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>u</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3833,9 +3833,9 @@ having a <code>u</code> type in the schema for <!-- raw HTML omitted -->settings
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the value that is stored at <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for 64-bit unsigned<br />
+<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get] for 64-bit unsigned
 integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>t</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -3896,16 +3896,16 @@ having a <code>t</code> type in the schema for <!-- raw HTML omitted -->settings
   <div class="discussion">
     <p>Checks the ‘user value’ of a key, if there is one.</p>
 <p>The user value of a key is the last value that was set by the user.</p>
-<p>After calling [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.reset] this function should always return<br />
-<code>NULL</code> (assuming something is not wrong with the system<br />
+<p>After calling [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.reset] this function should always return
+<code>NULL</code> (assuming something is not wrong with the system
 configuration).</p>
-<p>It is possible that [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_value] will return a different<br />
-value than this function.  This can happen in the case that the user<br />
-set a value for a key that was subsequently locked down by the system<br />
+<p>It is possible that [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_value] will return a different
+value than this function.  This can happen in the case that the user
+set a value for a key that was subsequently locked down by the system
 administrator — this function will return the user’s old value.</p>
-<p>This function may be useful for adding a ‘reset’ option to a UI or<br />
+<p>This function may be useful for adding a ‘reset’ option to a UI or
 for providing indication that a particular value has been changed.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
 schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 
 
@@ -3969,7 +3969,7 @@ schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the value that is stored in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> for <!-- raw HTML omitted -->key<!-- raw HTML omitted -->.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
 schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
 
 
@@ -4028,9 +4028,9 @@ schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object has any unapplied<br />
+    <p>Returns whether the [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object has any unapplied
 changes.</p>
-<p>This can only be the case if it is in<br />
+<p>This can only be the case if it is in
 <a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.</p>
 
 
@@ -4178,15 +4178,15 @@ changes.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object with the relocatable schema specified<br />
+    <p>Creates a new [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object with the relocatable schema specified
 by <!-- raw HTML omitted -->schema_id<!-- raw HTML omitted --> and a given path.</p>
-<p>You only need to do this if you want to directly create a settings<br />
-object with a schema that doesn’t have a specified path of its own.<br />
+<p>You only need to do this if you want to directly create a settings
+object with a schema that doesn’t have a specified path of its own.
 That’s quite rare.</p>
-<p>It is a programmer error to call this function for a schema that<br />
+<p>It is a programmer error to call this function for a schema that
 has an explicitly specified path.</p>
-<p>It is a programmer error if <!-- raw HTML omitted -->path<!-- raw HTML omitted --> is not a valid path.  A valid path<br />
-begins and ends with <code>/</code> and does not contain two consecutive <code>/</code><br />
+<p>It is a programmer error if <!-- raw HTML omitted -->path<!-- raw HTML omitted --> is not a valid path.  A valid path
+begins and ends with <code>/</code> and does not contain two consecutive <code>/</code>
 characters.</p>
 
 
@@ -4421,12 +4421,12 @@ characters.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the list of children on <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>The list is exactly the list of strings for which it is not an error<br />
+<p>The list is exactly the list of strings for which it is not an error
 to call [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_child].</p>
-<p>There is little reason to call this function from ‘normal’ code, since<br />
-you should already know what children are in your schema. This function<br />
+<p>There is little reason to call this function from ‘normal’ code, since
+you should already know what children are in your schema. This function
 may still be useful there for introspection reasons, however.</p>
-<p>You should free the return value with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.strfreev] when you are done<br />
+<p>You should free the return value with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.strfreev] when you are done
 with it.</p>
 
 
@@ -4445,7 +4445,7 @@ with it.</p>
       
       
         &mdash;
-        <div class='inline'><p>a list of the children<br />
+        <div class='inline'><p>a list of the children
 on <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, in no defined order</p>
 </div>
       
@@ -4468,10 +4468,10 @@ on <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, in no defined ord
 </h3><div class="docstring">
   <div class="discussion">
     <p>Introspects the list of keys on <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>You should probably not be calling this function from ‘normal’ code<br />
-(since you should already know what keys are in your schema).  This<br />
+<p>You should probably not be calling this function from ‘normal’ code
+(since you should already know what keys are in your schema).  This
 function is intended for introspection reasons.</p>
-<p>You should free the return value with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.strfreev] when you are done<br />
+<p>You should free the return value with [func<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.strfreev] when you are done
 with it.</p>
 
 
@@ -4490,7 +4490,7 @@ with it.</p>
       
       
         &mdash;
-        <div class='inline'><p>a list<br />
+        <div class='inline'><p>a list
 of the keys on <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, in no defined order</p>
 </div>
       
@@ -4618,7 +4618,7 @@ of the keys on <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->, in no
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Checks if the given <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is of the correct type and within the<br />
+    <p>Checks if the given <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is of the correct type and within the
 permitted range for <!-- raw HTML omitted -->key<!-- raw HTML omitted -->.</p>
 
 
@@ -4693,8 +4693,8 @@ permitted range for <!-- raw HTML omitted -->key<!-- raw HTML omitted -->.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Resets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> to its default value.</p>
-<p>This call resets the key, as much as possible, to its default value.<br />
-That might be the value specified in the schema or the one set by the<br />
+<p>This call resets the key, as much as possible, to its default value.
+That might be the value specified in the schema or the one set by the
 administrator.</p>
 
 
@@ -4750,8 +4750,8 @@ administrator.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Reverts all unapplied changes to the settings.</p>
-<p>This function does nothing unless <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> is in<br />
-<a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.  In the normal<br />
+<p>This function does nothing unless <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> is in
+<a href="class.Settings.html#delay-apply-mode">‘delay-apply’ mode</a>.  In the normal
 case settings are always applied immediately.</p>
 <p>Change notifications will be emitted for affected keys.</p>
 
@@ -4788,13 +4788,13 @@ case settings are always applied immediately.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The name of the schema that describes the types of keys<br />
+    <p>The name of the schema that describes the types of keys
 for this [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object.</p>
-<p>The type of this property is <em>not</em> [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema].<br />
-[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] has only existed since version 2.32 and<br />
-unfortunately this name was used in previous versions to refer to<br />
-the schema ID rather than the schema itself.  Take care to use the<br />
-[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:settings-schema] property if you wish to pass in a<br />
+<p>The type of this property is <em>not</em> [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema].
+[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] has only existed since version 2.32 and
+unfortunately this name was used in previous versions to refer to
+the schema ID rather than the schema itself.  Take care to use the
+[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:settings-schema] property if you wish to pass in a
 [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema].</p>
 
 
@@ -4834,13 +4834,13 @@ the schema ID rather than the schema itself.  Take care to use the<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The name of the schema that describes the types of keys<br />
+    <p>The name of the schema that describes the types of keys
 for this [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object.</p>
-<p>The type of this property is <em>not</em> [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema].<br />
-[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] has only existed since version 2.32 and<br />
-unfortunately this name was used in previous versions to refer to<br />
-the schema ID rather than the schema itself.  Take care to use the<br />
-[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:settings-schema] property if you wish to pass in a<br />
+<p>The type of this property is <em>not</em> [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema].
+[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] has only existed since version 2.32 and
+unfortunately this name was used in previous versions to refer to
+the schema ID rather than the schema itself.  Take care to use the
+[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:settings-schema] property if you wish to pass in a
 [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema].</p>
 
 
@@ -4908,7 +4908,7 @@ the schema ID rather than the schema itself.  Take care to use the<br />
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The name of the schema that describes the types of keys<br />
+    <p>The name of the schema that describes the types of keys
 for this [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object.</p>
 
 
@@ -4948,7 +4948,7 @@ for this [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] o
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The name of the schema that describes the types of keys<br />
+    <p>The name of the schema that describes the types of keys
 for this [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object.</p>
 
 
@@ -5017,10 +5017,10 @@ for this [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] o
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>A convenience function that combines [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set_value] with<br />
+<p>A convenience function that combines [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set_value] with
 [ctor<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.Variant.new].</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
-schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for the [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType] of <!-- raw HTML omitted -->format<!-- raw HTML omitted --> to mismatch<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
+schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for the [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType] of <!-- raw HTML omitted -->format<!-- raw HTML omitted --> to mismatch
 the type given in the schema.</p>
 
 
@@ -5088,7 +5088,7 @@ the type given in the schema.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5112,7 +5112,7 @@ false if the key was not writable</p>
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for booleans.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>b</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5165,7 +5165,7 @@ having a <code>b</code> type in the schema for <!-- raw HTML omitted -->settings
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5189,7 +5189,7 @@ false if the key was not writable</p>
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for doubles.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>d</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5242,7 +5242,7 @@ having a <code>d</code> type in the schema for <!-- raw HTML omitted -->settings
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5264,13 +5264,13 @@ false if the key was not writable</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Looks up the enumerated type nick for <!-- raw HTML omitted -->value<!-- raw HTML omitted --> and writes it to <!-- raw HTML omitted -->key<!-- raw HTML omitted -->,<br />
+    <p>Looks up the enumerated type nick for <!-- raw HTML omitted -->value<!-- raw HTML omitted --> and writes it to <!-- raw HTML omitted -->key<!-- raw HTML omitted -->,
 within <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
-schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not marked as an enumerated type, or for<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
+schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not marked as an enumerated type, or for
 <!-- raw HTML omitted -->value<!-- raw HTML omitted --> not to be a valid value for the named type.</p>
-<p>After performing the write, accessing <!-- raw HTML omitted -->key<!-- raw HTML omitted --> directly with<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_string] will return the ‘nick’ associated with<br />
+<p>After performing the write, accessing <!-- raw HTML omitted -->key<!-- raw HTML omitted --> directly with
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_string] will return the ‘nick’ associated with
 <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 
 
@@ -5344,14 +5344,14 @@ schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Looks up the flags type nicks for the bits specified by <!-- raw HTML omitted -->value<!-- raw HTML omitted -->, puts<br />
-them in an array of strings and writes the array to <!-- raw HTML omitted -->key<!-- raw HTML omitted -->, within<br />
+    <p>Looks up the flags type nicks for the bits specified by <!-- raw HTML omitted -->value<!-- raw HTML omitted -->, puts
+them in an array of strings and writes the array to <!-- raw HTML omitted -->key<!-- raw HTML omitted -->, within
 <!-- raw HTML omitted -->settings<!-- raw HTML omitted -->.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
-schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not marked as a flags type, or for <!-- raw HTML omitted -->value<!-- raw HTML omitted --><br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
+schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or is not marked as a flags type, or for <!-- raw HTML omitted -->value<!-- raw HTML omitted -->
 to contain any bits that are not value for the named type.</p>
-<p>After performing the write, accessing <!-- raw HTML omitted -->key<!-- raw HTML omitted --> directly with<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_strv] will return an array of ‘nicks’; one for each<br />
+<p>After performing the write, accessing <!-- raw HTML omitted -->key<!-- raw HTML omitted --> directly with
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.get_strv] will return an array of ‘nicks’; one for each
 bit in <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 
 
@@ -5427,7 +5427,7 @@ bit in <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for 32-bit integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>i</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5480,7 +5480,7 @@ having an <code>i</code> type in the schema for <!-- raw HTML omitted -->setting
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5504,7 +5504,7 @@ false if the key was not writable</p>
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for 64-bit integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>x</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5557,7 +5557,7 @@ having an <code>x</code> type in the schema for <!-- raw HTML omitted -->setting
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5581,7 +5581,7 @@ false if the key was not writable</p>
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
 <p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for strings.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>s</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5634,7 +5634,7 @@ having an <code>s</code> type in the schema for <!-- raw HTML omitted -->setting
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5657,9 +5657,9 @@ false if the key was not writable</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for string arrays.  If<br />
+<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for string arrays.  If
 <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is <code>NULL</code>, then <!-- raw HTML omitted -->key<!-- raw HTML omitted --> is set to be the empty array.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having an <code>as</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5712,7 +5712,7 @@ having an <code>as</code> type in the schema for <!-- raw HTML omitted -->settin
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5735,9 +5735,9 @@ false if the key was not writable</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for 32-bit unsigned<br />
+<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for 32-bit unsigned
 integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>u</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5790,7 +5790,7 @@ having a <code>u</code> type in the schema for <!-- raw HTML omitted -->settings
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5813,9 +5813,9 @@ false if the key was not writable</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for 64-bit unsigned<br />
+<p>A convenience variant of [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings.set] for 64-bit unsigned
 integers.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t specified as
 having a <code>t</code> type in the schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> (see [struct<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.VariantType]).</p>
 
 
@@ -5868,7 +5868,7 @@ having a <code>t</code> type in the schema for <!-- raw HTML omitted -->settings
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5895,8 +5895,8 @@ false if the key was not writable</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
-schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for <!-- raw HTML omitted -->value<!-- raw HTML omitted --> to have the incorrect type, per<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
+schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for <!-- raw HTML omitted -->value<!-- raw HTML omitted --> to have the incorrect type, per
 the schema.</p>
 <p>If <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is floating then this function consumes the reference.</p>
 
@@ -5950,7 +5950,7 @@ the schema.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -5995,8 +5995,8 @@ false if the key was not writable</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets <!-- raw HTML omitted -->key<!-- raw HTML omitted --> in <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> to <!-- raw HTML omitted -->value<!-- raw HTML omitted -->.</p>
-<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the<br />
-schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for <!-- raw HTML omitted -->value<!-- raw HTML omitted --> to have the incorrect type, per<br />
+<p>It is a programmer error to give a <!-- raw HTML omitted -->key<!-- raw HTML omitted --> that isn’t contained in the
+schema for <!-- raw HTML omitted -->settings<!-- raw HTML omitted --> or for <!-- raw HTML omitted -->value<!-- raw HTML omitted --> to have the incorrect type, per
 the schema.</p>
 <p>If <!-- raw HTML omitted -->value<!-- raw HTML omitted --> is floating then this function consumes the reference.</p>
 
@@ -6050,7 +6050,7 @@ the schema.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if setting the key succeeded,<br />
+        <div class='inline'><p>true if setting the key succeeded,
 false if the key was not writable</p>
 </div>
       
@@ -6086,12 +6086,12 @@ false if the key was not writable</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] describing the types of keys for this<br />
+    <p>The [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] describing the types of keys for this
 [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object.</p>
-<p>Ideally, this property would be called [property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema].<br />
-[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema]<br />
-has only existed since version 2.32, however, and before then the<br />
-[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema] property was used to refer to the ID of the schema rather<br />
+<p>Ideally, this property would be called [property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema].
+[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema]
+has only existed since version 2.32, however, and before then the
+[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema] property was used to refer to the ID of the schema rather
 than the schema itself.  Take care.</p>
 
 
@@ -6131,12 +6131,12 @@ than the schema itself.  Take care.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] describing the types of keys for this<br />
+    <p>The [struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema] describing the types of keys for this
 [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings] object.</p>
-<p>Ideally, this property would be called [property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema].<br />
-[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema]<br />
-has only existed since version 2.32, however, and before then the<br />
-[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema] property was used to refer to the ID of the schema rather<br />
+<p>Ideally, this property would be called [property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema].
+[struct<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.SettingsSchema]
+has only existed since version 2.32, however, and before then the
+[property<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Settings:schema] property was used to refer to the ID of the schema rather
 than the schema itself.  Take care.</p>
 
 
@@ -6200,7 +6200,7 @@ than the schema itself.  Take care.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

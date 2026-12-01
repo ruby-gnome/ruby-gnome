@@ -523,7 +523,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new Clutter::CairoTexture actor, with a surface of <!-- raw HTML omitted -->width<!-- raw HTML omitted --> by<br />
+    <p>Creates a new Clutter::CairoTexture actor, with a surface of <!-- raw HTML omitted -->width<!-- raw HTML omitted --> by
 <!-- raw HTML omitted -->height<!-- raw HTML omitted --> pixels.</p>
 
 
@@ -605,7 +605,7 @@
       
       
         &mdash;
-        <div class='inline'><p>true if the Clutter::CairoTexture should track the<br />
+        <div class='inline'><p>true if the Clutter::CairoTexture should track the
 allocation, and false otherwise</p>
 </div>
       
@@ -627,9 +627,9 @@ allocation, and false otherwise</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Controls whether the Clutter::CairoTexture should automatically<br />
-resize the Cairo surface whenever the actor's allocation changes.<br />
-If :auto-resize is set to true the surface contents will also<br />
+    <p>Controls whether the Clutter::CairoTexture should automatically
+resize the Cairo surface whenever the actor's allocation changes.
+If :auto-resize is set to true the surface contents will also
 be invalidated automatically.</p>
 
 
@@ -697,9 +697,9 @@ be invalidated automatically.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Controls whether the Clutter::CairoTexture should automatically<br />
-resize the Cairo surface whenever the actor's allocation changes.<br />
-If :auto-resize is set to true the surface contents will also<br />
+    <p>Controls whether the Clutter::CairoTexture should automatically
+resize the Cairo surface whenever the actor's allocation changes.
+If :auto-resize is set to true the surface contents will also
 be invalidated automatically.</p>
 
 
@@ -739,10 +739,10 @@ be invalidated automatically.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Clears <!-- raw HTML omitted -->self<!-- raw HTML omitted -->'s internal drawing surface, so that the next upload<br />
-will replace the previous contents of the Clutter::CairoTexture<br />
+    <p>Clears <!-- raw HTML omitted -->self<!-- raw HTML omitted -->'s internal drawing surface, so that the next upload
+will replace the previous contents of the Clutter::CairoTexture
 rather than adding to it.</p>
-<p>Calling this function from within a Clutter::CairoTexture::draw<br />
+<p>Calling this function from within a Clutter::CairoTexture::draw
 signal handler will clear the invalidated area.</p>
 
 
@@ -778,12 +778,12 @@ signal handler will clear the invalidated area.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new Cairo context for the <!-- raw HTML omitted -->cairo<!-- raw HTML omitted --> texture. It is<br />
-similar to using clutter_cairo_texture_create_region() with <!-- raw HTML omitted -->x_offset<!-- raw HTML omitted --><br />
-and <!-- raw HTML omitted -->y_offset<!-- raw HTML omitted --> of 0, <!-- raw HTML omitted -->width<!-- raw HTML omitted --> equal to the <!-- raw HTML omitted -->cairo<!-- raw HTML omitted --> texture surface width<br />
+    <p>Creates a new Cairo context for the <!-- raw HTML omitted -->cairo<!-- raw HTML omitted --> texture. It is
+similar to using clutter_cairo_texture_create_region() with <!-- raw HTML omitted -->x_offset<!-- raw HTML omitted -->
+and <!-- raw HTML omitted -->y_offset<!-- raw HTML omitted --> of 0, <!-- raw HTML omitted -->width<!-- raw HTML omitted --> equal to the <!-- raw HTML omitted -->cairo<!-- raw HTML omitted --> texture surface width
 and <!-- raw HTML omitted -->height<!-- raw HTML omitted --> equal to the <!-- raw HTML omitted -->cairo<!-- raw HTML omitted --> texture surface height.</p>
-<p>Do not call this function within the paint virtual<br />
-function or from a callback to the Clutter::Actor::paint<br />
+<p>Do not call this function within the paint virtual
+function or from a callback to the Clutter::Actor::paint
 signal.</p>
 
 
@@ -802,7 +802,7 @@ signal.</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly created Cairo context. Use cairo_destroy()<br />
+        <div class='inline'><p>a newly created Cairo context. Use cairo_destroy()
 to upload the contents of the context when done drawing</p>
 </div>
       
@@ -824,10 +824,10 @@ to upload the contents of the context when done drawing</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new Cairo context that will updat the region defined<br />
+    <p>Creates a new Cairo context that will updat the region defined
 by <!-- raw HTML omitted -->x_offset<!-- raw HTML omitted -->, <!-- raw HTML omitted -->y_offset<!-- raw HTML omitted -->, <!-- raw HTML omitted -->width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->height<!-- raw HTML omitted -->.</p>
-<p>Do not call this function within the paint virtual<br />
-function or from a callback to the Clutter::Actor::paint<br />
+<p>Do not call this function within the paint virtual
+function or from a callback to the Clutter::Actor::paint
 signal.</p>
 
 
@@ -910,7 +910,7 @@ signal.</p>
       
       
         &mdash;
-        <div class='inline'><p>a newly created Cairo context. Use cairo_destroy()<br />
+        <div class='inline'><p>a newly created Cairo context. Use cairo_destroy()
 to upload the contents of the context when done drawing</p>
 </div>
       
@@ -1002,7 +1002,7 @@ to upload the contents of the context when done drawing</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Invalidates the whole surface of a Clutter::CairoTexture.</p>
-<p>This function will cause the Clutter::CairoTexture::draw signal<br />
+<p>This function will cause the Clutter::CairoTexture::draw signal
 to be emitted.</p>
 <p>See also: clutter_cairo_texture_invalidate_rectangle()</p>
 
@@ -1040,7 +1040,7 @@ to be emitted.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Invalidates a rectangular region of a Clutter::CairoTexture.</p>
-<p>The invalidation will cause the Clutter::CairoTexture::draw signal<br />
+<p>The invalidation will cause the Clutter::CairoTexture::draw signal
 to be emitted.</p>
 <p>See also: clutter_cairo_texture_invalidate()</p>
 
@@ -1061,7 +1061,7 @@ to be emitted.</p>
       
       
         &mdash;
-        <div class='inline'><p>a rectangle with the area to invalida,<br />
+        <div class='inline'><p>a rectangle with the area to invalida,
 or nil to perform an unbounded invalidation</p>
 </div>
       
@@ -1098,9 +1098,9 @@ or nil to perform an unbounded invalidation</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Resizes the Cairo surface used by <!-- raw HTML omitted -->self<!-- raw HTML omitted --> to <!-- raw HTML omitted -->width<!-- raw HTML omitted --> and <!-- raw HTML omitted -->height<!-- raw HTML omitted -->.</p>
-<p>This function will not invalidate the contents of the Cairo<br />
-texture: you will have to explicitly call either<br />
-clutter_cairo_texture_invalidate_rectangle() or<br />
+<p>This function will not invalidate the contents of the Cairo
+texture: you will have to explicitly call either
+clutter_cairo_texture_invalidate_rectangle() or
 clutter_cairo_texture_invalidate().</p>
 
 
@@ -1170,7 +1170,7 @@ clutter_cairo_texture_invalidate().</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The height of the Cairo surface used by the Clutter::CairoTexture<br />
+    <p>The height of the Cairo surface used by the Clutter::CairoTexture
 actor, in pixels.</p>
 
 
@@ -1210,7 +1210,7 @@ actor, in pixels.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The height of the Cairo surface used by the Clutter::CairoTexture<br />
+    <p>The height of the Cairo surface used by the Clutter::CairoTexture
 actor, in pixels.</p>
 
 
@@ -1278,7 +1278,7 @@ actor, in pixels.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The width of the Cairo surface used by the Clutter::CairoTexture<br />
+    <p>The width of the Cairo surface used by the Clutter::CairoTexture
 actor, in pixels.</p>
 
 
@@ -1318,7 +1318,7 @@ actor, in pixels.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The width of the Cairo surface used by the Clutter::CairoTexture<br />
+    <p>The width of the Cairo surface used by the Clutter::CairoTexture
 actor, in pixels.</p>
 
 
@@ -1382,7 +1382,7 @@ actor, in pixels.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

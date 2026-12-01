@@ -2271,12 +2271,12 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>GtkWindow</code>.</p>
-<p>To get an undecorated window (without window borders),<br />
+<p>To get an undecorated window (without window borders),
 use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_decorated].</p>
-<p>All top-level windows created by this function are stored<br />
-in an internal top-level window list. This list can be obtained<br />
-from [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.list_toplevels]. Due to GTK keeping a<br />
-reference to the window internally, this function does not<br />
+<p>All top-level windows created by this function are stored
+in an internal top-level window list. This list can be obtained
+from [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.list_toplevels]. Due to GTK keeping a
+reference to the window internally, this function does not
 return a reference to the caller.</p>
 <p>To delete a <code>GtkWindow</code>, call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.destroy].</p>
 
@@ -2336,14 +2336,14 @@ return a reference to the caller.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets whether the window should request startup notification.</p>
-<p>By default, after showing the first window, GTK calls<br />
-[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel.set_startup_id]. Call this function<br />
-to disable the automatic startup notification. You might do this<br />
-if your first window is a splash screen, and you want to delay<br />
-notification until after your real main window has been shown,<br />
+<p>By default, after showing the first window, GTK calls
+[method<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel.set_startup_id]. Call this function
+to disable the automatic startup notification. You might do this
+if your first window is a splash screen, and you want to delay
+notification until after your real main window has been shown,
 for example.</p>
-<p>In that example, you would disable startup notification<br />
-temporarily, show your splash screen, then re-enable it so that<br />
+<p>In that example, you would disable startup notification
+temporarily, show your splash screen, then re-enable it so that
 showing the main window would automatically result in notification.</p>
 
 
@@ -2399,8 +2399,8 @@ showing the main window would automatically result in notification.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the fallback icon name for windows.</p>
-<p>The returned string is owned by GTK and should not<br />
-be modified. It is only valid until the next call to<br />
+<p>The returned string is owned by GTK and should not
+be modified. It is only valid until the next call to
 [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_default_icon_name].</p>
 
 
@@ -2441,8 +2441,8 @@ be modified. It is only valid until the next call to<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets an icon to be used as fallback.</p>
-<p>The fallback icon is used for windows that<br />
-haven't had [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_icon_name]<br />
+<p>The fallback icon is used for windows that
+haven't had [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_icon_name]
 called on them.</p>
 
 
@@ -2498,13 +2498,13 @@ called on them.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Opens or closes the <a href="running.html#interactive-debugging">interactive debugger</a>.</p>
-<p>The debugger offers access to the widget hierarchy of the application<br />
+<p>The debugger offers access to the widget hierarchy of the application
 and to useful debugging tools.</p>
-<p>This function allows applications that already use<br />
-<!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->I<!-- raw HTML omitted --><br />
-(or <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->D<!-- raw HTML omitted -->)<br />
+<p>This function allows applications that already use
+<!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->I<!-- raw HTML omitted -->
+(or <!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->D<!-- raw HTML omitted -->)
 for their own key shortcuts to add a different shortcut to open the Inspector.</p>
-<p>If you are not overriding the default key shortcuts for the Inspector,<br />
+<p>If you are not overriding the default key shortcuts for the Inspector,
 you should not use this function.</p>
 
 
@@ -2560,10 +2560,10 @@ you should not use this function.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the list of all existing toplevel windows.</p>
-<p>The widgets in the list are not individually referenced.<br />
-If you want to iterate through the list and perform actions<br />
-involving callbacks that might destroy the widgets, you must<br />
-call <code>g_list_foreach (result, (GFunc)g_object_ref, NULL)</code> first,<br />
+<p>The widgets in the list are not individually referenced.
+If you want to iterate through the list and perform actions
+involving callbacks that might destroy the widgets, you must
+call <code>g_list_foreach (result, (GFunc)g_object_ref, NULL)</code> first,
 and then unref all the widgets afterwards.</p>
 
 
@@ -2582,7 +2582,7 @@ and then unref all the widgets afterwards.</p>
       
       
         &mdash;
-        <div class='inline'><p>list of<br />
+        <div class='inline'><p>list of
 toplevel widgets</p>
 </div>
       
@@ -2605,8 +2605,8 @@ toplevel widgets</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the list of all existing toplevel windows.</p>
-<p>If you want to iterate through the list and perform actions involving<br />
-callbacks that might destroy the widgets or add new ones, be aware that<br />
+<p>If you want to iterate through the list and perform actions involving
+callbacks that might destroy the widgets or add new ones, be aware that
 the list of toplevels will change and emit the &quot;items-changed&quot; signal.</p>
 
 
@@ -2625,7 +2625,7 @@ the list of toplevels will change and emit the &quot;items-changed&quot; signal.
       
       
         &mdash;
-        <div class='inline'><p>the list<br />
+        <div class='inline'><p>the list
 of toplevel widgets</p>
 </div>
       
@@ -2654,11 +2654,11 @@ of toplevel widgets</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The <code>GtkApplication</code> associated with the window.</p>
-<p>The application will be kept alive for at least as long as it<br />
-has any windows associated with it (see g_application_hold()<br />
+<p>The application will be kept alive for at least as long as it
+has any windows associated with it (see g_application_hold()
 for a way to keep it alive without windows).</p>
-<p>Normally, the connection between the application and the window<br />
-will remain until the window is destroyed, but you can explicitly<br />
+<p>Normally, the connection between the application and the window
+will remain until the window is destroyed, but you can explicitly
 remove it by setting the this property to <code>NULL</code>.</p>
 
 
@@ -2699,11 +2699,11 @@ remove it by setting the this property to <code>NULL</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The <code>GtkApplication</code> associated with the window.</p>
-<p>The application will be kept alive for at least as long as it<br />
-has any windows associated with it (see g_application_hold()<br />
+<p>The application will be kept alive for at least as long as it
+has any windows associated with it (see g_application_hold()
 for a way to keep it alive without windows).</p>
-<p>Normally, the connection between the application and the window<br />
-will remain until the window is destroyed, but you can explicitly<br />
+<p>Normally, the connection between the application and the window
+will remain until the window is destroyed, but you can explicitly
 remove it by setting the this property to <code>NULL</code>.</p>
 
 
@@ -2878,9 +2878,9 @@ remove it by setting the this property to <code>NULL</code>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Requests that the window is closed.</p>
-<p>This is similar to what happens when a window manager<br />
+<p>This is similar to what happens when a window manager
 close button is clicked.</p>
-<p>This function can be used with close buttons in custom<br />
+<p>This function can be used with close buttons in custom
 titlebars.</p>
 
 
@@ -3811,9 +3811,9 @@ titlebars.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the current focused widget within the window.</p>
-<p>Note that this is the widget that would have the focus<br />
-if the toplevel window focused; if the toplevel window<br />
-is not focused then <code>gtk_widget_has_focus (widget)</code> will<br />
+<p>Note that this is the widget that would have the focus
+if the toplevel window focused; if the toplevel window
+is not focused then <code>gtk_widget_has_focus (widget)</code> will
 not be false for the widget.</p>
 
 
@@ -3854,10 +3854,10 @@ not be false for the widget.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the focus widget.</p>
-<p>If <!-- raw HTML omitted -->focus<!-- raw HTML omitted --> is not the current focus widget, and is focusable,<br />
-sets it as the focus widget for the window. If <!-- raw HTML omitted -->focus<!-- raw HTML omitted --> is nil,<br />
-unsets the focus widget for this window. To set the focus to a<br />
-particular widget in the toplevel, it is usually more convenient<br />
+<p>If <!-- raw HTML omitted -->focus<!-- raw HTML omitted --> is not the current focus widget, and is focusable,
+sets it as the focus widget for the window. If <!-- raw HTML omitted -->focus<!-- raw HTML omitted --> is nil,
+unsets the focus widget for this window. To set the focus to a
+particular widget in the toplevel, it is usually more convenient
 to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_focus] instead of this function.</p>
 
 
@@ -3930,7 +3930,7 @@ to use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.grab_
       
       
         &mdash;
-        <div class='inline'><p>true if “focus rectangles” are supposed to be visible<br />
+        <div class='inline'><p>true if “focus rectangles” are supposed to be visible
 in this window</p>
 </div>
       
@@ -3953,7 +3953,7 @@ in this window</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether 'focus rectangles' are currently visible in this window.</p>
-<p>This property is maintained by GTK based on user input<br />
+<p>This property is maintained by GTK based on user input
 and should not be set by applications.</p>
 
 
@@ -4022,7 +4022,7 @@ and should not be set by applications.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether 'focus rectangles' are currently visible in this window.</p>
-<p>This property is maintained by GTK based on user input<br />
+<p>This property is maintained by GTK based on user input
 and should not be set by applications.</p>
 
 
@@ -4169,14 +4169,14 @@ and should not be set by applications.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks to place the window in the fullscreen state.</p>
-<p>Note that you shouldn’t assume the window is definitely fullscreen<br />
-afterward, because other entities (e.g. the user or window manager)<br />
-unfullscreen it again, and not all window managers honor requests<br />
+<p>Note that you shouldn’t assume the window is definitely fullscreen
+afterward, because other entities (e.g. the user or window manager)
+unfullscreen it again, and not all window managers honor requests
 to fullscreen windows.</p>
-<p>If a window is not explicitly fullscreened or unfullscreened before<br />
+<p>If a window is not explicitly fullscreened or unfullscreened before
 it is shown, the initial state is at the window managers discretion.</p>
-<p>You can track the result of this operation via the<br />
-[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to<br />
+<p>You can track the result of this operation via the
+[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to
 notifications of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:fullscreened] property.</p>
 
 
@@ -4213,11 +4213,11 @@ notifications of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks to place the window in the fullscreen state on the given monitor.</p>
-<p>Note that you shouldn't assume the window is definitely fullscreen<br />
-afterward, or that the windowing system allows fullscreen windows on<br />
+<p>Note that you shouldn't assume the window is definitely fullscreen
+afterward, or that the windowing system allows fullscreen windows on
 any given monitor.</p>
-<p>You can track the result of this operation via the<br />
-[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to<br />
+<p>You can track the result of this operation via the
+[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to
 notifications of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:fullscreened] property.</p>
 
 
@@ -4273,10 +4273,10 @@ notifications of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the window is fullscreen.</p>
-<p>Setting this property is the equivalent of calling<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.fullscreen] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unfullscreen];<br />
-either operation is asynchronous, which means you will need to<br />
-connect to the ::notify signal in order to know whether the<br />
+<p>Setting this property is the equivalent of calling
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.fullscreen] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unfullscreen];
+either operation is asynchronous, which means you will need to
+connect to the ::notify signal in order to know whether the
 operation was successful.</p>
 
 
@@ -4345,10 +4345,10 @@ operation was successful.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the window is fullscreen.</p>
-<p>Setting this property is the equivalent of calling<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.fullscreen] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unfullscreen];<br />
-either operation is asynchronous, which means you will need to<br />
-connect to the ::notify signal in order to know whether the<br />
+<p>Setting this property is the equivalent of calling
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.fullscreen] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unfullscreen];
+either operation is asynchronous, which means you will need to
+connect to the ::notify signal in order to know whether the
 operation was successful.</p>
 
 
@@ -4389,10 +4389,10 @@ operation was successful.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the default size of the window.</p>
-<p>A value of 0 for the width or height indicates that a default<br />
-size has not been explicitly set for that dimension, so the<br />
+<p>A value of 0 for the width or height indicates that a default
+size has not been explicitly set for that dimension, so the
 “natural” size of the window will be used.</p>
-<p>This function is the recommended way for <a href="https://developer.gnome.org/documentation/tutorials/save-state.html">saving window state<br />
+<p>This function is the recommended way for <a href="https://developer.gnome.org/documentation/tutorials/save-state.html">saving window state
 across restarts of applications</a>.</p>
 
 
@@ -4463,9 +4463,9 @@ across restarts of applications</a>.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The gravity to use when resizing the window programmatically.</p>
-<p>Gravity describes which point of the window we want to keep<br />
-fixed (meaning that the window will grow in the opposite direction).<br />
-For example, a gravity of <code>GTK_WINDOW_GRAVITY_TOP_RIGHT</code> means that we<br />
+<p>Gravity describes which point of the window we want to keep
+fixed (meaning that the window will grow in the opposite direction).
+For example, a gravity of <code>GTK_WINDOW_GRAVITY_TOP_RIGHT</code> means that we
 want the to fix top right corner of the window.</p>
 
 
@@ -4506,9 +4506,9 @@ want the to fix top right corner of the window.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The gravity to use when resizing the window programmatically.</p>
-<p>Gravity describes which point of the window we want to keep<br />
-fixed (meaning that the window will grow in the opposite direction).<br />
-For example, a gravity of <code>GTK_WINDOW_GRAVITY_TOP_RIGHT</code> means that we<br />
+<p>Gravity describes which point of the window we want to keep
+fixed (meaning that the window will grow in the opposite direction).
+For example, a gravity of <code>GTK_WINDOW_GRAVITY_TOP_RIGHT</code> means that we
 want the to fix top right corner of the window.</p>
 
 
@@ -4595,7 +4595,7 @@ want the to fix top right corner of the window.</p>
       
       
         &mdash;
-        <div class='inline'><p>the window group for <!-- raw HTML omitted -->window<!-- raw HTML omitted --><br />
+        <div class='inline'><p>the window group for <!-- raw HTML omitted -->window<!-- raw HTML omitted -->
 or the default group</p>
 </div>
       
@@ -4617,7 +4617,7 @@ or the default group</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether this window reacts to <!-- raw HTML omitted -->F10<!-- raw HTML omitted --><br />
+    <p>Returns whether this window reacts to <!-- raw HTML omitted -->F10<!-- raw HTML omitted -->
 presses by activating a menubar it contains.</p>
 
 
@@ -4657,7 +4657,7 @@ presses by activating a menubar it contains.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the window frame should handle <!-- raw HTML omitted -->F10<!-- raw HTML omitted --> for activating<br />
+    <p>Whether the window frame should handle <!-- raw HTML omitted -->F10<!-- raw HTML omitted --> for activating
 menubars.</p>
 
 
@@ -4725,7 +4725,7 @@ menubars.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Whether the window frame should handle <!-- raw HTML omitted -->F10<!-- raw HTML omitted --> for activating<br />
+    <p>Whether the window frame should handle <!-- raw HTML omitted -->F10<!-- raw HTML omitted --> for activating
 menubars.</p>
 
 
@@ -4804,7 +4804,7 @@ menubars.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns whether the window will be hidden instead of destroyed when the close<br />
+    <p>Returns whether the window will be hidden instead of destroyed when the close
 button is clicked.</p>
 
 
@@ -4844,7 +4844,7 @@ button is clicked.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If this window should be hidden instead of destroyed when the user clicks<br />
+    <p>If this window should be hidden instead of destroyed when the user clicks
 the close button.</p>
 
 
@@ -4912,7 +4912,7 @@ the close button.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>If this window should be hidden instead of destroyed when the user clicks<br />
+    <p>If this window should be hidden instead of destroyed when the user clicks
 the close button.</p>
 
 
@@ -5061,12 +5061,12 @@ the close button.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new <code>GtkWindow</code>.</p>
-<p>To get an undecorated window (without window borders),<br />
+<p>To get an undecorated window (without window borders),
 use [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.set_decorated].</p>
-<p>All top-level windows created by this function are stored<br />
-in an internal top-level window list. This list can be obtained<br />
-from [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.list_toplevels]. Due to GTK keeping a<br />
-reference to the window internally, this function does not<br />
+<p>All top-level windows created by this function are stored
+in an internal top-level window list. This list can be obtained
+from [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.list_toplevels]. Due to GTK keeping a
+reference to the window internally, this function does not
 return a reference to the caller.</p>
 <p>To delete a <code>GtkWindow</code>, call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.destroy].</p>
 
@@ -5123,8 +5123,8 @@ return a reference to the caller.</p>
   <div class="discussion">
     <p>Returns whether the window is part of the current active toplevel.</p>
 <p>The active toplevel is the window receiving keystrokes.</p>
-<p>The return value is true if the window is active toplevel itself.<br />
-You might use this function if you wanted to draw a widget<br />
+<p>The return value is true if the window is active toplevel itself.
+You might use this function if you wanted to draw a widget
 differently in an active window from a widget in an inactive window.</p>
 
 
@@ -5271,12 +5271,12 @@ differently in an active window from a widget in an inactive window.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the current fullscreen state of the window.</p>
-<p>Note that since fullscreening is ultimately handled by the window<br />
-manager and happens asynchronously to an application request, you<br />
-shouldn’t assume the return value of this function changing<br />
-immediately (or at all), as an effect of calling<br />
+<p>Note that since fullscreening is ultimately handled by the window
+manager and happens asynchronously to an application request, you
+shouldn’t assume the return value of this function changing
+immediately (or at all), as an effect of calling
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.fullscreen] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unfullscreen].</p>
-<p>If the window isn't yet mapped, the value returned will whether the<br />
+<p>If the window isn't yet mapped, the value returned will whether the
 initial requested state is fullscreen.</p>
 
 
@@ -5317,12 +5317,12 @@ initial requested state is fullscreen.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the current maximized state of the window.</p>
-<p>Note that since maximization is ultimately handled by the window<br />
-manager and happens asynchronously to an application request, you<br />
-shouldn’t assume the return value of this function changing<br />
-immediately (or at all), as an effect of calling<br />
+<p>Note that since maximization is ultimately handled by the window
+manager and happens asynchronously to an application request, you
+shouldn’t assume the return value of this function changing
+immediately (or at all), as an effect of calling
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.maximize] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unmaximize].</p>
-<p>If the window isn't yet mapped, the value returned will whether the<br />
+<p>If the window isn't yet mapped, the value returned will whether the
 initial requested state is maximized.</p>
 
 
@@ -5363,8 +5363,8 @@ initial requested state is maximized.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Retrieves the current suspended state of the window.</p>
-<p>A window being suspended means it's currently not visible<br />
-to the user, for example by being on a inactive workspace,<br />
+<p>A window being suspended means it's currently not visible
+to the user, for example by being on a inactive workspace,
 minimized, obstructed.</p>
 
 
@@ -5405,20 +5405,20 @@ minimized, obstructed.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks to maximize the window, so that it fills the screen.</p>
-<p>Note that you shouldn’t assume the window is definitely maximized<br />
-afterward, because other entities (e.g. the user or window manager)<br />
-could unmaximize it again, and not all window managers support<br />
+<p>Note that you shouldn’t assume the window is definitely maximized
+afterward, because other entities (e.g. the user or window manager)
+could unmaximize it again, and not all window managers support
 maximization.</p>
-<p>It’s permitted to call this function before showing a window,<br />
-in which case the window will be maximized when it appears onscreen<br />
+<p>It’s permitted to call this function before showing a window,
+in which case the window will be maximized when it appears onscreen
 initially.</p>
-<p>If a window is not explicitly maximized or unmaximized before it is<br />
-shown, the initial state is at the window managers discretion. For<br />
-example, it might decide to maximize a window that almost fills the<br />
+<p>If a window is not explicitly maximized or unmaximized before it is
+shown, the initial state is at the window managers discretion. For
+example, it might decide to maximize a window that almost fills the
 screen.</p>
-<p>You can track the result of this operation via the<br />
-[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to<br />
-notifications on the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:maximized]<br />
+<p>You can track the result of this operation via the
+[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to
+notifications on the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:maximized]
 property.</p>
 
 
@@ -5455,10 +5455,10 @@ property.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the window is maximized.</p>
-<p>Setting this property is the equivalent of calling<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.maximize] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unmaximize];<br />
-either operation is asynchronous, which means you will need to<br />
-connect to the ::notify signal in order to know whether the<br />
+<p>Setting this property is the equivalent of calling
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.maximize] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unmaximize];
+either operation is asynchronous, which means you will need to
+connect to the ::notify signal in order to know whether the
 operation was successful.</p>
 
 
@@ -5527,10 +5527,10 @@ operation was successful.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether the window is maximized.</p>
-<p>Setting this property is the equivalent of calling<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.maximize] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unmaximize];<br />
-either operation is asynchronous, which means you will need to<br />
-connect to the ::notify signal in order to know whether the<br />
+<p>Setting this property is the equivalent of calling
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.maximize] or [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.unmaximize];
+either operation is asynchronous, which means you will need to
+connect to the ::notify signal in order to know whether the
 operation was successful.</p>
 
 
@@ -5571,15 +5571,15 @@ operation was successful.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks to minimize the window.</p>
-<p>Note that you shouldn’t assume the window is definitely minimized<br />
-afterward, because the windowing system might not support this<br />
-functionality; other entities (e.g. the user or the window manager)<br />
-could unminimize it again, or there may not be a window manager in<br />
+<p>Note that you shouldn’t assume the window is definitely minimized
+afterward, because the windowing system might not support this
+functionality; other entities (e.g. the user or the window manager)
+could unminimize it again, or there may not be a window manager in
 which case minimization isn’t possible, etc.</p>
-<p>It’s permitted to call this function before showing a window,<br />
-in which case the window will be minimized before it ever appears<br />
+<p>It’s permitted to call this function before showing a window,
+in which case the window will be minimized before it ever appears
 onscreen.</p>
-<p>You can track result of this operation via the<br />
+<p>You can track result of this operation via the
 [property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property.</p>
 
 
@@ -5633,7 +5633,7 @@ onscreen.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if mnemonics are supposed to be visible<br />
+        <div class='inline'><p>true if mnemonics are supposed to be visible
 in this window</p>
 </div>
       
@@ -5656,7 +5656,7 @@ in this window</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether mnemonics are currently visible in this window.</p>
-<p>This property is maintained by GTK based on user input,<br />
+<p>This property is maintained by GTK based on user input,
 and should not be set by applications.</p>
 
 
@@ -5725,7 +5725,7 @@ and should not be set by applications.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether mnemonics are currently visible in this window.</p>
-<p>This property is maintained by GTK based on user input,<br />
+<p>This property is maintained by GTK based on user input,
 and should not be set by applications.</p>
 
 
@@ -5783,7 +5783,7 @@ and should not be set by applications.</p>
       
       
         &mdash;
-        <div class='inline'><p>true if the window is set to be modal and<br />
+        <div class='inline'><p>true if the window is set to be modal and
 establishes a grab when shown</p>
 </div>
       
@@ -5912,9 +5912,9 @@ establishes a grab when shown</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Presents a window to the user.</p>
-<p>This may mean raising the window in the stacking order,<br />
-unminimizing it, moving it to the current desktop and/or<br />
-giving it the keyboard focus (possibly dependent on the user’s<br />
+<p>This may mean raising the window in the stacking order,
+unminimizing it, moving it to the current desktop and/or
+giving it the keyboard focus (possibly dependent on the user’s
 platform, window manager and preferences).</p>
 <p>If <!-- raw HTML omitted -->window<!-- raw HTML omitted --> is hidden, this function also makes it visible.</p>
 
@@ -5953,8 +5953,8 @@ platform, window manager and preferences).</p>
   <div class="discussion">
     <p>Presents a window to the user in response to an user interaction.</p>
 <p>See [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.present] for more details.</p>
-<p>The timestamp should be gathered when the window was requested<br />
-to be shown (when clicking a link for example), rather than once<br />
+<p>The timestamp should be gathered when the window was requested
+to be shown (when clicking a link for example), rather than once
 the window is ready to be shown.</p>
 
 
@@ -5974,7 +5974,7 @@ the window is ready to be shown.</p>
       
       
         &mdash;
-        <div class='inline'><p>the timestamp of the user interaction (typically a<br />
+        <div class='inline'><p>the timestamp of the user interaction (typically a
 button or key press event) which triggered this call</p>
 </div>
       
@@ -6156,28 +6156,28 @@ button or key press event) which triggered this call</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the default size of a window.</p>
-<p>The default size of a window is the size that will be used<br />
+<p>The default size of a window is the size that will be used
 if no other constraints apply.</p>
-<p>The default size will be updated whenever the window is resized<br />
-to reflect the new size, unless the window is forced to a size,<br />
+<p>The default size will be updated whenever the window is resized
+to reflect the new size, unless the window is forced to a size,
 like when it is maximized or fullscreened.</p>
-<p>If the window’s minimum size request is larger than<br />
+<p>If the window’s minimum size request is larger than
 the default, the default will be ignored.</p>
-<p>Setting the default size to a value &lt;= 0 will cause it to be<br />
-ignored and the natural size request will be used instead. It<br />
-is possible to do this while the window is showing to &quot;reset&quot;<br />
+<p>Setting the default size to a value &lt;= 0 will cause it to be
+ignored and the natural size request will be used instead. It
+is possible to do this while the window is showing to &quot;reset&quot;
 it to its initial size.</p>
-<p>Unlike [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request], which sets a size<br />
-request for a widget and thus would keep users from shrinking<br />
-the window, this function only sets the initial size, just as<br />
-if the user had resized the window themselves. Users can still<br />
-shrink the window again as they normally would. Setting a default<br />
-size of -1 means to use the “natural” default size (the size request<br />
+<p>Unlike [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request], which sets a size
+request for a widget and thus would keep users from shrinking
+the window, this function only sets the initial size, just as
+if the user had resized the window themselves. Users can still
+shrink the window again as they normally would. Setting a default
+size of -1 means to use the “natural” default size (the size request
 of the window).</p>
-<p>If you use this function to reestablish a previously saved window size,<br />
-note that the appropriate size to save is the one returned by<br />
-[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.get_default_size]. Using the window allocation<br />
-directly will not work in all circumstances and can lead to growing<br />
+<p>If you use this function to reestablish a previously saved window size,
+note that the appropriate size to save is the one returned by
+[method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window.get_default_size]. Using the window allocation
+directly will not work in all circumstances and can lead to growing
 or shrinking windows.</p>
 
 
@@ -6797,18 +6797,18 @@ or shrinking windows.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Asks to remove the fullscreen state for the window, and return to<br />
+    <p>Asks to remove the fullscreen state for the window, and return to
 its previous state.</p>
-<p>Note that you shouldn’t assume the window is definitely not<br />
-fullscreen afterward, because other entities (e.g. the user or<br />
-window manager) could fullscreen it again, and not all window<br />
-managers honor requests to unfullscreen windows; normally the<br />
-window will end up restored to its normal state. Just don’t<br />
+<p>Note that you shouldn’t assume the window is definitely not
+fullscreen afterward, because other entities (e.g. the user or
+window manager) could fullscreen it again, and not all window
+managers honor requests to unfullscreen windows; normally the
+window will end up restored to its normal state. Just don’t
 write code that crashes if not.</p>
-<p>If a window is not explicitly fullscreened or unfullscreened before<br />
+<p>If a window is not explicitly fullscreened or unfullscreened before
 it is shown, the initial state is at the window managers discretion.</p>
-<p>You can track the result of this operation via the<br />
-[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to<br />
+<p>You can track the result of this operation via the
+[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to
 notifications of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:fullscreened] property.</p>
 
 
@@ -6845,16 +6845,16 @@ notifications of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks to unmaximize the window.</p>
-<p>Note that you shouldn’t assume the window is definitely unmaximized<br />
-afterward, because other entities (e.g. the user or window manager)<br />
-maximize it again, and not all window managers honor requests to<br />
+<p>Note that you shouldn’t assume the window is definitely unmaximized
+afterward, because other entities (e.g. the user or window manager)
+maximize it again, and not all window managers honor requests to
 unmaximize.</p>
-<p>If a window is not explicitly maximized or unmaximized before it is<br />
-shown, the initial state is at the window managers discretion. For<br />
-example, it might decide to maximize a window that almost fills the<br />
+<p>If a window is not explicitly maximized or unmaximized before it is
+shown, the initial state is at the window managers discretion. For
+example, it might decide to maximize a window that almost fills the
 screen.</p>
-<p>You can track the result of this operation via the<br />
-[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to<br />
+<p>You can track the result of this operation via the
+[property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property, or by listening to
 notifications on the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:maximized] property.</p>
 
 
@@ -6891,12 +6891,12 @@ notifications on the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted 
 </h3><div class="docstring">
   <div class="discussion">
     <p>Asks to unminimize the window.</p>
-<p>Note that you shouldn’t assume the window is definitely unminimized<br />
-afterward, because the windowing system might not support this<br />
-functionality; other entities (e.g. the user or the window manager)<br />
-could minimize it again, or there may not be a window manager in<br />
+<p>Note that you shouldn’t assume the window is definitely unminimized
+afterward, because the windowing system might not support this
+functionality; other entities (e.g. the user or the window manager)
+could minimize it again, or there may not be a window manager in
 which case minimization isn’t possible, etc.</p>
-<p>You can track result of this operation via the<br />
+<p>You can track result of this operation via the
 [property<!-- raw HTML omitted -->Gdk<!-- raw HTML omitted -->.Toplevel:state] property.</p>
 
 
@@ -6928,7 +6928,7 @@ which case minimization isn’t possible, etc.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

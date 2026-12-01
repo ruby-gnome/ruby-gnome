@@ -110,7 +110,7 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Class structure for <code>PangoRenderer</code>.</p>
-<p>The following vfuncs take user space coordinates in Pango units<br />
+<p>The following vfuncs take user space coordinates in Pango units
 and have default implementations:</p>
 <ul>
 <li>draw_glyphs</li>
@@ -120,7 +120,7 @@ and have default implementations:</p>
 <li>draw_glyph_item</li>
 </ul>
 <p>The default draw_shape implementation draws nothing.</p>
-<p>The following vfuncs take device space coordinates as doubles<br />
+<p>The following vfuncs take device space coordinates as doubles
 and must be implemented:</p>
 <ul>
 <li>draw_trapezoid</li>
@@ -608,11 +608,11 @@ and must be implemented:</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Does initial setup before rendering operations on <!-- raw HTML omitted -->renderer<!-- raw HTML omitted -->.</p>
-<p>[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.deactivate] should be called when done drawing.<br />
-Calls such as [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.draw_layout] automatically<br />
+<p>[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.deactivate] should be called when done drawing.
+Calls such as [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.draw_layout] automatically
 activate the layout before drawing on it.</p>
-<p>Calls to [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.activate] and<br />
-[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.deactivate] can be nested and the<br />
+<p>Calls to [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.activate] and
+[method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.deactivate] can be nested and the
 renderer will only be initialized and deinitialized once.</p>
 
 
@@ -684,12 +684,12 @@ renderer will only be initialized and deinitialized once.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Draw a squiggly line that approximately covers the given rectangle<br />
+    <p>Draw a squiggly line that approximately covers the given rectangle
 in the style of an underline used to indicate a spelling error.</p>
-<p>The width of the underline is rounded to an integer number<br />
-of up/down segments and the resulting rectangle is centered<br />
+<p>The width of the underline is rounded to an integer number
+of up/down segments and the resulting rectangle is centered
 in the original rectangle.</p>
-<p>This should be called while <!-- raw HTML omitted -->renderer<!-- raw HTML omitted --> is already active.<br />
+<p>This should be called while <!-- raw HTML omitted -->renderer<!-- raw HTML omitted --> is already active.
 Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.activate] to activate a renderer.</p>
 
 
@@ -888,18 +888,18 @@ Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.acti
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Draws the glyphs in <!-- raw HTML omitted -->glyph_item<!-- raw HTML omitted --> with the specified <code>PangoRenderer</code>,<br />
-embedding the text associated with the glyphs in the output if the<br />
+    <p>Draws the glyphs in <!-- raw HTML omitted -->glyph_item<!-- raw HTML omitted --> with the specified <code>PangoRenderer</code>,
+embedding the text associated with the glyphs in the output if the
 output format supports it.</p>
 <p>This is useful for rendering text in PDF.</p>
-<p>Note that this method does not handle attributes in <!-- raw HTML omitted -->glyph_item<!-- raw HTML omitted -->.<br />
-If you want colors, shapes and lines handled automatically according<br />
-to those attributes, you need to use pango_renderer_draw_layout_line()<br />
+<p>Note that this method does not handle attributes in <!-- raw HTML omitted -->glyph_item<!-- raw HTML omitted -->.
+If you want colors, shapes and lines handled automatically according
+to those attributes, you need to use pango_renderer_draw_layout_line()
 or pango_renderer_draw_layout().</p>
-<p>Note that <!-- raw HTML omitted -->text<!-- raw HTML omitted --> is the start of the text for layout, which is then<br />
+<p>Note that <!-- raw HTML omitted -->text<!-- raw HTML omitted --> is the start of the text for layout, which is then
 indexed by <code>glyph_item-&gt;item-&gt;offset</code>.</p>
 <p>If <!-- raw HTML omitted -->text<!-- raw HTML omitted --> is nil, this simply calls [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.draw_glyphs].</p>
-<p>The default implementation of this method simply falls back to<br />
+<p>The default implementation of this method simply falls back to
 [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.draw_glyphs].</p>
 
 
@@ -949,7 +949,7 @@ indexed by <code>glyph_item-&gt;item-&gt;offset</code>.</p>
       
       
         &mdash;
-        <div class='inline'><p>X position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>X position of left edge of baseline, in user space coordinates
 in Pango units</p>
 </div>
       
@@ -965,7 +965,7 @@ in Pango units</p>
       
       
         &mdash;
-        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates
 in Pango units</p>
 </div>
       
@@ -1050,7 +1050,7 @@ in Pango units</p>
       
       
         &mdash;
-        <div class='inline'><p>X position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>X position of left edge of baseline, in user space coordinates
 in Pango units.</p>
 </div>
       
@@ -1066,7 +1066,7 @@ in Pango units.</p>
       
       
         &mdash;
-        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates
 in Pango units.</p>
 </div>
       
@@ -1103,7 +1103,7 @@ in Pango units.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Draws <!-- raw HTML omitted -->layout<!-- raw HTML omitted --> with the specified <code>PangoRenderer</code>.</p>
-<p>This is equivalent to drawing the lines of the layout, at their<br />
+<p>This is equivalent to drawing the lines of the layout, at their
 respective positions relative to <!-- raw HTML omitted -->x<!-- raw HTML omitted -->, <!-- raw HTML omitted -->y<!-- raw HTML omitted -->.</p>
 
 
@@ -1138,7 +1138,7 @@ respective positions relative to <!-- raw HTML omitted -->x<!-- raw HTML omitted
       
       
         &mdash;
-        <div class='inline'><p>X position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>X position of left edge of baseline, in user space coordinates
 in Pango units.</p>
 </div>
       
@@ -1154,7 +1154,7 @@ in Pango units.</p>
       
       
         &mdash;
-        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates
 in Pango units.</p>
 </div>
       
@@ -1191,8 +1191,8 @@ in Pango units.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Draws <!-- raw HTML omitted -->line<!-- raw HTML omitted --> with the specified <code>PangoRenderer</code>.</p>
-<p>This draws the glyph items that make up the line, as well as<br />
-shapes, backgrounds and lines that are specified by the attributes<br />
+<p>This draws the glyph items that make up the line, as well as
+shapes, backgrounds and lines that are specified by the attributes
 of those items.</p>
 
 
@@ -1227,7 +1227,7 @@ of those items.</p>
       
       
         &mdash;
-        <div class='inline'><p>X position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>X position of left edge of baseline, in user space coordinates
 in Pango units.</p>
 </div>
       
@@ -1243,7 +1243,7 @@ in Pango units.</p>
       
       
         &mdash;
-        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates<br />
+        <div class='inline'><p>Y position of left edge of baseline, in user space coordinates
 in Pango units.</p>
 </div>
       
@@ -1279,9 +1279,9 @@ in Pango units.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Draws an axis-aligned rectangle in user space coordinates with the<br />
+    <p>Draws an axis-aligned rectangle in user space coordinates with the
 specified <code>PangoRenderer</code>.</p>
-<p>This should be called while <!-- raw HTML omitted -->renderer<!-- raw HTML omitted --> is already active.<br />
+<p>This should be called while <!-- raw HTML omitted -->renderer<!-- raw HTML omitted --> is already active.
 Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.activate] to activate a renderer.</p>
 
 
@@ -1316,7 +1316,7 @@ Use [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.acti
       
       
         &mdash;
-        <div class='inline'><p>X position at which to draw rectangle, in user space coordinates<br />
+        <div class='inline'><p>X position at which to draw rectangle, in user space coordinates
 in Pango units</p>
 </div>
       
@@ -1332,7 +1332,7 @@ in Pango units</p>
       
       
         &mdash;
-        <div class='inline'><p>Y position at which to draw rectangle, in user space coordinates<br />
+        <div class='inline'><p>Y position at which to draw rectangle, in user space coordinates
 in Pango units</p>
 </div>
       
@@ -1398,7 +1398,7 @@ in Pango units</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Draws a trapezoid with the parallel sides aligned with the X axis<br />
+    <p>Draws a trapezoid with the parallel sides aligned with the X axis
 using the given <code>PangoRenderer</code>; coordinates are in device space.</p>
 
 
@@ -1580,8 +1580,8 @@ using the given <code>PangoRenderer</code>; coordinates are in device space.</p>
       
       
         &mdash;
-        <div class='inline'><p>the alpha for the specified part,<br />
-or 0 if it hasn't been set and should be<br />
+        <div class='inline'><p>the alpha for the specified part,
+or 0 if it hasn't been set and should be
 inherited from the environment.</p>
 </div>
       
@@ -1640,8 +1640,8 @@ inherited from the environment.</p>
       
       
         &mdash;
-        <div class='inline'><p>the color for the<br />
-specified part, or nil if it hasn't been set and should be<br />
+        <div class='inline'><p>the color for the
+specified part, or nil if it hasn't been set and should be
 inherited from the environment.</p>
 </div>
       
@@ -1664,9 +1664,9 @@ inherited from the environment.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the layout currently being rendered using <!-- raw HTML omitted -->renderer<!-- raw HTML omitted -->.</p>
-<p>Calling this function only makes sense from inside a subclass's<br />
+<p>Calling this function only makes sense from inside a subclass's
 methods, like in its draw_shape vfunc, for example.</p>
-<p>The returned layout should not be modified while still being<br />
+<p>The returned layout should not be modified while still being
 rendered.</p>
 
 
@@ -1685,7 +1685,7 @@ rendered.</p>
       
       
         &mdash;
-        <div class='inline'><p>the layout, or nil if<br />
+        <div class='inline'><p>the layout, or nil if
 no layout is being rendered using <!-- raw HTML omitted -->renderer<!-- raw HTML omitted --> at this time.</p>
 </div>
       
@@ -1708,9 +1708,9 @@ no layout is being rendered using <!-- raw HTML omitted -->renderer<!-- raw HTML
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets the layout line currently being rendered using <!-- raw HTML omitted -->renderer<!-- raw HTML omitted -->.</p>
-<p>Calling this function only makes sense from inside a subclass's<br />
+<p>Calling this function only makes sense from inside a subclass's
 methods, like in its draw_shape vfunc, for example.</p>
-<p>The returned layout line should not be modified while still being<br />
+<p>The returned layout line should not be modified while still being
 rendered.</p>
 
 
@@ -1729,7 +1729,7 @@ rendered.</p>
       
       
         &mdash;
-        <div class='inline'><p>the layout line, or nil<br />
+        <div class='inline'><p>the layout line, or nil
 if no layout line is being rendered using <!-- raw HTML omitted -->renderer<!-- raw HTML omitted --> at this time.</p>
 </div>
       
@@ -1751,7 +1751,7 @@ if no layout line is being rendered using <!-- raw HTML omitted -->renderer<!-- 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the transformation matrix that will be applied when<br />
+    <p>Gets the transformation matrix that will be applied when
 rendering.</p>
 <p>See [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.set_matrix].</p>
 
@@ -1771,8 +1771,8 @@ rendering.</p>
       
       
         &mdash;
-        <div class='inline'><p>the matrix, or nil if no matrix has<br />
-been set (which is the same as the identity matrix). The returned<br />
+        <div class='inline'><p>the matrix, or nil if no matrix has
+been set (which is the same as the identity matrix). The returned
 matrix is owned by Pango and must not be modified or freed.</p>
 </div>
       
@@ -1813,7 +1813,7 @@ matrix is owned by Pango and must not be modified or freed.</p>
       
       
         &mdash;
-        <div class='inline'><p>a <code>PangoMatrix</code>, or nil to unset any existing matrix<br />
+        <div class='inline'><p>a <code>PangoMatrix</code>, or nil to unset any existing matrix
 (No matrix set is the same as setting the identity matrix.)</p>
 </div>
       
@@ -1849,16 +1849,16 @@ matrix is owned by Pango and must not be modified or freed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Informs Pango that the way that the rendering is done<br />
+    <p>Informs Pango that the way that the rendering is done
 for <!-- raw HTML omitted -->part<!-- raw HTML omitted --> has changed.</p>
-<p>This should be called if the rendering changes in a way that would<br />
-prevent multiple pieces being joined together into one drawing call.<br />
-For instance, if a subclass of <code>PangoRenderer</code> was to add a stipple<br />
+<p>This should be called if the rendering changes in a way that would
+prevent multiple pieces being joined together into one drawing call.
+For instance, if a subclass of <code>PangoRenderer</code> was to add a stipple
 option for drawing underlines, it needs to call</p>
 <pre class="code ruby"><code class="ruby">pango_renderer_part_changed (render, PANGO_RENDER_PART_UNDERLINE);
 </code></pre>
-<p>When the stipple changes or underlines with different stipples<br />
-might be joined together. Pango automatically calls this for<br />
+<p>When the stipple changes or underlines with different stipples
+might be joined together. Pango automatically calls this for
 changes to colors. (See [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.Renderer.set_color])</p>
 
 
@@ -1914,7 +1914,7 @@ changes to colors. (See [method<!-- raw HTML omitted -->Pango<!-- raw HTML omitt
 </h3><div class="docstring">
   <div class="discussion">
     <p>Sets the alpha for part of the rendering.</p>
-<p>Note that the alpha may only be used if a color is<br />
+<p>Note that the alpha may only be used if a color is
 specified for <!-- raw HTML omitted -->part<!-- raw HTML omitted --> as well.</p>
 
 
@@ -2050,7 +2050,7 @@ specified for <!-- raw HTML omitted -->part<!-- raw HTML omitted --> as well.</p
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

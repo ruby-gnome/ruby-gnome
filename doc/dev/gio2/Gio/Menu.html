@@ -106,12 +106,12 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    <p><code>GMenu</code> is a simple implementation of [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuModel].<br />
+    <p><code>GMenu</code> is a simple implementation of [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuModel].
 You populate a <code>GMenu</code> by adding [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuItem] instances to it.</p>
-<p>There are some convenience functions to allow you to directly<br />
-add items (avoiding [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuItem]) for the common cases. To add<br />
-a regular item, use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Menu.insert]. To add a section, use<br />
-[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Menu.insert_section]. To add a submenu, use<br />
+<p>There are some convenience functions to allow you to directly
+add items (avoiding [class<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.MenuItem]) for the common cases. To add
+a regular item, use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Menu.insert]. To add a section, use
+[method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Menu.insert_section]. To add a submenu, use
 [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Menu.insert_submenu].</p>
 
 
@@ -565,8 +565,8 @@ a regular item, use [method<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for appending a normal menu item to the end of<br />
-<!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new() and g_menu_insert_item() for a more<br />
+    <p>Convenience function for appending a normal menu item to the end of
+<!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new() and g_menu_insert_item() for a more
 flexible alternative.</p>
 
 
@@ -691,8 +691,8 @@ flexible alternative.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for appending a section menu item to the end of<br />
-<!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_section() and g_menu_insert_item() for a<br />
+    <p>Convenience function for appending a section menu item to the end of
+<!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_section() and g_menu_insert_item() for a
 more flexible alternative.</p>
 
 
@@ -762,8 +762,8 @@ more flexible alternative.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for appending a submenu menu item to the end of<br />
-<!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_submenu() and g_menu_insert_item() for a<br />
+    <p>Convenience function for appending a submenu menu item to the end of
+<!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_submenu() and g_menu_insert_item() for a
 more flexible alternative.</p>
 
 
@@ -834,10 +834,10 @@ more flexible alternative.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Marks <!-- raw HTML omitted -->menu<!-- raw HTML omitted --> as frozen.</p>
-<p>After the menu is frozen, it is an error to attempt to make any<br />
-changes to it.  In effect this means that the #GMenu API must no<br />
+<p>After the menu is frozen, it is an error to attempt to make any
+changes to it.  In effect this means that the #GMenu API must no
 longer be used.</p>
-<p>This function causes g_menu_model_is_mutable() to begin returning<br />
+<p>This function causes g_menu_model_is_mutable() to begin returning
 false, which has some positive performance implications.</p>
 
 
@@ -873,8 +873,8 @@ false, which has some positive performance implications.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for inserting a normal menu item into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.<br />
-Combine g_menu_item_new() and g_menu_insert_item() for a more flexible<br />
+    <p>Convenience function for inserting a normal menu item into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.
+Combine g_menu_item_new() and g_menu_insert_item() for a more flexible
 alternative.</p>
 
 
@@ -960,17 +960,17 @@ alternative.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Inserts <!-- raw HTML omitted -->item<!-- raw HTML omitted --> into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.</p>
-<p>The &quot;insertion&quot; is actually done by copying all of the attribute and<br />
-link values of <!-- raw HTML omitted -->item<!-- raw HTML omitted --> and using them to form a new item within <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.<br />
-As such, <!-- raw HTML omitted -->item<!-- raw HTML omitted --> itself is not really inserted, but rather, a menu item<br />
+<p>The &quot;insertion&quot; is actually done by copying all of the attribute and
+link values of <!-- raw HTML omitted -->item<!-- raw HTML omitted --> and using them to form a new item within <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.
+As such, <!-- raw HTML omitted -->item<!-- raw HTML omitted --> itself is not really inserted, but rather, a menu item
 that is exactly the same as the one presently described by <!-- raw HTML omitted -->item<!-- raw HTML omitted -->.</p>
-<p>This means that <!-- raw HTML omitted -->item<!-- raw HTML omitted --> is essentially useless after the insertion<br />
-occurs.  Any changes you make to it are ignored unless it is inserted<br />
+<p>This means that <!-- raw HTML omitted -->item<!-- raw HTML omitted --> is essentially useless after the insertion
+occurs.  Any changes you make to it are ignored unless it is inserted
 again (at which point its updated values will be copied).</p>
 <p>You should probably just free <!-- raw HTML omitted -->item<!-- raw HTML omitted --> once you're done.</p>
-<p>There are many convenience functions to take care of common cases.<br />
-See g_menu_insert(), g_menu_insert_section() and<br />
-g_menu_insert_submenu() as well as &quot;prepend&quot; and &quot;append&quot; variants of<br />
+<p>There are many convenience functions to take care of common cases.
+See g_menu_insert(), g_menu_insert_section() and
+g_menu_insert_submenu() as well as &quot;prepend&quot; and &quot;append&quot; variants of
 each of these functions.</p>
 
 
@@ -1040,8 +1040,8 @@ each of these functions.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for inserting a section menu item into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.<br />
-Combine g_menu_item_new_section() and g_menu_insert_item() for a more<br />
+    <p>Convenience function for inserting a section menu item into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.
+Combine g_menu_item_new_section() and g_menu_insert_item() for a more
 flexible alternative.</p>
 
 
@@ -1126,8 +1126,8 @@ flexible alternative.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for inserting a submenu menu item into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.<br />
-Combine g_menu_item_new_submenu() and g_menu_insert_item() for a more<br />
+    <p>Convenience function for inserting a submenu menu item into <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.
+Combine g_menu_item_new_submenu() and g_menu_insert_item() for a more
 flexible alternative.</p>
 
 
@@ -1212,8 +1212,8 @@ flexible alternative.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for prepending a normal menu item to the start<br />
-of <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new() and g_menu_insert_item() for a more<br />
+    <p>Convenience function for prepending a normal menu item to the start
+of <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new() and g_menu_insert_item() for a more
 flexible alternative.</p>
 
 
@@ -1338,8 +1338,8 @@ flexible alternative.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for prepending a section menu item to the start<br />
-of <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_section() and g_menu_insert_item() for<br />
+    <p>Convenience function for prepending a section menu item to the start
+of <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_section() and g_menu_insert_item() for
 a more flexible alternative.</p>
 
 
@@ -1409,8 +1409,8 @@ a more flexible alternative.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Convenience function for prepending a submenu menu item to the start<br />
-of <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_submenu() and g_menu_insert_item() for<br />
+    <p>Convenience function for prepending a submenu menu item to the start
+of <!-- raw HTML omitted -->menu<!-- raw HTML omitted -->.  Combine g_menu_item_new_submenu() and g_menu_insert_item() for
 a more flexible alternative.</p>
 
 
@@ -1482,10 +1482,10 @@ a more flexible alternative.</p>
   <div class="discussion">
     <p>Removes an item from the menu.</p>
 <p><!-- raw HTML omitted -->position<!-- raw HTML omitted --> gives the index of the item to remove.</p>
-<p>It is an error if position is not in range the range from 0 to one<br />
+<p>It is an error if position is not in range the range from 0 to one
 less than the number of items in the menu.</p>
-<p>It is not possible to remove items by identity since items are added<br />
-to the menu simply by copying their links and attributes (ie:<br />
+<p>It is not possible to remove items by identity since items are added
+to the menu simply by copying their links and attributes (ie:
 identity of the item itself is not preserved).</p>
 
 
@@ -1571,7 +1571,7 @@ identity of the item itself is not preserved).</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

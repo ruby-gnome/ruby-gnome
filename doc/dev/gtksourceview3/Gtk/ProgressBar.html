@@ -109,40 +109,40 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Displays the progress of a long-running operation.</p>
-<p><code>GtkProgressBar</code> provides a visual clue that processing is underway.<br />
+<p><code>GtkProgressBar</code> provides a visual clue that processing is underway.
 It can be used in two different modes: percentage mode and activity mode.</p>
 <!-- raw HTML omitted -->
-<p>When an application can determine how much work needs to take place<br />
-(e.g. read a fixed number of bytes from a file) and can monitor its<br />
-progress, it can use the <code>GtkProgressBar</code> in percentage mode and the<br />
-user sees a growing bar indicating the percentage of the work that<br />
-has been completed. In this mode, the application is required to call<br />
+<p>When an application can determine how much work needs to take place
+(e.g. read a fixed number of bytes from a file) and can monitor its
+progress, it can use the <code>GtkProgressBar</code> in percentage mode and the
+user sees a growing bar indicating the percentage of the work that
+has been completed. In this mode, the application is required to call
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar.set_fraction] periodically to update the progress bar.</p>
-<p>When an application has no accurate way of knowing the amount of work<br />
-to do, it can use the <code>GtkProgressBar</code> in activity mode, which shows<br />
-activity by a block moving back and forth within the progress area. In<br />
-this mode, the application is required to call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar.pulse]<br />
+<p>When an application has no accurate way of knowing the amount of work
+to do, it can use the <code>GtkProgressBar</code> in activity mode, which shows
+activity by a block moving back and forth within the progress area. In
+this mode, the application is required to call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar.pulse]
 periodically to update the progress bar.</p>
-<p>There is quite a bit of flexibility provided to control the appearance<br />
-of the <code>GtkProgressBar</code>. Functions are provided to control the orientation<br />
-of the bar, optional text can be displayed along with the bar, and the<br />
+<p>There is quite a bit of flexibility provided to control the appearance
+of the <code>GtkProgressBar</code>. Functions are provided to control the orientation
+of the bar, optional text can be displayed along with the bar, and the
 step size used in activity mode can be set.</p>
-<h1 id="css-nodes">CSS nodes<a href="#css-nodes" aria-label="Link to heading 'CSS nodes'" data-heading-content="CSS nodes" class="anchor"></a></h1>
+<h1>CSS nodes</h1>
 <pre class="code ruby"><code class="ruby">progressbar[.osd]
 ├── [text]
 ╰── trough[.empty][.full]
     ╰── progress[.pulse]
 </code></pre>
-<p><code>GtkProgressBar</code> has a main CSS node with name progressbar and subnodes with<br />
-names text and trough, of which the latter has a subnode named progress. The<br />
-text subnode is only present if text is shown. The progress subnode has the<br />
-style class .pulse when in activity mode. It gets the style classes .left,<br />
-.right, .top or .bottom added when the progress 'touches' the corresponding<br />
-end of the GtkProgressBar. The .osd class on the progressbar node is for use<br />
+<p><code>GtkProgressBar</code> has a main CSS node with name progressbar and subnodes with
+names text and trough, of which the latter has a subnode named progress. The
+text subnode is only present if text is shown. The progress subnode has the
+style class .pulse when in activity mode. It gets the style classes .left,
+.right, .top or .bottom added when the progress 'touches' the corresponding
+end of the GtkProgressBar. The .osd class on the progressbar node is for use
 in overlays like the one Epiphany has for page loading progress.</p>
-<h1 id="accessibility">Accessibility<a href="#accessibility" aria-label="Link to heading 'Accessibility'" data-heading-content="Accessibility" class="anchor"></a></h1>
-<p><code>GtkProgressBar</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.progress_bar] role<br />
-and sets the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.value_min], [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.value_max] and [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.value_now] properties to reflect<br />
+<h1>Accessibility</h1>
+<p><code>GtkProgressBar</code> uses the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleRole.progress_bar] role
+and sets the [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.value_min], [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.value_max] and [enum<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.AccessibleProperty.value_now] properties to reflect
 the progress.</p>
 
 
@@ -597,11 +597,11 @@ the progress.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>The preferred place to ellipsize the string.</p>
-<p>The text will be ellipsized if the progress bar does not have enough room<br />
+<p>The text will be ellipsized if the progress bar does not have enough room
 to display the entire string, specified as a <code>PangoEllipsizeMode</code>.</p>
-<p>Note that setting this property to a value other than<br />
-%PANGO_ELLIPSIZE_NONE has the side-effect that the progress bar requests<br />
-only enough space to display the ellipsis (&quot;...&quot;). Another means to set a<br />
+<p>Note that setting this property to a value other than
+%PANGO_ELLIPSIZE_NONE has the side-effect that the progress bar requests
+only enough space to display the ellipsis (&quot;...&quot;). Another means to set a
 progress bar's width is [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request].</p>
 
 
@@ -642,11 +642,11 @@ progress bar's width is [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>The preferred place to ellipsize the string.</p>
-<p>The text will be ellipsized if the progress bar does not have enough room<br />
+<p>The text will be ellipsized if the progress bar does not have enough room
 to display the entire string, specified as a <code>PangoEllipsizeMode</code>.</p>
-<p>Note that setting this property to a value other than<br />
-%PANGO_ELLIPSIZE_NONE has the side-effect that the progress bar requests<br />
-only enough space to display the ellipsis (&quot;...&quot;). Another means to set a<br />
+<p>Note that setting this property to a value other than
+%PANGO_ELLIPSIZE_NONE has the side-effect that the progress bar requests
+only enough space to display the ellipsis (&quot;...&quot;). Another means to set a
 progress bar's width is [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Widget.set_size_request].</p>
 
 
@@ -966,9 +966,9 @@ progress bar's width is [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Indicates that some progress has been made, but you don’t know how much.</p>
-<p>Causes the progress bar to enter “activity mode,” where a block<br />
-bounces back and forth. Each call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar.pulse]<br />
-causes the block to move by a little bit (the amount of movement<br />
+<p>Causes the progress bar to enter “activity mode,” where a block
+bounces back and forth. Each call to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar.pulse]
+causes the block to move by a little bit (the amount of movement
 per pulse is determined by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar.set_pulse_step]).</p>
 
 
@@ -1150,13 +1150,13 @@ per pulse is determined by [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omit
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets whether the progress bar will show a text in addition<br />
+    <p>Sets whether the progress bar will show a text in addition
 to the bar itself.</p>
-<p>The shown text is either the value of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:text]<br />
-property or, if that is nil, the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:fraction]<br />
+<p>The shown text is either the value of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:text]
+property or, if that is nil, the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:fraction]
 value, as a percentage.</p>
-<p>To make a progress bar that is styled and sized suitably for showing text<br />
-(even if the actual text is blank), set [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:show-text]<br />
+<p>To make a progress bar that is styled and sized suitably for showing text
+(even if the actual text is blank), set [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:show-text]
 to true and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:text] to the empty string (not nil).</p>
 
 
@@ -1224,13 +1224,13 @@ to true and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Progr
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets whether the progress bar will show a text in addition<br />
+    <p>Sets whether the progress bar will show a text in addition
 to the bar itself.</p>
-<p>The shown text is either the value of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:text]<br />
-property or, if that is nil, the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:fraction]<br />
+<p>The shown text is either the value of the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:text]
+property or, if that is nil, the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:fraction]
 value, as a percentage.</p>
-<p>To make a progress bar that is styled and sized suitably for showing text<br />
-(even if the actual text is blank), set [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:show-text]<br />
+<p>To make a progress bar that is styled and sized suitably for showing text
+(even if the actual text is blank), set [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:show-text]
 to true and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ProgressBar:text] to the empty string (not nil).</p>
 
 
@@ -1372,7 +1372,7 @@ to true and [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Progr
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

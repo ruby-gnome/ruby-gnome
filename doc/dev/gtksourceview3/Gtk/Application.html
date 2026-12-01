@@ -601,17 +601,17 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new application instance.</p>
-<p>When using <code>GtkApplication</code>, it is not necessary to call [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.init]<br />
-manually. It is called as soon as the application gets registered as<br />
+<p>When using <code>GtkApplication</code>, it is not necessary to call [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.init]
+manually. It is called as soon as the application gets registered as
 the primary instance.</p>
-<p>Concretely, [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.init] is called in the default handler for the<br />
-<code>GApplication::startup</code> signal. Therefore, <code>GtkApplication</code> subclasses<br />
-should always chain up in their [vfunc<!-- raw HTML omitted -->GIO<!-- raw HTML omitted -->.Application.startup] handler<br />
+<p>Concretely, [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.init] is called in the default handler for the
+<code>GApplication::startup</code> signal. Therefore, <code>GtkApplication</code> subclasses
+should always chain up in their [vfunc<!-- raw HTML omitted -->GIO<!-- raw HTML omitted -->.Application.startup] handler
 before using any GTK API.</p>
 <p>Note that commandline arguments are not passed to [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.init].</p>
-<p>If <code>application_id</code> is not <code>NULL</code>, then it must be valid. See<br />
+<p>If <code>application_id</code> is not <code>NULL</code>, then it must be valid. See
 [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Application.id_is_valid].</p>
-<p>If no application ID is given then some features (most notably application<br />
+<p>If no application ID is given then some features (most notably application
 uniqueness) will be disabled.</p>
 
 
@@ -782,13 +782,13 @@ uniqueness) will be disabled.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds a window to the application.</p>
-<p>This call can only happen after the application has started;<br />
-typically, you should add new application windows in response<br />
+<p>This call can only happen after the application has started;
+typically, you should add new application windows in response
 to the emission of the [signal<!-- raw HTML omitted -->GIO<!-- raw HTML omitted -->.Application::activate] signal.</p>
-<p>This call is equivalent to setting the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:application]<br />
+<p>This call is equivalent to setting the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:application]
 property of the window to <!-- raw HTML omitted -->application<!-- raw HTML omitted -->.</p>
-<p>Normally, the connection between the application and the window<br />
-will remain until the window is destroyed, but you can explicitly<br />
+<p>Normally, the connection between the application and the window
+will remain until the window is destroyed, but you can explicitly
 remove it with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application.remove_window].</p>
 <p>GTK will keep the application running as long as it has any windows.</p>
 
@@ -844,7 +844,7 @@ remove it with [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Appl
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the accelerators that are currently associated with<br />
+    <p>Gets the accelerators that are currently associated with
 the given action.</p>
 
 
@@ -864,7 +864,7 @@ the given action.</p>
       
       
         &mdash;
-        <div class='inline'><p>a detailed action name, specifying an action<br />
+        <div class='inline'><p>a detailed action name, specifying an action
 and target to obtain accelerators for</p>
 </div>
       
@@ -906,13 +906,13 @@ and target to obtain accelerators for</p>
   <div class="discussion">
     <p>Returns the list of actions (possibly empty) that the accelerator maps to.</p>
 <p>Each item in the list is a detailed action name in the usual form.</p>
-<p>This might be useful to discover if an accel already exists in<br />
-order to prevent installation of a conflicting accelerator (from<br />
-an accelerator editor or a plugin system, for example). Note that<br />
-having more than one action per accelerator may not be a bad thing<br />
-and might make sense in cases where the actions never appear in the<br />
+<p>This might be useful to discover if an accel already exists in
+order to prevent installation of a conflicting accelerator (from
+an accelerator editor or a plugin system, for example). Note that
+having more than one action per accelerator may not be a bad thing
+and might make sense in cases where the actions never appear in the
 same context.</p>
-<p>In case there are no actions for a given accelerator, an empty array<br />
+<p>In case there are no actions for a given accelerator, an empty array
 is returned. <code>NULL</code> is never returned.</p>
 <p>It is a programmer error to pass an invalid accelerator string.</p>
 <p>If you are unsure, check it with [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.accelerator_parse] first.</p>
@@ -974,7 +974,7 @@ is returned. <code>NULL</code> is never returned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets a menu from automatically loaded resources.</p>
-<p>See <a href="class.Application.html#automatic-resources">the section on Automatic resources</a><br />
+<p>See <a href="class.Application.html#automatic-resources">the section on Automatic resources</a>
 for more information.</p>
 
 
@@ -1012,7 +1012,7 @@ for more information.</p>
       
       
         &mdash;
-        <div class='inline'><p>Gets the menu with the<br />
+        <div class='inline'><p>Gets the menu with the
 given ID from the automatically loaded resources</p>
 </div>
       
@@ -1035,7 +1035,7 @@ given ID from the automatically loaded resources</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Returns the window with the given ID.</p>
-<p>The ID of a <code>GtkApplicationWindow</code> can be retrieved with<br />
+<p>The ID of a <code>GtkApplicationWindow</code> can be retrieved with
 [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.ApplicationWindow.get_id].</p>
 
 
@@ -1094,26 +1094,26 @@ given ID from the automatically loaded resources</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Informs the session manager that certain types of actions should be<br />
+    <p>Informs the session manager that certain types of actions should be
 inhibited.</p>
-<p>This is not guaranteed to work on all platforms and for all types of<br />
+<p>This is not guaranteed to work on all platforms and for all types of
 actions.</p>
-<p>Applications should invoke this method when they begin an operation<br />
-that should not be interrupted, such as creating a CD or DVD. The<br />
-types of actions that may be blocked are specified by the <!-- raw HTML omitted -->flags<!-- raw HTML omitted --><br />
-parameter. When the application completes the operation it should<br />
-call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application.uninhibit] to remove the inhibitor. Note<br />
-that an application can have multiple inhibitors, and all of them must<br />
-be individually removed. Inhibitors are also cleared when the<br />
+<p>Applications should invoke this method when they begin an operation
+that should not be interrupted, such as creating a CD or DVD. The
+types of actions that may be blocked are specified by the <!-- raw HTML omitted -->flags<!-- raw HTML omitted -->
+parameter. When the application completes the operation it should
+call [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application.uninhibit] to remove the inhibitor. Note
+that an application can have multiple inhibitors, and all of them must
+be individually removed. Inhibitors are also cleared when the
 application exits.</p>
-<p>Applications should not expect that they will always be able to block<br />
-the action. In most cases, users will be given the option to force<br />
+<p>Applications should not expect that they will always be able to block
+the action. In most cases, users will be given the option to force
 the action to take place.</p>
 <p>The <!-- raw HTML omitted -->reason<!-- raw HTML omitted --> message should be short and to the point.</p>
-<p>If a window is given, the session manager may point the user to<br />
+<p>If a window is given, the session manager may point the user to
 this window to find out more about why the action is inhibited.</p>
-<p>The cookie that is returned by this function  should be used as an<br />
-argument to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application.uninhibit] in order to remove<br />
+<p>The cookie that is returned by this function  should be used as an
+argument to [method<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application.uninhibit] in order to remove
 the request.</p>
 
 
@@ -1163,7 +1163,7 @@ the request.</p>
       
       
         &mdash;
-        <div class='inline'><p>a short, human-readable string that explains<br />
+        <div class='inline'><p>a short, human-readable string that explains
 why these operations are inhibited</p>
 </div>
       
@@ -1182,8 +1182,8 @@ why these operations are inhibited</p>
       
       
         &mdash;
-        <div class='inline'><p>A non-zero cookie that is used to uniquely identify this, or<br />
-0 if the platform does not support inhibiting or the request failed<br />
+        <div class='inline'><p>A non-zero cookie that is used to uniquely identify this, or
+0 if the platform does not support inhibiting or the request failed
 for some reason</p>
 </div>
       
@@ -1352,7 +1352,7 @@ for some reason</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Set this property to true to register with the session manager.</p>
-<p>This will make GTK track the session state (such as the<br />
+<p>This will make GTK track the session state (such as the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application:screensaver-active] property).</p>
 
 
@@ -1421,7 +1421,7 @@ for some reason</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Set this property to true to register with the session manager.</p>
-<p>This will make GTK track the session state (such as the<br />
+<p>This will make GTK track the session state (such as the
 [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Application:screensaver-active] property).</p>
 
 
@@ -1462,10 +1462,10 @@ for some reason</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Remove a window from the application.</p>
-<p>If the window belongs to the application then this call is<br />
-equivalent to setting the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:application]<br />
+<p>If the window belongs to the application then this call is
+equivalent to setting the [property<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.Window:application]
 property of the window to <code>NULL</code>.</p>
-<p>The application may stop running as a result of a call to this<br />
+<p>The application may stop running as a result of a call to this
 function, if the window was the last window of the application.</p>
 
 
@@ -1520,9 +1520,9 @@ function, if the window was the last window of the application.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This property is true if GTK believes that the screensaver<br />
+    <p>This property is true if GTK believes that the screensaver
 is currently active.</p>
-<p>Tracking the screensaver state is currently only supported on<br />
+<p>Tracking the screensaver state is currently only supported on
 Linux.</p>
 
 
@@ -1590,9 +1590,9 @@ Linux.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>This property is true if GTK believes that the screensaver<br />
+    <p>This property is true if GTK believes that the screensaver
 is currently active.</p>
-<p>Tracking the screensaver state is currently only supported on<br />
+<p>Tracking the screensaver state is currently only supported on
 Linux.</p>
 
 
@@ -1632,13 +1632,13 @@ Linux.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets zero or more keyboard accelerators that will trigger the<br />
+    <p>Sets zero or more keyboard accelerators that will trigger the
 given action.</p>
-<p>The first item in <!-- raw HTML omitted -->accels<!-- raw HTML omitted --> will be the primary accelerator,<br />
+<p>The first item in <!-- raw HTML omitted -->accels<!-- raw HTML omitted --> will be the primary accelerator,
 which may be displayed in the UI.</p>
-<p>To remove all accelerators for an action, use an empty,<br />
+<p>To remove all accelerators for an action, use an empty,
 zero-terminated array for <!-- raw HTML omitted -->accels<!-- raw HTML omitted -->.</p>
-<p>For the <!-- raw HTML omitted -->detailed_action_name<!-- raw HTML omitted -->, see [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Action.parse_detailed_name]<br />
+<p>For the <!-- raw HTML omitted -->detailed_action_name<!-- raw HTML omitted -->, see [func<!-- raw HTML omitted -->Gio<!-- raw HTML omitted -->.Action.parse_detailed_name]
 and [Gio.Action.print_detailed_name].</p>
 
 
@@ -1658,7 +1658,7 @@ and [Gio.Action.print_detailed_name].</p>
       
       
         &mdash;
-        <div class='inline'><p>a detailed action name, specifying an action<br />
+        <div class='inline'><p>a detailed action name, specifying an action
 and target to associate accelerators with</p>
 </div>
       
@@ -1674,7 +1674,7 @@ and target to associate accelerators with</p>
       
       
         &mdash;
-        <div class='inline'><p>a list of accelerators in the format<br />
+        <div class='inline'><p>a list of accelerators in the format
 understood by [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.accelerator_parse]</p>
 </div>
       
@@ -1767,11 +1767,11 @@ understood by [func<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.acceler
 </h3><div class="docstring">
   <div class="discussion">
     <p>Gets a list of the window associated with the application.</p>
-<p>The list is sorted by most recently focused window, such that the first<br />
-element is the currently focused window. (Useful for choosing a parent<br />
+<p>The list is sorted by most recently focused window, such that the first
+element is the currently focused window. (Useful for choosing a parent
 for a transient window.)</p>
-<p>The list that is returned should not be modified in any way. It will<br />
-only remain valid until the next focus change or window creation or<br />
+<p>The list that is returned should not be modified in any way. It will
+only remain valid until the next focus change or window creation or
 deletion.</p>
 
 
@@ -1807,7 +1807,7 @@ deletion.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

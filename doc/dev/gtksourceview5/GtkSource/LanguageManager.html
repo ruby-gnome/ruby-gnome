@@ -376,7 +376,7 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Creates a new language manager.</p>
-<p>If you do not need more than one language manager or a private language manager<br />
+<p>If you do not need more than one language manager or a private language manager
 instance then use [func<!-- raw HTML omitted -->LanguageManager<!-- raw HTML omitted -->.get_default] instead.</p>
 
 
@@ -406,7 +406,7 @@ instance then use [func<!-- raw HTML omitted -->LanguageManager<!-- raw HTML omi
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Returns the default Gtk::SourceLanguageManager instance.<br />
+    <p>Returns the default Gtk::SourceLanguageManager instance.
 Return value is owned by GtkSourceView library and must not be unref'ed.</p>
 
 
@@ -452,7 +452,7 @@ Return value is owned by GtkSourceView library and must not be unref'ed.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Appends <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to the list of directories where the <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> looks for<br />
+    <p>Appends <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to the list of directories where the <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> looks for
 language files.</p>
 <p>See [method<!-- raw HTML omitted -->LanguageManager<!-- raw HTML omitted -->.set_search_path] for details.</p>
 
@@ -508,9 +508,9 @@ language files.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Gets the [class<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->] identified by the given <!-- raw HTML omitted -->id<!-- raw HTML omitted --> in the language<br />
-manager.<br />
-if there is no language identified by the given <!-- raw HTML omitted -->id<!-- raw HTML omitted -->. Return value is<br />
+    <p>Gets the [class<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->] identified by the given <!-- raw HTML omitted -->id<!-- raw HTML omitted --> in the language
+manager.
+if there is no language identified by the given <!-- raw HTML omitted -->id<!-- raw HTML omitted -->. Return value is
 owned by <!-- raw HTML omitted -->lm<!-- raw HTML omitted --> and should not be freed.</p>
 
 
@@ -569,21 +569,21 @@ owned by <!-- raw HTML omitted -->lm<!-- raw HTML omitted --> and should not be 
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Picks a [class<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->] for given file name and content type,<br />
+    <p>Picks a [class<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->] for given file name and content type,
 according to the information in lang files.</p>
 <p>Either <!-- raw HTML omitted -->filename<!-- raw HTML omitted --> or <!-- raw HTML omitted -->content_type<!-- raw HTML omitted --> may be nil. This function can be used as follows:</p>
-<pre class="code c"><code class="c">GtkSourceLanguage *lang;
+<pre class="code language-c"><code class="language-c">GtkSourceLanguage *lang;
 GtkSourceLanguageManager *manager;
 lm = gtk_source_language_manager_get_default ();
 lang = gtk_source_language_manager_guess_language (manager, filename, NULL);
 gtk_source_buffer_set_language (buffer, lang);
 </code></pre>
-<pre class="code python"><code class="python">manager = GtkSource.LanguageManager.get_default()
+<pre class="code language-python"><code class="language-python">manager = GtkSource.LanguageManager.get_default()
 language = manager.guess_language(filename=filename, content_type=None)
 buffer.set_language(language=language)
 </code></pre>
 <p>or</p>
-<pre class="code c"><code class="c">GtkSourceLanguage *lang = NULL;
+<pre class="code language-c"><code class="language-c">GtkSourceLanguage *lang = NULL;
 GtkSourceLanguageManager *manager;
 gboolean result_uncertain;
 gchar *content_type;
@@ -601,7 +601,7 @@ gtk_source_buffer_set_language (buffer, lang);
 
 g_free (content_type);
 </code></pre>
-<pre class="code python"><code class="python">content_type, uncertain = Gio.content_type_guess(filename=filename, data=None)
+<pre class="code language-python"><code class="language-python">content_type, uncertain = Gio.content_type_guess(filename=filename, data=None)
 if uncertain:
     content_type = None
 
@@ -609,9 +609,9 @@ manager = GtkSource.LanguageManager.get_default()
 language = manager.guess_language(filename=filename, content_type=content_type)
 buffer.set_language(language=language)
 </code></pre>
-<p>etc. Use [method<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->.get_mime_types] and [method<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->.get_globs]<br />
-if you need full control over file -&gt; language mapping.<br />
-is no suitable language for given <!-- raw HTML omitted -->filename<!-- raw HTML omitted --> and/or <!-- raw HTML omitted -->content_type<!-- raw HTML omitted -->. Return<br />
+<p>etc. Use [method<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->.get_mime_types] and [method<!-- raw HTML omitted -->Language<!-- raw HTML omitted -->.get_globs]
+if you need full control over file -&gt; language mapping.
+is no suitable language for given <!-- raw HTML omitted -->filename<!-- raw HTML omitted --> and/or <!-- raw HTML omitted -->content_type<!-- raw HTML omitted -->. Return
 value is owned by <!-- raw HTML omitted -->lm<!-- raw HTML omitted --> and should not be freed.</p>
 
 
@@ -790,7 +790,7 @@ value is owned by <!-- raw HTML omitted -->lm<!-- raw HTML omitted --> and shoul
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Prepends <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to the list of directories where the <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> looks<br />
+    <p>Prepends <!-- raw HTML omitted -->path<!-- raw HTML omitted --> to the list of directories where the <!-- raw HTML omitted -->manager<!-- raw HTML omitted --> looks
 for language files.</p>
 <p>See [method<!-- raw HTML omitted -->LanguageManager<!-- raw HTML omitted -->.set_search_path] for details.</p>
 
@@ -947,7 +947,7 @@ for language files.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

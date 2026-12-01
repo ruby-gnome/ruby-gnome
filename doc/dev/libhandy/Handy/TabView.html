@@ -1113,8 +1113,8 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Adds <!-- raw HTML omitted -->child<!-- raw HTML omitted --> to <!-- raw HTML omitted -->self<!-- raw HTML omitted --> with <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> as the parent.</p>
-<p>This function can be used to automatically position new pages, and to select<br />
-the correct page when this page is closed while being selected (see<br />
+<p>This function can be used to automatically position new pages, and to select
+the correct page when this page is closed while being selected (see
 [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page].</p>
 <p>If <!-- raw HTML omitted -->parent<!-- raw HTML omitted --> is <code>NULL</code>, this function is equivalent to [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.append].</p>
 
@@ -1360,20 +1360,20 @@ the correct page when this page is closed while being selected (see<br />
 </h3><div class="docstring">
   <div class="discussion">
     <p>Requests to close <!-- raw HTML omitted -->page<!-- raw HTML omitted -->.</p>
-<p>Calling this function will result in [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page] signal<br />
-being emitted for <!-- raw HTML omitted -->page<!-- raw HTML omitted -->. Closing the page can then be confirmed or denied via<br />
+<p>Calling this function will result in [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page] signal
+being emitted for <!-- raw HTML omitted -->page<!-- raw HTML omitted -->. Closing the page can then be confirmed or denied via
 [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page_finish].</p>
-<p>If the page is waiting for a [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page_finish] call, this<br />
+<p>If the page is waiting for a [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page_finish] call, this
 function will do nothing.</p>
-<p>The default handler for [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page] will immediately confirm<br />
-closing the page if it's non-pinned, or reject it if it's pinned. This<br />
+<p>The default handler for [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page] will immediately confirm
+closing the page if it's non-pinned, or reject it if it's pinned. This
 behavior can be changed by registering your own handler for that signal.</p>
 <p>If <!-- raw HTML omitted -->page<!-- raw HTML omitted --> was selected, another page will be selected instead:</p>
-<p>If the [property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:parent] value is <code>NULL</code>, the next page will be<br />
-selected when possible, or if the page was already last, the previous page<br />
+<p>If the [property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:parent] value is <code>NULL</code>, the next page will be
+selected when possible, or if the page was already last, the previous page
 will be selected instead.</p>
-<p>If it's not <code>NULL</code>, the previous page will be selected if it's a descendant<br />
-(possibly indirect) of the parent. If both the previous page and the parent<br />
+<p>If it's not <code>NULL</code>, the previous page will be selected if it's a descendant
+(possibly indirect) of the parent. If both the previous page and the parent
 are pinned, the parent will be selected instead.</p>
 
 
@@ -1429,10 +1429,10 @@ are pinned, the parent will be selected instead.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Completes a [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page] call for <!-- raw HTML omitted -->page<!-- raw HTML omitted -->.</p>
-<p>If <!-- raw HTML omitted -->confirm<!-- raw HTML omitted --> is <code>TRUE</code>, <!-- raw HTML omitted -->page<!-- raw HTML omitted --> will be closed. If it's <code>FALSE</code>, ite will be<br />
-reverted to its previous state and [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page] can be called<br />
+<p>If <!-- raw HTML omitted -->confirm<!-- raw HTML omitted --> is <code>TRUE</code>, <!-- raw HTML omitted -->page<!-- raw HTML omitted --> will be closed. If it's <code>FALSE</code>, ite will be
+reverted to its previous state and [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.close_page] can be called
 for it again.</p>
-<p>This function should not be called unless a custom handler for<br />
+<p>This function should not be called unless a custom handler for
 [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page] is used.</p>
 
 
@@ -1611,10 +1611,10 @@ for it again.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Default page icon.</p>
-<p>If a page doesn't provide its own icon via [property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:icon], default<br />
+<p>If a page doesn't provide its own icon via [property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:icon], default
 icon may be used instead for contexts where having an icon is necessary.</p>
-<p>[class<!-- raw HTML omitted -->TabBar<!-- raw HTML omitted -->] will use default icon for pinned tabs in case the page is<br />
-not loading, doesn't have an icon and an indicator. Default icon is never<br />
+<p>[class<!-- raw HTML omitted -->TabBar<!-- raw HTML omitted -->] will use default icon for pinned tabs in case the page is
+not loading, doesn't have an icon and an indicator. Default icon is never
 used for tabs that aren't pinned.</p>
 
 
@@ -1655,10 +1655,10 @@ used for tabs that aren't pinned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Default page icon.</p>
-<p>If a page doesn't provide its own icon via [property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:icon], default<br />
+<p>If a page doesn't provide its own icon via [property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:icon], default
 icon may be used instead for contexts where having an icon is necessary.</p>
-<p>[class<!-- raw HTML omitted -->TabBar<!-- raw HTML omitted -->] will use default icon for pinned tabs in case the page is<br />
-not loading, doesn't have an icon and an indicator. Default icon is never<br />
+<p>[class<!-- raw HTML omitted -->TabBar<!-- raw HTML omitted -->] will use default icon for pinned tabs in case the page is
+not loading, doesn't have an icon and an indicator. Default icon is never
 used for tabs that aren't pinned.</p>
 
 
@@ -1901,7 +1901,7 @@ used for tabs that aren't pinned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Inserts a non-pinned page at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>It's an error to try to insert a page before a pinned page, in that case<br />
+<p>It's an error to try to insert a page before a pinned page, in that case
 [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.insert_pinned] should be used instead.</p>
 
 
@@ -1976,7 +1976,7 @@ used for tabs that aren't pinned.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Inserts a pinned page at <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>It's an error to try to insert a pinned page after a non-pinned page, in that<br />
+<p>It's an error to try to insert a pinned page after a non-pinned page, in that
 case [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.insert] should be used instead.</p>
 
 
@@ -2091,9 +2091,9 @@ case [method<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->.insert] sh
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether a page is being transferred.</p>
-<p>This property will be set to <code>TRUE</code> when a drag-n-drop tab transfer starts<br />
+<p>This property will be set to <code>TRUE</code> when a drag-n-drop tab transfer starts
 on any [class<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->], and to <code>FALSE</code> after it ends.</p>
-<p>During the transfer, children cannot receive pointer input and a tab can be<br />
+<p>During the transfer, children cannot receive pointer input and a tab can be
 safely dropped on the tab view.</p>
 
 
@@ -2162,9 +2162,9 @@ safely dropped on the tab view.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether a page is being transferred.</p>
-<p>This property will be set to <code>TRUE</code> when a drag-n-drop tab transfer starts<br />
+<p>This property will be set to <code>TRUE</code> when a drag-n-drop tab transfer starts
 on any [class<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->], and to <code>FALSE</code> after it ends.</p>
-<p>During the transfer, children cannot receive pointer input and a tab can be<br />
+<p>During the transfer, children cannot receive pointer input and a tab can be
 safely dropped on the tab view.</p>
 
 
@@ -2205,8 +2205,8 @@ safely dropped on the tab view.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Tab context menu model.</p>
-<p>When a context menu is shown for a tab, it will be constructed from the<br />
-provided menu model. Use [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::setup-menu] signal to set up the<br />
+<p>When a context menu is shown for a tab, it will be constructed from the
+provided menu model. Use [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::setup-menu] signal to set up the
 menu actions for the particular tab.</p>
 
 
@@ -2247,8 +2247,8 @@ menu actions for the particular tab.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Tab context menu model.</p>
-<p>When a context menu is shown for a tab, it will be constructed from the<br />
-provided menu model. Use [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::setup-menu] signal to set up the<br />
+<p>When a context menu is shown for a tab, it will be constructed from the
+provided menu model. Use [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::setup-menu] signal to set up the
 menu actions for the particular tab.</p>
 
 
@@ -2919,7 +2919,7 @@ menu actions for the particular tab.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Reorders <!-- raw HTML omitted -->page<!-- raw HTML omitted --> to <!-- raw HTML omitted -->position<!-- raw HTML omitted -->.</p>
-<p>It's a programmer error to try to reorder a pinned page after a non-pinned<br />
+<p>It's a programmer error to try to reorder a pinned page after a non-pinned
 one, or a non-pinned page before a pinned one.</p>
 
 
@@ -3180,15 +3180,15 @@ one, or a non-pinned page before a pinned one.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Pins or unpins <!-- raw HTML omitted -->page<!-- raw HTML omitted -->.</p>
-<p>Pinned pages are guaranteed to be placed before all non-pinned pages; at any<br />
-given moment the first [property<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->:n-pinned-pages] pages in <!-- raw HTML omitted -->self<!-- raw HTML omitted --> are<br />
+<p>Pinned pages are guaranteed to be placed before all non-pinned pages; at any
+given moment the first [property<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->:n-pinned-pages] pages in <!-- raw HTML omitted -->self<!-- raw HTML omitted --> are
 guaranteed to be pinned.</p>
-<p>When a page is pinned or unpinned, it's automatically reordered: pinning a<br />
-page moves it after other pinned pages; unpinning a page moves it before<br />
+<p>When a page is pinned or unpinned, it's automatically reordered: pinning a
+page moves it after other pinned pages; unpinning a page moves it before
 other non-pinned pages.</p>
 <p>Pinned pages can still be reordered between each other.</p>
-<p>[class<!-- raw HTML omitted -->TabBar<!-- raw HTML omitted -->] will display pinned pages in a compact form, never showing the<br />
-title or close button, and only showing a single icon, selected in the<br />
+<p>[class<!-- raw HTML omitted -->TabBar<!-- raw HTML omitted -->] will display pinned pages in a compact form, never showing the
+title or close button, and only showing a single icon, selected in the
 following order:</p>
 <ol>
 <li>[property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:indicator-icon]</li>
@@ -3196,7 +3196,7 @@ following order:</p>
 <li>[property<!-- raw HTML omitted -->TabPage<!-- raw HTML omitted -->:icon]</li>
 <li>[property<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->:default-icon]</li>
 </ol>
-<p>Pinned pages cannot be closed by default, see [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page]<br />
+<p>Pinned pages cannot be closed by default, see [signal<!-- raw HTML omitted -->TabView<!-- raw HTML omitted -->::close-page]
 for how to override that behavior.</p>
 
 
@@ -3273,21 +3273,21 @@ for how to override that behavior.</p>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Down<!-- raw HTML omitted --> - switch to the next page</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Home<!-- raw HTML omitted --> - switch to the first page</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->End<!-- raw HTML omitted --> - switch to the last page</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Up<!-- raw HTML omitted --> - move the current page<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Up<!-- raw HTML omitted --> - move the current page
 backward</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Down<!-- raw HTML omitted --> - move the current<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Down<!-- raw HTML omitted --> - move the current
 page forward</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Home<!-- raw HTML omitted --> - move the current page at<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Home<!-- raw HTML omitted --> - move the current page at
 the start</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->End<!-- raw HTML omitted --> - move the current page at<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->End<!-- raw HTML omitted --> - move the current page at
 the end</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Tab<!-- raw HTML omitted --> - switch to the next page, with looping</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Tab<!-- raw HTML omitted --> - switch to the previous<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Tab<!-- raw HTML omitted --> - switch to the previous
 page, with looping</li>
 <li><!-- raw HTML omitted -->Alt<!-- raw HTML omitted -->+<!-- raw HTML omitted -->1<!-- raw HTML omitted -->⋯<!-- raw HTML omitted -->9<!-- raw HTML omitted --> - switch to pages 1-9</li>
 <li><!-- raw HTML omitted -->Alt<!-- raw HTML omitted -->+<!-- raw HTML omitted -->0<!-- raw HTML omitted --> - switch to page 10</li>
 </ul>
-<p>These shortcuts are always available on <!-- raw HTML omitted -->self<!-- raw HTML omitted -->, this property is useful if<br />
+<p>These shortcuts are always available on <!-- raw HTML omitted -->self<!-- raw HTML omitted -->, this property is useful if
 they should be available globally.</p>
 
 
@@ -3334,21 +3334,21 @@ they should be available globally.</p>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Down<!-- raw HTML omitted --> - switch to the next page</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Home<!-- raw HTML omitted --> - switch to the first page</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->End<!-- raw HTML omitted --> - switch to the last page</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Up<!-- raw HTML omitted --> - move the current page<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Up<!-- raw HTML omitted --> - move the current page
 backward</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Down<!-- raw HTML omitted --> - move the current<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Page Down<!-- raw HTML omitted --> - move the current
 page forward</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Home<!-- raw HTML omitted --> - move the current page at<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Home<!-- raw HTML omitted --> - move the current page at
 the start</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->End<!-- raw HTML omitted --> - move the current page at<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->End<!-- raw HTML omitted --> - move the current page at
 the end</li>
 <li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Tab<!-- raw HTML omitted --> - switch to the next page, with looping</li>
-<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Tab<!-- raw HTML omitted --> - switch to the previous<br />
+<li><!-- raw HTML omitted -->Ctrl<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Shift<!-- raw HTML omitted -->+<!-- raw HTML omitted -->Tab<!-- raw HTML omitted --> - switch to the previous
 page, with looping</li>
 <li><!-- raw HTML omitted -->Alt<!-- raw HTML omitted -->+<!-- raw HTML omitted -->1<!-- raw HTML omitted -->⋯<!-- raw HTML omitted -->9<!-- raw HTML omitted --> - switch to pages 1-9</li>
 <li><!-- raw HTML omitted -->Alt<!-- raw HTML omitted -->+<!-- raw HTML omitted -->0<!-- raw HTML omitted --> - switch to page 10</li>
 </ul>
-<p>These shortcuts are always available on <!-- raw HTML omitted -->self<!-- raw HTML omitted -->, this property is useful if<br />
+<p>These shortcuts are always available on <!-- raw HTML omitted -->self<!-- raw HTML omitted -->, this property is useful if
 they should be available globally.</p>
 
 
@@ -3418,7 +3418,7 @@ they should be available globally.</p>
   <div class="discussion">
     <p>Transfers <!-- raw HTML omitted -->page<!-- raw HTML omitted --> from <!-- raw HTML omitted -->self<!-- raw HTML omitted --> to <!-- raw HTML omitted -->other_view<!-- raw HTML omitted -->.</p>
 <p>The <!-- raw HTML omitted -->page<!-- raw HTML omitted --> object will be reused.</p>
-<p>It's a programmer error to try to insert a pinned page after a non-pinned<br />
+<p>It's a programmer error to try to insert a pinned page after a non-pinned
 one, or a non-pinned page before a pinned one.</p>
 
 
@@ -3499,7 +3499,7 @@ one, or a non-pinned page before a pinned one.</p>
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

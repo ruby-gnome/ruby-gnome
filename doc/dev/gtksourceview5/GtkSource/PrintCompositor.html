@@ -1103,12 +1103,12 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Creates a new print compositor that can be used to print the buffer<br />
+    <p>Creates a new print compositor that can be used to print the buffer
 associated with <!-- raw HTML omitted -->view<!-- raw HTML omitted -->.</p>
-<p>This constructor sets some configuration properties to make the<br />
-printed output match <!-- raw HTML omitted -->view<!-- raw HTML omitted --> as much as possible.  The properties set are<br />
-[property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:tab-width], [property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:highlight-syntax],<br />
-[property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:wrap-mode], [property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:body-font-name] and<br />
+<p>This constructor sets some configuration properties to make the
+printed output match <!-- raw HTML omitted -->view<!-- raw HTML omitted --> as much as possible.  The properties set are
+[property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:tab-width], [property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:highlight-syntax],
+[property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:wrap-mode], [property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:body-font-name] and
 [property<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->:print-line-numbers].</p>
 
 
@@ -1158,10 +1158,10 @@ printed output match <!-- raw HTML omitted -->view<!-- raw HTML omitted --> as m
 </h3><div class="docstring">
   <div class="discussion">
     <p>Name of the font used for the text body.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -1202,10 +1202,10 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Name of the font used for the text body.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -1380,9 +1380,9 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Draw page <!-- raw HTML omitted -->page_nr<!-- raw HTML omitted --> for printing on the the Cairo context encapsuled in <!-- raw HTML omitted -->context<!-- raw HTML omitted -->.</p>
-<p>This method has been designed to be called in the handler of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::draw_page] signal<br />
+<p>This method has been designed to be called in the handler of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::draw_page] signal
 as shown in the following example:</p>
-<pre class="code c"><code class="c">// Signal handler for the GtkPrintOperation::draw_page signal
+<pre class="code language-c"><code class="language-c">// Signal handler for the GtkPrintOperation::draw_page signal
 
 static void
 draw_page (GtkPrintOperation *operation,
@@ -1399,7 +1399,7 @@ draw_page (GtkPrintOperation *operation,
                                            page_nr);
 }
 </code></pre>
-<pre class="code python"><code class="python">def on_draw_page(
+<pre class="code language-python"><code class="language-python">def on_draw_page(
     operation: Gtk.PrintOperation,
     context: Gtk.PrintContext,
     page_nr: int,
@@ -1426,7 +1426,7 @@ draw_page (GtkPrintOperation *operation,
       
       
         &mdash;
-        <div class='inline'><p>the Gtk::PrintContext encapsulating the context information that is required when<br />
+        <div class='inline'><p>the Gtk::PrintContext encapsulating the context information that is required when
 drawing the page for printing.</p>
 </div>
       
@@ -1477,12 +1477,12 @@ drawing the page for printing.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Name of the font used to print page footer.<br />
+    <p>Name of the font used to print page footer.
 If this property is unspecified, the text body font is used.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -1522,12 +1522,12 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Name of the font used to print page footer.<br />
+    <p>Name of the font used to print page footer.
 If this property is unspecified, the text body font is used.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -1827,12 +1827,12 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Name of the font used to print page header.<br />
+    <p>Name of the font used to print page header.
 If this property is unspecified, the text body font is used.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -1872,12 +1872,12 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Name of the font used to print page header.<br />
+    <p>Name of the font used to print page header.
 If this property is unspecified, the text body font is used.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -1945,7 +1945,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Determines whether the printed text will be highlighted according to the<br />
+    <p>Determines whether the printed text will be highlighted according to the
 buffer rules.</p>
 <p>Note that highlighting will happen only if the buffer to print has highlighting activated.</p>
 
@@ -1987,7 +1987,7 @@ buffer rules.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to print the document with highlighted syntax.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2056,7 +2056,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to print the document with highlighted syntax.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2096,7 +2096,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Specifies a tag whose style should be ignored when compositing the<br />
+    <p>Specifies a tag whose style should be ignored when compositing the
 document to the printable page.</p>
 
 
@@ -2151,12 +2151,12 @@ document to the printable page.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Name of the font used to print line numbers on the left margin.<br />
+    <p>Name of the font used to print line numbers on the left margin.
 If this property is unspecified, the text body font is used.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2196,12 +2196,12 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Name of the font used to print line numbers on the left margin.<br />
+    <p>Name of the font used to print line numbers on the left margin.
 If this property is unspecified, the text body font is used.</p>
-<p>Accepted values are strings representing a font description Pango can understand.<br />
-(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]<br />
+<p>Accepted values are strings representing a font description Pango can understand.
+(e.g. &quot;Monospace 10&quot;). See [func<!-- raw HTML omitted -->Pango<!-- raw HTML omitted -->.FontDescription.from_string]
 for a description of the format of the string representation.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2269,7 +2269,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The number of pages in the document or <!-- raw HTML omitted -->-1<!-- raw HTML omitted --> if the<br />
+    <p>The number of pages in the document or <!-- raw HTML omitted -->-1<!-- raw HTML omitted --> if the
 document has not been completely paginated.</p>
 
 
@@ -2309,7 +2309,7 @@ document has not been completely paginated.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>The number of pages in the document or <!-- raw HTML omitted -->-1<!-- raw HTML omitted --> if the<br />
+    <p>The number of pages in the document or <!-- raw HTML omitted -->-1<!-- raw HTML omitted --> if the
 document has not been completely paginated.</p>
 
 
@@ -2378,14 +2378,14 @@ document has not been completely paginated.</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Paginate the document associated with the <!-- raw HTML omitted -->compositor<!-- raw HTML omitted -->.</p>
-<p>In order to support non-blocking pagination, document is paginated in small chunks.<br />
-Each time [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] is invoked, a chunk of the document<br />
-is paginated. To paginate the entire document, [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate]<br />
-must be invoked multiple times.<br />
+<p>In order to support non-blocking pagination, document is paginated in small chunks.
+Each time [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] is invoked, a chunk of the document
+is paginated. To paginate the entire document, [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate]
+must be invoked multiple times.
 It returns true if the document has been completely paginated, otherwise it returns false.</p>
-<p>This method has been designed to be invoked in the handler of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::paginate] signal,<br />
+<p>This method has been designed to be invoked in the handler of the [signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::paginate] signal,
 as shown in the following example:</p>
-<pre class="code c"><code class="c">// Signal handler for the GtkPrintOperation::paginate signal
+<pre class="code language-c"><code class="language-c">// Signal handler for the GtkPrintOperation::paginate signal
 
 static gboolean
 paginate (GtkPrintOperation *operation,
@@ -2409,7 +2409,7 @@ paginate (GtkPrintOperation *operation,
     return FALSE;
 }
 </code></pre>
-<pre class="code python"><code class="python">def on_paginate(
+<pre class="code language-python"><code class="language-python">def on_paginate(
     operation: Gtk.PrintOperation,
     context: Gtk.PrintContext,
     compositor: GtkSource.PrintCompositor,
@@ -2420,10 +2420,10 @@ paginate (GtkPrintOperation *operation,
         return True
     return False
 </code></pre>
-<p>If you don't need to do pagination in chunks, you can simply do it all in the<br />
-[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::begin-print] handler, and set the number of pages from there, like<br />
+<p>If you don't need to do pagination in chunks, you can simply do it all in the
+[signal<!-- raw HTML omitted -->Gtk<!-- raw HTML omitted -->.PrintOperation::begin-print] handler, and set the number of pages from there, like
 in the following example:</p>
-<pre class="code c"><code class="c">// Signal handler for the GtkPrintOperation::begin-print signal
+<pre class="code language-c"><code class="language-c">// Signal handler for the GtkPrintOperation::begin-print signal
 
 static void
 begin_print (GtkPrintOperation *operation,
@@ -2441,7 +2441,7 @@ begin_print (GtkPrintOperation *operation,
     gtk_print_operation_set_n_pages (operation, n_pages);
 }
 </code></pre>
-<pre class="code python"><code class="python">def on_begin_print(
+<pre class="code language-python"><code class="language-python">def on_begin_print(
     operation: Gtk.PrintOperation,
     context: Gtk.PrintContext,
     compositor: GtkSource.PrintCompositor,
@@ -2551,8 +2551,8 @@ begin_print (GtkPrintOperation *operation,
 </h3><div class="docstring">
   <div class="discussion">
     <p>Determines if a footer is set to be printed for each page.</p>
-<p>A footer will be printed if this function returns true<br />
-<strong>and</strong> some format strings have been specified<br />
+<p>A footer will be printed if this function returns true
+<strong>and</strong> some format strings have been specified
 with [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.set_footer_format].</p>
 
 
@@ -2593,10 +2593,10 @@ with [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.se
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to print a footer in each page.</p>
-<p>Note that by default the footer format is unspecified, and if it is<br />
-unspecified the footer will not be printed, regardless of the value of<br />
+<p>Note that by default the footer format is unspecified, and if it is
+unspecified the footer will not be printed, regardless of the value of
 this property.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2665,10 +2665,10 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to print a footer in each page.</p>
-<p>Note that by default the footer format is unspecified, and if it is<br />
-unspecified the footer will not be printed, regardless of the value of<br />
+<p>Note that by default the footer format is unspecified, and if it is
+unspecified the footer will not be printed, regardless of the value of
 this property.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2709,8 +2709,8 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Determines if a header is set to be printed for each page.</p>
-<p>A header will be printed if this function returns true<br />
-<strong>and</strong> some format strings have been specified<br />
+<p>A header will be printed if this function returns true
+<strong>and</strong> some format strings have been specified
 with [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.set_header_format].</p>
 
 
@@ -2751,10 +2751,10 @@ with [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.se
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to print a header in each page.</p>
-<p>Note that by default the header format is unspecified, and if it is<br />
-unspecified the header will not be printed, regardless of the value of<br />
+<p>Note that by default the header format is unspecified, and if it is
+unspecified the header will not be printed, regardless of the value of
 this property.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2823,10 +2823,10 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to print a header in each page.</p>
-<p>Note that by default the header format is unspecified, and if it is<br />
-unspecified the header will not be printed, regardless of the value of<br />
+<p>Note that by default the header format is unspecified, and if it is
+unspecified the header will not be printed, regardless of the value of
 this property.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2867,10 +2867,10 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Interval of printed line numbers.</p>
-<p>If this property is set to 0 no numbers will be printed.<br />
-If greater than 0, a number will be printed every &quot;print-line-numbers&quot;<br />
+<p>If this property is set to 0 no numbers will be printed.
+If greater than 0, a number will be printed every &quot;print-line-numbers&quot;
 lines (i.e. 1 will print all line numbers).</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -2911,10 +2911,10 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Interval of printed line numbers.</p>
-<p>If this property is set to 0 no numbers will be printed.<br />
-If greater than 0, a number will be printed every &quot;print-line-numbers&quot;<br />
+<p>If this property is set to 0 no numbers will be printed.
+If greater than 0, a number will be printed every &quot;print-line-numbers&quot;
 lines (i.e. 1 will print all line numbers).</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -3051,7 +3051,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>See [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.set_header_format] for more information<br />
+    <p>See [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.set_header_format] for more information
 about the parameters.</p>
 
 
@@ -3151,24 +3151,24 @@ about the parameters.</p>
   
 </h3><div class="docstring">
   <div class="discussion">
-    <p>Sets strftime like header format strings, to be printed on the<br />
+    <p>Sets strftime like header format strings, to be printed on the
 left, center and right of the top of each page.</p>
-<p>The strings may include strftime(3) codes which will be expanded at print time.<br />
-A subset of strftime() codes are accepted, see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.DateTime.format]<br />
-for more details on the accepted format specifiers.<br />
+<p>The strings may include strftime(3) codes which will be expanded at print time.
+A subset of strftime() codes are accepted, see [method<!-- raw HTML omitted -->GLib<!-- raw HTML omitted -->.DateTime.format]
+for more details on the accepted format specifiers.
 Additionally the following format specifiers are accepted:</p>
 <ul>
 <li>#N: the page number</li>
 <li>#Q: the page count.</li>
 </ul>
-<p><!-- raw HTML omitted -->separator<!-- raw HTML omitted --> specifies if a solid line should be drawn to separate<br />
+<p><!-- raw HTML omitted -->separator<!-- raw HTML omitted --> specifies if a solid line should be drawn to separate
 the header from the document text.</p>
-<p>If nil is given for any of the three arguments, that particular<br />
+<p>If nil is given for any of the three arguments, that particular
 string will not be printed.</p>
-<p>For the header to be printed, in<br />
-addition to specifying format strings, you need to enable header<br />
+<p>For the header to be printed, in
+addition to specifying format strings, you need to enable header
 printing with [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.set_print_header].</p>
-<p>This function cannot be called anymore after the first call to the<br />
+<p>This function cannot be called anymore after the first call to the
 [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -3476,7 +3476,7 @@ printing with [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitt
 </h3><div class="docstring">
   <div class="discussion">
     <p>Width of a tab character expressed in spaces.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -3517,7 +3517,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Width of a tab character expressed in spaces.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -3586,7 +3586,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to wrap lines never, at word boundaries, or at character boundaries.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -3627,7 +3627,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
 </h3><div class="docstring">
   <div class="discussion">
     <p>Whether to wrap lines never, at word boundaries, or at character boundaries.</p>
-<p>The value of this property cannot be changed anymore after the first<br />
+<p>The value of this property cannot be changed anymore after the first
 call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted -->.paginate] function.</p>
 
 
@@ -3691,7 +3691,7 @@ call to the [method<!-- raw HTML omitted -->PrintCompositor<!-- raw HTML omitted
       <div id="footer">
   Generated by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.45 (ruby-4.0.9).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>
