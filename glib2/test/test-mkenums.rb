@@ -1,4 +1,4 @@
-# Copyright (C) 2015  Ruby-GNOME2 Project Team
+# Copyright (C) 2015-2026  Ruby-GNOME Project Team
 #
 # This library is free software; you can redistribute it and/or
 # modify it under the terms of the GNU Lesser General Public
@@ -34,6 +34,24 @@ EOS
                   ["G_MARKUP_COLLECT_BOOLEAN", "boolean"],
                   ["G_MARKUP_COLLECT_TRISTATE", "tristate"],
                   ["G_MARKUP_COLLECT_OPTIONAL", "optional"]],
+                 enum.constants)
+  end
+
+  def test_parse_prefix_word_boundary
+    source = <<-EOS
+  GI_FIELD_INFO_FLAGS_NONE = 0,
+  GI_FIELD_IS_READABLE = 1 << 0,
+  GI_FIELD_IS_WRITABLE = 1 << 1
+EOS
+    enum = GLib::EnumDefinition.new("GIFieldInfoFlags",
+                                    source,
+                                    "GI_TYPE_",
+                                    id_prefix: "GI")
+    assert_equal([
+                   ["GI_FIELD_INFO_FLAGS_NONE", "info-flags-none"],
+                   ["GI_FIELD_IS_READABLE", "is-readable"],
+                   ["GI_FIELD_IS_WRITABLE", "is-writable"],
+                 ],
                  enum.constants)
   end
 end
