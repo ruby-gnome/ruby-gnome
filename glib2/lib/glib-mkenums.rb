@@ -56,8 +56,11 @@ module GLib
           b = b.split(//)
           l = [a.length, b.length].min
           a = a[0, (0...l).find{|i| a[i] != b[i] } || l]
-        end 
-        a.join('')
+        end
+        # The common prefix must end with "_". For example, the common
+        # prefix of "GI_FIELD_INFO_FLAGS_NONE" and
+        # "GI_FIELD_IS_READABLE" is "GI_FIELD_" not "GI_FIELD_I".
+        a.join('').sub(/[^_]*\z/, "")
       end
     end
 
