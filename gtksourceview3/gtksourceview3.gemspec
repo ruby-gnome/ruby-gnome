@@ -56,4 +56,6 @@ Gem::Specification.new do |s|
   end
 
   s.metadata["msys2_mingw_dependencies"] = "gtksourceview3"
+  s.metadata["source_code_uri"] =
+    "https://github.com/ruby-gnome/ruby-gnome/tree/main/#{s.name}"
 end

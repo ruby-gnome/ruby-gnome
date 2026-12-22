@@ -63,4 +63,6 @@ Gem::Specification.new do |s|
   end
 
   s.metadata["msys2_mingw_dependencies"] = "gobject-introspection"
+  s.metadata["source_code_uri"] =
+    "https://github.com/ruby-gnome/ruby-gnome/tree/main/#{s.name}"
 end

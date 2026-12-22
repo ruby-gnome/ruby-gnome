@@ -54,4 +54,7 @@ Gem::Specification.new do |s|
   ].each do |platform, package|
     s.requirements << "system: libgoffice-0.10|libgoffice-0.8: #{platform}: #{package}"
   end
+
+  s.metadata["source_code_uri"] =
+    "https://github.com/ruby-gnome/ruby-gnome/tree/main/#{s.name}"
 end
