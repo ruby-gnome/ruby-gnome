@@ -57,5 +57,5 @@ Gem::Specification.new do |s|
   s.add_runtime_dependency("gdk3", "= #{s.version}")
 
   s.metadata["source_code_uri"] =
-    "https://github.com/ruby-gnome/ruby-gnome/tree/main/#{s.name}"
+    "https://github.com/ruby-gnome/ruby-gnome/tree/#{s.version}/#{s.name}"
 end

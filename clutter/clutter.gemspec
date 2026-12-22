@@ -54,5 +54,5 @@ Gem::Specification.new do |s|
   end
 
   s.metadata["source_code_uri"] =
-    "https://github.com/ruby-gnome/ruby-gnome/tree/main/#{s.name}"
+    "https://github.com/ruby-gnome/ruby-gnome/tree/#{s.version}/#{s.name}"
 end
