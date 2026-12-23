@@ -74,4 +74,6 @@ Gem::Specification.new do |s|
   end
 
   s.metadata["msys2_mingw_dependencies"] = "gstreamer"
+  s.metadata["source_code_uri"] =
+    "https://github.com/ruby-gnome/ruby-gnome/tree/#{s.version}/#{s.name}"
 end

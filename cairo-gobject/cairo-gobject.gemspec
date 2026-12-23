@@ -47,4 +47,7 @@ Gem::Specification.new do |s|
   # separated package for cairo-gobject.pc. So we need to install it
   # explicitly in cairo-gobject gem.
   s.requirements << "system: cairo-gobject: rhel: pkgconfig(cairo-gobject)"
+
+  s.metadata["source_code_uri"] =
+    "https://github.com/ruby-gnome/ruby-gnome/tree/#{s.version}/#{s.name}"
 end

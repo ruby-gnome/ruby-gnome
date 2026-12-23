@@ -52,4 +52,7 @@ Gem::Specification.new do |s|
   ].each do |platform, package|
     s.requirements << "system: clutter-1.0: #{platform}: #{package}"
   end
+
+  s.metadata["source_code_uri"] =
+    "https://github.com/ruby-gnome/ruby-gnome/tree/#{s.version}/#{s.name}"
 end
